@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Convierte cada PDF en imágenes de página con marca de agua, para el visor «hojear».
 
-Uso (desde la raíz):  python3 _build/pages.py  [ruta-fuente-ttf]
+Uso (desde la raíz):  python3 _build/pages.py [de,fr,...]   (fuente: variable WM_FONT)
 Escribe opuscula/hojas/<slug>/<lang>/001.jpg ... y añade "leaves" a data.json.
 Necesita pdftoppm (poppler) y Pillow.
 """
@@ -9,7 +9,9 @@ import json, os, sys, subprocess, tempfile, glob
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FONT = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/ttf/Cinzel%5Bwght%5D.ttf')
+# Uso: python3 _build/pages.py [lenguas separadas por coma, p. ej. de]  (sin argumento: todas)
+ONLY = sys.argv[1].split(',') if len(sys.argv) > 1 else None
+FONT = os.environ.get('WM_FONT', os.path.expanduser('~/ttf/Cinzel%5Bwght%5D.ttf'))
 WM_TEXT = 'BIBLIOTHECA · RELIGIOSA'          # marca de agua diagonal
 WM_FOOT = 'bibliotheca-religiosa.github.io'  # línea al pie
 WM_COLOR = (110, 31, 43)                     # granate
@@ -37,9 +39,11 @@ def main():
     data = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
     for c in data['collections']:
         for it in c['items']:
-            it['leaves'] = {}
+            it.setdefault('leaves', {})
             key = it['slug']['fr'] if 'fr' in it['slug'] else next(iter(it['slug'].values()))
             for lang, pdf in it['pdf'].items():
+                if ONLY and lang not in ONLY:
+                    continue
                 out = os.path.join(ROOT, c['id'], 'hojas', key, lang)
                 os.makedirs(out, exist_ok=True)
                 for f in glob.glob(out + '/*.jpg'):

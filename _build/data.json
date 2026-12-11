@@ -13,37 +13,43 @@
       "fr": "autorite-et-obeissance",
       "it": "autorita-e-obbedienza",
       "en": "authority-and-obedience",
-      "es": "autoridad-y-obediencia"
+      "es": "autoridad-y-obediencia",
+      "de": "autoritaet-und-gehorsam"
      },
      "title": {
       "es": "Autoridad y obediencia",
       "it": "Autorità e obbedienza",
       "fr": "Autorité et obéissance",
-      "en": "Authority and Obedience"
+      "en": "Authority and Obedience",
+      "de": "Autorität und Gehorsam"
      },
      "subtitle": {
       "es": "Fundamentos humanos y cristianos, ejercicio legítimo y abuso de poder",
       "it": "Fondamenti umani e cristiani, esercizio legittimo e abuso di potere",
       "fr": "Fondements humains et chrétiens, exercice légitime et abus de pouvoir",
-      "en": "Human and Christian Foundations, Legitimate Exercise and Abuse of Power"
+      "en": "Human and Christian Foundations, Legitimate Exercise and Abuse of Power",
+      "de": "Menschliche und christliche Grundlagen, rechtmäßige Ausübung und Machtmissbrauch"
      },
      "pdf": {
       "es": "opuscula/pdf/Autoridad-y-obediencia-ES.pdf",
       "it": "opuscula/pdf/Autorita-e-obbedienza-IT.pdf",
       "fr": "opuscula/pdf/Autorite-et-obeissance-FR.pdf",
-      "en": "opuscula/pdf/Authority-and-Obedience-EN.pdf"
+      "en": "opuscula/pdf/Authority-and-Obedience-EN.pdf",
+      "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf"
      },
      "pages": {
       "es": 152,
       "it": 150,
       "fr": 156,
-      "en": 152
+      "en": 152,
+      "de": 168
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
       "it": "opuscula/img/i-it.jpg",
       "fr": "opuscula/img/i-fr.jpg",
-      "en": "opuscula/img/i-en.jpg"
+      "en": "opuscula/img/i-en.jpg",
+      "de": "opuscula/img/i-de.jpg"
      },
      "toc": {
       "es": [
@@ -197,13 +203,52 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "I",
+        "Die menschliche Natur und die wahre Freiheit"
+       ],
+       [
+        "II",
+        "Autorität und Gehorsam als menschliche Güter"
+       ],
+       [
+        "III",
+        "Der Gehorsam Christi und der christliche Gehorsam"
+       ],
+       [
+        "IV",
+        "Der Gehorsam im Ordensleben"
+       ],
+       [
+        "V",
+        "Die Rechtmäßigkeit der Autorität und der Machtmissbrauch"
+       ],
+       [
+        "VI",
+        "Die Wiederherstellung von Autorität und Gehorsam in der Familie, in der Schule, in der Gesellschaft und in der Kirche"
+       ],
+       [
+        "VII",
+        "Die Zukunft des Ordenslebens: Treue zu Christus, zur Tradition und zur eigenen Identität"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "La autoridad y la obediencia son realidades inherentes a la vida humana y social. Allí donde las personas viven y actúan juntas, es necesario establecer un orden, repartir las responsabilidades y orientar las decisiones hacia un bien común. La autoridad responde a esta necesidad de dirección; la obediencia permite a las personas reconocer y cumplir las disposiciones legítimas de quienes tienen la responsabilidad de gobernar. Ambas están así ligadas a la naturaleza social del hombre y a su vocación a vivir con los demás.",
       "it": "L’autorità e l’obbedienza sono realtà inerenti alla vita umana e sociale. Là dove le persone vivono e agiscono insieme, è necessario stabilire un ordine, ripartire le responsabilità e orientare le decisioni verso un bene comune. L’autorità risponde a questo bisogno di direzione; l’obbedienza permette alle persone di riconoscere e di compiere le disposizioni legittime di coloro che hanno la responsabilità di governare. Entrambe sono così legate alla natura sociale dell’uomo e alla sua vocazione a vivere con gli altri.",
       "fr": "L’autorité et l’obéissance sont des réalités inhérentes à la vie humaine et sociale. Là où les personnes vivent et agissent ensemble, il est nécessaire d’établir un ordre, de répartir les responsabilités et d’orienter les décisions vers un bien commun. L’autorité répond à ce besoin de direction ; l’obéissance permet aux personnes de reconnaître et d’accomplir les dispositions légitimes de ceux qui ont la responsabilité de gouverner. Toutes deux sont ainsi liées à la nature sociale de l’homme et à sa vocation à vivre avec les autres.",
-      "en": "Authority and obedience are realities inherent in human and social life. Wherever people live and act together, it is necessary to establish an order, to distribute responsibilities and to direct decisions towards a common good. Authority responds to this need for direction; obedience enables persons to recognise and carry out the legitimate dispositions of those who have the responsibility of governing. Both are thus bound up with the social nature of man and with his vocation to live with others."
+      "en": "Authority and obedience are realities inherent in human and social life. Wherever people live and act together, it is necessary to establish an order, to distribute responsibilities and to direct decisions towards a common good. Authority responds to this need for direction; obedience enables persons to recognise and carry out the legitimate dispositions of those who have the responsibility of governing. Both are thus bound up with the social nature of man and with his vocation to live with others.",
+      "de": "Autorität und Gehorsam sind Wirklichkeiten, die dem menschlichen und gesellschaftlichen Leben innewohnen. Wo Menschen zusammen leben und handeln, ist es notwendig, eine Ordnung herzustellen, die Verantwortung zu verteilen und die Entscheidungen auf ein Gemeinwohl auszurichten. Die Autorität antwortet auf dieses Bedürfnis nach Leitung; der Gehorsam ermöglicht es den Menschen, die rechtmäßigen Anordnungen derer anzuerkennen und zu erfüllen, die die Verantwortung für die Leitung tragen. Beide sind so mit der sozialen Natur des Menschen und mit seiner Berufung verbunden, mit den anderen zu leben."
      },
      "about": {
       "es": [
@@ -229,6 +274,12 @@
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
        "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno».",
+       "Ihre Ausbildung und ihre Erfahrung in den Bereichen des geweihten Lebens, des kanonischen Rechts und der Erziehung bilden den Rahmen ihrer Überlegungen zu den Fragen von Autorität und Gehorsam. In diesem Werk legt sie eine anthropologische, sittliche, theologische und rechtliche Untersuchung der menschlichen Freiheit, der rechtmäßigen Ausübung der Autorität und der Tugend des Gehorsams vor, mit besonderer Aufmerksamkeit für das Leben der Kirche und die Vorbeugung gegen Machtmissbrauch."
       ]
      },
      "motto": {
@@ -251,6 +302,10 @@
       "en": {
        "dir": "opuscula/hojas/autorite-et-obeissance/en",
        "n": 150
+      },
+      "de": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/de",
+       "n": 166
       }
      }
     }
