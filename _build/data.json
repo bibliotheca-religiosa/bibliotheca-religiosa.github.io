@@ -308,6 +308,84 @@
        "n": 166
       }
      }
+    },
+    {
+     "num": "II",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "it",
+     "slug": {
+      "it": "l-ecclesialita-della-vita-consacrata"
+     },
+     "title": {
+      "it": "L’ecclesialità della vita consacrata"
+     },
+     "subtitle": {
+      "it": "Con particolare riferimento alla problematica del can. 207 del CIC 1983"
+     },
+     "preface": {
+      "it": "Prefazione di don Andrea D’Auria"
+     },
+     "pdf": {
+      "it": "opuscula/pdf/L-ecclesialita-della-vita-consacrata-IT.pdf"
+     },
+     "pages": {
+      "it": 332
+     },
+     "cover": {
+      "it": "opuscula/img/ii-it.jpg"
+     },
+     "toc": {
+      "it": [
+       [
+        "",
+        "Prefazione"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "I",
+        "La questione dell’ecclesialità nell’<i>iter</i> di formazione del CIC 1983"
+       ],
+       [
+        "II",
+        "L’ecclesialità dello “stato di vita consacrata” nel <i>Codex Iuris Canonici</i> del 1983: le “discordanze” nei canoni del Codice"
+       ],
+       [
+        "III",
+        "Sull’ecclesialità della vita consacrata: una proposta di risistemazione del Codice latino"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
+      ]
+     },
+     "excerpt": {
+      "it": "Il presente studio ha per oggetto l’ecclesialità della vita consacrata nel dibattito post-conciliare, con speciale riferimento al Codice di Diritto Canonico del 1983. Quando parliamo di “ecclesialità della vita consacrata” vogliamo riferirci al posto che la vita consacrata occupa – e al ruolo che essa svolge – nella costituzione della Chiesa. Evidentemente, ciò riguarda – in maniera congiunta e inseparabile – la teologia e l’ecclesiologia, che a loro volta sono fondamento del diritto canonico."
+     },
+     "about": {
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     },
+     "leaves": {
+      "it": {
+       "dir": "opuscula/hojas/l-ecclesialita-della-vita-consacrata/it",
+       "n": 330
+      }
+     }
     }
    ],
    "desc": {

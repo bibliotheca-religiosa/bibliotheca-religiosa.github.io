@@ -44,6 +44,8 @@ def main():
             for lang, pdf in it['pdf'].items():
                 if ONLY and lang not in ONLY:
                     continue
+                if lang in it['leaves'] and not os.environ.get('FORCE'):
+                    continue  # ya generadas; FORCE=1 para rehacerlas
                 out = os.path.join(ROOT, c['id'], 'hojas', key, lang)
                 os.makedirs(out, exist_ok=True)
                 for f in glob.glob(out + '/*.jpg'):

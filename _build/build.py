@@ -28,6 +28,8 @@ T = {
            'fr': 'Publications en français, italien, espagnol, anglais et allemand.',
            'en': 'Publications in English, Italian, Spanish, French and German.',
            'de': 'Veröffentlichungen auf Deutsch, Italienisch, Spanisch, Französisch und Englisch.'},
+ 'tr_pending': {'es': 'Traducciones en preparación', 'it': 'Traduzioni in preparazione', 'fr': 'Traductions en préparation',
+                'en': 'Translations in preparation', 'de': 'Übersetzungen in Vorbereitung'},
  'pending': {'es': 'Edición en español en preparación', 'it': 'Edizione italiana in preparazione',
              'fr': 'Édition française en préparation', 'en': 'English edition in preparation',
              'de': 'Deutsche Ausgabe in Vorbereitung'},
@@ -43,9 +45,13 @@ T = {
  'excerpt': {'de': 'Beginn der Einleitung', 'es': 'Comienzo de la introducción', 'it': 'Inizio dell’introduzione',
              'fr': 'Début de l’introduction', 'en': 'Opening of the introduction'},
  'about': {'de': 'Über die Autorin', 'es': 'Sobre la autora', 'it': 'L’autrice', 'fr': 'À propos de l’autrice', 'en': 'About the author'},
- 'orig': {'de': {'fr': 'Originaltext auf Französisch'}, 'es': {'fr': 'Texto original en francés'}, 'it': {'fr': 'Testo originale in francese'},
-          'fr': {'fr': 'Texte original'}, 'en': {'fr': 'Original text in French'}},
- 'transl': {'de': 'Aus dem Französischen übersetzt', 'es': 'Traducción del francés', 'it': 'Traduzione dal francese', 'fr': '', 'en': 'Translated from the French'},
+ 'orig': {'es': 'Texto original', 'it': 'Testo originale', 'fr': 'Texte original', 'en': 'Original text', 'de': 'Originaltext'},
+ 'transl': {  # [lengua de la página][lengua original]
+   'es': {'fr': 'Traducción del francés', 'it': 'Traducción del italiano'},
+   'it': {'fr': 'Traduzione dal francese'},
+   'fr': {'it': 'Traduit de l’italien'},
+   'en': {'fr': 'Translated from the French', 'it': 'Translated from the Italian'},
+   'de': {'fr': 'Aus dem Französischen übersetzt', 'it': 'Aus dem Italienischen übersetzt'}},
  'browse': {'de': 'Im Buch blättern', 'es': 'Hojear el libro', 'it': 'Sfoglia il libro', 'fr': 'Feuilleter le livre', 'en': 'Browse the book'},
  'prev': {'de': 'Zurück', 'es': 'Anterior', 'it': 'Precedente', 'fr': 'Précédente', 'en': 'Previous'},
  'next': {'de': 'Weiter', 'es': 'Siguiente', 'it': 'Successiva', 'fr': 'Suivante', 'en': 'Next'},
@@ -277,13 +283,13 @@ def build_item(lang, c, it):
         return
     d = 3
     toc = '\n'.join(
-        (f'<li><span class="tn">{T["chapter"][lang]} {n}</span>{e(t)}</li>' if n else f'<li class="plain">{e(t)}</li>')
+        (f'<li><span class="tn">{T["chapter"][lang]} {n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
         for n, t in it['toc'][lang])
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
         f'<a href="{rel(d, item_path(c, it, l))}" lang="{l}"><i>{e(it["title"][l])}</i></a></li>'
-        for l in LANGS if l != lang and has(it, l))
-    origin = T['orig'][lang].get(it['orig'], '') if lang == it['orig'] else T['transl'][lang]
+        for l in LANGS if l != lang and has(it, l)) or f'<li class="pend">{T["tr_pending"][lang]}</li>'
+    origin = T['orig'][lang] if lang == it['orig'] else T['transl'][lang].get(it['orig'], '')
     about = '\n'.join(f'<p>{p}</p>' for p in it['about'][lang])
     body = f'''<p class="crumb"><a href="../">{c['name']}</a></p>
 <article class="book">
@@ -292,7 +298,7 @@ def build_item(lang, c, it):
 <p class="num">{T['opus'][lang]} {it['num']}</p>
 <h1 class="btitle">{e(it['title'][lang])}</h1>
 <p class="bsub">{e(it['subtitle'][lang])}</p>
-<p class="bauth">{e(it['author'])}</p>
+<p class="bauth">{e(it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}</span></p>
 <h2 class="label">{T['other'][lang]}</h2>
