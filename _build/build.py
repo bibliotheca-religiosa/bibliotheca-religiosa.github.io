@@ -38,6 +38,10 @@ T = {
  'orig': {'es': {'fr': 'Texto original en francés'}, 'it': {'fr': 'Testo originale in francese'},
           'fr': {'fr': 'Texte original'}, 'en': {'fr': 'Original text in French'}},
  'transl': {'es': 'Traducción del francés', 'it': 'Traduzione dal francese', 'fr': '', 'en': 'Translated from the French'},
+ 'browse': {'es': 'Hojear el libro', 'it': 'Sfoglia il libro', 'fr': 'Feuilleter le livre', 'en': 'Browse the book'},
+ 'prev': {'es': 'Anterior', 'it': 'Precedente', 'fr': 'Précédente', 'en': 'Previous'},
+ 'next': {'es': 'Siguiente', 'it': 'Successiva', 'fr': 'Suivante', 'en': 'Next'},
+ 'back': {'es': 'Volver a la ficha', 'it': 'Torna alla scheda', 'fr': 'Retour à la fiche', 'en': 'Back to details'},
  'home': {'es': 'Inicio', 'it': 'Home', 'fr': 'Accueil', 'en': 'Home'},
  'motto_ref': {'es': 'Ef 1, 10', 'it': 'Ef 1,10', 'fr': 'Ep 1, 10', 'en': 'Eph 1:10'},
  'see_coll': {'es': 'Ver la colección', 'it': 'Vedi la collana', 'fr': 'Voir la collection', 'en': 'View the collection'},
@@ -51,7 +55,7 @@ def e(s):
 def rel(depth, path):
     return '../' * depth + path
 
-def page(lang, depth, title, desc, body, alts, ogimg=None, canon=''):
+def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls=''):
     """alts: dict lang -> path (relative to site root) of the same page in each language."""
     p = lambda x: rel(depth, x)
     switch = ' '.join(
@@ -78,7 +82,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon=''):
 <link rel="stylesheet" href="{p('assets/fonts.css')}">
 <link rel="stylesheet" href="{p('assets/site.css')}">
 </head>
-<body>
+<body class="{cls}">
 <header class="top">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
 <nav class="menu">{menu(lang, depth)}</nav>
@@ -194,17 +198,25 @@ def build_home(lang):
 <div class="books">{books}</div>
 <p class="center"><a class="button ghost" href="{c['id']}/">{T['see_coll'][lang]}</a></p>
 </section>''')
-    body = f'''<div class="hero">
+    langs = ' '.join(f'<a href="../{l}/" lang="{l}"' + (' aria-current="true"' if l == lang else '') + f'>{LNAME[l]}</a>' for l in LANGS)
+    body = f'''<section class="band band-cream hero">
 <h1 class="libname">Bibliotheca<br>Religiosa</h1>
 <div class="rule"></div>
 <p class="tagline">{T['tagline'][lang]}</p>
-<p class="small">{T['langs'][lang]}</p>
+</section>
+<section class="band band-red">
 <blockquote class="motto"><p>Instaurare omnia in Christo</p><cite>{T['motto_ref'][lang]}</cite></blockquote>
-</div>
+</section>
+<section class="band band-white">
 <h2 class="label center">{T['collections'][lang]}</h2>
-{''.join(cards)}'''
+{''.join(cards)}
+</section>
+<section class="band band-black">
+<p class="small">{T['langs'][lang]}</p>
+<p class="biglangs">{langs}</p>
+</section>'''
     write(f'{lang}/index.html', page(lang, 1, 'Bibliotheca Religiosa', T['tagline'][lang], body,
-                                     {l: f'{l}/' for l in LANGS}, canon=f'{lang}/'))
+                                     {l: f'{l}/' for l in LANGS}, canon=f'{lang}/', cls='home'))
 
 # ---------- página de colección ----------
 def build_collection(lang, c):
@@ -252,7 +264,7 @@ def build_item(lang, c, it):
 <h1 class="btitle">{e(it['title'][lang])}</h1>
 <p class="bsub">{e(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'])}</p>
-<p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>
+<p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if it.get('leaves') else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}</span></p>
 <h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
@@ -277,6 +289,29 @@ def build_item(lang, c, it):
           page(lang, d, title, it['subtitle'][lang], body,
                {l: item_path(c, it, l) for l in LANGS}, ogimg=it['cover'][lang], canon=item_path(c, it, lang)))
 
+def build_viewer(lang, c, it):
+    if not it.get('leaves'):
+        return
+    d = 4
+    lv = it['leaves'][lang]
+    body = f'''<div class="viewer" data-dir="{rel(d, lv['dir'])}/" data-n="{lv['n']}">
+<div class="vbar">
+<a class="vback" href="../">← {T['back'][lang]}</a>
+<span class="vtitle"><i>{e(it['title'][lang])}</i></span>
+<span class="vcount" aria-live="polite"></span>
+</div>
+<div class="stage" oncontextmenu="return false">
+<button class="vnav vprev" aria-label="{T['prev'][lang]}">‹</button>
+<div class="spread"><img class="leaf l" alt=""><img class="leaf r" alt=""></div>
+<button class="vnav vnext" aria-label="{T['next'][lang]}">›</button>
+</div>
+<input class="vrange" type="range" min="1" max="{lv['n']}" value="1" aria-label="Página">
+</div>
+<script src="{rel(d, 'assets/hojear.js')}"></script>'''
+    write(item_path(c, it, lang) + 'hojear/index.html',
+          page(lang, d, f'{T["browse"][lang]} · {it["title"][lang]}', it['subtitle'][lang], body,
+               {l: item_path(c, it, l) + 'hojear/' for l in LANGS}, canon=item_path(c, it, lang) + 'hojear/'))
+
 build_root()
 for lang in LANGS:
     build_home(lang)
@@ -284,4 +319,5 @@ for lang in LANGS:
         build_collection(lang, c)
         for it in c['items']:
             build_item(lang, c, it)
+            build_viewer(lang, c, it)
 print('ok')

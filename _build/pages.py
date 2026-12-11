@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Convierte cada PDF en imágenes de página con marca de agua, para el visor «hojear».
+
+Uso (desde la raíz):  python3 _build/pages.py  [ruta-fuente-ttf]
+Escribe opuscula/hojas/<slug>/<lang>/001.jpg ... y añade "leaves" a data.json.
+Necesita pdftoppm (poppler) y Pillow.
+"""
+import json, os, sys, subprocess, tempfile, glob
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FONT = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/ttf/Cinzel%5Bwght%5D.ttf')
+WM_TEXT = 'BIBLIOTHECA · RELIGIOSA'          # marca de agua diagonal
+WM_FOOT = 'bibliotheca-religiosa.github.io'  # línea al pie
+WM_COLOR = (110, 31, 43)                     # granate
+WM_ALPHA = 30                                # 0-255: discreta
+DPI = 130                                    # 5,5 in → 715 px de ancho
+SKIP = 2                                     # tapa + página blanca: no se muestran en el visor
+
+def watermark(im):
+    w, h = im.size
+    layer = Image.new('RGBA', (w * 2, w * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    font = ImageFont.truetype(FONT, int(w * 0.075))
+    tw = d.textlength(WM_TEXT, font=font)
+    d.text(((w * 2 - tw) / 2, w - w * 0.05), WM_TEXT, font=font, fill=WM_COLOR + (WM_ALPHA,))
+    layer = layer.rotate(55, resample=Image.BICUBIC)
+    base = im.convert('RGBA')
+    base.alpha_composite(layer, (int((w - w * 2) / 2), int((h - w * 2) / 2)))
+    d = ImageDraw.Draw(base)
+    f2 = ImageFont.truetype(FONT, int(w * 0.018))
+    t2 = d.textlength(WM_FOOT, font=f2)
+    d.text(((w - t2) / 2, h - w * 0.032), WM_FOOT, font=f2, fill=WM_COLOR + (70,))
+    return base.convert('RGB')
+
+def main():
+    data = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
+    for c in data['collections']:
+        for it in c['items']:
+            it['leaves'] = {}
+            key = it['slug']['fr'] if 'fr' in it['slug'] else next(iter(it['slug'].values()))
+            for lang, pdf in it['pdf'].items():
+                out = os.path.join(ROOT, c['id'], 'hojas', key, lang)
+                os.makedirs(out, exist_ok=True)
+                for f in glob.glob(out + '/*.jpg'):
+                    os.remove(f)
+                with tempfile.TemporaryDirectory() as tmp:
+                    subprocess.run(['pdftoppm', '-r', str(DPI), '-jpeg', '-jpegopt', 'quality=95',
+                                    os.path.join(ROOT, pdf), tmp + '/p'], check=True)
+                    files = sorted(glob.glob(tmp + '/p-*.jpg'))
+                    files = files[SKIP:]
+                    for n, f in enumerate(files, 1):
+                        watermark(Image.open(f)).save(f'{out}/{n:03d}.jpg', quality=62, optimize=True, progressive=True)
+                it['leaves'][lang] = {'dir': f'{c["id"]}/hojas/{key}/{lang}', 'n': len(files)}
+                print(c['id'], key, lang, len(files))
+    json.dump(data, open(os.path.join(ROOT, '_build', 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+if __name__ == '__main__':
+    main()

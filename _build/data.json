@@ -234,6 +234,24 @@
      "motto": {
       "x": "Instaurare omnia in Christo",
       "ref": "Eph 1:10"
+     },
+     "leaves": {
+      "es": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/es",
+       "n": 150
+      },
+      "it": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/it",
+       "n": 148
+      },
+      "fr": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/fr",
+       "n": 154
+      },
+      "en": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/en",
+       "n": 150
+      }
      }
     }
    ],
