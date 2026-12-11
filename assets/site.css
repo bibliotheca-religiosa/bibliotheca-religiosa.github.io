@@ -1,10 +1,10 @@
 /* Bibliotheca Religiosa — hoja de estilo única */
 :root {
-  --paper: #F4EFE6;
+  --paper: #FFFFFF;
   --paper-2: #EBE3D6;
   --ink: #2A231C;
-  --grey: #6B6259;
-  --line: #CFC4B3;
+  --grey: #736A60;
+  --line: #E3DCD1;
   --red: #6E1F2B;
   --measure: 40rem;
 }
@@ -22,14 +22,16 @@ body {
 a { color: inherit; text-decoration-color: var(--line); text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { color: var(--red); text-decoration-color: var(--red); }
 img { max-width: 100%; height: auto; display: block; }
-main { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
+main { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
 
 /* cabecera y pie */
 .top {
-  max-width: 62rem; margin: 0 auto; padding: 1.1rem 1.5rem;
-  display: flex; justify-content: space-between; align-items: baseline;
-  border-bottom: 1px solid var(--line);
+  max-width: 68rem; margin: 0 auto; padding: 1.6rem 1.5rem;
+  display: flex; align-items: baseline; gap: 2.5rem;
 }
+.menu { flex: 1; display: flex; gap: 1.8rem; font-size: .95rem; }
+.menu a, .fmenu a { text-decoration: none; }
+body > header + main { border-top: 1px solid var(--line); }
 .brand {
   font-family: 'Cinzel', serif; font-size: .82rem; letter-spacing: .2em;
   text-transform: uppercase; text-decoration: none;
@@ -38,9 +40,15 @@ main { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
 .langs a { text-decoration: none; color: var(--grey); margin-left: .7em; }
 .langs a[aria-current] { color: var(--red); }
 footer {
-  max-width: 62rem; margin: 0 auto; padding: 1.5rem 1.5rem 2.5rem;
-  border-top: 1px solid var(--line); text-align: center; color: var(--grey);
+  background: #F7F4EF; border-top: 3px solid var(--red); color: var(--grey);
+  padding: 2.5rem max(1.5rem, calc((100% - 65rem) / 2)) 3rem;
+  display: grid; grid-template-columns: 1fr auto auto; gap: 3rem; align-items: start;
 }
+footer .brand { color: var(--ink); }
+.ftag { font-style: italic; margin: .4rem 0 0; font-size: .95rem; }
+.fmenu, .flangs { display: flex; flex-direction: column; gap: .3rem; font-size: .95rem; }
+.flangs a { text-decoration: none; letter-spacing: .1em; font-size: .85rem; }
+.flangs a[aria-current] { color: var(--red); }
 
 /* elementos comunes */
 .label {
@@ -133,3 +141,31 @@ body.root main { min-height: 100vh; display: flex; flex-direction: column; justi
   .hero { padding-top: 3rem; }
 }
 i .r { font-style: normal; }
+
+/* portada: tono inspirado en sitios editoriales sobrios */
+.center { text-align: center; }
+.hero { padding: 5.5rem 0 4rem; border-bottom: 0; }
+.hero .rule { margin: 2.2rem auto 1.6rem; }
+.hero .tagline { margin-top: 0; }
+.motto { margin: 3rem auto 0; max-width: 30rem; }
+.motto p { font-style: italic; font-size: 1.5rem; margin: 0; }
+.motto cite { font-style: normal; color: var(--red); font-size: .9rem; letter-spacing: .06em; }
+.coll { background: #F7F4EF; padding: 3.5rem 2rem 3rem; text-align: center; margin: 0 -1.5rem; }
+.coll .clogo { margin: 0 auto; max-width: 30rem; }
+.coll .cdesc { margin: 1.4rem auto 0; }
+.books { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem; margin: 2.8rem 0 2.2rem; }
+.book-card { width: 13rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; }
+.book-card .thumb { width: 13rem; margin-bottom: 1.1rem; transition: transform .2s; }
+.book-card:hover .thumb { transform: translateY(-3px); }
+.bc-num { color: var(--red); font-family: 'Cinzel', serif; font-size: .9rem; }
+.bc-title { font-size: 1.25rem; line-height: 1.25; margin: .2rem 0 .3rem; }
+.bc-sub { font-style: italic; color: var(--grey); font-size: .92rem; line-height: 1.35; }
+.button.ghost { background: transparent; color: var(--red); border: 1px solid var(--red); }
+.button.ghost:hover { background: var(--red); color: #fff; }
+.label.center { text-align: center; margin-top: 1rem; }
+@media (max-width: 720px) {
+  .top { gap: .6rem 1.4rem; }
+  .menu { order: 3; flex-basis: 100%; }
+  footer { grid-template-columns: 1fr; gap: 1.5rem; }
+  .coll { padding: 2.5rem 1.2rem; }
+}

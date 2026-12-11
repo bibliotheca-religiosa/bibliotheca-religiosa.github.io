@@ -39,6 +39,8 @@ T = {
           'fr': {'fr': 'Texte original'}, 'en': {'fr': 'Original text in French'}},
  'transl': {'es': 'Traducción del francés', 'it': 'Traduzione dal francese', 'fr': '', 'en': 'Translated from the French'},
  'home': {'es': 'Inicio', 'it': 'Home', 'fr': 'Accueil', 'en': 'Home'},
+ 'motto_ref': {'es': 'Ef 1, 10', 'it': 'Ef 1,10', 'fr': 'Ep 1, 10', 'en': 'Eph 1:10'},
+ 'see_coll': {'es': 'Ver la colección', 'it': 'Vedi la collana', 'fr': 'Voir la collection', 'en': 'View the collection'},
  'read': {'es': 'Ver la ficha', 'it': 'Vai alla scheda', 'fr': 'Voir la fiche', 'en': 'View details'},
  'cover': {'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
 }
@@ -79,17 +81,27 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon=''):
 <body>
 <header class="top">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
+<nav class="menu">{menu(lang, depth)}</nav>
 <nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language'}[lang] }">{switch}</nav>
 </header>
 <main>
 {body}
 </main>
 <footer>
+<div class="fin">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
+<p class="ftag">{T['tagline'][lang]}</p>
+</div>
+<nav class="fmenu">{menu(lang, depth)}</nav>
+<nav class="flangs">{switch}</nav>
 </footer>
 </body>
 </html>
 '''
+
+def menu(lang, depth):
+    items = [(f'{lang}/', T['home'][lang])] + [(f"{lang}/{c['id']}/", c['short']) for c in DATA['collections']]
+    return ''.join(f'<a href="{rel(depth, h)}">{t}</a>' for h, t in items)
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -173,20 +185,23 @@ def build_root():
 def build_home(lang):
     cards = []
     for c in DATA['collections']:
-        thumbs = ''.join(f'<a href="{c['id']}/{it['slug'][lang]}/">{cover(it, lang, 1, "thumb")}</a>'
-                         for it in c['items'][-4:])
+        books = ''.join(f'''<a class="book-card" href="{c['id']}/{it['slug'][lang]}/">{cover(it, lang, 1, "thumb")}
+<span class="bc-num">{it['num']}</span><span class="bc-title">{e(it['title'][lang])}</span>
+<span class="bc-sub">{e(it['subtitle'][lang])}</span></a>''' for it in c['items'])
         cards.append(f'''<section class="coll">
 <a class="clogo-link" href="{c['id']}/"><img class="clogo" src="../{c['logo']}" alt="{e(c['name'])}" width="551" height="64"></a>
 <p class="cdesc">{c['desc'][lang]}</p>
-<div class="thumbs">{thumbs}</div>
-<p class="count"><a href="{c['id']}/">{n_items(c, lang)}</a></p>
+<div class="books">{books}</div>
+<p class="center"><a class="button ghost" href="{c['id']}/">{T['see_coll'][lang]}</a></p>
 </section>''')
     body = f'''<div class="hero">
 <h1 class="libname">Bibliotheca<br>Religiosa</h1>
+<div class="rule"></div>
 <p class="tagline">{T['tagline'][lang]}</p>
 <p class="small">{T['langs'][lang]}</p>
+<blockquote class="motto"><p>Instaurare omnia in Christo</p><cite>{T['motto_ref'][lang]}</cite></blockquote>
 </div>
-<h2 class="label">{T['collections'][lang]}</h2>
+<h2 class="label center">{T['collections'][lang]}</h2>
 {''.join(cards)}'''
     write(f'{lang}/index.html', page(lang, 1, 'Bibliotheca Religiosa', T['tagline'][lang], body,
                                      {l: f'{l}/' for l in LANGS}, canon=f'{lang}/'))
