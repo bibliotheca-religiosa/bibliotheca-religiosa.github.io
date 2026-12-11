@@ -210,8 +210,8 @@ body.home main { max-width: none; padding: 0; border-top: 0; }
 .band-red .motto cite { color: #E8C9B0; letter-spacing: .12em; }
 .band-white { background: #fff; }
 .band-white .coll { background: none; margin: 0; padding: 1rem 0 0; }
-.band-black { background: #1E1915; color: #EFE7DA; padding-top: 3.5rem; padding-bottom: 3.5rem; }
-.band-black .small { color: #B5AA9C; margin: 0 0 1rem; }
+.band-black { background: #3A4552; color: #EFE7DA; padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.band-black .small { color: #C3C9CF; margin: 0 0 1rem; }
 .biglangs { margin: 0; display: flex; justify-content: center; flex-wrap: wrap; gap: .4rem 2.4rem; font-size: 1.5rem; }
 .biglangs a { text-decoration: none; color: #EFE7DA; }
 .biglangs a[aria-current] { color: #E8C9B0; }
