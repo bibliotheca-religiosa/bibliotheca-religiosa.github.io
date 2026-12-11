@@ -230,7 +230,6 @@ def build_home(lang):
 {''.join(cards)}
 </section>
 <section class="band band-black">
-<p class="small">{T['langs'][lang]}</p>
 <p class="biglangs">{langs}</p>
 </section>'''
     write(f'{lang}/index.html', page(lang, 1, 'Bibliotheca Religiosa', T['tagline'][lang], body,
