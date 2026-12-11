@@ -1,0 +1,248 @@
+{
+ "collections": [
+  {
+   "id": "opuscula",
+   "name": "Opuscula de Vita Religiosa",
+   "logo": "assets/img/opuscula-logo-web.svg",
+   "items": [
+    {
+     "num": "I",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "fr",
+     "slug": {
+      "fr": "autorite-et-obeissance",
+      "it": "autorita-e-obbedienza",
+      "en": "authority-and-obedience",
+      "es": "autoridad-y-obediencia"
+     },
+     "title": {
+      "es": "Autoridad y obediencia",
+      "it": "Autorità e obbedienza",
+      "fr": "Autorité et obéissance",
+      "en": "Authority and Obedience"
+     },
+     "subtitle": {
+      "es": "Fundamentos humanos y cristianos, ejercicio legítimo y abuso de poder",
+      "it": "Fondamenti umani e cristiani, esercizio legittimo e abuso di potere",
+      "fr": "Fondements humains et chrétiens, exercice légitime et abus de pouvoir",
+      "en": "Human and Christian Foundations, Legitimate Exercise and Abuse of Power"
+     },
+     "pdf": {
+      "es": "opuscula/pdf/Autoridad-y-obediencia-ES.pdf",
+      "it": "opuscula/pdf/Autorita-e-obbedienza-IT.pdf",
+      "fr": "opuscula/pdf/Autorite-et-obeissance-FR.pdf",
+      "en": "opuscula/pdf/Authority-and-Obedience-EN.pdf"
+     },
+     "pages": {
+      "es": 152,
+      "it": 150,
+      "fr": 156,
+      "en": 152
+     },
+     "cover": {
+      "es": "opuscula/img/i-es.jpg",
+      "it": "opuscula/img/i-it.jpg",
+      "fr": "opuscula/img/i-fr.jpg",
+      "en": "opuscula/img/i-en.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "I",
+        "La naturaleza humana y la verdadera libertad"
+       ],
+       [
+        "II",
+        "La autoridad y la obediencia como bienes humanos"
+       ],
+       [
+        "III",
+        "La obediencia de Cristo y la obediencia cristiana"
+       ],
+       [
+        "IV",
+        "La obediencia en la vida religiosa"
+       ],
+       [
+        "V",
+        "La legitimidad de la autoridad y el abuso de poder"
+       ],
+       [
+        "VI",
+        "El restablecimiento de la autoridad y de la obediencia en la familia, en la escuela, en la sociedad y en la Iglesia"
+       ],
+       [
+        "VII",
+        "El futuro de la vida religiosa: fidelidad a Cristo, a la tradición y a la propia identidad"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "I",
+        "La natura umana e la vera libertà"
+       ],
+       [
+        "II",
+        "L’autorità e l’obbedienza come beni umani"
+       ],
+       [
+        "III",
+        "L’obbedienza di Cristo e l’obbedienza cristiana"
+       ],
+       [
+        "IV",
+        "L’obbedienza nella vita religiosa"
+       ],
+       [
+        "V",
+        "La legittimità dell’autorità e l’abuso di potere"
+       ],
+       [
+        "VI",
+        "Il ristabilimento dell’autorità e dell’obbedienza nella famiglia, nella scuola, nella società e nella Chiesa"
+       ],
+       [
+        "VII",
+        "Il futuro della vita religiosa: fedeltà a Cristo, alla tradizione e alla propria identità"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "I",
+        "La nature humaine et la véritable liberté"
+       ],
+       [
+        "II",
+        "L’autorité et l’obéissance comme biens humains"
+       ],
+       [
+        "III",
+        "L’obéissance du Christ et l’obéissance chrétienne"
+       ],
+       [
+        "IV",
+        "L’obéissance dans la vie religieuse"
+       ],
+       [
+        "V",
+        "La légitimité de l’autorité et l’abus de pouvoir"
+       ],
+       [
+        "VI",
+        "Le rétablissement de l’autorité et de l’obéissance dans la famille, à l’école, dans la société et dans l’Église"
+       ],
+       [
+        "VII",
+        "L’avenir de la vie religieuse : fidélité au Christ, à la tradition et à sa propre identité"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "I",
+        "Human Nature and True Freedom"
+       ],
+       [
+        "II",
+        "Authority and Obedience as Human Goods"
+       ],
+       [
+        "III",
+        "The Obedience of Christ and Christian Obedience"
+       ],
+       [
+        "IV",
+        "Obedience in Religious Life"
+       ],
+       [
+        "V",
+        "The Legitimacy of Authority and the Abuse of Power"
+       ],
+       [
+        "VI",
+        "The Restoration of Authority and Obedience in the Family, at School, in Society and in the Church"
+       ],
+       [
+        "VII",
+        "The Future of Religious Life: Fidelity to Christ, to Tradition and to Its Own Identity"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La autoridad y la obediencia son realidades inherentes a la vida humana y social. Allí donde las personas viven y actúan juntas, es necesario establecer un orden, repartir las responsabilidades y orientar las decisiones hacia un bien común. La autoridad responde a esta necesidad de dirección; la obediencia permite a las personas reconocer y cumplir las disposiciones legítimas de quienes tienen la responsabilidad de gobernar. Ambas están así ligadas a la naturaleza social del hombre y a su vocación a vivir con los demás.",
+      "it": "L’autorità e l’obbedienza sono realtà inerenti alla vita umana e sociale. Là dove le persone vivono e agiscono insieme, è necessario stabilire un ordine, ripartire le responsabilità e orientare le decisioni verso un bene comune. L’autorità risponde a questo bisogno di direzione; l’obbedienza permette alle persone di riconoscere e di compiere le disposizioni legittime di coloro che hanno la responsabilità di governare. Entrambe sono così legate alla natura sociale dell’uomo e alla sua vocazione a vivere con gli altri.",
+      "fr": "L’autorité et l’obéissance sont des réalités inhérentes à la vie humaine et sociale. Là où les personnes vivent et agissent ensemble, il est nécessaire d’établir un ordre, de répartir les responsabilités et d’orienter les décisions vers un bien commun. L’autorité répond à ce besoin de direction ; l’obéissance permet aux personnes de reconnaître et d’accomplir les dispositions légitimes de ceux qui ont la responsabilité de gouverner. Toutes deux sont ainsi liées à la nature sociale de l’homme et à sa vocation à vivre avec les autres.",
+      "en": "Authority and obedience are realities inherent in human and social life. Wherever people live and act together, it is necessary to establish an order, to distribute responsibilities and to direct decisions towards a common good. Authority responds to this need for direction; obedience enables persons to recognise and carry out the legitimate dispositions of those who have the responsibility of governing. Both are thus bound up with the social nature of man and with his vocation to live with others."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno».",
+       "Su formación y su experiencia en los ámbitos de la vida consagrada, del derecho canónico y de la educación constituyen el marco de su reflexión sobre las cuestiones de la autoridad y de la obediencia. En esta obra propone un estudio antropológico, moral, teológico y jurídico de la libertad humana, del ejercicio legítimo de la autoridad y de la virtud de la obediencia, con particular atención a la vida de la Iglesia y a la prevención de los abusos de poder."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
+       "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno ».",
+       "Sa formation et son expérience dans les domaines de la vie consacrée, du droit canonique et de l’éducation constituent le cadre de sa réflexion sur les questions de l’autorité et de l’obéissance. Dans cet ouvrage, elle propose une étude anthropologique, morale, théologique et juridique de la liberté humaine, de l’exercice légitime de l’autorité et de la vertu d’obéissance, en accordant une attention particulière à la vie de l’Église et à la prévention des abus de pouvoir."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
+       "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ]
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     }
+    }
+   ],
+   "desc": {
+    "es": "Escritos breves sobre la vida religiosa, a la luz de la tradición de la Iglesia, de santo Tomás y del Magisterio.",
+    "it": "Scritti brevi sulla vita religiosa, alla luce della tradizione della Chiesa, di san Tommaso e del Magistero.",
+    "fr": "Courts écrits sur la vie religieuse, à la lumière de la tradition de l’Église, de saint Thomas et du Magistère.",
+    "en": "Short writings on religious life, in the light of the Church’s tradition, Saint Thomas and the Magisterium."
+   }
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+"""Genera el sitio estático de Bibliotheca Religiosa a partir de _build/data.json.
+
+Uso (desde la raíz del repositorio):  python3 _build/build.py
+Para añadir un opúsculo: copiar PDF a opuscula/pdf/, tapa a opuscula/img/,
+añadir la entrada en data.json y volver a ejecutar este script.
+Para añadir una colección: nueva entrada en "collections" (id = carpeta).
+"""
+import json, os, html
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
+SITE = 'https://bibliotheca-religiosa.github.io'
+LANGS = ['es', 'it', 'fr', 'en']
+LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English'}
+
+T = {
+ 'tagline': {'es': 'Estudios sobre la vida religiosa y el derecho canónico',
+             'it': 'Studi sulla vita religiosa e sul diritto canonico',
+             'fr': 'Études sur la vie religieuse et le droit canonique',
+             'en': 'Studies on religious life and canon law'},
+ 'langs': {'es': 'Publicaciones en español, italiano, francés e inglés.',
+           'it': 'Pubblicazioni in italiano, spagnolo, francese e inglese.',
+           'fr': 'Publications en français, italien, espagnol et anglais.',
+           'en': 'Publications in English, Italian, Spanish and French.'},
+ 'collections': {'es': 'Colecciones', 'it': 'Collane', 'fr': 'Collections', 'en': 'Collections'},
+ 'opus': {'es': 'Opúsculo', 'it': 'Opuscolo', 'fr': 'Opuscule', 'en': 'Opusculum'},
+ 'n_opus': {'es': ('opúsculo', 'opúsculos'), 'it': ('opuscolo', 'opuscoli'),
+            'fr': ('opuscule', 'opuscules'), 'en': ('opusculum', 'opuscula')},
+ 'download': {'es': 'Descargar el PDF', 'it': 'Scarica il PDF', 'fr': 'Télécharger le PDF', 'en': 'Download the PDF'},
+ 'pages': {'es': 'páginas', 'it': 'pagine', 'fr': 'pages', 'en': 'pages'},
+ 'other': {'es': 'En otras lenguas', 'it': 'In altre lingue', 'fr': 'En d’autres langues', 'en': 'In other languages'},
+ 'toc': {'es': 'Índice', 'it': 'Indice', 'fr': 'Sommaire', 'en': 'Contents'},
+ 'chapter': {'es': 'Capítulo', 'it': 'Capitolo', 'fr': 'Chapitre', 'en': 'Chapter'},
+ 'excerpt': {'es': 'Comienzo de la introducción', 'it': 'Inizio dell’introduzione',
+             'fr': 'Début de l’introduction', 'en': 'Opening of the introduction'},
+ 'about': {'es': 'Sobre la autora', 'it': 'L’autrice', 'fr': 'À propos de l’autrice', 'en': 'About the author'},
+ 'orig': {'es': {'fr': 'Texto original en francés'}, 'it': {'fr': 'Testo originale in francese'},
+          'fr': {'fr': 'Texte original'}, 'en': {'fr': 'Original text in French'}},
+ 'transl': {'es': 'Traducción del francés', 'it': 'Traduzione dal francese', 'fr': '', 'en': 'Translated from the French'},
+ 'home': {'es': 'Inicio', 'it': 'Home', 'fr': 'Accueil', 'en': 'Home'},
+ 'read': {'es': 'Ver la ficha', 'it': 'Vai alla scheda', 'fr': 'Voir la fiche', 'en': 'View details'},
+ 'cover': {'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
+}
+
+def e(s):
+    return html.escape(s, quote=True)
+
+def rel(depth, path):
+    return '../' * depth + path
+
+def page(lang, depth, title, desc, body, alts, ogimg=None, canon=''):
+    """alts: dict lang -> path (relative to site root) of the same page in each language."""
+    p = lambda x: rel(depth, x)
+    switch = ' '.join(
+        f'<a href="{p(alts[l])}" lang="{l}" hreflang="{l}"' + (' aria-current="true"' if l == lang else '') + f'>{l.upper()}</a>'
+        for l in LANGS if l in alts)
+    hreflang = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}/{alts[l]}">' for l in alts)
+    og = f'<meta property="og:image" content="{SITE}/{ogimg}">' if ogimg else ''
+    return f'''<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website">
+{og}
+<link rel="canonical" href="{SITE}/{canon}">
+{hreflang}
+<link rel="icon" href="{p('assets/img/favicon.svg')}" type="image/svg+xml">
+<link rel="icon" href="{p('assets/img/favicon.ico')}" sizes="any">
+<link rel="apple-touch-icon" href="{p('assets/img/favicon-180.png')}">
+<link rel="stylesheet" href="{p('assets/fonts.css')}">
+<link rel="stylesheet" href="{p('assets/site.css')}">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
+<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language'}[lang] }">{switch}</nav>
+</header>
+<main>
+{body}
+</main>
+<footer>
+<a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
+</footer>
+</body>
+</html>
+'''
+
+def write(path, content):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    open(full, 'w', encoding='utf-8').write(content)
+
+def fsize(path):
+    b = os.path.getsize(os.path.join(ROOT, path))
+    return f'{b / 1048576:.1f} MB'.replace('.', ',')
+
+def item_path(coll, it, lang):
+    return f"{lang}/{coll['id']}/{it['slug'][lang]}/"
+
+def n_items(coll, lang):
+    n = len(coll['items'])
+    w = T['n_opus'][lang][0 if n == 1 else 1]
+    return f'{n} {w}'
+
+def cover(it, lang, depth, cls='cover'):
+    return (f'<img class="{cls}" src="{rel(depth, it["cover"][lang])}" '
+            f'alt="{e(T["cover"][lang] + " " + it["title"][lang])}" width="825" height="1275" loading="lazy">')
+
+# ---------- raíz: elección de lengua ----------
+def build_root():
+    rows = '\n'.join(
+        f'<li><a href="{l}/" lang="{l}" hreflang="{l}"><span class="ln">{LNAME[l]}</span>'
+        f'<span class="tl">{T["tagline"][l]}</span></a></li>' for l in LANGS)
+    alts = {l: f'{l}/' for l in LANGS}
+    hreflang = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/">' for l in LANGS)
+    write('index.html', f'''<!DOCTYPE html>
+<html lang="la">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibliotheca Religiosa</title>
+<meta name="description" content="{e(T['tagline']['es'])} · {e(T['tagline']['fr'])}">
+<link rel="canonical" href="{SITE}/">
+{hreflang}
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="root">
+<main>
+<h1 class="libname">Bibliotheca<br>Religiosa</h1>
+<div class="rule"></div>
+<ul class="choose">
+{rows}
+</ul>
+</main>
+</body>
+</html>
+''')
+    # atajos /opuscula/ etc.: elección de lengua para cada colección
+    for c in DATA['collections']:
+        rows = '\n'.join(f'<li><a href="../{l}/{c["id"]}/" lang="{l}"><span class="ln">{LNAME[l]}</span></a></li>' for l in LANGS)
+        write(f'{c["id"]}/index.html', f'''<!DOCTYPE html>
+<html lang="la">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(c['name'])} · Bibliotheca Religiosa</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="root">
+<main>
+<img class="clogo" src="../{c['logo']}" alt="{e(c['name'])}" width="551" height="64">
+<ul class="choose short">
+{rows}
+</ul>
+</main>
+</body>
+</html>
+''')
+
+# ---------- portada de la biblioteca ----------
+def build_home(lang):
+    cards = []
+    for c in DATA['collections']:
+        thumbs = ''.join(f'<a href="{c['id']}/{it['slug'][lang]}/">{cover(it, lang, 1, "thumb")}</a>'
+                         for it in c['items'][-4:])
+        cards.append(f'''<section class="coll">
+<a class="clogo-link" href="{c['id']}/"><img class="clogo" src="../{c['logo']}" alt="{e(c['name'])}" width="551" height="64"></a>
+<p class="cdesc">{c['desc'][lang]}</p>
+<div class="thumbs">{thumbs}</div>
+<p class="count"><a href="{c['id']}/">{n_items(c, lang)}</a></p>
+</section>''')
+    body = f'''<div class="hero">
+<h1 class="libname">Bibliotheca<br>Religiosa</h1>
+<p class="tagline">{T['tagline'][lang]}</p>
+<p class="small">{T['langs'][lang]}</p>
+</div>
+<h2 class="label">{T['collections'][lang]}</h2>
+{''.join(cards)}'''
+    write(f'{lang}/index.html', page(lang, 1, 'Bibliotheca Religiosa', T['tagline'][lang], body,
+                                     {l: f'{l}/' for l in LANGS}, canon=f'{lang}/'))
+
+# ---------- página de colección ----------
+def build_collection(lang, c):
+    rows = []
+    for it in c['items']:
+        href = it['slug'][lang] + '/'
+        rows.append(f'''<li class="entry">
+<a href="{href}">{cover(it, lang, 2, 'thumb')}</a>
+<div>
+<p class="num">{T['opus'][lang]} {it['num']}</p>
+<h2 class="ititle"><a href="{href}">{e(it['title'][lang])}</a></h2>
+<p class="isub">{e(it['subtitle'][lang])}</p>
+<p class="iauth">{e(it['author'])}</p>
+<p class="ilinks"><a href="{href}">{T['read'][lang]}</a> · <a href="../../{it['pdf'][lang]}" download>PDF</a></p>
+</div>
+</li>''')
+    body = f'''<div class="chead">
+<h1><img class="clogo big" src="../../{c['logo']}" alt="{e(c['name'])}" width="551" height="64"></h1>
+<p class="cdesc">{c['desc'][lang]}</p>
+</div>
+<ol class="entries">
+{''.join(rows)}
+</ol>'''
+    write(f'{lang}/{c["id"]}/index.html',
+          page(lang, 2, f'{c["name"]} · Bibliotheca Religiosa', c['desc'][lang], body,
+               {l: f'{l}/{c["id"]}/' for l in LANGS}, canon=f'{lang}/{c["id"]}/'))
+
+# ---------- ficha de un opúsculo ----------
+def build_item(lang, c, it):
+    d = 3
+    toc = '\n'.join(
+        (f'<li><span class="tn">{T["chapter"][lang]} {n}</span>{e(t)}</li>' if n else f'<li class="plain">{e(t)}</li>')
+        for n, t in it['toc'][lang])
+    others = '\n'.join(
+        f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
+        f'<a href="{rel(d, item_path(c, it, l))}" lang="{l}"><i>{e(it["title"][l])}</i></a></li>'
+        for l in LANGS if l != lang)
+    origin = T['orig'][lang].get(it['orig'], '') if lang == it['orig'] else T['transl'][lang]
+    about = '\n'.join(f'<p>{p}</p>' for p in it['about'][lang])
+    body = f'''<p class="crumb"><a href="../">{c['name']}</a></p>
+<article class="book">
+<div class="bcover">{cover(it, lang, d)}</div>
+<div class="binfo">
+<p class="num">{T['opus'][lang]} {it['num']}</p>
+<h1 class="btitle">{e(it['title'][lang])}</h1>
+<p class="bsub">{e(it['subtitle'][lang])}</p>
+<p class="bauth">{e(it['author'])}</p>
+<p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>
+<span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}</span></p>
+<h2 class="label">{T['other'][lang]}</h2>
+<ul class="others">
+{others}
+</ul>
+</div>
+</article>
+<section class="text">
+<h2 class="label">{T['toc'][lang]}</h2>
+<ol class="toc">
+{toc}
+</ol>
+<h2 class="label">{T['excerpt'][lang]}</h2>
+<blockquote class="excerpt"><p>{it['excerpt'][lang]}</p></blockquote>
+<h2 class="label">{T['about'][lang]}</h2>
+<div class="about">
+{about}
+</div>
+</section>'''
+    title = f'{it["title"][lang]} · {c["name"]}'
+    write(item_path(c, it, lang) + 'index.html',
+          page(lang, d, title, it['subtitle'][lang], body,
+               {l: item_path(c, it, l) for l in LANGS}, ogimg=it['cover'][lang], canon=item_path(c, it, lang)))
+
+build_root()
+for lang in LANGS:
+    build_home(lang)
+    for c in DATA['collections']:
+        build_collection(lang, c)
+        for it in c['items']:
+            build_item(lang, c, it)
+print('ok')

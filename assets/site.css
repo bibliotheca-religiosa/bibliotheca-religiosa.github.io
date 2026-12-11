@@ -1,0 +1,135 @@
+/* Bibliotheca Religiosa — hoja de estilo única */
+:root {
+  --paper: #F4EFE6;
+  --paper-2: #EBE3D6;
+  --ink: #2A231C;
+  --grey: #6B6259;
+  --line: #CFC4B3;
+  --red: #6E1F2B;
+  --measure: 40rem;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body {
+  margin: 0;
+  font-family: 'EB Garamond', Garamond, 'Times New Roman', serif;
+  font-size: 19px;
+  line-height: 1.6;
+  font-variant-numeric: oldstyle-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: inherit; text-decoration-color: var(--line); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--red); text-decoration-color: var(--red); }
+img { max-width: 100%; height: auto; display: block; }
+main { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
+
+/* cabecera y pie */
+.top {
+  max-width: 62rem; margin: 0 auto; padding: 1.1rem 1.5rem;
+  display: flex; justify-content: space-between; align-items: baseline;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  font-family: 'Cinzel', serif; font-size: .82rem; letter-spacing: .2em;
+  text-transform: uppercase; text-decoration: none;
+}
+.langs { font-size: .82rem; letter-spacing: .12em; }
+.langs a { text-decoration: none; color: var(--grey); margin-left: .7em; }
+.langs a[aria-current] { color: var(--red); }
+footer {
+  max-width: 62rem; margin: 0 auto; padding: 1.5rem 1.5rem 2.5rem;
+  border-top: 1px solid var(--line); text-align: center; color: var(--grey);
+}
+
+/* elementos comunes */
+.label {
+  font-weight: 400; font-size: .8rem; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--grey); margin: 3rem 0 1rem;
+}
+.num { font-variant: small-caps; letter-spacing: .08em; color: var(--red); margin: 0 0 .3rem; text-transform: lowercase; }
+.num::first-letter { text-transform: uppercase; }
+.small { color: var(--grey); font-size: .9rem; }
+.clogo { width: 100%; max-width: 30rem; }
+.cdesc { font-style: italic; color: var(--grey); max-width: var(--measure); }
+
+/* raíz: elección de lengua */
+body.root main { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding-top: 3rem; }
+.libname {
+  font-family: 'Cinzel', serif; font-weight: 400; letter-spacing: .14em; line-height: 1.25;
+  font-size: clamp(2rem, 6vw, 3.4rem); margin: 0; text-transform: uppercase;
+}
+.rule { width: 4rem; height: 1px; background: var(--red); margin: 2rem auto; }
+.choose { list-style: none; padding: 0; margin: 0; }
+.choose li { margin: 0 0 1.2rem; }
+.choose a { text-decoration: none; display: block; }
+.choose .ln { display: block; font-size: 1.35rem; }
+.choose .tl { display: block; font-style: italic; color: var(--grey); font-size: .95rem; }
+.choose a:hover .ln { color: var(--red); }
+.choose.short { margin-top: 2.5rem; }
+
+/* portada de la biblioteca */
+.hero { text-align: center; padding: 4.5rem 0 2.5rem; border-bottom: 1px solid var(--line); }
+.hero .tagline { font-style: italic; font-size: 1.3rem; margin: 1.6rem 0 .3rem; }
+.coll { padding: 1rem 0 2rem; }
+.coll .clogo { max-width: 26rem; }
+.thumbs { display: flex; gap: 1.2rem; margin: 1.5rem 0 1rem; }
+.thumb { width: 9rem; box-shadow: 0 1px 2px rgba(42,35,28,.18), 0 6px 18px rgba(42,35,28,.10); }
+.count { font-variant: small-caps; letter-spacing: .06em; color: var(--grey); }
+
+/* página de colección */
+.chead { text-align: center; padding: 3.5rem 0 2rem; border-bottom: 1px solid var(--line); }
+.chead h1 { margin: 0; }
+.chead .clogo { margin: 0 auto; max-width: 36rem; }
+.chead .cdesc { margin: 1.5rem auto 0; }
+.entries { list-style: none; padding: 0; margin: 2.5rem 0 0; }
+.entry { display: grid; grid-template-columns: 9rem 1fr; gap: 2rem; align-items: start; padding: 0 0 2.5rem; }
+.ititle { font-weight: 400; font-size: 1.7rem; line-height: 1.2; margin: 0 0 .4rem; }
+.ititle a { text-decoration: none; }
+.isub { font-style: italic; margin: 0 0 .8rem; }
+.iauth { margin: 0 0 .8rem; }
+.ilinks { color: var(--grey); font-size: .95rem; margin: 0; }
+
+/* ficha */
+.crumb { margin: 1.6rem 0 0; font-family: 'Cinzel', serif; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; }
+.crumb a { text-decoration: none; color: var(--red); }
+.book { display: grid; grid-template-columns: minmax(0, 20rem) 1fr; gap: 3rem; margin-top: 2rem; align-items: start; }
+.cover { box-shadow: 0 1px 3px rgba(42,35,28,.2), 0 12px 32px rgba(42,35,28,.14); }
+.btitle { font-weight: 400; font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1.12; margin: 0 0 .8rem; }
+.bsub { font-style: italic; font-size: 1.2rem; line-height: 1.4; margin: 0 0 1.4rem; }
+.bauth { margin: 0 0 2rem; }
+.dl { margin: 0; }
+.button {
+  display: inline-block; background: var(--red); color: #F7F2EA; text-decoration: none;
+  padding: .55rem 1.3rem .6rem; letter-spacing: .04em; border-radius: 1px;
+}
+.button:hover { background: #561722; color: #fff; }
+.meta { display: block; color: var(--grey); font-size: .9rem; margin-top: .6rem; }
+.binfo .label { margin-top: 2.2rem; }
+.others { list-style: none; padding: 0; margin: 0; }
+.others li { margin: 0 0 .35rem; }
+.text { max-width: var(--measure); margin: 1rem auto 0; }
+.text .label { margin-top: 3.5rem; text-align: center; }
+.toc { list-style: none; padding: 0; margin: 0; }
+.toc li { padding: .55rem 0; border-bottom: 1px solid var(--line); line-height: 1.35; }
+.toc li:last-child { border-bottom: 0; }
+.tn { display: block; font-variant: small-caps; text-transform: lowercase; letter-spacing: .08em; color: var(--red); font-size: .9rem; }
+.tn::first-letter { text-transform: uppercase; }
+.excerpt { margin: 0; }
+.excerpt p, .about p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; }
+.about p + p { text-indent: 1.4em; }
+.excerpt p::first-letter { font-family: 'Cinzel', serif; color: var(--red); float: left; font-size: 3.4em; line-height: .9; padding: .06em .08em 0 0; }
+
+@media (max-width: 720px) {
+  body { font-size: 18px; }
+  .top { flex-wrap: wrap; gap: .4rem; }
+  .book { grid-template-columns: 1fr; gap: 2rem; }
+  .bcover { max-width: 15rem; margin: 0 auto; }
+  .binfo { text-align: center; }
+  .others { display: inline-block; text-align: left; }
+  .entry { grid-template-columns: 6.5rem 1fr; gap: 1.2rem; }
+  .ititle { font-size: 1.4rem; }
+  .thumb { width: 7rem; }
+  .hero { padding-top: 3rem; }
+}
+i .r { font-style: normal; }
