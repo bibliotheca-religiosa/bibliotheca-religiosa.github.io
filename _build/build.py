@@ -11,46 +11,50 @@ import json, os, html, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
 SITE = 'https://bibliotheca-religiosa.github.io'
-LANGS = ['es', 'it', 'fr', 'en']
+LANGS = ['es', 'it', 'fr', 'en', 'de']
 
 def ver(path):
     # sufijo ?v=… para que el navegador no use una hoja de estilo vieja
     return hashlib.md5(open(os.path.join(ROOT, path), 'rb').read()).hexdigest()[:8]
-LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English'}
+LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English', 'de': 'Deutsch'}
 
 T = {
- 'tagline': {'es': 'Estudios sobre la vida religiosa y el derecho canónico',
+ 'tagline': {'de': 'Studien zum Ordensleben und zum Kirchenrecht', 'es': 'Estudios sobre la vida religiosa y el derecho canónico',
              'it': 'Studi sulla vita religiosa e sul diritto canonico',
              'fr': 'Études sur la vie religieuse et le droit canonique',
              'en': 'Studies on religious life and canon law'},
- 'langs': {'es': 'Publicaciones en español, italiano, francés e inglés.',
-           'it': 'Pubblicazioni in italiano, spagnolo, francese e inglese.',
-           'fr': 'Publications en français, italien, espagnol et anglais.',
-           'en': 'Publications in English, Italian, Spanish and French.'},
- 'collections': {'es': 'Colecciones', 'it': 'Collane', 'fr': 'Collections', 'en': 'Collections'},
- 'opus': {'es': 'Opúsculo', 'it': 'Opuscolo', 'fr': 'Opuscule', 'en': 'Opusculum'},
- 'n_opus': {'es': ('opúsculo', 'opúsculos'), 'it': ('opuscolo', 'opuscoli'),
+ 'langs': {'es': 'Publicaciones en español, italiano, francés, inglés y alemán.',
+           'it': 'Pubblicazioni in italiano, spagnolo, francese, inglese e tedesco.',
+           'fr': 'Publications en français, italien, espagnol, anglais et allemand.',
+           'en': 'Publications in English, Italian, Spanish, French and German.',
+           'de': 'Veröffentlichungen auf Deutsch, Italienisch, Spanisch, Französisch und Englisch.'},
+ 'pending': {'es': 'Edición en español en preparación', 'it': 'Edizione italiana in preparazione',
+             'fr': 'Édition française en préparation', 'en': 'English edition in preparation',
+             'de': 'Deutsche Ausgabe in Vorbereitung'},
+ 'collections': {'de': 'Reihen', 'es': 'Colecciones', 'it': 'Collane', 'fr': 'Collections', 'en': 'Collections'},
+ 'opus': {'de': 'Opusculum', 'es': 'Opúsculo', 'it': 'Opuscolo', 'fr': 'Opuscule', 'en': 'Opusculum'},
+ 'n_opus': {'de': ('Opusculum', 'Opuscula'), 'es': ('opúsculo', 'opúsculos'), 'it': ('opuscolo', 'opuscoli'),
             'fr': ('opuscule', 'opuscules'), 'en': ('opusculum', 'opuscula')},
- 'download': {'es': 'Descargar el PDF', 'it': 'Scarica il PDF', 'fr': 'Télécharger le PDF', 'en': 'Download the PDF'},
- 'pages': {'es': 'páginas', 'it': 'pagine', 'fr': 'pages', 'en': 'pages'},
- 'other': {'es': 'En otras lenguas', 'it': 'In altre lingue', 'fr': 'En d’autres langues', 'en': 'In other languages'},
- 'toc': {'es': 'Índice', 'it': 'Indice', 'fr': 'Sommaire', 'en': 'Contents'},
- 'chapter': {'es': 'Capítulo', 'it': 'Capitolo', 'fr': 'Chapitre', 'en': 'Chapter'},
- 'excerpt': {'es': 'Comienzo de la introducción', 'it': 'Inizio dell’introduzione',
+ 'download': {'de': 'PDF herunterladen', 'es': 'Descargar el PDF', 'it': 'Scarica il PDF', 'fr': 'Télécharger le PDF', 'en': 'Download the PDF'},
+ 'pages': {'de': 'Seiten', 'es': 'páginas', 'it': 'pagine', 'fr': 'pages', 'en': 'pages'},
+ 'other': {'de': 'In anderen Sprachen', 'es': 'En otras lenguas', 'it': 'In altre lingue', 'fr': 'En d’autres langues', 'en': 'In other languages'},
+ 'toc': {'de': 'Inhalt', 'es': 'Índice', 'it': 'Indice', 'fr': 'Sommaire', 'en': 'Contents'},
+ 'chapter': {'de': 'Kapitel', 'es': 'Capítulo', 'it': 'Capitolo', 'fr': 'Chapitre', 'en': 'Chapter'},
+ 'excerpt': {'de': 'Beginn der Einleitung', 'es': 'Comienzo de la introducción', 'it': 'Inizio dell’introduzione',
              'fr': 'Début de l’introduction', 'en': 'Opening of the introduction'},
- 'about': {'es': 'Sobre la autora', 'it': 'L’autrice', 'fr': 'À propos de l’autrice', 'en': 'About the author'},
- 'orig': {'es': {'fr': 'Texto original en francés'}, 'it': {'fr': 'Testo originale in francese'},
+ 'about': {'de': 'Über die Autorin', 'es': 'Sobre la autora', 'it': 'L’autrice', 'fr': 'À propos de l’autrice', 'en': 'About the author'},
+ 'orig': {'de': {'fr': 'Originaltext auf Französisch'}, 'es': {'fr': 'Texto original en francés'}, 'it': {'fr': 'Testo originale in francese'},
           'fr': {'fr': 'Texte original'}, 'en': {'fr': 'Original text in French'}},
- 'transl': {'es': 'Traducción del francés', 'it': 'Traduzione dal francese', 'fr': '', 'en': 'Translated from the French'},
- 'browse': {'es': 'Hojear el libro', 'it': 'Sfoglia il libro', 'fr': 'Feuilleter le livre', 'en': 'Browse the book'},
- 'prev': {'es': 'Anterior', 'it': 'Precedente', 'fr': 'Précédente', 'en': 'Previous'},
- 'next': {'es': 'Siguiente', 'it': 'Successiva', 'fr': 'Suivante', 'en': 'Next'},
- 'back': {'es': 'Volver a la ficha', 'it': 'Torna alla scheda', 'fr': 'Retour à la fiche', 'en': 'Back to details'},
- 'home': {'es': 'Inicio', 'it': 'Home', 'fr': 'Accueil', 'en': 'Home'},
- 'motto_ref': {'es': 'Ef 1, 10', 'it': 'Ef 1,10', 'fr': 'Ep 1, 10', 'en': 'Eph 1:10'},
- 'see_coll': {'es': 'Ver la colección', 'it': 'Vedi la collana', 'fr': 'Voir la collection', 'en': 'View the collection'},
- 'read': {'es': 'Ver la ficha', 'it': 'Vai alla scheda', 'fr': 'Voir la fiche', 'en': 'View details'},
- 'cover': {'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
+ 'transl': {'de': 'Aus dem Französischen übersetzt', 'es': 'Traducción del francés', 'it': 'Traduzione dal francese', 'fr': '', 'en': 'Translated from the French'},
+ 'browse': {'de': 'Im Buch blättern', 'es': 'Hojear el libro', 'it': 'Sfoglia il libro', 'fr': 'Feuilleter le livre', 'en': 'Browse the book'},
+ 'prev': {'de': 'Zurück', 'es': 'Anterior', 'it': 'Precedente', 'fr': 'Précédente', 'en': 'Previous'},
+ 'next': {'de': 'Weiter', 'es': 'Siguiente', 'it': 'Successiva', 'fr': 'Suivante', 'en': 'Next'},
+ 'back': {'de': 'Zurück zur Beschreibung', 'es': 'Volver a la ficha', 'it': 'Torna alla scheda', 'fr': 'Retour à la fiche', 'en': 'Back to details'},
+ 'home': {'de': 'Startseite', 'es': 'Inicio', 'it': 'Home', 'fr': 'Accueil', 'en': 'Home'},
+ 'motto_ref': {'de': 'Eph 1,10', 'es': 'Ef 1, 10', 'it': 'Ef 1,10', 'fr': 'Ep 1, 10', 'en': 'Eph 1:10'},
+ 'see_coll': {'de': 'Zur Reihe', 'es': 'Ver la colección', 'it': 'Vedi la collana', 'fr': 'Voir la collection', 'en': 'View the collection'},
+ 'read': {'de': 'Zur Beschreibung', 'es': 'Ver la ficha', 'it': 'Vai alla scheda', 'fr': 'Voir la fiche', 'en': 'View details'},
+ 'cover': {'de': 'Umschlag von', 'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
 }
 
 def e(s):
@@ -90,7 +94,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls=''):
 <header class="top">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
 <nav class="menu">{menu(lang, depth)}</nav>
-<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language'}[lang] }">{switch}</nav>
+<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language','de':'Sprache'}[lang] }">{switch}</nav>
 </header>
 <main>
 {body}
@@ -119,6 +123,16 @@ def write(path, content):
 def fsize(path):
     b = os.path.getsize(os.path.join(ROOT, path))
     return f'{b / 1048576:.1f} MB'.replace('.', ',')
+
+def has(it, lang):
+    return lang in it['pdf']
+
+def fb(it, lang):
+    # lengua que se muestra si el opúsculo aún no existe en esta lengua
+    return lang if has(it, lang) else it['orig']
+
+def item_alts(c, it, suffix=''):
+    return {l: (item_path(c, it, l) + suffix if has(it, l) else f"{l}/{c['id']}/") for l in LANGS}
 
 def item_path(coll, it, lang):
     return f"{lang}/{coll['id']}/{it['slug'][lang]}/"
@@ -193,9 +207,9 @@ def build_root():
 def build_home(lang):
     cards = []
     for c in DATA['collections']:
-        books = ''.join(f'''<a class="book-card" href="{c['id']}/{it['slug'][lang]}/">{cover(it, lang, 1, "thumb")}
-<span class="bc-num">{it['num']}</span><span class="bc-title">{e(it['title'][lang])}</span>
-<span class="bc-sub">{e(it['subtitle'][lang])}</span></a>''' for it in c['items'])
+        books = ''.join(f'''<a class="book-card" href="{('' if has(it, lang) else '../' + fb(it, lang) + '/') + c['id'] + '/' + it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1, "thumb")}
+<span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{e(it['title'][fb(it, lang)])}</span>
+<span class="bc-sub">{e(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
         cards.append(f'''<section class="coll">
 <a class="clogo-link" href="{c['id']}/"><img class="clogo" src="../{c['logo']}" alt="{e(c['name'])}" width="551" height="64"></a>
 <p class="cdesc">{c['desc'][lang]}</p>
@@ -226,15 +240,25 @@ def build_home(lang):
 def build_collection(lang, c):
     rows = []
     for it in c['items']:
-        href = it['slug'][lang] + '/'
+        if has(it, lang):
+            href = it['slug'][lang] + '/'
+            links = f'''<a href="{href}">{T['read'][lang]}</a> · <a href="../../{it['pdf'][lang]}" download>PDF</a>'''
+            sub = e(it['subtitle'][lang])
+        else:
+            o = it['orig']
+            href = f"../../{o}/{c['id']}/{it['slug'][o]}/"
+            links = T['pending'][lang] + '. ' + T['other'][lang] + ': ' + ' · '.join(
+                f'<a href="../../{it["pdf"][l]}" download lang="{l}">{LNAME[l]}</a>' for l in LANGS if has(it, l))
+            sub = e(it['subtitle'][o])
+        fl = fb(it, lang)
         rows.append(f'''<li class="entry">
-<a href="{href}">{cover(it, lang, 2, 'thumb')}</a>
+<a href="{href}">{cover(it, fl, 2, 'thumb')}</a>
 <div>
 <p class="num">{T['opus'][lang]} {it['num']}</p>
-<h2 class="ititle"><a href="{href}">{e(it['title'][lang])}</a></h2>
-<p class="isub">{e(it['subtitle'][lang])}</p>
+<h2 class="ititle" lang="{fl}"><a href="{href}">{e(it['title'][fl])}</a></h2>
+<p class="isub" lang="{fl}">{sub}</p>
 <p class="iauth">{e(it['author'])}</p>
-<p class="ilinks"><a href="{href}">{T['read'][lang]}</a> · <a href="../../{it['pdf'][lang]}" download>PDF</a></p>
+<p class="ilinks">{links}</p>
 </div>
 </li>''')
     body = f'''<div class="chead">
@@ -250,6 +274,8 @@ def build_collection(lang, c):
 
 # ---------- ficha de un opúsculo ----------
 def build_item(lang, c, it):
+    if not has(it, lang):
+        return
     d = 3
     toc = '\n'.join(
         (f'<li><span class="tn">{T["chapter"][lang]} {n}</span>{e(t)}</li>' if n else f'<li class="plain">{e(t)}</li>')
@@ -257,7 +283,7 @@ def build_item(lang, c, it):
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
         f'<a href="{rel(d, item_path(c, it, l))}" lang="{l}"><i>{e(it["title"][l])}</i></a></li>'
-        for l in LANGS if l != lang)
+        for l in LANGS if l != lang and has(it, l))
     origin = T['orig'][lang].get(it['orig'], '') if lang == it['orig'] else T['transl'][lang]
     about = '\n'.join(f'<p>{p}</p>' for p in it['about'][lang])
     body = f'''<p class="crumb"><a href="../">{c['name']}</a></p>
@@ -268,7 +294,7 @@ def build_item(lang, c, it):
 <h1 class="btitle">{e(it['title'][lang])}</h1>
 <p class="bsub">{e(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'])}</p>
-<p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if it.get('leaves') else ''}
+<p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}</span></p>
 <h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
@@ -291,10 +317,10 @@ def build_item(lang, c, it):
     title = f'{it["title"][lang]} · {c["name"]}'
     write(item_path(c, it, lang) + 'index.html',
           page(lang, d, title, it['subtitle'][lang], body,
-               {l: item_path(c, it, l) for l in LANGS}, ogimg=it['cover'][lang], canon=item_path(c, it, lang)))
+               item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang)))
 
 def build_viewer(lang, c, it):
-    if not it.get('leaves'):
+    if not it.get('leaves') or lang not in it['leaves']:
         return
     d = 4
     lv = it['leaves'][lang]
@@ -314,7 +340,7 @@ def build_viewer(lang, c, it):
 <script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
     write(item_path(c, it, lang) + 'hojear/index.html',
           page(lang, d, f'{T["browse"][lang]} · {it["title"][lang]}', it['subtitle'][lang], body,
-               {l: item_path(c, it, l) + 'hojear/' for l in LANGS}, canon=item_path(c, it, lang) + 'hojear/'))
+               item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/'))
 
 build_root()
 for lang in LANGS:
