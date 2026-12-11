@@ -40,7 +40,7 @@ body > header + main { border-top: 1px solid var(--line); }
 .langs a { text-decoration: none; color: var(--grey); margin-left: .7em; }
 .langs a[aria-current] { color: var(--red); }
 footer {
-  background: #F7F4EF; border-top: 3px solid var(--red); color: var(--grey);
+  background: #EFE7DA; border-top: 3px solid var(--red); color: var(--grey);
   padding: 2.5rem max(1.5rem, calc((100% - 65rem) / 2)) 3rem;
   display: grid; grid-template-columns: 1fr auto auto; gap: 3rem; align-items: start;
 }
