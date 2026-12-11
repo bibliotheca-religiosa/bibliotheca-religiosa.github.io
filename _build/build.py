@@ -6,12 +6,16 @@ Para añadir un opúsculo: copiar PDF a opuscula/pdf/, tapa a opuscula/img/,
 añadir la entrada en data.json y volver a ejecutar este script.
 Para añadir una colección: nueva entrada en "collections" (id = carpeta).
 """
-import json, os, html
+import json, os, html, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
 SITE = 'https://bibliotheca-religiosa.github.io'
 LANGS = ['es', 'it', 'fr', 'en']
+
+def ver(path):
+    # sufijo ?v=… para que el navegador no use una hoja de estilo vieja
+    return hashlib.md5(open(os.path.join(ROOT, path), 'rb').read()).hexdigest()[:8]
 LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English'}
 
 T = {
@@ -79,8 +83,8 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls=''):
 <link rel="icon" href="{p('assets/img/favicon.svg')}" type="image/svg+xml">
 <link rel="icon" href="{p('assets/img/favicon.ico')}" sizes="any">
 <link rel="apple-touch-icon" href="{p('assets/img/favicon-180.png')}">
-<link rel="stylesheet" href="{p('assets/fonts.css')}">
-<link rel="stylesheet" href="{p('assets/site.css')}">
+<link rel="stylesheet" href="{p('assets/fonts.css')}?v={ver('assets/fonts.css')}?v={ver('assets/fonts.css')}">
+<link rel="stylesheet" href="{p('assets/site.css')}?v={ver('assets/site.css')}?v={ver('assets/site.css')}">
 </head>
 <body class="{cls}">
 <header class="top">
@@ -147,8 +151,8 @@ def build_root():
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
-<link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/fonts.css?v={ver('assets/fonts.css')}">
+<link rel="stylesheet" href="assets/site.css?v={ver('assets/site.css')}">
 </head>
 <body class="root">
 <main>
@@ -171,8 +175,8 @@ def build_root():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(c['name'])} · Bibliotheca Religiosa</title>
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/fonts.css?v={ver('assets/fonts.css')}">
+<link rel="stylesheet" href="../assets/site.css?v={ver('assets/site.css')}">
 </head>
 <body class="root">
 <main>
@@ -307,7 +311,7 @@ def build_viewer(lang, c, it):
 </div>
 <input class="vrange" type="range" min="1" max="{lv['n']}" value="1" aria-label="Página">
 </div>
-<script src="{rel(d, 'assets/hojear.js')}"></script>'''
+<script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
     write(item_path(c, it, lang) + 'hojear/index.html',
           page(lang, d, f'{T["browse"][lang]} · {it["title"][lang]}', it['subtitle'][lang], body,
                {l: item_path(c, it, l) + 'hojear/' for l in LANGS}, canon=item_path(c, it, lang) + 'hojear/'))
