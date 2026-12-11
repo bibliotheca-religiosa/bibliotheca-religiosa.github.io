@@ -386,6 +386,69 @@
        "n": 326
       }
      }
+    },
+    {
+     "num": "IV",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "it",
+     "slug": {
+      "it": "la-liberta-del-fedele"
+     },
+     "title": {
+      "it": "La libertà del fedele nella scelta della vocazione (can. 219)"
+     },
+     "subtitle": {
+      "it": "e l’ammissione al Noviziato (cann. 597, 641-645)"
+     },
+     "pdf": {
+      "it": "opuscula/pdf/La-liberta-del-fedele-IT.pdf"
+     },
+     "pages": {
+      "it": 56
+     },
+     "cover": {
+      "it": "opuscula/img/iv-it.jpg"
+     },
+     "toc": {
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "I",
+        "La tutela dei diritti e dei doveri nell’ammissione"
+       ],
+       [
+        "II",
+        "L’esegesi dei canoni sull’ammissione"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
+      ]
+     },
+     "excerpt": {
+      "it": "Questo studio si propone di esaminare la tutela della libertà del fedele nella scelta dello stato di vita, di cui al can. 219, in particolare nel momento specifico dell’ammissione al noviziato (secondo i cann. 597, 641-645). Ci riferiremo innanzitutto agli istituti religiosi, poiché è questa la tipologia giuridica più completa nel Codice, pur senza escludere il riferimento analogo che si potrebbe fare ad altre forme di vita consacrata."
+     },
+     "about": {
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     },
+     "leaves": {
+      "it": {
+       "dir": "opuscula/hojas/la-liberta-del-fedele/it",
+       "n": 56
+      }
+     }
     }
    ],
    "desc": {
