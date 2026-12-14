@@ -509,27 +509,33 @@
      "orig": "it",
      "slug": {
       "it": "la-liberta-del-fedele",
-      "es": "la-libertad-del-fiel"
+      "es": "la-libertad-del-fiel",
+      "fr": "la-liberte-du-fidele"
      },
      "title": {
       "it": "La libertà del fedele nella scelta della vocazione (can. 219)",
-      "es": "La libertad del fiel en la elección de la vocación (can. 219)"
+      "es": "La libertad del fiel en la elección de la vocación (can. 219)",
+      "fr": "La liberté du fidèle dans le choix de la vocation (can. 219)"
      },
      "subtitle": {
       "it": "e l’ammissione al Noviziato (cann. 597, 641-645)",
-      "es": "y la admisión al noviciado (cann. 597, 641-645)"
+      "es": "y la admisión al noviciado (cann. 597, 641-645)",
+      "fr": "et l’admission au noviciat (cann. 597, 641-645)"
      },
      "pdf": {
       "it": "opuscula/pdf/La-liberta-del-fedele-IT.pdf",
-      "es": "opuscula/pdf/La-libertad-del-fiel-ES.pdf"
+      "es": "opuscula/pdf/La-libertad-del-fiel-ES.pdf",
+      "fr": "opuscula/pdf/La-liberte-du-fidele-FR.pdf"
      },
      "pages": {
       "it": 56,
-      "es": 58
+      "es": 58,
+      "fr": 56
      },
      "cover": {
       "it": "opuscula/img/iv-it.jpg",
-      "es": "opuscula/img/iv-es.jpg"
+      "es": "opuscula/img/iv-es.jpg",
+      "fr": "opuscula/img/iv-fr.jpg"
      },
      "toc": {
       "it": [
@@ -567,11 +573,30 @@
         "",
         "Conclusión"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "I",
+        "La protection des droits et des devoirs dans l’admission"
+       ],
+       [
+        "II",
+        "L’exégèse des canons sur l’admission"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "it": "Questo studio si propone di esaminare la tutela della libertà del fedele nella scelta dello stato di vita, di cui al can. 219, in particolare nel momento specifico dell’ammissione al noviziato (secondo i cann. 597, 641-645). Ci riferiremo innanzitutto agli istituti religiosi, poiché è questa la tipologia giuridica più completa nel Codice, pur senza escludere il riferimento analogo che si potrebbe fare ad altre forme di vita consacrata.",
-      "es": "Este estudio se propone examinar la tutela de la libertad del fiel en la elección del estado de vida, de la que trata el can. 219, en particular en el momento específico de la admisión al noviciado (según los cann. 597, 641-645). Nos referiremos ante todo a los institutos religiosos, puesto que es esta la tipología jurídica más completa en el Código, sin excluir por ello la referencia análoga que podría hacerse a otras formas de vida consagrada."
+      "es": "Este estudio se propone examinar la tutela de la libertad del fiel en la elección del estado de vida, de la que trata el can. 219, en particular en el momento específico de la admisión al noviciado (según los cann. 597, 641-645). Nos referiremos ante todo a los institutos religiosos, puesto que es esta la tipología jurídica más completa en el Código, sin excluir por ello la referencia análoga que podría hacerse a otras formas de vida consagrada.",
+      "fr": "Cette étude se propose d’examiner la protection de la liberté du fidèle dans le choix de l’état de vie, dont traite le can. 219, en particulier au moment précis de l’admission au noviciat (selon les cann. 597, 641-645). Nous nous référerons avant tout aux instituts religieux, puisque c’est la forme juridique la plus complète dans le Code, sans exclure pour autant la référence analogue que l’on pourrait faire à d’autres formes de vie consacrée."
      },
      "about": {
       "es": [
@@ -617,6 +642,10 @@
       "es": {
        "dir": "opuscula/hojas/la-liberta-del-fedele/es",
        "n": 58
+      },
+      "fr": {
+       "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
+       "n": 56
       }
      }
     }
