@@ -293,7 +293,7 @@
       },
       "it": {
        "dir": "opuscula/hojas/autorite-et-obeissance/it",
-       "n": 148
+       "n": 152
       },
       "fr": {
        "dir": "opuscula/hojas/autorite-et-obeissance/fr",
@@ -353,9 +353,9 @@
       "de": "opuscula/pdf/Die-Kirchlichkeit-des-geweihten-Lebens-DE.pdf"
      },
      "pages": {
-      "it": 328,
-      "es": 332,
-      "fr": 334,
+      "it": 325,
+      "es": 333,
+      "fr": 333,
       "en": 329,
       "de": 357
      },
@@ -558,16 +558,16 @@
      },
      "leaves": {
       "it": {
-       "dir": "opuscula/hojas/l-ecclesialita-della-vita-consacrata/it",
-       "n": 326
+       "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/it",
+       "n": 323
       },
       "es": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/es",
-       "n": 330
+       "n": 331
       },
       "fr": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/fr",
-       "n": 332
+       "n": 331
       },
       "en": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/en",
@@ -1238,16 +1238,16 @@
      },
      "leaves": {
       "it": {
-       "dir": "opuscula/hojas/la-liberta-del-fedele/it",
-       "n": 56
-      },
-      "fr": {
-       "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
+       "dir": "opuscula/hojas/la-liberte-du-fidele/it",
        "n": 56
       },
       "es": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/es",
        "n": 58
+      },
+      "fr": {
+       "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
+       "n": 56
       },
       "en": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/en",
@@ -2419,22 +2419,46 @@
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
      "slug": {
-      "es": "san-juan-de-la-cruz-doctor-mysticus"
+      "es": "san-juan-de-la-cruz-doctor-mysticus",
+      "it": "san-giovanni-della-croce-doctor-mysticus",
+      "fr": "saint-jean-de-la-croix-doctor-mysticus",
+      "en": "saint-john-of-the-cross-doctor-mysticus",
+      "de": "johannes-vom-kreuz-doctor-mysticus"
      },
      "title": {
-      "es": "San Juan de la Cruz, <i>doctor mysticus</i>"
+      "es": "San Juan de la Cruz, <i>doctor mysticus</i>",
+      "it": "San Giovanni della Croce, <i>doctor mysticus</i>",
+      "fr": "Saint Jean de la Croix, <i>doctor mysticus</i>",
+      "en": "Saint John of the Cross, <i>Doctor Mysticus</i>",
+      "de": "Johannes vom Kreuz, <i>doctor mysticus</i>"
      },
      "subtitle": {
-      "es": "Fundamentos canónicos y teológicos del doctorado eclesial (1926–2026)"
+      "es": "Fundamentos canónicos y teológicos del doctorado eclesial (1926–2026)",
+      "it": "Fondamenti canonici e teologici del dottorato ecclesiale (1926–2026)",
+      "fr": "Fondements canoniques et théologiques du doctorat ecclésial (1926–2026)",
+      "en": "Canonical and Theological Foundations of the Ecclesial Doctorate (1926–2026)",
+      "de": "Kanonische und theologische Grundlagen der Erhebung zum Kirchenlehrer (1926–2026)"
      },
      "pdf": {
-      "es": "sanctis/pdf/San-Juan-de-la-Cruz-doctor-mysticus-ES.pdf"
+      "es": "sanctis/pdf/San-Juan-de-la-Cruz-doctor-mysticus-ES.pdf",
+      "it": "sanctis/pdf/San-Giovanni-della-Croce-doctor-mysticus-IT.pdf",
+      "fr": "sanctis/pdf/Saint-Jean-de-la-Croix-doctor-mysticus-FR.pdf",
+      "en": "sanctis/pdf/Saint-John-of-the-Cross-Doctor-Mysticus-EN.pdf",
+      "de": "sanctis/pdf/Johannes-vom-Kreuz-doctor-mysticus-DE.pdf"
      },
      "pages": {
-      "es": 73
+      "es": 71,
+      "it": 69,
+      "fr": 69,
+      "en": 69,
+      "de": 75
      },
      "cover": {
-      "es": "sanctis/img/i-es.jpg"
+      "es": "sanctis/img/i-es.jpg",
+      "it": "sanctis/img/i-it.jpg",
+      "fr": "sanctis/img/i-fr.jpg",
+      "en": "sanctis/img/i-en.jpg",
+      "de": "sanctis/img/i-de.jpg"
      },
      "toc": {
       "es": [
@@ -2462,27 +2486,176 @@
         "",
         "6. Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. Introduzione"
+       ],
+       [
+        "",
+        "2. Presupposti storico-giuridici del dottorato sangiovannista"
+       ],
+       [
+        "",
+        "3. Quadro giuridico vigente del dottorato ecclesiale"
+       ],
+       [
+        "",
+        "4. La procedura canonica per la proclamazione di un dottore della Chiesa"
+       ],
+       [
+        "",
+        "5. L’iter storico nella proclamazione di san Giovanni della Croce"
+       ],
+       [
+        "",
+        "6. Conclusione"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. Introduction"
+       ],
+       [
+        "",
+        "2. Présupposés historico-juridiques du doctorat de saint Jean de la Croix"
+       ],
+       [
+        "",
+        "3. Le cadre juridique en vigueur du doctorat ecclésial"
+       ],
+       [
+        "",
+        "4. La procédure canonique de proclamation d’un docteur de l’Église"
+       ],
+       [
+        "",
+        "5. L’iter historique de la proclamation de saint Jean de la Croix"
+       ],
+       [
+        "",
+        "6. Conclusion"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Introduction"
+       ],
+       [
+        "",
+        "2. Historical and Juridical Presuppositions of the Doctorate of Saint John of the Cross"
+       ],
+       [
+        "",
+        "3. The Current Juridical Framework of the Ecclesial Doctorate"
+       ],
+       [
+        "",
+        "4. The Canonical Procedure for the Proclamation of a Doctor of the Church"
+       ],
+       [
+        "",
+        "5. The Historical Iter of the Proclamation of Saint John of the Cross"
+       ],
+       [
+        "",
+        "6. Conclusion"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Einleitung"
+       ],
+       [
+        "",
+        "2. Historisch-rechtliche Voraussetzungen der Erhebung des Johannes vom Kreuz zum Kirchenlehrer"
+       ],
+       [
+        "",
+        "3. Der geltende Rechtsrahmen der Erhebung zum Kirchenlehrer"
+       ],
+       [
+        "",
+        "4. Das kanonische Verfahren zur Erhebung eines Kirchenlehrers"
+       ],
+       [
+        "",
+        "5. Der geschichtliche Weg zur Erhebung des Johannes vom Kreuz"
+       ],
+       [
+        "",
+        "6. Schluss"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Estamos celebrando el centenario de la proclamación de san Juan de la Cruz como doctor de la Iglesia universal por el papa Pío XI, realizada el 24 de agosto de 1926. A cien años de dicho acto, se hace oportuno volver sobre sus fundamentos canónicos y teológicos, examinando el sentido jurídico del título <i>doctor Ecclesiae universalis</i> y, en particular, la connotación singular de <i>doctor mysticus</i> que con la declaración papal se vio confirmada, en continuidad con una tradición doctrinal ya consolidada."
+      "es": "Estamos celebrando el centenario de la proclamación de san Juan de la Cruz como doctor de la Iglesia universal por el papa Pío XI, realizada el 24 de agosto de 1926. A cien años de dicho acto, se hace oportuno volver sobre sus fundamentos canónicos y teológicos, examinando el sentido jurídico del título <i>doctor Ecclesiae universalis</i> y, en particular, la connotación singular de <i>doctor mysticus</i> que con la declaración papal se vio confirmada, en continuidad con una tradición doctrinal ya consolidada.",
+      "it": "Celebriamo il centenario della proclamazione di san Giovanni della Croce a dottore della Chiesa universale da parte di papa Pio XI, avvenuta il 24 agosto 1926. A cento anni da quell’atto, è opportuno ritornare sui suoi fondamenti canonici e teologici, esaminando il senso giuridico del titolo <i>doctor Ecclesiae universalis</i> e, in particolare, la connotazione singolare di <i>doctor mysticus</i> che con la dichiarazione papale venne confermata, in continuità con una tradizione dottrinale già consolidata.",
+      "fr": "Nous célébrons le centenaire de la proclamation de saint Jean de la Croix comme docteur de l’Église universelle par le pape Pie XI, le 24 août 1926. Cent ans après cet acte, il convient de revenir sur ses fondements canoniques et théologiques, en examinant le sens juridique du titre de <i>doctor Ecclesiae universalis</i> et, en particulier, la connotation singulière de <i>doctor mysticus</i> que la déclaration pontificale est venue confirmer, en continuité avec une tradition doctrinale déjà consolidée.",
+      "en": "We are celebrating the centenary of the proclamation of Saint John of the Cross as Doctor of the universal Church by Pope Pius XI, which took place on 24 August 1926. A hundred years after that act, it is fitting to return to its canonical and theological foundations, examining the juridical meaning of the title <i>doctor Ecclesiae universalis</i> and, in particular, the distinctive connotation of <i>doctor mysticus</i> which the papal declaration confirmed, in continuity with an already consolidated doctrinal tradition.",
+      "de": "Wir begehen den hundertsten Jahrestag der Erhebung des heiligen Johannes vom Kreuz zum Kirchenlehrer der universalen Kirche durch Papst Pius XI. am 24. August 1926. Hundert Jahre nach diesem Akt ist es angebracht, sich seinen kanonischen und theologischen Grundlagen erneut zuzuwenden und dabei den rechtlichen Sinn des Titels <i>doctor Ecclesiae universalis</i> zu untersuchen, insbesondere die besondere Prägung als <i>doctor mysticus</i>, die durch die päpstliche Erklärung in Kontinuität mit einer bereits gefestigten Lehrtradition bestätigt wurde."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
-       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno».",
-       "Su formación y su experiencia en los ámbitos de la vida consagrada, del derecho canónico y de la educación constituyen el marco de su reflexión sobre las cuestiones de la autoridad y de la obediencia. En esta obra propone un estudio antropológico, moral, teológico y jurídico de la libertad humana, del ejercicio legítimo de la autoridad y de la virtud de la obediencia, con particular atención a la vida de la Iglesia y a la prevención de los abusos de poder."
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
-      "first": "Voz Católica Ediciones, 2026 (capítulo 8 de E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
+      "first": {
+       "es": "Voz Católica Ediciones, 2026 (capítulo 8 de E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
+       "it": "Voz Católica Ediciones, 2026 (capitolo 8 di E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
+       "fr": "Voz Católica Ediciones, 2026 (chapitre 8 de E. C. Fontana Schonfeld [éd.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
+       "en": "Voz Católica Ediciones, 2026 (chapter 8 of E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
+       "de": "Voz Católica Ediciones, 2026 (Kapitel 8 von E. C. Fontana Schonfeld [Hg.], <i>Juan de la Cruz, nuestro místico doctor</i>)"
+      },
       "this": 2026
      },
      "leaves": {
       "es": {
-       "dir": "sanctis/hojas/san-juan-de-la-cruz-doctor-mysticus/es",
-       "n": 71
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/es",
+       "n": 69
+      },
+      "it": {
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/it",
+       "n": 67
+      },
+      "fr": {
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/fr",
+       "n": 67
+      },
+      "en": {
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/en",
+       "n": 67
+      },
+      "de": {
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/de",
+       "n": 73
       }
      }
     },
