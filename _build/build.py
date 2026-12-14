@@ -33,7 +33,13 @@ T = {
  'pending': {'es': 'Edición en español en preparación', 'it': 'Edizione italiana in preparazione',
              'fr': 'Édition française en préparation', 'en': 'English edition in preparation',
              'de': 'Deutsche Ausgabe in Vorbereitung'},
- 'collections': {'de': 'Reihen', 'es': 'Colecciones', 'it': 'Collane', 'fr': 'Collections', 'en': 'Collections'},
+ 'collections': {'de': 'Opuscula · Reihen', 'es': 'Opuscula · Series', 'it': 'Opuscula · Serie', 'fr': 'Opuscula · Séries', 'en': 'Opuscula · Series'},
+ 'opuscula_intro': {'es': 'Todos los escritos de la biblioteca se publican como <i>opuscula</i>, en series temáticas.',
+                    'it': 'Tutti gli scritti della biblioteca sono pubblicati come <i>opuscula</i>, in serie tematiche.',
+                    'fr': 'Tous les écrits de la bibliothèque sont publiés sous forme d’<i>opuscula</i>, en séries thématiques.',
+                    'en': 'All the writings of the library are published as <i>opuscula</i>, in thematic series.',
+                    'de': 'Alle Schriften der Bibliothek erscheinen als <i>Opuscula</i> in thematischen Reihen.'},
+ 'all_series': {'es': 'Todas las series', 'it': 'Tutte le serie', 'fr': 'Toutes les séries', 'en': 'All series', 'de': 'Alle Reihen'},
  'opus': {'de': 'Opusculum', 'es': 'Opúsculo', 'it': 'Opuscolo', 'fr': 'Opuscule', 'en': 'Opusculum'},
  'n_opus': {'de': ('Opusculum', 'Opuscula'), 'es': ('opúsculo', 'opúsculos'), 'it': ('opuscolo', 'opuscoli'),
             'fr': ('opuscule', 'opuscules'), 'en': ('opusculum', 'opuscula')},
@@ -137,8 +143,10 @@ def logo_img(c, depth, cls='clogo'):
             f'style="--lw:{w / 551:.3f}">')
 
 def menu(lang, depth):
-    items = [(f'{lang}/', T['home'][lang])] + [(f"{lang}/{c['id']}/", c['short']) for c in DATA['collections']]
-    return ''.join(f'<a href="{rel(depth, h)}">{t}</a>' for h, t in items)
+    # Inicio · OPUSCULA: De Vita Religiosa · De Sanctis · ...
+    series = ''.join(f'<a class="mser" href="{rel(depth, lang + "/" + c["id"] + "/")}">{c["short"]}</a>' for c in DATA['collections'])
+    return (f'<a href="{rel(depth, lang + "/")}">{T["home"][lang]}</a>'
+            f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/series/")}">Opuscula</a>{series}</span>')
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -229,18 +237,22 @@ def build_root():
 ''')
 
 # ---------- portada de la biblioteca ----------
-def build_home(lang):
+def coll_cards(lang, up=''):
+    # tarjetas de las series; up='../' desde /{lang}/series/
     cards = []
     for c in DATA['collections']:
-        books = ''.join(f'''<a class="book-card" href="{('' if has(it, lang) else '../' + fb(it, lang) + '/') + c['id'] + '/' + it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1, "thumb")}
+        books = ''.join(f'''<a class="book-card" href="{up}{('' if has(it, lang) else '../' + fb(it, lang) + '/') + c['id'] + '/' + it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1 + (1 if up else 0), "thumb")}
 <span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span>
-<span class="bc-sub">{e(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
+<span class="bc-sub">{ti(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
         cards.append(f'''<section class="coll"{accent_style(c.get('color'))}>
-<a class="clogo-link" href="{c['id']}/">{logo_img(c, 1)}</a>
+<a class="clogo-link" href="{up}{c['id']}/">{logo_img(c, 1 + (1 if up else 0))}</a>
 <p class="cdesc">{c['desc'][lang]}</p>
 <div class="books">{books}</div>
-<p class="center"><a class="button ghost" href="{c['id']}/">{T['see_coll'][lang]}</a></p>
+<p class="center"><a class="button ghost" href="{up}{c['id']}/">{T['see_coll'][lang]}</a></p>
 </section>''')
+    return ''.join(cards)
+
+def build_home(lang):
     langs = ' '.join(f'<a href="../{l}/" lang="{l}"' + (' aria-current="true"' if l == lang else '') + f'>{LNAME[l]}</a>' for l in LANGS)
     body = f'''<section class="band band-cream hero">
 <h1 class="libname">Bibliotheca<br>Religiosa</h1>
@@ -251,14 +263,28 @@ def build_home(lang):
 <blockquote class="motto"><p>Instaurare omnia in Christo</p><cite>{T['motto_ref'][lang]}</cite></blockquote>
 </section>
 <section class="band band-white">
-<h2 class="label center">{T['collections'][lang]}</h2>
-{''.join(cards)}
+<h2 class="libname small-name"><a href="series/">Opuscula</a></h2>
+<p class="cdesc center-block">{T['opuscula_intro'][lang]}</p>
+{coll_cards(lang)}
 </section>
 <section class="band band-black">
 <p class="biglangs">{langs}</p>
 </section>'''
     write(f'{lang}/index.html', page(lang, 1, 'Bibliotheca Religiosa', T['tagline'][lang], body,
                                      {l: f'{l}/' for l in LANGS}, canon=f'{lang}/', cls='home'))
+
+# ---------- página «Opuscula»: todas las series ----------
+def build_series(lang):
+    body = f'''<div class="chead">
+<h1 class="libname small-name">Opuscula</h1>
+<p class="cdesc">{T['opuscula_intro'][lang]}</p>
+</div>
+<div class="series-list">
+{coll_cards(lang, '../')}
+</div>'''
+    write(f'{lang}/series/index.html',
+          page(lang, 2, 'Opuscula · Bibliotheca Religiosa', T['opuscula_intro'][lang].replace('<i>', '').replace('</i>', ''), body,
+               {l: f'{l}/series/' for l in LANGS}, canon=f'{lang}/series/'))
 
 # ---------- página de colección ----------
 def build_collection(lang, c):
@@ -267,13 +293,13 @@ def build_collection(lang, c):
         if has(it, lang):
             href = it['slug'][lang] + '/'
             links = f'''<a href="{href}">{T['read'][lang]}</a> · <a href="../../{it['pdf'][lang]}" download>PDF</a>'''
-            sub = e(it['subtitle'][lang])
+            sub = ti(it['subtitle'][lang])
         else:
             o = it['orig']
             href = f"../../{o}/{c['id']}/{it['slug'][o]}/"
             links = T['pending'][lang] + '. ' + T['other'][lang] + ': ' + ' · '.join(
                 f'<a href="../../{it["pdf"][l]}" download lang="{l}">{LNAME[l]}</a>' for l in LANGS if has(it, l))
-            sub = e(it['subtitle'][o])
+            sub = ti(it['subtitle'][o])
         fl = fb(it, lang)
         rows.append(f'''<li class="entry">
 <a href="{href}">{cover(it, fl, 2, 'thumb')}</a>
@@ -286,6 +312,7 @@ def build_collection(lang, c):
 </div>
 </li>''')
     body = f'''<div class="chead">
+<p class="crumb"><a href="../series/" title="{T['all_series'][lang]}">Opuscula</a></p>
 <h1>{logo_img(c, 2, 'clogo big')}</h1>
 <p class="cdesc">{c['desc'][lang]}</p>
 </div>
@@ -346,7 +373,7 @@ def build_item(lang, c, it):
 </section>'''
     title = f'{plain(it["title"][lang])} · {c["name"]}'
     write(item_path(c, it, lang) + 'index.html',
-          page(lang, d, title, it['subtitle'][lang], body,
+          page(lang, d, title, plain(it['subtitle'][lang]), body,
                item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color')))
 
 def build_viewer(lang, c, it):
@@ -369,12 +396,13 @@ def build_viewer(lang, c, it):
 </div>
 <script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
     write(item_path(c, it, lang) + 'hojear/index.html',
-          page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', it['subtitle'][lang], body,
+          page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', plain(it['subtitle'][lang]), body,
                item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/', accent=c.get('color')))
 
 build_root()
 for lang in LANGS:
     build_home(lang)
+    build_series(lang)
     for c in DATA['collections']:
         build_collection(lang, c)
         for it in c['items']:

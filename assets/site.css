@@ -227,3 +227,22 @@ body.home .top { max-width: none; padding-left: max(1.5rem, calc((100% - 65rem) 
 }
 .others .pend { font-style: italic; color: var(--grey); }
 .bsub i{font-style:normal}
+
+/* menú: Inicio · OPUSCULA: series */
+.mgroup { display: inline-flex; gap: 1.2rem; align-items: baseline; padding-left: 1.8rem; border-left: 1px solid var(--line); }
+.mhead { font-family: 'Cinzel', serif; font-size: .82rem; letter-spacing: .14em; color: var(--red); }
+.mser { font-style: italic; }
+.fmenu .mgroup { display: flex; flex-direction: column; gap: .3rem; padding: 0; border: 0; }
+.center-block { text-align: center; margin-left: auto; margin-right: auto; }
+.label.center a { text-decoration: none; }
+.small-name { font-size: clamp(2rem, 5vw, 3rem); }
+.chead .crumb { margin: 0 0 1.6rem; }
+.series-list .coll { border-bottom: 1px solid var(--line); padding: 3rem 1rem; margin: 0; text-align: center; }
+.series-list .coll:last-child { border-bottom: 0; }
+@media (max-width: 720px) {
+  .menu { flex-wrap: wrap; gap: .4rem 1.2rem; }
+  .mgroup { flex-wrap: wrap; padding-left: 0; border-left: 0; gap: .4rem 1rem; }
+}
+.band-white > .small-name a { text-decoration: none; }
+.band-white > .cdesc.center-block { margin-bottom: 1rem; }
+.band-white .coll + .coll { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 3.5rem; }
