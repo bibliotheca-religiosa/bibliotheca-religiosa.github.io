@@ -293,7 +293,7 @@
       },
       "it": {
        "dir": "opuscula/hojas/autorite-et-obeissance/it",
-       "n": 148
+       "n": 152
       },
       "fr": {
        "dir": "opuscula/hojas/autorite-et-obeissance/fr",
@@ -353,9 +353,9 @@
       "de": "opuscula/pdf/Die-Kirchlichkeit-des-geweihten-Lebens-DE.pdf"
      },
      "pages": {
-      "it": 328,
-      "es": 332,
-      "fr": 334,
+      "it": 325,
+      "es": 333,
+      "fr": 333,
       "en": 329,
       "de": 357
      },
@@ -558,16 +558,16 @@
      },
      "leaves": {
       "it": {
-       "dir": "opuscula/hojas/l-ecclesialita-della-vita-consacrata/it",
-       "n": 326
+       "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/it",
+       "n": 323
       },
       "es": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/es",
-       "n": 330
+       "n": 331
       },
       "fr": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/fr",
-       "n": 332
+       "n": 331
       },
       "en": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/en",
@@ -1238,16 +1238,16 @@
      },
      "leaves": {
       "it": {
-       "dir": "opuscula/hojas/la-liberta-del-fedele/it",
-       "n": 56
-      },
-      "fr": {
-       "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
+       "dir": "opuscula/hojas/la-liberte-du-fidele/it",
        "n": 56
       },
       "es": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/es",
        "n": 58
+      },
+      "fr": {
+       "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
+       "n": 56
       },
       "en": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/en",
