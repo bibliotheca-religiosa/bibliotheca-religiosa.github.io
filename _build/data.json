@@ -2243,32 +2243,38 @@
      "slug": {
       "es": "santa-catalina-de-siena-y-nuestro-derecho-propio",
       "it": "santa-caterina-da-siena-e-il-nostro-diritto-proprio",
-      "fr": "sainte-catherine-de-sienne-et-notre-droit-propre"
+      "fr": "sainte-catherine-de-sienne-et-notre-droit-propre",
+      "en": "saint-catherine-of-siena-and-our-proper-law"
      },
      "title": {
       "es": "Santa Catalina de Siena y nuestro Derecho Propio",
       "it": "Santa Caterina da Siena e il nostro Diritto Proprio",
-      "fr": "Sainte Catherine de Sienne et notre Droit propre"
+      "fr": "Sainte Catherine de Sienne et notre Droit propre",
+      "en": "Saint Catherine of Siena and Our Proper Law"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf",
       "it": "sanctis/pdf/Santa-Caterina-da-Siena-e-il-nostro-Diritto-Proprio-IT.pdf",
-      "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-et-notre-Droit-propre-FR.pdf"
+      "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-et-notre-Droit-propre-FR.pdf",
+      "en": "sanctis/pdf/Saint-Catherine-of-Siena-and-Our-Proper-Law-EN.pdf"
      },
      "pages": {
       "es": 30,
       "it": 32,
-      "fr": 32
+      "fr": 32,
+      "en": 32
      },
      "cover": {
       "es": "sanctis/img/iii-es.jpg",
       "it": "sanctis/img/iii-it.jpg",
-      "fr": "sanctis/img/iii-fr.jpg"
+      "fr": "sanctis/img/iii-fr.jpg",
+      "en": "sanctis/img/iii-en.jpg"
      },
      "toc": {
       "es": [
@@ -2360,12 +2366,43 @@
         "",
         "Conclusion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "A juridical and charismatic prologue"
+       ],
+       [
+        "",
+        "1. Saint Catherine in our constitutions and in our directory of spirituality"
+       ],
+       [
+        "",
+        "2. Saint Catherine in the Directory of Consecrated Life"
+       ],
+       [
+        "",
+        "3. Saint Catherine in the Directory of Spiritual Direction"
+       ],
+       [
+        "",
+        "4. Saint Catherine in the Directory and the <i>Ratio</i> of Ongoing Formation"
+       ],
+       [
+        "",
+        "5. Saint Catherine in the Writings of the Founder"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Divina Providencia ha querido que nuestro Derecho Propio fuera enriquecido en determinados aspectos por la doctrina de Santa Catalina de Siena. En cierto modo, se podría decir que la santa de Siena forma parte del patrimonio espiritual de nuestra Familia religiosa.",
       "it": "La Divina Provvidenza ha voluto che il nostro Diritto Proprio fosse arricchito in alcuni aspetti dalla dottrina di Santa Caterina da Siena. In un certo senso, si potrebbe dire che la santa senese fa parte del patrimonio spirituale della nostra Famiglia religiosa.",
-      "fr": "La divine Providence a voulu que notre Droit propre soit enrichi, sur certains points, par la doctrine de sainte Catherine de Sienne. On pourrait dire, d’une certaine manière, que la sainte siennoise fait partie du patrimoine spirituel de notre Famille religieuse."
+      "fr": "La divine Providence a voulu que notre Droit propre soit enrichi, sur certains points, par la doctrine de sainte Catherine de Sienne. On pourrait dire, d’une certaine manière, que la sainte siennoise fait partie du patrimoine spirituel de notre Famille religieuse.",
+      "en": "Divine Providence has willed that our Proper Law be enriched in certain respects by the teaching of Saint Catherine of Siena. In a certain sense, one could say that the saint of Siena is part of the spiritual patrimony of our religious Family."
      },
      "about": {
       "es": [
@@ -2382,6 +2419,11 @@
        "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
        "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
        "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
       ]
      },
      "year": {
@@ -2399,6 +2441,10 @@
       },
       "fr": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/fr",
+       "n": 30
+      },
+      "en": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/en",
        "n": 30
       }
      }
