@@ -1245,6 +1245,381 @@
        "n": 32
       }
      }
+    },
+    {
+     "num": "VIII",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "fr",
+     "slug": {
+      "fr": "la-consecration-don-de-dieu",
+      "it": "la-consacrazione-dono-di-dio",
+      "es": "la-consagracion-don-de-dios",
+      "en": "consecration-gift-of-god",
+      "de": "die-weihe-gabe-gottes"
+     },
+     "title": {
+      "fr": "La consécration : don de Dieu et don de la personne",
+      "it": "La consacrazione: dono di Dio e dono della persona",
+      "es": "La consagración: don de Dios y don de la persona",
+      "en": "Consecration: Gift of God and Gift of the Person",
+      "de": "Die Weihe: Gabe Gottes und Hingabe der Person"
+     },
+     "subtitle": {
+      "fr": "Théologie de la consécration et liturgie de la profession religieuse",
+      "it": "Teologia della consacrazione e liturgia della professione religiosa",
+      "es": "Teología de la consagración y liturgia de la profesión religiosa",
+      "en": "Theology of Consecration and the Liturgy of Religious Profession",
+      "de": "Theologie der Weihe und Liturgie der Ordensprofess"
+     },
+     "pdf": {
+      "fr": "opuscula/pdf/La-consecration-don-de-Dieu-FR.pdf",
+      "it": "opuscula/pdf/La-consacrazione-dono-di-Dio-IT.pdf",
+      "es": "opuscula/pdf/La-consagracion-don-de-Dios-ES.pdf",
+      "en": "opuscula/pdf/Consecration-Gift-of-God-EN.pdf",
+      "de": "opuscula/pdf/Die-Weihe-Gabe-Gottes-DE.pdf"
+     },
+     "pages": {
+      "fr": 50,
+      "it": 50,
+      "es": 50,
+      "en": 50,
+      "de": 52
+     },
+     "cover": {
+      "fr": "opuscula/img/viii-fr.jpg",
+      "it": "opuscula/img/viii-it.jpg",
+      "es": "opuscula/img/viii-es.jpg",
+      "en": "opuscula/img/viii-en.jpg",
+      "de": "opuscula/img/viii-de.jpg"
+     },
+     "toc": {
+      "fr": [
+       [
+        "Première partie",
+        "Fondements de la consécration chrétienne"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Fondements conceptuels"
+       ],
+       [
+        "",
+        "2. Fondements bibliques"
+       ],
+       [
+        "",
+        "3. Développements théologiques"
+       ],
+       [
+        "",
+        "4. Conclusion"
+       ],
+       [
+        "Deuxième partie",
+        "Approche liturgique de la consécration par la profession des conseils évangéliques selon le <i>Missale Romanum</i> et l’<i>Ordo professionis religiosae</i>"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "I. Fondements théologiques et canoniques de la « consécration religieuse »"
+       ],
+       [
+        "",
+        "II. Dimension liturgique de la profession perpétuelle"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Bibliographie"
+       ]
+      ],
+      "it": [
+       [
+        "Parte prima",
+        "Fondamenti della consacrazione cristiana"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Fondamenti concettuali"
+       ],
+       [
+        "",
+        "2. Fondamenti biblici"
+       ],
+       [
+        "",
+        "3. Sviluppi teologici"
+       ],
+       [
+        "",
+        "4. Conclusione"
+       ],
+       [
+        "Parte seconda",
+        "Approccio liturgico alla consacrazione mediante la professione dei consigli evangelici secondo il <i>Missale Romanum</i> e l’<i>Ordo professionis religiosae</i>"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "I. Fondamenti teologici e canonici della «consacrazione religiosa»"
+       ],
+       [
+        "",
+        "II. Dimensione liturgica della professione perpetua"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
+      ],
+      "es": [
+       [
+        "Primera parte",
+        "Fundamentos de la consagración cristiana"
+       ],
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Fundamentos conceptuales"
+       ],
+       [
+        "",
+        "2. Fundamentos bíblicos"
+       ],
+       [
+        "",
+        "3. Desarrollos teológicos"
+       ],
+       [
+        "",
+        "4. Conclusión"
+       ],
+       [
+        "Segunda parte",
+        "Aproximación litúrgica a la consagración por la profesión de los consejos evangélicos según el <i>Missale Romanum</i> y el <i>Ordo professionis religiosae</i>"
+       ],
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "I. Fundamentos teológicos y canónicos de la «consagración religiosa»"
+       ],
+       [
+        "",
+        "II. Dimensión litúrgica de la profesión perpetua"
+       ],
+       [
+        "",
+        "Conclusión"
+       ],
+       [
+        "",
+        "Bibliografía"
+       ]
+      ],
+      "en": [
+       [
+        "Part One",
+        "Foundations of Christian Consecration"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Conceptual Foundations"
+       ],
+       [
+        "",
+        "2. Biblical Foundations"
+       ],
+       [
+        "",
+        "3. Theological Developments"
+       ],
+       [
+        "",
+        "4. Conclusion"
+       ],
+       [
+        "Part Two",
+        "A Liturgical Approach to Consecration through the Profession of the Evangelical Counsels according to the <i>Missale Romanum</i> and the <i>Ordo professionis religiosae</i>"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "I. Theological and Canonical Foundations of “Religious Consecration”"
+       ],
+       [
+        "",
+        "II. The Liturgical Dimension of Perpetual Profession"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Bibliography"
+       ]
+      ],
+      "de": [
+       [
+        "Erster Teil",
+        "Grundlagen der christlichen Weihe"
+       ],
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Begriffliche Grundlagen"
+       ],
+       [
+        "",
+        "2. Biblische Grundlagen"
+       ],
+       [
+        "",
+        "3. Theologische Entwicklungen"
+       ],
+       [
+        "",
+        "4. Schluss"
+       ],
+       [
+        "Zweiter Teil",
+        "Liturgischer Zugang zur Weihe durch die Profess der evangelischen Räte nach dem <i>Missale Romanum</i> und dem <i>Ordo professionis religiosae</i>"
+       ],
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "I. Theologische und kanonische Grundlagen der „Ordensweihe“"
+       ],
+       [
+        "",
+        "II. Die liturgische Dimension der ewigen Profess"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Literaturverzeichnis"
+       ]
+      ]
+     },
+     "excerpt": {
+      "fr": "La notion de consécration est fréquemment utilisée dans le langage chrétien, mais son sens demeure souvent diversifié et parfois équivoque. Les définitions habituelles – « mise à part pour Dieu », « séparation du profane » – sont trop limitées pour en rendre compte. Comme on l’a étudié dans le cours de théologie de la consécration, il s’agit d’une réalité beaucoup plus riche. Pour la présente synthèse, nous avons choisi d’adopter une clé de lecture, tirée des conclusions du cours, qui traverse l’ensemble de celui-ci .",
+      "it": "La nozione di consacrazione è frequentemente usata nel linguaggio cristiano, ma il suo significato rimane spesso diversificato e talvolta equivoco. Le definizioni abituali – «messa a parte per Dio», «separazione dal profano» – sono troppo limitate per renderne conto. Come si è studiato nel corso di teologia della consacrazione, si tratta di una realtà molto più ricca. Per la presente sintesi abbiamo scelto di adottare una chiave di lettura, tratta dalle conclusioni del corso, che lo attraversa per intero.",
+      "es": "La noción de consagración se usa con frecuencia en el lenguaje cristiano, pero su sentido sigue siendo a menudo diverso y a veces equívoco. Las definiciones habituales –«puesta aparte para Dios», «separación de lo profano»– son demasiado limitadas para dar cuenta de ella. Como se ha estudiado en el curso de teología de la consagración, se trata de una realidad mucho más rica. Para la presente síntesis hemos elegido adoptar una clave de lectura, tomada de las conclusiones del curso, que lo atraviesa por entero.",
+      "en": "The notion of consecration is frequently used in Christian language, but its meaning often remains varied and at times equivocal. The usual definitions—“setting apart for God,” “separation from the profane”—are too narrow to account for it. As we studied in the course on the theology of consecration, it is a far richer reality. For the present synthesis we have chosen to adopt a key to reading, taken from the conclusions of the course, that runs through the whole of it.",
+      "de": "Der Begriff der Weihe wird in der christlichen Sprache häufig verwendet, doch bleibt seine Bedeutung oft vielfältig und bisweilen mehrdeutig. Die üblichen Definitionen – „Aussonderung für Gott“, „Trennung vom Profanen“ – sind zu eng, um ihm gerecht zu werden. Wie wir in der Vorlesung über die Theologie der Weihe gesehen haben, handelt es sich um eine weit reichere Wirklichkeit. Für die vorliegende Synthese haben wir einen Leseschlüssel gewählt, der den Ergebnissen der Vorlesung entnommen ist und sie als Ganze durchzieht."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno».",
+       "Su formación y su experiencia en los ámbitos de la vida consagrada, del derecho canónico y de la educación constituyen el marco de su reflexión sobre las cuestiones de la autoridad y de la obediencia. En esta obra propone un estudio antropológico, moral, teológico y jurídico de la libertad humana, del ejercicio legítimo de la autoridad y de la virtud de la obediencia, con particular atención a la vida de la Iglesia y a la prevención de los abusos de poder."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
+       "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno ».",
+       "Sa formation et son expérience dans les domaines de la vie consacrée, du droit canonique et de l’éducation constituent le cadre de sa réflexion sur les questions de l’autorité et de l’obéissance. Dans cet ouvrage, elle propose une étude anthropologique, morale, théologique et juridique de la liberté humaine, de l’exercice légitime de l’autorité et de la vertu d’obéissance, en accordant une attention particulière à la vie de l’Église et à la prévention des abus de pouvoir."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
+       "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno».",
+       "Ihre Ausbildung und ihre Erfahrung in den Bereichen des geweihten Lebens, des kanonischen Rechts und der Erziehung bilden den Rahmen ihrer Überlegungen zu den Fragen von Autorität und Gehorsam. In diesem Werk legt sie eine anthropologische, sittliche, theologische und rechtliche Untersuchung der menschlichen Freiheit, der rechtmäßigen Ausübung der Autorität und der Tugend des Gehorsams vor, mit besonderer Aufmerksamkeit für das Leben der Kirche und die Vorbeugung gegen Machtmissbrauch."
+      ]
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     },
+     "year": {
+      "first": 2025,
+      "this": 2026
+     },
+     "firsted": {
+      "fr": "Travail de validation présenté pour le cours de théologie de la consécration, Faculté de théologie de l’Université de Fribourg (Suisse), semestre de printemps 2025.",
+      "it": "Lavoro di convalida presentato per il corso di teologia della consacrazione, Facoltà di teologia dell’Università di Friburgo (Svizzera), semestre primaverile 2025.",
+      "es": "Trabajo de validación presentado para el curso de teología de la consagración, Facultad de Teología de la Universidad de Friburgo (Suiza), semestre de primavera de 2025.",
+      "en": "Validation paper presented for the course in the theology of consecration, Faculty of Theology, University of Fribourg (Switzerland), spring semester 2025.",
+      "de": "Validierungsarbeit für die Vorlesung über die Theologie der Weihe, Theologische Fakultät der Universität Freiburg (Schweiz), Frühjahrssemester 2025."
+     },
+     "leaves": {
+      "fr": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/fr",
+       "n": 50
+      },
+      "it": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/it",
+       "n": 50
+      },
+      "es": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/es",
+       "n": 50
+      },
+      "en": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/en",
+       "n": 50
+      },
+      "de": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/de",
+       "n": 52
+      }
+     }
     }
    ],
    "desc": {
@@ -1544,27 +1919,33 @@
      "orig": "es",
      "slug": {
       "es": "sancta-catharina-senensis-doctor-ecclesiae",
-      "it": "sancta-catharina-senensis-doctor-ecclesiae"
+      "it": "sancta-catharina-senensis-doctor-ecclesiae",
+      "fr": "sancta-catharina-senensis-doctor-ecclesiae"
      },
      "title": {
       "es": "Sancta Catharina Senensis, Doctor Ecclesiae",
-      "it": "Sancta Catharina Senensis, Doctor Ecclesiae"
+      "it": "Sancta Catharina Senensis, Doctor Ecclesiae",
+      "fr": "Sancta Catharina Senensis, Doctor Ecclesiae"
      },
      "subtitle": {
       "es": "1970–2020",
-      "it": "1970–2020"
+      "it": "1970–2020",
+      "fr": "1970–2020"
      },
      "pdf": {
       "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf",
-      "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf"
+      "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf",
+      "fr": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-FR.pdf"
      },
      "pages": {
       "es": 28,
-      "it": 28
+      "it": 28,
+      "fr": 29
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
-      "it": "sanctis/img/iv-es.jpg"
+      "it": "sanctis/img/iv-es.jpg",
+      "fr": "sanctis/img/iv-es.jpg"
      },
      "toc": {
       "es": [
@@ -1634,11 +2015,46 @@
         "",
         "Conclusione"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. Introduction"
+       ],
+       [
+        "",
+        "2. Quelles sont les conditions requises par l’Église pour pouvoir conférer le titre de Docteur de l’Église ?"
+       ],
+       [
+        "",
+        "3. Quelle est l’origine de la notion de « docteur de l’Église » ?"
+       ],
+       [
+        "",
+        "4. Que signifie la condition de la « <i>doctrina eminens</i> » ?"
+       ],
+       [
+        "",
+        "5. À qui revient la déclaration finale du titre de docteur de l’Église ?"
+       ],
+       [
+        "",
+        "6. Brièvement, quelles sont les étapes de la procédure canonique ?"
+       ],
+       [
+        "",
+        "7. La <i>Positio super Ecclesiae Doctoratu</i> de sainte Catherine de Sienne"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Iglesia ha concedido el título de <i>Doctor Ecclesiae</i> a un número reducido de santos canonizados. Hemos llegado al culmen del año cateriniano, al cumplirse 50 años de la proclamación de santa Catalina de Siena como Doctora de la Iglesia: en estas páginas tratamos brevemente el significado canónico de ese título.",
-      "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>."
+      "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>.",
+      "fr": "Nous voici parvenus au sommet de l’année catherinienne, cinquante ans après la proclamation de sainte Catherine de Sienne comme Docteur de l’Église. Ces pages exposent brièvement la signification canonique de ce titre : les conditions requises, son origine, la procédure et les raisons de la <i>Positio</i>."
      },
      "about": {
       "es": [
@@ -1651,6 +2067,12 @@
        "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
        "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
        "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno ».",
+       "Sa formation et son expérience dans les domaines de la vie consacrée, du droit canonique et de l’éducation constituent le cadre de sa réflexion sur les questions de l’autorité et de l’obéissance. Dans cet ouvrage, elle propose une étude anthropologique, morale, théologique et juridique de la liberté humaine, de l’exercice légitime de l’autorité et de la vertu d’obéissance, en accordant une attention particulière à la vie de l’Église et à la prévention des abus de pouvoir."
       ]
      },
      "year": {
@@ -1664,6 +2086,10 @@
       "it": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/it",
        "n": 26
+      },
+      "fr": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/fr",
+       "n": 27
       }
      }
     },
