@@ -342,9 +342,12 @@ def build_item(lang, c, it):
     yr = it.get('year', {})
     sp = '\u202f' if lang == 'fr' else ''
     years = ''
-    if yr.get('first'):
-        years = f"<br>{T['ed1'][lang]}{sp}: {yr['first']}"
-        if yr.get('this') and yr['this'] != yr['first']:
+    first = yr.get('first')
+    if isinstance(first, dict):  # texto por lengua
+        first = first.get(lang, first.get(it['orig'], ''))
+    if first:
+        years = f"<br>{T['ed1'][lang]}{sp}: {first}"
+        if yr.get('this') and yr['this'] != first:
             years += f" · {T['ed2'][lang]}{sp}: {yr['this']}"
     body = f'''<p class="crumb"><a href="../">{c['name']}</a></p>
 <article class="book">
