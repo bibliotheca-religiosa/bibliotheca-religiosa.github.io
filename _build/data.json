@@ -1544,27 +1544,33 @@
      "orig": "es",
      "slug": {
       "es": "sancta-catharina-senensis-doctor-ecclesiae",
-      "it": "sancta-catharina-senensis-doctor-ecclesiae"
+      "it": "sancta-catharina-senensis-doctor-ecclesiae",
+      "fr": "sancta-catharina-senensis-doctor-ecclesiae"
      },
      "title": {
       "es": "Sancta Catharina Senensis, Doctor Ecclesiae",
-      "it": "Sancta Catharina Senensis, Doctor Ecclesiae"
+      "it": "Sancta Catharina Senensis, Doctor Ecclesiae",
+      "fr": "Sancta Catharina Senensis, Doctor Ecclesiae"
      },
      "subtitle": {
       "es": "1970–2020",
-      "it": "1970–2020"
+      "it": "1970–2020",
+      "fr": "1970–2020"
      },
      "pdf": {
       "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf",
-      "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf"
+      "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf",
+      "fr": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-FR.pdf"
      },
      "pages": {
       "es": 28,
-      "it": 28
+      "it": 28,
+      "fr": 29
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
-      "it": "sanctis/img/iv-es.jpg"
+      "it": "sanctis/img/iv-es.jpg",
+      "fr": "sanctis/img/iv-es.jpg"
      },
      "toc": {
       "es": [
@@ -1634,11 +1640,46 @@
         "",
         "Conclusione"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. Introduction"
+       ],
+       [
+        "",
+        "2. Quelles sont les conditions requises par l’Église pour pouvoir conférer le titre de Docteur de l’Église ?"
+       ],
+       [
+        "",
+        "3. Quelle est l’origine de la notion de « docteur de l’Église » ?"
+       ],
+       [
+        "",
+        "4. Que signifie la condition de la « <i>doctrina eminens</i> » ?"
+       ],
+       [
+        "",
+        "5. À qui revient la déclaration finale du titre de docteur de l’Église ?"
+       ],
+       [
+        "",
+        "6. Brièvement, quelles sont les étapes de la procédure canonique ?"
+       ],
+       [
+        "",
+        "7. La <i>Positio super Ecclesiae Doctoratu</i> de sainte Catherine de Sienne"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Iglesia ha concedido el título de <i>Doctor Ecclesiae</i> a un número reducido de santos canonizados. Hemos llegado al culmen del año cateriniano, al cumplirse 50 años de la proclamación de santa Catalina de Siena como Doctora de la Iglesia: en estas páginas tratamos brevemente el significado canónico de ese título.",
-      "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>."
+      "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>.",
+      "fr": "Nous voici parvenus au sommet de l’année catherinienne, cinquante ans après la proclamation de sainte Catherine de Sienne comme Docteur de l’Église. Ces pages exposent brièvement la signification canonique de ce titre : les conditions requises, son origine, la procédure et les raisons de la <i>Positio</i>."
      },
      "about": {
       "es": [
@@ -1651,6 +1692,12 @@
        "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
        "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
        "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno ».",
+       "Sa formation et son expérience dans les domaines de la vie consacrée, du droit canonique et de l’éducation constituent le cadre de sa réflexion sur les questions de l’autorité et de l’obéissance. Dans cet ouvrage, elle propose une étude anthropologique, morale, théologique et juridique de la liberté humaine, de l’exercice légitime de l’autorité et de la vertu d’obéissance, en accordant une attention particulière à la vie de l’Église et à la prévention des abus de pouvoir."
       ]
      },
      "year": {
@@ -1664,6 +1711,10 @@
       "it": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/it",
        "n": 26
+      },
+      "fr": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/fr",
+       "n": 27
       }
      }
     },
