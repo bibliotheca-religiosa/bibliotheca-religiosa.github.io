@@ -290,7 +290,7 @@ def build_item(lang, c, it):
         f'<a href="{rel(d, item_path(c, it, l))}" lang="{l}"><i>{e(it["title"][l])}</i></a></li>'
         for l in LANGS if l != lang and has(it, l)) or f'<li class="pend">{T["tr_pending"][lang]}</li>'
     origin = T['orig'][lang] if lang == it['orig'] else T['transl'][lang].get(it['orig'], '')
-    about = '\n'.join(f'<p>{p}</p>' for p in it['about'][lang])
+    about = '\n'.join(f'<p>{p}</p>' for p in it.get('about', {}).get(lang, []))
     body = f'''<p class="crumb"><a href="../">{c['name']}</a></p>
 <article class="book">
 <div class="bcover">{cover(it, lang, d)}</div>
@@ -314,10 +314,7 @@ def build_item(lang, c, it):
 </ol>
 <h2 class="label">{T['excerpt'][lang]}</h2>
 <blockquote class="excerpt"><p>{it['excerpt'][lang]}</p></blockquote>
-<h2 class="label">{T['about'][lang]}</h2>
-<div class="about">
-{about}
-</div>
+{('<h2 class="label">' + T['about'][lang] + '</h2>' + chr(10) + '<div class="about">' + chr(10) + about + chr(10) + '</div>') if about else ''}
 </section>'''
     title = f'{it["title"][lang]} · {c["name"]}'
     write(item_path(c, it, lang) + 'index.html',

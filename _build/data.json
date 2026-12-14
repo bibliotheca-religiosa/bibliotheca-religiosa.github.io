@@ -388,6 +388,122 @@
      }
     },
     {
+     "num": "III",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM · María José Carvajal Lobos",
+     "orig": "es",
+     "slug": {
+      "es": "la-vida-consagrada-huella-de-la-trinidad"
+     },
+     "title": {
+      "es": "La vida consagrada como huella de la Trinidad en la historia"
+     },
+     "subtitle": {
+      "es": "Versión provisional (diciembre de 2026)"
+     },
+     "pdf": {
+      "es": "opuscula/pdf/La-vida-consagrada-huella-de-la-Trinidad-ES-provisional.pdf"
+     },
+     "pages": {
+      "es": 109
+     },
+     "cover": {
+      "es": "opuscula/img/iii-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "1",
+        "Los datos del descenso"
+       ],
+       [
+        "2",
+        "Las causas según De Paolis"
+       ],
+       [
+        "3",
+        "Lo que ya advertía <i>Vita consecrata</i>"
+       ],
+       [
+        "4",
+        "Origen divino y lógica de la encarnación"
+       ],
+       [
+        "5",
+        "La dimensión trinitaria de los consejos"
+       ],
+       [
+        "6",
+        "Dos mil años de huellas"
+       ],
+       [
+        "7",
+        "Renovar es volver a las fuentes"
+       ],
+       [
+        "8",
+        "Fidelidad y fecundidad"
+       ],
+       [
+        "9",
+        "Naturaleza, eclesialidad y misión"
+       ],
+       [
+        "10",
+        "El estado de perfección según santo Tomás"
+       ],
+       [
+        "11",
+        "La promoción vocacional"
+       ],
+       [
+        "12",
+        "Las etapas de la vida religiosa"
+       ],
+       [
+        "13",
+        "Discernir los signos de los tiempos"
+       ],
+       [
+        "14",
+        "La castidad ante el hedonismo"
+       ],
+       [
+        "15",
+        "La pobreza ante el materialismo y la riqueza"
+       ],
+       [
+        "16",
+        "La obediencia ante la crisis de la autoridad y de la libertad"
+       ],
+       [
+        "17",
+        "Vivir cada voto en cada etapa"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En 1996, Juan Pablo II escribió que la vida consagrada «se convierte en una de las huellas concretas que la Trinidad deja en la historia, para que los hombres puedan descubrir el atractivo y la nostalgia de la belleza divina» (VC 20). Treinta años después, quien mira la vida religiosa en Europa ve, ante todo, que disminuye. Este libro se pregunta cómo puede seguir siendo huella de la Trinidad una forma de vida que parece desaparecer, y qué debe hacer para serlo."
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     },
+     "leaves": {
+      "es": {
+       "dir": "opuscula/hojas/la-vida-consagrada-huella-de-la-trinidad/es",
+       "n": 109
+      }
+     }
+    },
+    {
      "num": "IV",
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "it",
