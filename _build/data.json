@@ -1029,10 +1029,6 @@
       "ref": "Eph 1:10"
      },
      "leaves": {
-      "es": {
-       "dir": "opuscula/hojas/la-vida-consagrada-huella-de-la-trinidad/es",
-       "n": 109
-      },
       "it": {
        "dir": "opuscula/hojas/la-vida-consagrada-huella-de-la-trinidad/it",
        "n": 109
@@ -1048,6 +1044,10 @@
       "de": {
        "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/de",
        "n": 113
+      },
+      "es": {
+       "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/es",
+       "n": 109
       }
      },
      "year": {
