@@ -697,13 +697,13 @@
        "dir": "opuscula/hojas/la-liberta-del-fedele/it",
        "n": 56
       },
-      "es": {
-       "dir": "opuscula/hojas/la-liberta-del-fedele/es",
-       "n": 58
-      },
       "fr": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
        "n": 56
+      },
+      "es": {
+       "dir": "opuscula/hojas/la-liberte-du-fidele/es",
+       "n": 58
       },
       "en": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/en",
