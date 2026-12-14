@@ -2499,37 +2499,43 @@
       "es": "sancta-catharina-senensis-doctor-ecclesiae",
       "it": "sancta-catharina-senensis-doctor-ecclesiae",
       "fr": "sancta-catharina-senensis-doctor-ecclesiae",
-      "en": "sancta-catharina-senensis-doctor-ecclesiae"
+      "en": "sancta-catharina-senensis-doctor-ecclesiae",
+      "de": "sancta-catharina-senensis-doctor-ecclesiae"
      },
      "title": {
       "es": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "it": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "fr": "Sancta Catharina Senensis, Doctor Ecclesiae",
-      "en": "Sancta Catharina Senensis, Doctor Ecclesiae"
+      "en": "Sancta Catharina Senensis, Doctor Ecclesiae",
+      "de": "Sancta Catharina Senensis, Doctor Ecclesiae"
      },
      "subtitle": {
       "es": "1970–2020",
       "it": "1970–2020",
       "fr": "1970–2020",
-      "en": "1970–2020"
+      "en": "1970–2020",
+      "de": "1970–2020"
      },
      "pdf": {
       "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf",
       "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf",
       "fr": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-FR.pdf",
-      "en": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-EN.pdf"
+      "en": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-EN.pdf",
+      "de": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-DE.pdf"
      },
      "pages": {
       "es": 28,
       "it": 28,
       "fr": 29,
-      "en": 28
+      "en": 28,
+      "de": 30
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
       "it": "sanctis/img/iv-es.jpg",
       "fr": "sanctis/img/iv-es.jpg",
-      "en": "sanctis/img/iv-es.jpg"
+      "en": "sanctis/img/iv-es.jpg",
+      "de": "sanctis/img/iv-es.jpg"
      },
      "toc": {
       "es": [
@@ -2667,13 +2673,48 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Einleitung"
+       ],
+       [
+        "",
+        "2. Welche Voraussetzungen verlangt die Kirche für die Verleihung des Titels eines Kirchenlehrers?"
+       ],
+       [
+        "",
+        "3. Woher stammt der Begriff „Kirchenlehrer“?"
+       ],
+       [
+        "",
+        "4. Was bedeutet die Voraussetzung der „<i>doctrina eminens</i>“?"
+       ],
+       [
+        "",
+        "5. Wem steht die abschließende Erklärung des Titels eines Kirchenlehrers zu?"
+       ],
+       [
+        "",
+        "6. Kurz gefasst: Welches sind die Schritte des kanonischen Verfahrens?"
+       ],
+       [
+        "",
+        "7. Die <i>Positio super Ecclesiae Doctoratu</i> der heiligen Katharina von Siena"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Iglesia ha concedido el título de <i>Doctor Ecclesiae</i> a un número reducido de santos canonizados. Hemos llegado al culmen del año cateriniano, al cumplirse 50 años de la proclamación de santa Catalina de Siena como Doctora de la Iglesia: en estas páginas tratamos brevemente el significado canónico de ese título.",
       "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>.",
       "fr": "Nous voici parvenus au sommet de l’année catherinienne, cinquante ans après la proclamation de sainte Catherine de Sienne comme Docteur de l’Église. Ces pages exposent brièvement la signification canonique de ce titre : les conditions requises, son origine, la procédure et les raisons de la <i>Positio</i>.",
-      "en": "We have reached the high point of the Catherinian year, fifty years after the proclamation of Saint Catherine of Siena as Doctor of the Church. These pages briefly explain the canonical meaning of that title: the requirements, its origin, the procedure and the reasons given in the <i>Positio</i>."
+      "en": "We have reached the high point of the Catherinian year, fifty years after the proclamation of Saint Catherine of Siena as Doctor of the Church. These pages briefly explain the canonical meaning of that title: the requirements, its origin, the procedure and the reasons given in the <i>Positio</i>.",
+      "de": "Wir sind am Höhepunkt des Katharinenjahres angelangt, fünfzig Jahre nach der Erhebung der heiligen Katharina von Siena zur Kirchenlehrerin. Diese Seiten erläutern kurz die kanonistische Bedeutung dieses Titels: die Voraussetzungen, seinen Ursprung, das Verfahren und die Gründe der <i>Positio</i>."
      },
      "about": {
       "es": [
@@ -2698,6 +2739,12 @@
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
        "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno».",
+       "Ihre Ausbildung und ihre Erfahrung in den Bereichen des geweihten Lebens, des kanonischen Rechts und der Erziehung bilden den Rahmen ihrer Überlegungen zu den Fragen von Autorität und Gehorsam. In diesem Werk legt sie eine anthropologische, sittliche, theologische und rechtliche Untersuchung der menschlichen Freiheit, der rechtmäßigen Ausübung der Autorität und der Tugend des Gehorsams vor, mit besonderer Aufmerksamkeit für das Leben der Kirche und die Vorbeugung gegen Machtmissbrauch."
       ]
      },
      "year": {
@@ -2719,6 +2766,10 @@
       "en": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/en",
        "n": 26
+      },
+      "de": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/de",
+       "n": 28
       }
      }
     },
