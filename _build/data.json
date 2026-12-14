@@ -725,6 +725,98 @@
     "de": "Kurze Schriften über das Ordensleben im Licht der Überlieferung der Kirche, des heiligen Thomas und des Lehramts."
    },
    "short": "Opuscula"
+  },
+  {
+   "id": "sanctis",
+   "name": "Opuscula de Sanctis",
+   "short": "De Sanctis",
+   "color": "#1F3B57",
+   "logo": "assets/img/sanctis-logo-web.svg",
+   "logo_size": [
+    407.5,
+    64
+   ],
+   "desc": {
+    "es": "Escritos breves sobre los santos: su vida, su doctrina y su lugar en la tradición de la Iglesia.",
+    "it": "Scritti brevi sui santi: la loro vita, la loro dottrina e il loro posto nella tradizione della Chiesa.",
+    "fr": "Courts écrits sur les saints : leur vie, leur doctrine et leur place dans la tradition de l’Église.",
+    "en": "Short writings on the saints: their life, their teaching and their place in the tradition of the Church.",
+    "de": "Kurze Schriften über die Heiligen: ihr Leben, ihre Lehre und ihr Platz in der Überlieferung der Kirche."
+   },
+   "items": [
+    {
+     "num": "I",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "slug": {
+      "es": "san-juan-de-la-cruz-doctor-mysticus"
+     },
+     "title": {
+      "es": "San Juan de la Cruz, <i>doctor mysticus</i>"
+     },
+     "subtitle": {
+      "es": "Fundamentos canónicos y teológicos del doctorado eclesial (1926–2026)"
+     },
+     "pdf": {
+      "es": "sanctis/pdf/San-Juan-de-la-Cruz-doctor-mysticus-ES.pdf"
+     },
+     "pages": {
+      "es": 73
+     },
+     "cover": {
+      "es": "sanctis/img/i-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. Introducción"
+       ],
+       [
+        "",
+        "2. Presupuestos histórico-jurídicos del doctorado sanjuanista"
+       ],
+       [
+        "",
+        "3. Marco jurídico vigente del doctorado eclesial"
+       ],
+       [
+        "",
+        "4. El procedimiento canónico para la proclamación de un doctor de la Iglesia"
+       ],
+       [
+        "",
+        "5. El iter histórico en la proclamación de san Juan de la Cruz"
+       ],
+       [
+        "",
+        "6. Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Estamos celebrando el centenario de la proclamación de san Juan de la Cruz como doctor de la Iglesia universal por el papa Pío XI, realizada el 24 de agosto de 1926. A cien años de dicho acto, se hace oportuno volver sobre sus fundamentos canónicos y teológicos, examinando el sentido jurídico del título <i>doctor Ecclesiae universalis</i> y, en particular, la connotación singular de <i>doctor mysticus</i> que con la declaración papal se vio confirmada, en continuidad con una tradición doctrinal ya consolidada."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno».",
+       "Su formación y su experiencia en los ámbitos de la vida consagrada, del derecho canónico y de la educación constituyen el marco de su reflexión sobre las cuestiones de la autoridad y de la obediencia. En esta obra propone un estudio antropológico, moral, teológico y jurídico de la libertad humana, del ejercicio legítimo de la autoridad y de la virtud de la obediencia, con particular atención a la vida de la Iglesia y a la prevención de los abusos de poder."
+      ]
+     },
+     "year": {
+      "first": 2026,
+      "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "sanctis/hojas/san-juan-de-la-cruz-doctor-mysticus/es",
+       "n": 71
+      }
+     }
+    }
+   ]
   }
  ]
 }
