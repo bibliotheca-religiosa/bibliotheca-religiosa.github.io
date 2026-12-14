@@ -584,22 +584,28 @@
      "author": "María Vergine dei Tramonti Simmermacher, SSVM · María José Carvajal Lobos",
      "orig": "es",
      "slug": {
-      "es": "la-vida-consagrada-huella-de-la-trinidad"
+      "es": "la-vida-consagrada-huella-de-la-trinidad",
+      "it": "la-vita-consacrata-traccia-della-trinita"
      },
      "title": {
-      "es": "La vida consagrada como huella de la Trinidad en la historia"
+      "es": "La vida consagrada como huella de la Trinidad en la historia",
+      "it": "La vita consacrata come traccia della Trinità nella storia"
      },
      "subtitle": {
-      "es": "Versión provisional (diciembre de 2026)"
+      "es": "Versión provisional (diciembre de 2026)",
+      "it": "Versione provvisoria (dicembre 2026)"
      },
      "pdf": {
-      "es": "opuscula/pdf/La-vida-consagrada-huella-de-la-Trinidad-ES-provisional.pdf"
+      "es": "opuscula/pdf/La-vida-consagrada-huella-de-la-Trinidad-ES-provisional.pdf",
+      "it": "opuscula/pdf/La-vita-consacrata-traccia-della-Trinita-IT-provvisoria.pdf"
      },
      "pages": {
-      "es": 109
+      "es": 109,
+      "it": 109
      },
      "cover": {
-      "es": "opuscula/img/iii-es.jpg"
+      "es": "opuscula/img/iii-es.jpg",
+      "it": "opuscula/img/iii-it.jpg"
      },
      "toc": {
       "es": [
@@ -679,10 +685,89 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "1",
+        "I dati del calo"
+       ],
+       [
+        "2",
+        "Le cause secondo De Paolis"
+       ],
+       [
+        "3",
+        "Ciò che già segnalava Vita consecrata"
+       ],
+       [
+        "4",
+        "Origine divina e logica dell’incarnazione"
+       ],
+       [
+        "5",
+        "La dimensione trinitaria dei consigli"
+       ],
+       [
+        "6",
+        "Duemila anni di tracce"
+       ],
+       [
+        "7",
+        "Rinnovare è tornare alle fonti"
+       ],
+       [
+        "8",
+        "Fedeltà e fecondità"
+       ],
+       [
+        "9",
+        "Natura, ecclesialità e missione"
+       ],
+       [
+        "10",
+        "Lo stato di perfezione secondo san Tommaso"
+       ],
+       [
+        "11",
+        "La promozione vocazionale"
+       ],
+       [
+        "12",
+        "Le tappe della vita religiosa"
+       ],
+       [
+        "13",
+        "Discernere i segni dei tempi"
+       ],
+       [
+        "14",
+        "La castità di fronte all’edonismo"
+       ],
+       [
+        "15",
+        "La povertà di fronte al materialismo e alla ricchezza"
+       ],
+       [
+        "16",
+        "L’obbedienza di fronte alla crisi dell’autorità e della libertà"
+       ],
+       [
+        "17",
+        "Vivere ogni voto in ogni tappa"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En 1996, Juan Pablo II escribió que la vida consagrada «se convierte en una de las huellas concretas que la Trinidad deja en la historia, para que los hombres puedan descubrir el atractivo y la nostalgia de la belleza divina» (VC 20). Treinta años después, quien mira la vida religiosa en Europa ve, ante todo, que disminuye. Este libro se pregunta cómo puede seguir siendo huella de la Trinidad una forma de vida que parece desaparecer, y qué debe hacer para serlo."
+      "es": "En 1996, Juan Pablo II escribió que la vida consagrada «se convierte en una de las huellas concretas que la Trinidad deja en la historia, para que los hombres puedan descubrir el atractivo y la nostalgia de la belleza divina» (VC 20). Treinta años después, quien mira la vida religiosa en Europa ve, ante todo, que disminuye. Este libro se pregunta cómo puede seguir siendo huella de la Trinidad una forma de vida que parece desaparecer, y qué debe hacer para serlo.",
+      "it": "Nel 1996 Giovanni Paolo II scrisse che la vita consacrata «diventa una delle tracce concrete che la Trinità lascia nella storia, perché gli uomini possano avvertire il fascino e la nostalgia della bellezza divina» (VC 20). Trent’anni dopo, chi guarda la vita religiosa in Europa vede anzitutto che diminuisce. Questo libro si chiede come possa continuare a essere traccia della Trinità una forma di vita che sembra scomparire, e che cosa debba fare per esserlo."
      },
      "motto": {
       "x": "Instaurare omnia in Christo",
@@ -691,6 +776,10 @@
      "leaves": {
       "es": {
        "dir": "opuscula/hojas/la-vida-consagrada-huella-de-la-trinidad/es",
+       "n": 109
+      },
+      "it": {
+       "dir": "opuscula/hojas/la-vida-consagrada-huella-de-la-trinidad/it",
        "n": 109
       }
      },
