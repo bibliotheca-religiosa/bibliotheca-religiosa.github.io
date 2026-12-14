@@ -1672,22 +1672,28 @@
      "author": "María del Pilar Curutchet, SSVM · María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
      "slug": {
-      "es": "similis-gloria-in-caelo"
+      "es": "similis-gloria-in-caelo",
+      "it": "similis-gloria-in-caelo"
      },
      "title": {
-      "es": "<i>Similis Gloria in Caelo</i>"
+      "es": "<i>Similis Gloria in Caelo</i>",
+      "it": "<i>Similis Gloria in Caelo</i>"
      },
      "subtitle": {
-      "es": "Obra teatral"
+      "es": "Obra teatral",
+      "it": "Opera teatrale"
      },
      "pdf": {
-      "es": "sanctis/pdf/Similis-Gloria-in-Caelo-ES.pdf"
+      "es": "sanctis/pdf/Similis-Gloria-in-Caelo-ES.pdf",
+      "it": "sanctis/pdf/Similis-Gloria-in-Caelo-IT.pdf"
      },
      "pages": {
-      "es": 23
+      "es": 23,
+      "it": 23
      },
      "cover": {
-      "es": "sanctis/img/v-es.jpg"
+      "es": "sanctis/img/v-es.jpg",
+      "it": "sanctis/img/v-it.jpg"
      },
      "toc": {
       "es": [
@@ -1703,27 +1709,53 @@
         "",
         "Acto tercero. Convento de las dominicas"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Atto primo. Visita celeste: la promessa della stessa gloria in Cielo"
+       ],
+       [
+        "",
+        "Atto secondo. Dialogo tra Agnese e Caterina"
+       ],
+       [
+        "",
+        "Atto terzo. Il convento delle domenicane"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Breve representación teatral que trata de la misma gloria en el Cielo que gozan santa Inés de Montepulciano y santa Catalina de Siena."
+      "es": "Breve representación teatral que trata de la misma gloria en el Cielo que gozan santa Inés de Montepulciano y santa Catalina de Siena.",
+      "it": "Breve rappresentazione teatrale sulla stessa gloria che godono in Cielo sant’Agnese da Montepulciano e santa Caterina da Siena."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
+       "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
       ]
      },
      "year": {
       "this": 2026
      },
      "firsted": {
-      "es": "Representada por primera vez en la Casa Procura, en Roma, el 29 de abril de 2020, fiesta de santa Catalina de Siena."
+      "es": "Representada por primera vez en la Casa Procura, en Roma, el 29 de abril de 2020, fiesta de santa Catalina de Siena.",
+      "it": "Rappresentata per la prima volta nella Casa Procura, a Roma, il 29 aprile 2020, festa di santa Caterina da Siena. Traduzione dallo spagnolo."
      },
      "leaves": {
       "es": {
        "dir": "sanctis/hojas/similis-gloria-in-caelo/es",
+       "n": 21
+      },
+      "it": {
+       "dir": "sanctis/hojas/similis-gloria-in-caelo/it",
        "n": 21
       }
      }
