@@ -226,3 +226,4 @@ body.home .top { max-width: none; padding-left: max(1.5rem, calc((100% - 65rem) 
   .biglangs { font-size: 1.25rem; gap: .3rem 1.4rem; }
 }
 .others .pend { font-style: italic; color: var(--grey); }
+.bsub i{font-style:normal}
