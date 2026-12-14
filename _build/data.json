@@ -3272,22 +3272,34 @@
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "it",
      "slug": {
-      "it": "il-decreto-amministrativo-nella-dimissione"
+      "it": "il-decreto-amministrativo-nella-dimissione",
+      "es": "el-decreto-administrativo-en-la-dimision",
+      "fr": "le-decret-administratif-dans-le-renvoi"
      },
      "title": {
-      "it": "Il decreto amministrativo nella dimissione di un religioso"
+      "it": "Il decreto amministrativo nella dimissione di un religioso",
+      "es": "El decreto administrativo en la dimisión de un religioso",
+      "fr": "Le décret administratif dans le renvoi d’un religieux"
      },
      "subtitle": {
-      "it": "Cann. 699 e 700"
+      "it": "Cann. 699 e 700",
+      "es": "Cann. 699 y 700",
+      "fr": "Can. 699 et 700"
      },
      "pdf": {
-      "it": "iure/pdf/Il-decreto-amministrativo-nella-dimissione-IT.pdf"
+      "it": "iure/pdf/Il-decreto-amministrativo-nella-dimissione-IT.pdf",
+      "es": "iure/pdf/El-decreto-administrativo-en-la-dimision-ES.pdf",
+      "fr": "iure/pdf/Le-decret-administratif-dans-le-renvoi-FR.pdf"
      },
      "pages": {
-      "it": "27"
+      "it": "27",
+      "es": "27",
+      "fr": "27"
      },
      "cover": {
-      "it": "iure/img/ii-it.jpg"
+      "it": "iure/img/ii-it.jpg",
+      "es": "iure/img/ii-es.jpg",
+      "fr": "iure/img/ii-fr.jpg"
      },
      "toc": {
       "it": [
@@ -3307,10 +3319,48 @@
         "",
         "Conclusione"
        ]
+      ],
+      "es": [
+       [
+        "",
+        "1. La dimisión de los religiosos en general"
+       ],
+       [
+        "",
+        "2. El decreto de dimisión"
+       ],
+       [
+        "",
+        "3. Dimisión: ¿procedimiento administrativo o proceso judicial penal?"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. Le renvoi des religieux en général"
+       ],
+       [
+        "",
+        "2. Le décret de renvoi"
+       ],
+       [
+        "",
+        "3. Renvoi : procédure administrative ou procès judiciaire pénal ?"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
-      "it": "La separazione dei membri dall’Istituto è regolata dal <i>Codex Iuris Canonici</i> (CIC 1983) nei cann. 684-704. I vari modi di separazione sono codificati e descritti nei tre articoli in cui è suddivisa la materia del capitolo VI, sotto il titolo che si riferisce ai religiosi: il passaggio ad un altro Istituto (art. 1: cann. 684-685), l’uscita dall’Istituto (art. 2: cann. 686-693) e la dimissione dei religiosi (art. 3: cann. 694-704). In questo capitolo del CIC vengono prese in considerazione situazioni molto diverse tra loro, sia dal punto di vista giuridico, sia per quanto riguarda la vita morale e spirituale della persona. Un’analisi più profonda sul piano teologico ed ecclesiologico ci indica il contesto più ampio del quale bisogna tener conto nella separazione dei membri: la vita religiosa non riguarda soltanto il rapporto del singolo religioso con il proprio Istituto, ma riguarda anche e soprattutto la Chiesa intera. Essendo la vita consacrata una «forma stabile di vita» (can. 573), ed in particolare, nel caso del religioso, trattandosi di una «consacrazione di tutta la persona» e di «una totale donazione come sacrificio offerto a Dio», dove «l’intera sua esistenza diviene un ininterrotto culto a Dio nella carità» (can. 607), la regolamentazione giuridica deve «tener conto del danno che ne può venire a tutta la Chiesa e della protezione del bene comune di essa»."
+      "it": "La separazione dei membri dall’Istituto è regolata dal <i>Codex Iuris Canonici</i> (CIC 1983) nei cann. 684-704. I vari modi di separazione sono codificati e descritti nei tre articoli in cui è suddivisa la materia del capitolo VI, sotto il titolo che si riferisce ai religiosi: il passaggio ad un altro Istituto (art. 1: cann. 684-685), l’uscita dall’Istituto (art. 2: cann. 686-693) e la dimissione dei religiosi (art. 3: cann. 694-704). In questo capitolo del CIC vengono prese in considerazione situazioni molto diverse tra loro, sia dal punto di vista giuridico, sia per quanto riguarda la vita morale e spirituale della persona. Un’analisi più profonda sul piano teologico ed ecclesiologico ci indica il contesto più ampio del quale bisogna tener conto nella separazione dei membri: la vita religiosa non riguarda soltanto il rapporto del singolo religioso con il proprio Istituto, ma riguarda anche e soprattutto la Chiesa intera. Essendo la vita consacrata una «forma stabile di vita» (can. 573), ed in particolare, nel caso del religioso, trattandosi di una «consacrazione di tutta la persona» e di «una totale donazione come sacrificio offerto a Dio», dove «l’intera sua esistenza diviene un ininterrotto culto a Dio nella carità» (can. 607), la regolamentazione giuridica deve «tener conto del danno che ne può venire a tutta la Chiesa e della protezione del bene comune di essa».",
+      "es": "La separación de los miembros del instituto está regulada por el <i>Codex Iuris Canonici</i> (CIC 1983) en los cann. 684-704. Los distintos modos de separación están codificados y descritos en los tres artículos en que se divide la materia del capítulo VI, bajo el título que se refiere a los religiosos: el tránsito a otro instituto (art. 1: cann. 684-685), la salida del instituto (art. 2: cann. 686-693) y la dimisión de los religiosos (art. 3: cann. 694-704). En este capítulo del CIC se consideran situaciones muy diversas entre sí, tanto desde el punto de vista jurídico como en lo que respecta a la vida moral y espiritual de la persona. Un análisis más hondo en el plano teológico y eclesiológico nos indica el contexto más amplio que hay que tener en cuenta en la separación de los miembros: la vida religiosa no atañe solo a la relación de cada religioso con su instituto, sino también, y sobre todo, a la Iglesia entera. Puesto que la vida consagrada es una «forma estable de vivir» (can. 573) y, en particular, en el caso del religioso, se trata de una «consagración total de la persona» y de la «plena donación de sí mismo como sacrificio ofrecido a Dios», por la que «toda su existencia se hace culto continuo a Dios en la caridad» (can. 607), la regulación jurídica debe «tener en cuenta el daño que puede venir de ello a toda la Iglesia y la protección de su bien común».",
+      "fr": "La séparation des membres d’avec l’institut est réglée par le <i>Codex Iuris Canonici</i> (CIC 1983) aux can. 684-704. Les différents modes de séparation sont codifiés et décrits dans les trois articles entre lesquels se répartit la matière du chapitre VI, sous le titre consacré aux religieux : le passage à un autre institut (art. 1 : can. 684-685), la sortie de l’institut (art. 2 : can. 686-693) et le renvoi des religieux (art. 3 : can. 694-704). Ce chapitre du CIC envisage des situations très différentes entre elles, tant du point de vue juridique que pour ce qui regarde la vie morale et spirituelle de la personne. Une analyse plus approfondie sur le plan théologique et ecclésiologique nous indique le contexte plus large dont il faut tenir compte dans la séparation des membres : la vie religieuse ne concerne pas seulement le rapport de chaque religieux avec son institut, mais aussi et surtout l’Église entière. Puisque la vie consacrée est une « forme stable de vie » (can. 573) et que, en particulier dans le cas du religieux, il s’agit d’une « consécration de toute la personne » et d’un « don total de soi-même comme un sacrifice offert à Dieu », par lequel « toute son existence devient un culte continuel rendu à Dieu dans la charité » (can. 607), la réglementation juridique doit « tenir compte du dommage qui peut en résulter pour toute l’Église et de la protection de son bien commun »."
      },
      "about": {
       "es": [
@@ -3345,7 +3395,15 @@
      },
      "leaves": {
       "it": {
-       "dir": "iure/hojas/il-decreto-amministrativo-nella-dimissione/it",
+       "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/it",
+       "n": 25
+      },
+      "es": {
+       "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/es",
+       "n": 25
+      },
+      "fr": {
+       "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/fr",
        "n": 25
       }
      }
