@@ -38,6 +38,8 @@ T = {
  'n_opus': {'de': ('Opusculum', 'Opuscula'), 'es': ('opúsculo', 'opúsculos'), 'it': ('opuscolo', 'opuscoli'),
             'fr': ('opuscule', 'opuscules'), 'en': ('opusculum', 'opuscula')},
  'download': {'de': 'PDF herunterladen', 'es': 'Descargar el PDF', 'it': 'Scarica il PDF', 'fr': 'Télécharger le PDF', 'en': 'Download the PDF'},
+ 'ed1': {'de': 'Erstausgabe', 'es': 'Primera edición', 'it': 'Prima edizione', 'fr': 'Première édition', 'en': 'First edition'},
+ 'ed2': {'de': 'Diese Ausgabe', 'es': 'Esta edición', 'it': 'Questa edizione', 'fr': 'Cette édition', 'en': 'This edition'},
  'pages': {'de': 'Seiten', 'es': 'páginas', 'it': 'pagine', 'fr': 'pages', 'en': 'pages'},
  'other': {'de': 'In anderen Sprachen', 'es': 'En otras lenguas', 'it': 'In altre lingue', 'fr': 'En d’autres langues', 'en': 'In other languages'},
  'toc': {'de': 'Inhalt', 'es': 'Índice', 'it': 'Indice', 'fr': 'Sommaire', 'en': 'Contents'},
@@ -293,6 +295,14 @@ def build_item(lang, c, it):
         for l in LANGS if l != lang and has(it, l)) or f'<li class="pend">{T["tr_pending"][lang]}</li>'
     origin = T['orig'][lang] if lang == it['orig'] else T['transl'][lang].get(it['orig'], '')
     about = '\n'.join(f'<p>{p}</p>' for p in it.get('about', {}).get(lang, []))
+    # Año de la primera edición del texto y, si es distinto, de esta edición
+    yr = it.get('year', {})
+    sp = '\u202f' if lang == 'fr' else ''
+    years = ''
+    if yr.get('first'):
+        years = f"<br>{T['ed1'][lang]}{sp}: {yr['first']}"
+        if yr.get('this') and yr['this'] != yr['first']:
+            years += f" · {T['ed2'][lang]}{sp}: {yr['this']}"
     body = f'''<p class="crumb"><a href="../">{c['name']}</a></p>
 <article class="book">
 <div class="bcover">{cover(it, lang, d)}</div>
@@ -302,7 +312,7 @@ def build_item(lang, c, it):
 <p class="bsub">{e(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
-<span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}</span></p>
+<span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>
 <h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
 {others}
