@@ -2781,37 +2781,43 @@
       "es": "similis-gloria-in-caelo",
       "it": "similis-gloria-in-caelo",
       "fr": "similis-gloria-in-caelo",
-      "en": "similis-gloria-in-caelo"
+      "en": "similis-gloria-in-caelo",
+      "de": "similis-gloria-in-caelo"
      },
      "title": {
       "es": "<i>Similis Gloria in Caelo</i>",
       "it": "<i>Similis Gloria in Caelo</i>",
       "fr": "<i>Similis Gloria in Caelo</i>",
-      "en": "<i>Similis Gloria in Caelo</i>"
+      "en": "<i>Similis Gloria in Caelo</i>",
+      "de": "<i>Similis Gloria in Caelo</i>"
      },
      "subtitle": {
       "es": "Obra teatral",
       "it": "Opera teatrale",
       "fr": "Pièce de théâtre",
-      "en": "A play"
+      "en": "A play",
+      "de": "Theaterstück"
      },
      "pdf": {
       "es": "sanctis/pdf/Similis-Gloria-in-Caelo-ES.pdf",
       "it": "sanctis/pdf/Similis-Gloria-in-Caelo-IT.pdf",
       "fr": "sanctis/pdf/Similis-Gloria-in-Caelo-FR.pdf",
-      "en": "sanctis/pdf/Similis-Gloria-in-Caelo-EN.pdf"
+      "en": "sanctis/pdf/Similis-Gloria-in-Caelo-EN.pdf",
+      "de": "sanctis/pdf/Similis-Gloria-in-Caelo-DE.pdf"
      },
      "pages": {
       "es": 23,
       "it": 23,
       "fr": 23,
-      "en": 23
+      "en": 23,
+      "de": 23
      },
      "cover": {
       "es": "sanctis/img/v-es.jpg",
       "it": "sanctis/img/v-it.jpg",
       "fr": "sanctis/img/v-fr.jpg",
-      "en": "sanctis/img/v-en.jpg"
+      "en": "sanctis/img/v-en.jpg",
+      "de": "sanctis/img/v-de.jpg"
      },
      "toc": {
       "es": [
@@ -2869,13 +2875,28 @@
         "",
         "Act Three. The convent of the Dominican nuns"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Erster Akt. Himmlischer Besuch: die Verheißung der gleichen Herrlichkeit im Himmel"
+       ],
+       [
+        "",
+        "Zweiter Akt. Gespräch zwischen Agnes und Katharina"
+       ],
+       [
+        "",
+        "Dritter Akt. Das Kloster der Dominikanerinnen"
+       ]
       ]
      },
      "excerpt": {
       "es": "Breve representación teatral que trata de la misma gloria en el Cielo que gozan santa Inés de Montepulciano y santa Catalina de Siena.",
       "it": "Breve rappresentazione teatrale sulla stessa gloria che godono in Cielo sant’Agnese da Montepulciano e santa Caterina da Siena.",
       "fr": "Brève pièce de théâtre sur la même gloire dont jouissent au Ciel sainte Agnès de Montepulciano et sainte Catherine de Sienne.",
-      "en": "A short play about the same glory that Saint Agnes of Montepulciano and Saint Catherine of Siena enjoy in Heaven."
+      "en": "A short play about the same glory that Saint Agnes of Montepulciano and Saint Catherine of Siena enjoy in Heaven.",
+      "de": "Kurzes Theaterstück über die gleiche Herrlichkeit, die die hl. Agnes von Montepulciano und die hl. Katharina von Siena im Himmel genießen."
      },
      "about": {
       "es": [
@@ -2900,6 +2921,12 @@
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
        "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno».",
+       "Ihre Ausbildung und ihre Erfahrung in den Bereichen des geweihten Lebens, des kanonischen Rechts und der Erziehung bilden den Rahmen ihrer Überlegungen zu den Fragen von Autorität und Gehorsam. In diesem Werk legt sie eine anthropologische, sittliche, theologische und rechtliche Untersuchung der menschlichen Freiheit, der rechtmäßigen Ausübung der Autorität und der Tugend des Gehorsams vor, mit besonderer Aufmerksamkeit für das Leben der Kirche und die Vorbeugung gegen Machtmissbrauch."
       ]
      },
      "year": {
@@ -2909,7 +2936,8 @@
       "es": "Representada por primera vez en la Casa Procura, en Roma, el 29 de abril de 2020, fiesta de santa Catalina de Siena.",
       "it": "Rappresentata per la prima volta nella Casa Procura, a Roma, il 29 aprile 2020, festa di santa Caterina da Siena. Traduzione dallo spagnolo.",
       "fr": "Représentée pour la première fois à la Casa Procura, à Rome, le 29 avril 2020, fête de sainte Catherine de Sienne. Traduit de l’espagnol.",
-      "en": "First performed at the Casa Procura in Rome on 29 April 2020, the feast of Saint Catherine of Siena. Translated from the Spanish."
+      "en": "First performed at the Casa Procura in Rome on 29 April 2020, the feast of Saint Catherine of Siena. Translated from the Spanish.",
+      "de": "Uraufgeführt am 29. April 2020, dem Fest der hl. Katharina von Siena, in der Casa Procura in Rom. Aus dem Spanischen übersetzt."
      },
      "leaves": {
       "es": {
@@ -2926,6 +2954,10 @@
       },
       "en": {
        "dir": "sanctis/hojas/similis-gloria-in-caelo/en",
+       "n": 21
+      },
+      "de": {
+       "dir": "sanctis/hojas/similis-gloria-in-caelo/de",
        "n": 21
       }
      }
