@@ -1420,6 +1420,84 @@
        "n": 28
       }
      }
+    },
+    {
+     "num": "IV",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "slug": {
+      "es": "sancta-catharina-senensis-doctor-ecclesiae"
+     },
+     "title": {
+      "es": "Sancta Catharina Senensis, Doctor Ecclesiae"
+     },
+     "subtitle": {
+      "es": "1970–2020"
+     },
+     "pdf": {
+      "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf"
+     },
+     "pages": {
+      "es": 28
+     },
+     "cover": {
+      "es": "sanctis/img/iv-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. Introducción"
+       ],
+       [
+        "",
+        "2. ¿Cuáles son los requisitos que la Iglesia pide para poder conferir el título de Doctor de la Iglesia?"
+       ],
+       [
+        "",
+        "3. ¿Cuál es el origen del concepto “doctor de la Iglesia”?"
+       ],
+       [
+        "",
+        "4. ¿Qué significa el requisito de “<i>doctrina eminens</i>”?"
+       ],
+       [
+        "",
+        "5. ¿A quién compete la declaración final del título de doctor de la Iglesia?"
+       ],
+       [
+        "",
+        "6. Brevemente, ¿cuáles son los pasos del proceso canónico?"
+       ],
+       [
+        "",
+        "7. La <i>Positio super Ecclesiae Doctoratu</i> de santa Catalina de Siena"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La Iglesia ha concedido el título de <i>Doctor Ecclesiae</i> a un número reducido de santos canonizados. Hemos llegado al culmen del año cateriniano, al cumplirse 50 años de la proclamación de santa Catalina de Siena como Doctora de la Iglesia: en estas páginas tratamos brevemente el significado canónico de ese título."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/es",
+       "n": 26
+      }
+     }
     }
    ]
   }
