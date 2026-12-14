@@ -1497,22 +1497,28 @@
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
      "slug": {
-      "es": "sancta-catharina-senensis-doctor-ecclesiae"
+      "es": "sancta-catharina-senensis-doctor-ecclesiae",
+      "it": "sancta-catharina-senensis-doctor-ecclesiae"
      },
      "title": {
-      "es": "Sancta Catharina Senensis, Doctor Ecclesiae"
+      "es": "Sancta Catharina Senensis, Doctor Ecclesiae",
+      "it": "Sancta Catharina Senensis, Doctor Ecclesiae"
      },
      "subtitle": {
-      "es": "1970–2020"
+      "es": "1970–2020",
+      "it": "1970–2020"
      },
      "pdf": {
-      "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf"
+      "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf",
+      "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf"
      },
      "pages": {
-      "es": 28
+      "es": 28,
+      "it": 28
      },
      "cover": {
-      "es": "sanctis/img/iv-es.jpg"
+      "es": "sanctis/img/iv-es.jpg",
+      "it": "sanctis/img/iv-es.jpg"
      },
      "toc": {
       "es": [
@@ -1548,16 +1554,57 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. Introduzione"
+       ],
+       [
+        "",
+        "2. Quali sono i requisiti che la Chiesa chiede per poter conferire il titolo di Dottore della Chiesa?"
+       ],
+       [
+        "",
+        "3. Qual è l’origine del concetto di “dottore della Chiesa”?"
+       ],
+       [
+        "",
+        "4. Che cosa significa il requisito della “<i>doctrina eminens</i>”?"
+       ],
+       [
+        "",
+        "5. A chi spetta la dichiarazione finale del titolo di dottore della Chiesa?"
+       ],
+       [
+        "",
+        "6. Brevemente: quali sono le tappe del processo canonico?"
+       ],
+       [
+        "",
+        "7. La <i>Positio super Ecclesiae Doctoratu</i> di santa Caterina da Siena"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "La Iglesia ha concedido el título de <i>Doctor Ecclesiae</i> a un número reducido de santos canonizados. Hemos llegado al culmen del año cateriniano, al cumplirse 50 años de la proclamación de santa Catalina de Siena como Doctora de la Iglesia: en estas páginas tratamos brevemente el significado canónico de ese título."
+      "es": "La Iglesia ha concedido el título de <i>Doctor Ecclesiae</i> a un número reducido de santos canonizados. Hemos llegado al culmen del año cateriniano, al cumplirse 50 años de la proclamación de santa Catalina de Siena como Doctora de la Iglesia: en estas páginas tratamos brevemente el significado canónico de ese título.",
+      "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
+       "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
       ]
      },
      "year": {
@@ -1566,6 +1613,10 @@
      "leaves": {
       "es": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/es",
+       "n": 26
+      },
+      "it": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/it",
        "n": 26
       }
      }
