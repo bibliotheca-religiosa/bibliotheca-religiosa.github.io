@@ -586,32 +586,38 @@
      "slug": {
       "es": "la-vida-consagrada-huella-de-la-trinidad",
       "it": "la-vita-consacrata-traccia-della-trinita",
-      "fr": "la-vie-consacree-trace-de-la-trinite"
+      "fr": "la-vie-consacree-trace-de-la-trinite",
+      "en": "consecrated-life-trace-of-the-trinity"
      },
      "title": {
       "es": "La vida consagrada como huella de la Trinidad en la historia",
       "it": "La vita consacrata come traccia della Trinità nella storia",
-      "fr": "La vie consacrée, trace de la Trinité dans l’histoire"
+      "fr": "La vie consacrée, trace de la Trinité dans l’histoire",
+      "en": "Consecrated Life as a Trace of the Trinity in History"
      },
      "subtitle": {
       "es": "Versión provisional (diciembre de 2026)",
       "it": "Versione provvisoria (dicembre 2026)",
-      "fr": "Version provisoire (décembre 2026)"
+      "fr": "Version provisoire (décembre 2026)",
+      "en": "Provisional version (December 2026)"
      },
      "pdf": {
       "es": "opuscula/pdf/La-vida-consagrada-huella-de-la-Trinidad-ES-provisional.pdf",
       "it": "opuscula/pdf/La-vita-consacrata-traccia-della-Trinita-IT-provvisoria.pdf",
-      "fr": "opuscula/pdf/La-vie-consacree-trace-de-la-Trinite-FR-provisoire.pdf"
+      "fr": "opuscula/pdf/La-vie-consacree-trace-de-la-Trinite-FR-provisoire.pdf",
+      "en": "opuscula/pdf/Consecrated-Life-Trace-of-the-Trinity-EN-provisional.pdf"
      },
      "pages": {
       "es": 109,
       "it": 109,
-      "fr": 109
+      "fr": 109,
+      "en": 109
      },
      "cover": {
       "es": "opuscula/img/iii-es.jpg",
       "it": "opuscula/img/iii-it.jpg",
-      "fr": "opuscula/img/iii-fr.jpg"
+      "fr": "opuscula/img/iii-fr.jpg",
+      "en": "opuscula/img/iii-en.jpg"
      },
      "toc": {
       "es": [
@@ -847,12 +853,91 @@
         "",
         "Conclusion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "1",
+        "The data on the decline"
+       ],
+       [
+        "2",
+        "The causes according to De Paolis"
+       ],
+       [
+        "3",
+        "What Vita consecrata had already pointed out"
+       ],
+       [
+        "4",
+        "Divine origin and the logic of the Incarnation"
+       ],
+       [
+        "5",
+        "The Trinitarian dimension of the counsels"
+       ],
+       [
+        "6",
+        "Two thousand years of traces"
+       ],
+       [
+        "7",
+        "To renew is to return to the sources"
+       ],
+       [
+        "8",
+        "Fidelity and fruitfulness"
+       ],
+       [
+        "9",
+        "Nature, ecclesiality and mission"
+       ],
+       [
+        "10",
+        "The state of perfection according to Saint Thomas"
+       ],
+       [
+        "11",
+        "Promoting vocations"
+       ],
+       [
+        "12",
+        "The stages of religious life"
+       ],
+       [
+        "13",
+        "Discerning the signs of the times"
+       ],
+       [
+        "14",
+        "Chastity and hedonism"
+       ],
+       [
+        "15",
+        "Poverty, materialism and wealth"
+       ],
+       [
+        "16",
+        "Obedience and the crisis of authority and freedom"
+       ],
+       [
+        "17",
+        "Living each vow at each stage"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "En 1996, Juan Pablo II escribió que la vida consagrada «se convierte en una de las huellas concretas que la Trinidad deja en la historia, para que los hombres puedan descubrir el atractivo y la nostalgia de la belleza divina» (VC 20). Treinta años después, quien mira la vida religiosa en Europa ve, ante todo, que disminuye. Este libro se pregunta cómo puede seguir siendo huella de la Trinidad una forma de vida que parece desaparecer, y qué debe hacer para serlo.",
       "it": "Nel 1996 Giovanni Paolo II scrisse che la vita consacrata «diventa una delle tracce concrete che la Trinità lascia nella storia, perché gli uomini possano avvertire il fascino e la nostalgia della bellezza divina» (VC 20). Trent’anni dopo, chi guarda la vita religiosa in Europa vede anzitutto che diminuisce. Questo libro si chiede come possa continuare a essere traccia della Trinità una forma di vita che sembra scomparire, e che cosa debba fare per esserlo.",
-      "fr": "En 1996, Jean-Paul II écrivait que la vie consacrée « devient l’une des traces perceptibles laissées par la Trinité dans l’histoire, pour que les hommes puissent découvrir l’attrait et la nostalgie de la beauté divine » (VC 20). Trente ans plus tard, celui qui regarde la vie religieuse en Europe constate avant tout qu’elle diminue. Ce livre se demande comment une forme de vie qui semble disparaître peut rester une trace de la Trinité, et ce qu’elle doit faire pour l’être."
+      "fr": "En 1996, Jean-Paul II écrivait que la vie consacrée « devient l’une des traces perceptibles laissées par la Trinité dans l’histoire, pour que les hommes puissent découvrir l’attrait et la nostalgie de la beauté divine » (VC 20). Trente ans plus tard, celui qui regarde la vie religieuse en Europe constate avant tout qu’elle diminue. Ce livre se demande comment une forme de vie qui semble disparaître peut rester une trace de la Trinité, et ce qu’elle doit faire pour l’être.",
+      "en": "In 1996 John Paul II wrote that consecrated life “becomes one of the tangible seals which the Trinity impresses upon history, so that people can discover the attraction of divine beauty and long for it” (VC 20). Thirty years later, anyone who looks at religious life in Europe sees, above all, that it is declining. This book asks how a form of life that seems to be disappearing can remain a trace of the Trinity, and what it must do to be one."
      },
      "motto": {
       "x": "Instaurare omnia in Christo",
@@ -869,6 +954,10 @@
       },
       "fr": {
        "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/fr",
+       "n": 109
+      },
+      "en": {
+       "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/en",
        "n": 109
       }
      },
