@@ -234,7 +234,7 @@ def build_home(lang):
     for c in DATA['collections']:
         books = ''.join(f'''<a class="book-card" href="{('' if has(it, lang) else '../' + fb(it, lang) + '/') + c['id'] + '/' + it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1, "thumb")}
 <span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span>
-<span class="bc-sub">{e(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
+<span class="bc-sub">{ti(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
         cards.append(f'''<section class="coll"{accent_style(c.get('color'))}>
 <a class="clogo-link" href="{c['id']}/">{logo_img(c, 1)}</a>
 <p class="cdesc">{c['desc'][lang]}</p>
@@ -267,13 +267,13 @@ def build_collection(lang, c):
         if has(it, lang):
             href = it['slug'][lang] + '/'
             links = f'''<a href="{href}">{T['read'][lang]}</a> · <a href="../../{it['pdf'][lang]}" download>PDF</a>'''
-            sub = e(it['subtitle'][lang])
+            sub = ti(it['subtitle'][lang])
         else:
             o = it['orig']
             href = f"../../{o}/{c['id']}/{it['slug'][o]}/"
             links = T['pending'][lang] + '. ' + T['other'][lang] + ': ' + ' · '.join(
                 f'<a href="../../{it["pdf"][l]}" download lang="{l}">{LNAME[l]}</a>' for l in LANGS if has(it, l))
-            sub = e(it['subtitle'][o])
+            sub = ti(it['subtitle'][o])
         fl = fb(it, lang)
         rows.append(f'''<li class="entry">
 <a href="{href}">{cover(it, fl, 2, 'thumb')}</a>
@@ -346,7 +346,7 @@ def build_item(lang, c, it):
 </section>'''
     title = f'{plain(it["title"][lang])} · {c["name"]}'
     write(item_path(c, it, lang) + 'index.html',
-          page(lang, d, title, it['subtitle'][lang], body,
+          page(lang, d, title, plain(it['subtitle'][lang]), body,
                item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color')))
 
 def build_viewer(lang, c, it):
@@ -369,7 +369,7 @@ def build_viewer(lang, c, it):
 </div>
 <script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
     write(item_path(c, it, lang) + 'hojear/index.html',
-          page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', it['subtitle'][lang], body,
+          page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', plain(it['subtitle'][lang]), body,
                item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/', accent=c.get('color')))
 
 build_root()
