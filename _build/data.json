@@ -2500,27 +2500,33 @@
      "orig": "es",
      "slug": {
       "es": "similis-gloria-in-caelo",
-      "it": "similis-gloria-in-caelo"
+      "it": "similis-gloria-in-caelo",
+      "fr": "similis-gloria-in-caelo"
      },
      "title": {
       "es": "<i>Similis Gloria in Caelo</i>",
-      "it": "<i>Similis Gloria in Caelo</i>"
+      "it": "<i>Similis Gloria in Caelo</i>",
+      "fr": "<i>Similis Gloria in Caelo</i>"
      },
      "subtitle": {
       "es": "Obra teatral",
-      "it": "Opera teatrale"
+      "it": "Opera teatrale",
+      "fr": "Pièce de théâtre"
      },
      "pdf": {
       "es": "sanctis/pdf/Similis-Gloria-in-Caelo-ES.pdf",
-      "it": "sanctis/pdf/Similis-Gloria-in-Caelo-IT.pdf"
+      "it": "sanctis/pdf/Similis-Gloria-in-Caelo-IT.pdf",
+      "fr": "sanctis/pdf/Similis-Gloria-in-Caelo-FR.pdf"
      },
      "pages": {
       "es": 23,
-      "it": 23
+      "it": 23,
+      "fr": 23
      },
      "cover": {
       "es": "sanctis/img/v-es.jpg",
-      "it": "sanctis/img/v-it.jpg"
+      "it": "sanctis/img/v-it.jpg",
+      "fr": "sanctis/img/v-fr.jpg"
      },
      "toc": {
       "es": [
@@ -2550,11 +2556,26 @@
         "",
         "Atto terzo. Il convento delle domenicane"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Premier acte. Visite céleste : la promesse de la même gloire au Ciel"
+       ],
+       [
+        "",
+        "Deuxième acte. Dialogue entre Agnès et Catherine"
+       ],
+       [
+        "",
+        "Troisième acte. Le couvent des dominicaines"
+       ]
       ]
      },
      "excerpt": {
       "es": "Breve representación teatral que trata de la misma gloria en el Cielo que gozan santa Inés de Montepulciano y santa Catalina de Siena.",
-      "it": "Breve rappresentazione teatrale sulla stessa gloria che godono in Cielo sant’Agnese da Montepulciano e santa Caterina da Siena."
+      "it": "Breve rappresentazione teatrale sulla stessa gloria che godono in Cielo sant’Agnese da Montepulciano e santa Caterina da Siena.",
+      "fr": "Brève pièce de théâtre sur la même gloire dont jouissent au Ciel sainte Agnès de Montepulciano et sainte Catherine de Sienne."
      },
      "about": {
       "es": [
@@ -2567,6 +2588,12 @@
        "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
        "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
        "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno ».",
+       "Sa formation et son expérience dans les domaines de la vie consacrée, du droit canonique et de l’éducation constituent le cadre de sa réflexion sur les questions de l’autorité et de l’obéissance. Dans cet ouvrage, elle propose une étude anthropologique, morale, théologique et juridique de la liberté humaine, de l’exercice légitime de l’autorité et de la vertu d’obéissance, en accordant une attention particulière à la vie de l’Église et à la prévention des abus de pouvoir."
       ]
      },
      "year": {
@@ -2574,7 +2601,8 @@
      },
      "firsted": {
       "es": "Representada por primera vez en la Casa Procura, en Roma, el 29 de abril de 2020, fiesta de santa Catalina de Siena.",
-      "it": "Rappresentata per la prima volta nella Casa Procura, a Roma, il 29 aprile 2020, festa di santa Caterina da Siena. Traduzione dallo spagnolo."
+      "it": "Rappresentata per la prima volta nella Casa Procura, a Roma, il 29 aprile 2020, festa di santa Caterina da Siena. Traduzione dallo spagnolo.",
+      "fr": "Représentée pour la première fois à la Casa Procura, à Rome, le 29 avril 2020, fête de sainte Catherine de Sienne. Traduit de l’espagnol."
      },
      "leaves": {
       "es": {
@@ -2583,6 +2611,10 @@
       },
       "it": {
        "dir": "sanctis/hojas/similis-gloria-in-caelo/it",
+       "n": 21
+      },
+      "fr": {
+       "dir": "sanctis/hojas/similis-gloria-in-caelo/fr",
        "n": 21
       }
      }
