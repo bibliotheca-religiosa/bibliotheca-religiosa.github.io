@@ -1247,6 +1247,361 @@
      }
     },
     {
+     "num": "VII",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "fr",
+     "slug": {
+      "fr": "la-propriete-d-organicite-du-corps-de-l-eglise",
+      "it": "la-proprieta-di-organicita-del-corpo-della-chiesa",
+      "es": "la-propiedad-de-organicidad-del-cuerpo-de-la-iglesia",
+      "en": "the-property-of-organicity-of-the-body-of-the-church",
+      "de": "die-organizitaet-des-leibes-der-kirche"
+     },
+     "title": {
+      "fr": "La propriété d’organicité du Corps de l’Église",
+      "it": "La proprietà di organicità del Corpo della Chiesa",
+      "es": "La propiedad de organicidad del Cuerpo de la Iglesia",
+      "en": "The Property of Organicity of the Body of the Church",
+      "de": "Die Organizität des Leibes der Kirche"
+     },
+     "subtitle": {
+      "fr": "Les états de vie selon Charles Journet",
+      "it": "Gli stati di vita secondo Charles Journet",
+      "es": "Los estados de vida según Charles Journet",
+      "en": "The States of Life according to Charles Journet",
+      "de": "Die Lebensstände nach Charles Journet"
+     },
+     "pdf": {
+      "fr": "opuscula/pdf/La-propriete-d-organicite-du-Corps-de-l-Eglise-FR.pdf",
+      "it": "opuscula/pdf/La-proprieta-di-organicita-del-Corpo-della-Chiesa-IT.pdf",
+      "es": "opuscula/pdf/La-propiedad-de-organicidad-del-Cuerpo-de-la-Iglesia-ES.pdf",
+      "en": "opuscula/pdf/The-Property-of-Organicity-of-the-Body-of-the-Church-EN.pdf",
+      "de": "opuscula/pdf/Die-Organizitaet-des-Leibes-der-Kirche-DE.pdf"
+     },
+     "pages": {
+      "fr": 33,
+      "it": 33,
+      "es": 33,
+      "en": 33,
+      "de": 37
+     },
+     "cover": {
+      "fr": "opuscula/img/vii-fr.jpg",
+      "it": "opuscula/img/vii-it.jpg",
+      "es": "opuscula/img/vii-es.jpg",
+      "en": "opuscula/img/vii-en.jpg",
+      "de": "opuscula/img/vii-de.jpg"
+     },
+     "toc": {
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "Première partie",
+        "L’Église étant un vivant"
+       ],
+       [
+        "",
+        "a) L’union substantielle : matière et forme et les quatre causes"
+       ],
+       [
+        "",
+        "b) L’âme de l’Église"
+       ],
+       [
+        "",
+        "c) Le corps de l’Église"
+       ],
+       [
+        "Deuxième partie",
+        "L’Église comme corps organique et différencié : les états de vie"
+       ],
+       [
+        "",
+        "a) Fondement théologique des états de vie"
+       ],
+       [
+        "",
+        "b) Présentation des principaux états de vie"
+       ],
+       [
+        "",
+        "c) « Nécessité sociale » : le rôle de la vie « parfaite » dans la société actuelle"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Bibliographie"
+       ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "Parte prima",
+        "La Chiesa in quanto vivente"
+       ],
+       [
+        "",
+        "a) L’unione sostanziale: materia e forma e le quattro cause"
+       ],
+       [
+        "",
+        "b) L’anima della Chiesa"
+       ],
+       [
+        "",
+        "c) Il corpo della Chiesa"
+       ],
+       [
+        "Parte seconda",
+        "La Chiesa come corpo organico e differenziato: gli stati di vita"
+       ],
+       [
+        "",
+        "a) Fondamento teologico degli stati di vita"
+       ],
+       [
+        "",
+        "b) Presentazione dei principali stati di vita"
+       ],
+       [
+        "",
+        "c) «Necessità sociale»: il ruolo della vita «perfetta» nella società attuale"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
+      ],
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "Primera parte",
+        "La Iglesia en cuanto viviente"
+       ],
+       [
+        "",
+        "a) La unión sustancial: materia y forma y las cuatro causas"
+       ],
+       [
+        "",
+        "b) El alma de la Iglesia"
+       ],
+       [
+        "",
+        "c) El cuerpo de la Iglesia"
+       ],
+       [
+        "Segunda parte",
+        "La Iglesia como cuerpo orgánico y diferenciado: los estados de vida"
+       ],
+       [
+        "",
+        "a) Fundamento teológico de los estados de vida"
+       ],
+       [
+        "",
+        "b) Presentación de los principales estados de vida"
+       ],
+       [
+        "",
+        "c) «Necesidad social»: el papel de la vida «perfecta» en la sociedad actual"
+       ],
+       [
+        "",
+        "Conclusión"
+       ],
+       [
+        "",
+        "Bibliografía"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "Part One",
+        "The Church as a living being"
+       ],
+       [
+        "",
+        "a) Substantial union: matter and form and the four causes"
+       ],
+       [
+        "",
+        "b) The soul of the Church"
+       ],
+       [
+        "",
+        "c) The body of the Church"
+       ],
+       [
+        "Part Two",
+        "The Church as an organic and differentiated body: the states of life"
+       ],
+       [
+        "",
+        "a) The theological foundation of the states of life"
+       ],
+       [
+        "",
+        "b) The principal states of life"
+       ],
+       [
+        "",
+        "c) “Social necessity”: the role of the “perfect” life in today’s society"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Bibliography"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "Erster Teil",
+        "Die Kirche als Lebewesen"
+       ],
+       [
+        "",
+        "a) Die substanzielle Einheit: Materie und Form und die vier Ursachen"
+       ],
+       [
+        "",
+        "b) Die Seele der Kirche"
+       ],
+       [
+        "",
+        "c) Der Leib der Kirche"
+       ],
+       [
+        "Zweiter Teil",
+        "Die Kirche als organischer und differenzierter Leib: die Lebensstände"
+       ],
+       [
+        "",
+        "a) Die theologische Grundlage der Lebensstände"
+       ],
+       [
+        "",
+        "b) Die wichtigsten Lebensstände"
+       ],
+       [
+        "",
+        "c) „Soziale Notwendigkeit“: die Rolle des „vollkommenen“ Lebens in der heutigen Gesellschaft"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Bibliographie"
+       ]
+      ]
+     },
+     "excerpt": {
+      "fr": "L’œuvre de Charles Journet, <i>L’Église du Verbe incarné</i>, qui constitue le fondement principal de notre séminaire sur l’ecclésiologie de ce théologien, occupe une place éminente dans la théologie du XX<sup>e</sup> siècle. Fruit de plusieurs décennies de recherche et de prière du cardinal suisse, ce traité monumental s’attache à contempler et à exposer le mystère de l’Église à la lumière du Verbe fait chair. Journet y propose une ecclésiologie solidement structurée, enracinée dans la pensée thomiste, où l’Église apparaît comme une réalité à la fois humaine et divine, visible et invisible, organisme vivant et mystère spirituel. Réparti en plusieurs volumes — dans l’édition des <i>Œuvres complètes</i> publiée aux Éditions Saint-Augustin — l’ouvrage aborde de manière systématique la constitution interne de l’Église, ses dimensions hiérarchiques, sacramentelles et charismatiques, et accorde une attention particulière à la place des différents états de vie dans cet organisme vivant. Cette perspective nous permet d’éclairer la diversité des vocations chrétiennes à l’intérieur de l’unité organique du Corps du Christ.",
+      "it": "L’opera di Charles Journet, <i>L’Église du Verbe incarné</i>, che costituisce il fondamento principale del nostro seminario sull’ecclesiologia di questo teologo, occupa un posto eminente nella teologia del XX secolo. Frutto di diversi decenni di ricerca e di preghiera del cardinale svizzero, questo trattato monumentale si propone di contemplare ed esporre il mistero della Chiesa alla luce del Verbo fatto carne. Journet vi propone un’ecclesiologia solidamente strutturata, radicata nel pensiero tomista, in cui la Chiesa appare come una realtà al tempo stesso umana e divina, visibile e invisibile, organismo vivente e mistero spirituale. Suddivisa in più volumi — nell’edizione delle <i>Œuvres complètes</i> pubblicata dalle Éditions Saint-Augustin — l’opera affronta in modo sistematico la costituzione interna della Chiesa, le sue dimensioni gerarchiche, sacramentali e carismatiche, e dedica un’attenzione particolare al posto dei diversi stati di vita in questo organismo vivente. Tale prospettiva ci permette di illuminare la diversità delle vocazioni cristiane all’interno dell’unità organica del Corpo di Cristo.",
+      "es": "La obra de Charles Journet, <i>L’Église du Verbe incarné</i>, que constituye el fundamento principal de nuestro seminario sobre la eclesiología de este teólogo, ocupa un lugar eminente en la teología del siglo XX. Fruto de varias décadas de investigación y de oración del cardenal suizo, este tratado monumental se propone contemplar y exponer el misterio de la Iglesia a la luz del Verbo hecho carne. Journet propone en él una eclesiología sólidamente estructurada, arraigada en el pensamiento tomista, en la que la Iglesia aparece como una realidad a la vez humana y divina, visible e invisible, organismo vivo y misterio espiritual. Distribuida en varios volúmenes —en la edición de las <i>Œuvres complètes</i> publicada por las Éditions Saint-Augustin—, la obra aborda de manera sistemática la constitución interna de la Iglesia, sus dimensiones jerárquicas, sacramentales y carismáticas, y presta una atención particular al lugar de los diversos estados de vida en este organismo vivo. Esta perspectiva nos permite iluminar la diversidad de las vocaciones cristianas dentro de la unidad orgánica del Cuerpo de Cristo.",
+      "en": "Charles Journet’s work <i>L’Église du Verbe incarné</i>, which is the main foundation of our seminar on this theologian’s ecclesiology, holds an eminent place in twentieth-century theology. The fruit of several decades of research and prayer by the Swiss cardinal, this monumental treatise sets out to contemplate and expound the mystery of the Church in the light of the Word made flesh. In it Journet offers a solidly structured ecclesiology, rooted in Thomist thought, in which the Church appears as a reality at once human and divine, visible and invisible, a living organism and a spiritual mystery. Divided into several volumes — in the edition of the <i>Œuvres complètes</i> published by Éditions Saint-Augustin — the work deals systematically with the internal constitution of the Church and its hierarchical, sacramental and charismatic dimensions, and pays particular attention to the place of the various states of life within this living organism. This perspective allows us to shed light on the diversity of Christian vocations within the organic unity of the Body of Christ.",
+      "de": "Das Werk von Charles Journet, <i>L’Église du Verbe incarné</i>, das die hauptsächliche Grundlage unseres Seminars über die Ekklesiologie dieses Theologen bildet, nimmt in der Theologie des 20. Jahrhunderts einen herausragenden Platz ein. Als Frucht jahrzehntelanger Forschung und jahrzehntelangen Gebets des Schweizer Kardinals will dieser monumentale Traktat das Geheimnis der Kirche im Licht des fleischgewordenen Wortes betrachten und darlegen. Journet entwirft darin eine fest gefügte, im thomistischen Denken verwurzelte Ekklesiologie, in der die Kirche als eine zugleich menschliche und göttliche, sichtbare und unsichtbare Wirklichkeit erscheint, als lebendiger Organismus und geistliches Mysterium. Auf mehrere Bände verteilt — in der Ausgabe der <i>Œuvres complètes</i> bei den Éditions Saint-Augustin — behandelt das Werk systematisch die innere Verfassung der Kirche, ihre hierarchischen, sakramentalen und charismatischen Dimensionen und widmet dem Ort der verschiedenen Lebensstände in diesem lebendigen Organismus besondere Aufmerksamkeit. Diese Sicht erlaubt es uns, die Vielfalt der christlichen Berufungen innerhalb der organischen Einheit des Leibes Christi zu erhellen."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno».",
+       "Su formación y su experiencia en los ámbitos de la vida consagrada, del derecho canónico y de la educación constituyen el marco de su reflexión sobre las cuestiones de la autoridad y de la obediencia. En esta obra propone un estudio antropológico, moral, teológico y jurídico de la libertad humana, del ejercicio legítimo de la autoridad y de la virtud de la obediencia, con particular atención a la vida de la Iglesia y a la prevención de los abusos de poder."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno».",
+       "La sua formazione e la sua esperienza negli ambiti della vita consacrata, del diritto canonico e dell’educazione costituiscono il quadro della sua riflessione sulle questioni dell’autorità e dell’obbedienza. In quest’opera propone uno studio antropologico, morale, teologico e giuridico della libertà umana, dell’esercizio legittimo dell’autorità e della virtù dell’obbedienza, con particolare attenzione alla vita della Chiesa e alla prevenzione degli abusi di potere."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno ».",
+       "Sa formation et son expérience dans les domaines de la vie consacrée, du droit canonique et de l’éducation constituent le cadre de sa réflexion sur les questions de l’autorité et de l’obéissance. Dans cet ouvrage, elle propose une étude anthropologique, morale, théologique et juridique de la liberté humaine, de l’exercice légitime de l’autorité et de la vertu d’obéissance, en accordant une attention particulière à la vie de l’Église et à la prévention des abus de pouvoir."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
+       "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno».",
+       "Ihre Ausbildung und ihre Erfahrung in den Bereichen des geweihten Lebens, des kanonischen Rechts und der Erziehung bilden den Rahmen ihrer Überlegungen zu den Fragen von Autorität und Gehorsam. In diesem Werk legt sie eine anthropologische, sittliche, theologische und rechtliche Untersuchung der menschlichen Freiheit, der rechtmäßigen Ausübung der Autorität und der Tugend des Gehorsams vor, mit besonderer Aufmerksamkeit für das Leben der Kirche und die Vorbeugung gegen Machtmissbrauch."
+      ]
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     },
+     "year": {
+      "first": 2025,
+      "this": 2026
+     },
+     "firsted": {
+      "fr": "Travail présenté dans le cadre du séminaire de théologie dogmatique « L’ecclésiologie de Charles Journet », Université de Fribourg (Suisse), 2025.",
+      "it": "Lavoro presentato nel seminario di teologia dogmatica «L’ecclesiologia di Charles Journet», Università di Friburgo (Svizzera), 2025.",
+      "es": "Trabajo presentado en el seminario de teología dogmática «La eclesiología de Charles Journet», Universidad de Friburgo (Suiza), 2025.",
+      "en": "Paper presented in the seminar in dogmatic theology “The Ecclesiology of Charles Journet”, University of Fribourg (Switzerland), 2025.",
+      "de": "Arbeit im Seminar für Dogmatik „Die Ekklesiologie von Charles Journet“, Universität Freiburg (Schweiz), 2025."
+     },
+     "leaves": {
+      "fr": {
+       "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/fr",
+       "n": 31
+      },
+      "it": {
+       "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/it",
+       "n": 31
+      },
+      "es": {
+       "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/es",
+       "n": 31
+      },
+      "en": {
+       "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/en",
+       "n": 31
+      },
+      "de": {
+       "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/de",
+       "n": 35
+      }
+     }
+    },
+    {
      "num": "VIII",
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "fr",
