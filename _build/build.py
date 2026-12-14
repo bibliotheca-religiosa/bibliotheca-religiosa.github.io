@@ -312,7 +312,7 @@ def build_item(lang, c, it):
 <p class="bsub">{e(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
-<span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>
+<span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>{('<p class="firsted">' + it['firsted'] + '</p>') if it.get('firsted') else ''}
 <h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
 {others}
