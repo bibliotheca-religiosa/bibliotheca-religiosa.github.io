@@ -3363,32 +3363,38 @@
      "slug": {
       "it": "il-decreto-amministrativo-nella-dimissione",
       "es": "el-decreto-administrativo-en-la-dimision",
-      "fr": "le-decret-administratif-dans-le-renvoi"
+      "fr": "le-decret-administratif-dans-le-renvoi",
+      "en": "the-administrative-decree-in-the-dismissal"
      },
      "title": {
       "it": "Il decreto amministrativo nella dimissione di un religioso",
       "es": "El decreto administrativo en la dimisión de un religioso",
-      "fr": "Le décret administratif dans le renvoi d’un religieux"
+      "fr": "Le décret administratif dans le renvoi d’un religieux",
+      "en": "The Administrative Decree in the Dismissal of a Religious"
      },
      "subtitle": {
       "it": "Cann. 699 e 700",
       "es": "Cann. 699 y 700",
-      "fr": "Can. 699 et 700"
+      "fr": "Can. 699 et 700",
+      "en": "Canons 699 and 700"
      },
      "pdf": {
       "it": "iure/pdf/Il-decreto-amministrativo-nella-dimissione-IT.pdf",
       "es": "iure/pdf/El-decreto-administrativo-en-la-dimision-ES.pdf",
-      "fr": "iure/pdf/Le-decret-administratif-dans-le-renvoi-FR.pdf"
+      "fr": "iure/pdf/Le-decret-administratif-dans-le-renvoi-FR.pdf",
+      "en": "iure/pdf/The-Administrative-Decree-in-the-Dismissal-EN.pdf"
      },
      "pages": {
       "it": "27",
       "es": "27",
-      "fr": "27"
+      "fr": "27",
+      "en": "27"
      },
      "cover": {
       "it": "iure/img/ii-it.jpg",
       "es": "iure/img/ii-es.jpg",
-      "fr": "iure/img/ii-fr.jpg"
+      "fr": "iure/img/ii-fr.jpg",
+      "en": "iure/img/ii-en.jpg"
      },
      "toc": {
       "it": [
@@ -3444,12 +3450,31 @@
         "",
         "Conclusion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. The Dismissal of Religious in General"
+       ],
+       [
+        "",
+        "2. The Decree of Dismissal"
+       ],
+       [
+        "",
+        "3. Dismissal: Administrative Procedure or Penal Judicial Process?"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "it": "La separazione dei membri dall’Istituto è regolata dal <i>Codex Iuris Canonici</i> (CIC 1983) nei cann. 684-704. I vari modi di separazione sono codificati e descritti nei tre articoli in cui è suddivisa la materia del capitolo VI, sotto il titolo che si riferisce ai religiosi: il passaggio ad un altro Istituto (art. 1: cann. 684-685), l’uscita dall’Istituto (art. 2: cann. 686-693) e la dimissione dei religiosi (art. 3: cann. 694-704). In questo capitolo del CIC vengono prese in considerazione situazioni molto diverse tra loro, sia dal punto di vista giuridico, sia per quanto riguarda la vita morale e spirituale della persona. Un’analisi più profonda sul piano teologico ed ecclesiologico ci indica il contesto più ampio del quale bisogna tener conto nella separazione dei membri: la vita religiosa non riguarda soltanto il rapporto del singolo religioso con il proprio Istituto, ma riguarda anche e soprattutto la Chiesa intera. Essendo la vita consacrata una «forma stabile di vita» (can. 573), ed in particolare, nel caso del religioso, trattandosi di una «consacrazione di tutta la persona» e di «una totale donazione come sacrificio offerto a Dio», dove «l’intera sua esistenza diviene un ininterrotto culto a Dio nella carità» (can. 607), la regolamentazione giuridica deve «tener conto del danno che ne può venire a tutta la Chiesa e della protezione del bene comune di essa».",
       "es": "La separación de los miembros del instituto está regulada por el <i>Codex Iuris Canonici</i> (CIC 1983) en los cann. 684-704. Los distintos modos de separación están codificados y descritos en los tres artículos en que se divide la materia del capítulo VI, bajo el título que se refiere a los religiosos: el tránsito a otro instituto (art. 1: cann. 684-685), la salida del instituto (art. 2: cann. 686-693) y la dimisión de los religiosos (art. 3: cann. 694-704). En este capítulo del CIC se consideran situaciones muy diversas entre sí, tanto desde el punto de vista jurídico como en lo que respecta a la vida moral y espiritual de la persona. Un análisis más hondo en el plano teológico y eclesiológico nos indica el contexto más amplio que hay que tener en cuenta en la separación de los miembros: la vida religiosa no atañe solo a la relación de cada religioso con su instituto, sino también, y sobre todo, a la Iglesia entera. Puesto que la vida consagrada es una «forma estable de vivir» (can. 573) y, en particular, en el caso del religioso, se trata de una «consagración total de la persona» y de la «plena donación de sí mismo como sacrificio ofrecido a Dios», por la que «toda su existencia se hace culto continuo a Dios en la caridad» (can. 607), la regulación jurídica debe «tener en cuenta el daño que puede venir de ello a toda la Iglesia y la protección de su bien común».",
-      "fr": "La séparation des membres d’avec l’institut est réglée par le <i>Codex Iuris Canonici</i> (CIC 1983) aux can. 684-704. Les différents modes de séparation sont codifiés et décrits dans les trois articles entre lesquels se répartit la matière du chapitre VI, sous le titre consacré aux religieux : le passage à un autre institut (art. 1 : can. 684-685), la sortie de l’institut (art. 2 : can. 686-693) et le renvoi des religieux (art. 3 : can. 694-704). Ce chapitre du CIC envisage des situations très différentes entre elles, tant du point de vue juridique que pour ce qui regarde la vie morale et spirituelle de la personne. Une analyse plus approfondie sur le plan théologique et ecclésiologique nous indique le contexte plus large dont il faut tenir compte dans la séparation des membres : la vie religieuse ne concerne pas seulement le rapport de chaque religieux avec son institut, mais aussi et surtout l’Église entière. Puisque la vie consacrée est une « forme stable de vie » (can. 573) et que, en particulier dans le cas du religieux, il s’agit d’une « consécration de toute la personne » et d’un « don total de soi-même comme un sacrifice offert à Dieu », par lequel « toute son existence devient un culte continuel rendu à Dieu dans la charité » (can. 607), la réglementation juridique doit « tenir compte du dommage qui peut en résulter pour toute l’Église et de la protection de son bien commun »."
+      "fr": "La séparation des membres d’avec l’institut est réglée par le <i>Codex Iuris Canonici</i> (CIC 1983) aux can. 684-704. Les différents modes de séparation sont codifiés et décrits dans les trois articles entre lesquels se répartit la matière du chapitre VI, sous le titre consacré aux religieux : le passage à un autre institut (art. 1 : can. 684-685), la sortie de l’institut (art. 2 : can. 686-693) et le renvoi des religieux (art. 3 : can. 694-704). Ce chapitre du CIC envisage des situations très différentes entre elles, tant du point de vue juridique que pour ce qui regarde la vie morale et spirituelle de la personne. Une analyse plus approfondie sur le plan théologique et ecclésiologique nous indique le contexte plus large dont il faut tenir compte dans la séparation des membres : la vie religieuse ne concerne pas seulement le rapport de chaque religieux avec son institut, mais aussi et surtout l’Église entière. Puisque la vie consacrée est une « forme stable de vie » (can. 573) et que, en particulier dans le cas du religieux, il s’agit d’une « consécration de toute la personne » et d’un « don total de soi-même comme un sacrifice offert à Dieu », par lequel « toute son existence devient un culte continuel rendu à Dieu dans la charité » (can. 607), la réglementation juridique doit « tenir compte du dommage qui peut en résulter pour toute l’Église et de la protection de son bien commun ».",
+      "en": "The separation of members from the institute is regulated by the <i>Codex Iuris Canonici</i> (CIC 1983) in cann. 684-704. The various ways of separation are codified and described in the three articles into which the matter of chapter VI is divided, under the title concerning religious: transfer to another institute (art. 1: cann. 684-685), departure from the institute (art. 2: cann. 686-693) and dismissal of religious (art. 3: cann. 694-704). This chapter of the CIC takes into account situations that differ greatly from one another, both from the juridical point of view and with regard to the moral and spiritual life of the person. A deeper analysis at the theological and ecclesiological level shows us the wider context that must be kept in mind in the separation of members: religious life concerns not only the relationship of the individual religious with his or her institute, but also, and above all, the whole Church. Since consecrated life is “a stable form of living” (can. 573), and in particular, in the case of a religious, since it is “a consecration of the whole person” and “a total self-giving as a sacrifice offered to God”, through which “his or her whole existence becomes a continuous worship of God in charity” (can. 607), the juridical regulation must “take into account the harm that may come from it to the whole Church and the protection of her common good”."
      },
      "about": {
       "es": [
@@ -3493,6 +3518,10 @@
       },
       "fr": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/fr",
+       "n": 25
+      },
+      "en": {
+       "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/en",
        "n": 25
       }
      }
