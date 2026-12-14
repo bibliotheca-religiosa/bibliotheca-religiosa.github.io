@@ -303,7 +303,7 @@ def build_item(lang, c, it):
     d = 3
     lab = T.get(it.get('toclabel', 'chapter'), T['chapter'])[lang]
     toc = '\n'.join(
-        (f'<li><span class="tn">{lab} {n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
+        (f'<li><span class="tn">{n if " " in n else lab + " " + n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
         for n, t in it['toc'][lang])
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
@@ -328,7 +328,7 @@ def build_item(lang, c, it):
 <p class="bsub">{e(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
-<span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>
+<span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>{('<p class="firsted">' + it['firsted'] + '</p>') if it.get('firsted') else ''}
 <h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
 {others}

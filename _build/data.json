@@ -903,6 +903,93 @@
       }
      },
      "toclabel": "part"
+    },
+    {
+     "num": "V",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "it",
+     "slug": {
+      "it": "la-natura-della-vita-consacrata"
+     },
+     "title": {
+      "it": "La natura della vita consacrata"
+     },
+     "subtitle": {
+      "it": "Uno studio teologico-giuridico sull’ecclesialità della vita consacrata (can. 207, CIC 1983) · Versione provvisoria (dicembre 2026)"
+     },
+     "preface": {
+      "it": "Presentazione di P. Domingo Andrés Gutiérrez"
+     },
+     "pdf": {
+      "it": "opuscula/pdf/La-natura-della-vita-consacrata-IT-provvisoria.pdf"
+     },
+     "pages": {
+      "it": 870
+     },
+     "cover": {
+      "it": "opuscula/img/v-it.jpg"
+     },
+     "toc": {
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "Parte prima",
+        "L’ecclesialità dello “stato religioso” e degli altri stati giuridici di perfezione nell’epoca pre-conciliare"
+       ],
+       [
+        "Capitolo I",
+        "Il <i>Codex Iuris Canonici</i> del 1917"
+       ],
+       [
+        "Capitolo II",
+        "Il Magistero di Pio XII"
+       ],
+       [
+        "Parte seconda",
+        "L’ecclesialità dello “stato religioso” o dello “stato di vita consacrata” nel Concilio Vaticano II e nel CIC 1983"
+       ],
+       [
+        "Capitolo I",
+        "L’ecclesialità dello “stato religioso” nel Concilio Vaticano II"
+       ],
+       [
+        "Capitolo II",
+        "L’ecclesialità dello “stato di vita consacrata” nel <i>Codex Iuris Canonici</i> del 1983"
+       ],
+       [
+        "",
+        "Conclusioni generali"
+       ]
+      ]
+     },
+     "excerpt": {
+      "it": "<i>Operari sequitur esse</i>. L’opera presenta uno studio teologico-giuridico sull’ecclesialità della vita consacrata. L’ecclesialità è in stretto rapporto con l’essenza, con la natura della vita consacrata, viene definita da essa. Lo studio di tutte le fonti canoniche e teologiche del can. 207, CIC 1983 e il paragone con il Codice dei Canoni della Chiese Orientali ci permette di comprendere in profondità e definire nitidamente – e dunque, di vivere, con piena consapevolezza – ciò che chiamiamo la “vita consacrata per mezzo dei consigli evangelici”."
+     },
+     "about": {
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     },
+     "leaves": {
+      "it": {
+       "dir": "opuscula/hojas/la-natura-della-vita-consacrata/it",
+       "n": 868
+      }
+     },
+     "year": {
+      "first": 2021,
+      "this": 2026
+     },
+     "firsted": "La prima edizione è stata pubblicata da Editrice del Verbo Incarnato (ED.IVI), Roma 2021. <a href=\"https://amzn.eu/d/0dqAhqMc\" target=\"_blank\" rel=\"noopener\">Acquista il libro a stampa</a>"
     }
    ],
    "desc": {
@@ -994,7 +1081,7 @@
       ]
      },
      "year": {
-      "first": 2026,
+      "first": "Voz Católica Ediciones, 2026 (capítulo 8 de E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
       "this": 2026
      },
      "leaves": {
