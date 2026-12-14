@@ -41,6 +41,7 @@ T = {
  'pages': {'de': 'Seiten', 'es': 'páginas', 'it': 'pagine', 'fr': 'pages', 'en': 'pages'},
  'other': {'de': 'In anderen Sprachen', 'es': 'En otras lenguas', 'it': 'In altre lingue', 'fr': 'En d’autres langues', 'en': 'In other languages'},
  'toc': {'de': 'Inhalt', 'es': 'Índice', 'it': 'Indice', 'fr': 'Sommaire', 'en': 'Contents'},
+ 'part': {'de': 'Teil', 'es': 'Parte', 'it': 'Parte', 'fr': 'Partie', 'en': 'Part'},
  'chapter': {'de': 'Kapitel', 'es': 'Capítulo', 'it': 'Capitolo', 'fr': 'Chapitre', 'en': 'Chapter'},
  'excerpt': {'de': 'Beginn der Einleitung', 'es': 'Comienzo de la introducción', 'it': 'Inizio dell’introduzione',
              'fr': 'Début de l’introduction', 'en': 'Opening of the introduction'},
@@ -282,8 +283,9 @@ def build_item(lang, c, it):
     if not has(it, lang):
         return
     d = 3
+    lab = T.get(it.get('toclabel', 'chapter'), T['chapter'])[lang]
     toc = '\n'.join(
-        (f'<li><span class="tn">{T["chapter"][lang]} {n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
+        (f'<li><span class="tn">{lab} {n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
         for n, t in it['toc'][lang])
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
