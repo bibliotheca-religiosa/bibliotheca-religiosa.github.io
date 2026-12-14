@@ -2957,32 +2957,44 @@
      "slug": {
       "fr": "l-unite-de-la-potestas-sacra",
       "it": "l-unita-della-potestas-sacra",
-      "es": "la-unidad-de-la-potestas-sacra"
+      "es": "la-unidad-de-la-potestas-sacra",
+      "en": "the-unity-of-the-potestas-sacra",
+      "de": "die-einheit-der-potestas-sacra"
      },
      "title": {
       "fr": "L’unité de la <i>potestas sacra</i> dans l’ecclésiologie de Charles Journet",
       "it": "L’unità della <i>potestas sacra</i> nell’ecclesiologia di Charles Journet",
-      "es": "La unidad de la <i>potestas sacra</i> en la eclesiología de Charles Journet"
+      "es": "La unidad de la <i>potestas sacra</i> en la eclesiología de Charles Journet",
+      "en": "The Unity of the <i>potestas sacra</i> in the Ecclesiology of Charles Journet",
+      "de": "Die Einheit der <i>potestas sacra</i> in der Ekklesiologie von Charles Journet"
      },
      "subtitle": {
       "fr": "Pouvoir d’ordre, pouvoir de juridiction et participation aux <i>munera Christi</i>",
       "it": "Potestà d’ordine, potestà di giurisdizione e partecipazione ai <i>munera Christi</i>",
-      "es": "Potestad de orden, potestad de jurisdicción y participación en los <i>munera Christi</i>"
+      "es": "Potestad de orden, potestad de jurisdicción y participación en los <i>munera Christi</i>",
+      "en": "Power of Order, Power of Jurisdiction and Participation in the <i>munera Christi</i>",
+      "de": "Weihegewalt, Jurisdiktionsgewalt und Teilhabe an den <i>munera Christi</i>"
      },
      "pdf": {
       "fr": "iure/pdf/L-unite-de-la-potestas-sacra-FR.pdf",
       "it": "iure/pdf/L-unita-della-potestas-sacra-IT.pdf",
-      "es": "iure/pdf/La-unidad-de-la-potestas-sacra-ES.pdf"
+      "es": "iure/pdf/La-unidad-de-la-potestas-sacra-ES.pdf",
+      "en": "iure/pdf/The-Unity-of-the-potestas-sacra-EN.pdf",
+      "de": "iure/pdf/Die-Einheit-der-potestas-sacra-DE.pdf"
      },
      "pages": {
       "fr": 76,
       "it": 76,
-      "es": 76
+      "es": 76,
+      "en": "76",
+      "de": "80"
      },
      "cover": {
       "fr": "iure/img/i-fr.jpg",
       "it": "iure/img/i-it.jpg",
-      "es": "iure/img/i-es.jpg"
+      "es": "iure/img/i-es.jpg",
+      "en": "iure/img/i-en.jpg",
+      "de": "iure/img/i-de.jpg"
      },
      "toc": {
       "fr": [
@@ -3062,12 +3074,66 @@
         "",
         "Bibliografía"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "I",
+        "The Distinction of Powers in the Theological Tradition: Genesis, Tensions and Reconfiguration"
+       ],
+       [
+        "II",
+        "The Christological Foundation of the Unity of Power in Charles Journet"
+       ],
+       [
+        "III",
+        "Participation in the munera of Christ and the Unity of potestas in the Church"
+       ],
+       [
+        "",
+        "General Conclusion"
+       ],
+       [
+        "",
+        "Bibliography"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "I",
+        "Die Unterscheidung der Gewalten in der theologischen Tradition: Entstehung, Spannungen und Neugestaltung"
+       ],
+       [
+        "II",
+        "Die christologische Grundlegung der Einheit der Gewalt bei Charles Journet"
+       ],
+       [
+        "III",
+        "Die Teilhabe an den munera Christi und die Einheit der potestas in der Kirche"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Bibliographie"
+       ]
       ]
      },
      "excerpt": {
       "fr": "La question de la <i>potestas sacra</i> dans l’Église constitue un point de convergence particulièrement significatif entre théologie dogmatique et droit canonique. Elle engage l’intelligence du ministère ordonné, la structure hiérarchique de l’Église ainsi que la cohérence interne de son agir, en tant qu’il procède du Christ et se déploie dans des formes visibles et juridiquement déterminées. À cet égard, la distinction classique entre <i>potestas ordinis</i> et <i>potestas iurisdictionis</i>, reçue dans la tradition canonique et systématisée dans la théologie post-tridentine, demeure une clé d’interprétation majeure. Leur développement historique a souvent conduit à accentuer leur distinction au point d’en obscurcir l’unité théologique.",
       "it": "La questione della <i>potestas sacra</i> nella Chiesa costituisce un punto di convergenza particolarmente significativo tra teologia dogmatica e diritto canonico. Essa coinvolge l’intelligenza del ministero ordinato, la struttura gerarchica della Chiesa e la coerenza interna del suo agire, in quanto esso procede da Cristo e si dispiega in forme visibili e giuridicamente determinate. A questo riguardo, la distinzione classica tra <i>potestas ordinis</i> e <i>potestas iurisdictionis</i>, recepita nella tradizione canonica e sistematizzata nella teologia post-tridentina, rimane una chiave d’interpretazione di primaria importanza. Il loro sviluppo storico ha spesso condotto ad accentuarne la distinzione fino a oscurarne l’unità teologica.",
-      "es": "La cuestión de la <i>potestas sacra</i> en la Iglesia constituye un punto de convergencia particularmente significativo entre la teología dogmática y el derecho canónico. Compromete la inteligencia del ministerio ordenado, la estructura jerárquica de la Iglesia y la coherencia interna de su obrar, en cuanto procede de Cristo y se despliega en formas visibles y jurídicamente determinadas. A este respecto, la distinción clásica entre <i>potestas ordinis</i> y <i>potestas iurisdictionis</i>, recibida en la tradición canónica y sistematizada en la teología postridentina, sigue siendo una clave de interpretación principal. Su desarrollo histórico ha llevado a menudo a acentuar su distinción hasta el punto de oscurecer su unidad teológica."
+      "es": "La cuestión de la <i>potestas sacra</i> en la Iglesia constituye un punto de convergencia particularmente significativo entre la teología dogmática y el derecho canónico. Compromete la inteligencia del ministerio ordenado, la estructura jerárquica de la Iglesia y la coherencia interna de su obrar, en cuanto procede de Cristo y se despliega en formas visibles y jurídicamente determinadas. A este respecto, la distinción clásica entre <i>potestas ordinis</i> y <i>potestas iurisdictionis</i>, recibida en la tradición canónica y sistematizada en la teología postridentina, sigue siendo una clave de interpretación principal. Su desarrollo histórico ha llevado a menudo a acentuar su distinción hasta el punto de oscurecer su unidad teológica.",
+      "en": "The question of the <i>potestas sacra</i> in the Church is a point of convergence of particular significance between dogmatic theology and canon law. It involves the understanding of the ordained ministry, the hierarchical structure of the Church and the internal coherence of her action, insofar as that action proceeds from Christ and unfolds in visible and juridically determined forms. In this respect, the classical distinction between <i>potestas ordinis</i> and <i>potestas iurisdictionis</i>, received in the canonical tradition and systematized in post-Tridentine theology, remains a principal key of interpretation. Its historical development has often led to an emphasis on the distinction to the point of obscuring the theological unity of the two powers.",
+      "de": "Die Frage nach der <i>potestas sacra</i> in der Kirche ist ein besonders bedeutsamer Berührungspunkt zwischen dogmatischer Theologie und Kirchenrecht. Sie betrifft das Verständnis des geweihten Amtes, die hierarchische Struktur der Kirche und die innere Kohärenz ihres Handelns, insofern dieses von Christus ausgeht und sich in sichtbaren und rechtlich bestimmten Formen entfaltet. In dieser Hinsicht bleibt die klassische Unterscheidung zwischen <i>potestas ordinis</i> und <i>potestas iurisdictionis</i>, die in der kanonistischen Tradition rezipiert und in der nachtridentinischen Theologie systematisiert wurde, ein wichtiger Interpretationsschlüssel. Ihre geschichtliche Entwicklung hat oft dazu geführt, die Unterscheidung so stark zu betonen, dass ihre theologische Einheit verdunkelt wurde."
      },
      "about": {
       "es": [
@@ -3112,6 +3178,14 @@
       "es": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/es",
        "n": 74
+      },
+      "en": {
+       "dir": "iure/hojas/l-unite-de-la-potestas-sacra/en",
+       "n": 74
+      },
+      "de": {
+       "dir": "iure/hojas/l-unite-de-la-potestas-sacra/de",
+       "n": 78
       }
      }
     },
