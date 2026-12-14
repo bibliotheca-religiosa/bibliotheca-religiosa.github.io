@@ -287,7 +287,7 @@ def build_item(lang, c, it):
     d = 3
     lab = T.get(it.get('toclabel', 'chapter'), T['chapter'])[lang]
     toc = '\n'.join(
-        (f'<li><span class="tn">{lab} {n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
+        (f'<li><span class="tn">{n if " " in n else lab + " " + n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
         for n, t in it['toc'][lang])
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
