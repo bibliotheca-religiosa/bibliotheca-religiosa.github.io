@@ -1345,6 +1345,81 @@
        "n": 71
       }
      }
+    },
+    {
+     "num": "III",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "slug": {
+      "es": "santa-catalina-de-siena-y-nuestro-derecho-propio"
+     },
+     "title": {
+      "es": "Santa Catalina de Siena y nuestro Derecho Propio"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf"
+     },
+     "pages": {
+      "es": 30
+     },
+     "cover": {
+      "es": "sanctis/img/iii-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Prólogo jurídico-carismático"
+       ],
+       [
+        "",
+        "1. Santa Catalina en nuestras constituciones y en nuestro directorio de espiritualidad"
+       ],
+       [
+        "",
+        "2. Santa Catalina en el Directorio de Vida Consagrada"
+       ],
+       [
+        "",
+        "3. Santa Catalina en el Directorio de Dirección Espiritual"
+       ],
+       [
+        "",
+        "4. Santa Catalina en el Directorio y en la <i>Ratio</i> de Formación Permanente"
+       ],
+       [
+        "",
+        "5. Santa Catalina en los Escritos del Fundador"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La Divina Providencia ha querido que nuestro Derecho Propio fuera enriquecido en determinados aspectos por la doctrina de Santa Catalina de Siena. En cierto modo, se podría decir que la santa de Siena forma parte del patrimonio espiritual de nuestra Familia religiosa."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": 2020,
+      "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "sanctis/hojas/santa-catalina-de-siena-y-nuestro-derecho-propio/es",
+       "n": 28
+      }
+     }
     }
    ]
   }
