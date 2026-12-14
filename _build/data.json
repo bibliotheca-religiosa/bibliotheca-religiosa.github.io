@@ -2170,22 +2170,28 @@
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
      "slug": {
-      "es": "santa-catalina-de-siena-esposa-de-sangre"
+      "es": "santa-catalina-de-siena-esposa-de-sangre",
+      "it": "santa-caterina-da-siena-sposa-di-sangue"
      },
      "title": {
-      "es": "Santa Catalina de Siena, Esposa de Sangre"
+      "es": "Santa Catalina de Siena, Esposa de Sangre",
+      "it": "Santa Caterina da Siena, Sposa di Sangue"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "sanctis/pdf/Santa-Catalina-de-Siena-Esposa-de-Sangre-ES.pdf"
+      "es": "sanctis/pdf/Santa-Catalina-de-Siena-Esposa-de-Sangre-ES.pdf",
+      "it": "sanctis/pdf/Santa-Caterina-da-Siena-Sposa-di-Sangue-IT.pdf"
      },
      "pages": {
-      "es": 73
+      "es": 73,
+      "it": 73
      },
      "cover": {
-      "es": "sanctis/img/ii-es.jpg"
+      "es": "sanctis/img/ii-es.jpg",
+      "it": "sanctis/img/ii-it.jpg"
      },
      "toc": {
       "es": [
@@ -2213,16 +2219,48 @@
         "",
         "Apéndice: la “sangre” en el Antiguo y en el Nuevo Testamento"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. Cristo: “Sposo di sangue”"
+       ],
+       [
+        "",
+        "2. La Chiesa: “Sposa di Sangue”"
+       ],
+       [
+        "",
+        "3. Caterina: “Sposa di Sangue”"
+       ],
+       [
+        "",
+        "4. Caterina e la Chiesa: “Spose di Sangue”"
+       ],
+       [
+        "",
+        "Esclamazione finale"
+       ],
+       [
+        "",
+        "Appendice: il “sangue” nell’Antico e nel Nuovo Testamento"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Dios quiso para nuestro bien, por una gracia del todo especial y misteriosa, hacer también de Catalina una “Esposa de Sangre” del Cordero que «como ebrio de amor […] despedazado el cuerpo, le preparó un baño con la sangre que vierte por todas partes»."
+      "es": "Dios quiso para nuestro bien, por una gracia del todo especial y misteriosa, hacer también de Catalina una “Esposa de Sangre” del Cordero que «como ebrio de amor […] despedazado el cuerpo, le preparó un baño con la sangre que vierte por todas partes».",
+      "it": "Dio volle per il nostro bene, per una grazia del tutto speciale e misteriosa, fare anche di Caterina una “Sposa di Sangue” dell’Agnello che «come ebbro d’amore […] col corpo straziato, le preparò un bagno col sangue che versa da ogni parte»."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
@@ -2232,6 +2270,10 @@
      "leaves": {
       "es": {
        "dir": "sanctis/hojas/santa-catalina-de-siena-esposa-de-sangre/es",
+       "n": 71
+      },
+      "it": {
+       "dir": "sanctis/hojas/santa-catalina-de-siena-esposa-de-sangre/it",
        "n": 71
       }
      }
@@ -2244,37 +2286,43 @@
       "es": "santa-catalina-de-siena-y-nuestro-derecho-propio",
       "it": "santa-caterina-da-siena-e-il-nostro-diritto-proprio",
       "fr": "sainte-catherine-de-sienne-et-notre-droit-propre",
-      "en": "saint-catherine-of-siena-and-our-proper-law"
+      "en": "saint-catherine-of-siena-and-our-proper-law",
+      "de": "die-heilige-katharina-von-siena-und-unser-eigenrecht"
      },
      "title": {
       "es": "Santa Catalina de Siena y nuestro Derecho Propio",
       "it": "Santa Caterina da Siena e il nostro Diritto Proprio",
       "fr": "Sainte Catherine de Sienne et notre Droit propre",
-      "en": "Saint Catherine of Siena and Our Proper Law"
+      "en": "Saint Catherine of Siena and Our Proper Law",
+      "de": "Die heilige Katharina von Siena und unser Eigenrecht"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf",
       "it": "sanctis/pdf/Santa-Caterina-da-Siena-e-il-nostro-Diritto-Proprio-IT.pdf",
       "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-et-notre-Droit-propre-FR.pdf",
-      "en": "sanctis/pdf/Saint-Catherine-of-Siena-and-Our-Proper-Law-EN.pdf"
+      "en": "sanctis/pdf/Saint-Catherine-of-Siena-and-Our-Proper-Law-EN.pdf",
+      "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-und-unser-Eigenrecht-DE.pdf"
      },
      "pages": {
       "es": 30,
       "it": 32,
       "fr": 32,
-      "en": 32
+      "en": 32,
+      "de": 34
      },
      "cover": {
       "es": "sanctis/img/iii-es.jpg",
       "it": "sanctis/img/iii-it.jpg",
       "fr": "sanctis/img/iii-fr.jpg",
-      "en": "sanctis/img/iii-en.jpg"
+      "en": "sanctis/img/iii-en.jpg",
+      "de": "sanctis/img/iii-de.jpg"
      },
      "toc": {
       "es": [
@@ -2396,13 +2444,44 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Rechtlich-charismatischer Prolog"
+       ],
+       [
+        "",
+        "1. Die heilige Katharina in unseren Konstitutionen und in unserem Direktorium der Spiritualität"
+       ],
+       [
+        "",
+        "2. Die heilige Katharina im Direktorium des geweihten Lebens"
+       ],
+       [
+        "",
+        "3. Die heilige Katharina im Direktorium der geistlichen Begleitung"
+       ],
+       [
+        "",
+        "4. Die heilige Katharina im Direktorium und in der <i>Ratio</i> der ständigen Weiterbildung"
+       ],
+       [
+        "",
+        "5. Die heilige Katharina in den Schriften des Gründers"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Divina Providencia ha querido que nuestro Derecho Propio fuera enriquecido en determinados aspectos por la doctrina de Santa Catalina de Siena. En cierto modo, se podría decir que la santa de Siena forma parte del patrimonio espiritual de nuestra Familia religiosa.",
       "it": "La Divina Provvidenza ha voluto che il nostro Diritto Proprio fosse arricchito in alcuni aspetti dalla dottrina di Santa Caterina da Siena. In un certo senso, si potrebbe dire che la santa senese fa parte del patrimonio spirituale della nostra Famiglia religiosa.",
       "fr": "La divine Providence a voulu que notre Droit propre soit enrichi, sur certains points, par la doctrine de sainte Catherine de Sienne. On pourrait dire, d’une certaine manière, que la sainte siennoise fait partie du patrimoine spirituel de notre Famille religieuse.",
-      "en": "Divine Providence has willed that our Proper Law be enriched in certain respects by the teaching of Saint Catherine of Siena. In a certain sense, one could say that the saint of Siena is part of the spiritual patrimony of our religious Family."
+      "en": "Divine Providence has willed that our Proper Law be enriched in certain respects by the teaching of Saint Catherine of Siena. In a certain sense, one could say that the saint of Siena is part of the spiritual patrimony of our religious Family.",
+      "de": "Die göttliche Vorsehung hat gewollt, dass unser Eigenrecht in bestimmten Punkten durch die Lehre der heiligen Katharina von Siena bereichert wird. In gewisser Weise könnte man sagen, dass die Heilige aus Siena zum geistlichen Erbe unserer Ordensfamilie gehört."
      },
      "about": {
       "es": [
@@ -2424,6 +2503,11 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
@@ -2446,6 +2530,10 @@
       "en": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/en",
        "n": 30
+      },
+      "de": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/de",
+       "n": 32
       }
      }
     },
@@ -2457,37 +2545,43 @@
       "es": "sancta-catharina-senensis-doctor-ecclesiae",
       "it": "sancta-catharina-senensis-doctor-ecclesiae",
       "fr": "sancta-catharina-senensis-doctor-ecclesiae",
-      "en": "sancta-catharina-senensis-doctor-ecclesiae"
+      "en": "sancta-catharina-senensis-doctor-ecclesiae",
+      "de": "sancta-catharina-senensis-doctor-ecclesiae"
      },
      "title": {
       "es": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "it": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "fr": "Sancta Catharina Senensis, Doctor Ecclesiae",
-      "en": "Sancta Catharina Senensis, Doctor Ecclesiae"
+      "en": "Sancta Catharina Senensis, Doctor Ecclesiae",
+      "de": "Sancta Catharina Senensis, Doctor Ecclesiae"
      },
      "subtitle": {
       "es": "1970–2020",
       "it": "1970–2020",
       "fr": "1970–2020",
-      "en": "1970–2020"
+      "en": "1970–2020",
+      "de": "1970–2020"
      },
      "pdf": {
       "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf",
       "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf",
       "fr": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-FR.pdf",
-      "en": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-EN.pdf"
+      "en": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-EN.pdf",
+      "de": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-DE.pdf"
      },
      "pages": {
       "es": 28,
       "it": 28,
       "fr": 29,
-      "en": 28
+      "en": 28,
+      "de": 30
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
       "it": "sanctis/img/iv-es.jpg",
       "fr": "sanctis/img/iv-es.jpg",
-      "en": "sanctis/img/iv-es.jpg"
+      "en": "sanctis/img/iv-es.jpg",
+      "de": "sanctis/img/iv-es.jpg"
      },
      "toc": {
       "es": [
@@ -2625,13 +2719,48 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Einleitung"
+       ],
+       [
+        "",
+        "2. Welche Voraussetzungen verlangt die Kirche für die Verleihung des Titels eines Kirchenlehrers?"
+       ],
+       [
+        "",
+        "3. Woher stammt der Begriff „Kirchenlehrer“?"
+       ],
+       [
+        "",
+        "4. Was bedeutet die Voraussetzung der „<i>doctrina eminens</i>“?"
+       ],
+       [
+        "",
+        "5. Wem steht die abschließende Erklärung des Titels eines Kirchenlehrers zu?"
+       ],
+       [
+        "",
+        "6. Kurz gefasst: Welches sind die Schritte des kanonischen Verfahrens?"
+       ],
+       [
+        "",
+        "7. Die <i>Positio super Ecclesiae Doctoratu</i> der heiligen Katharina von Siena"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Iglesia ha concedido el título de <i>Doctor Ecclesiae</i> a un número reducido de santos canonizados. Hemos llegado al culmen del año cateriniano, al cumplirse 50 años de la proclamación de santa Catalina de Siena como Doctora de la Iglesia: en estas páginas tratamos brevemente el significado canónico de ese título.",
       "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>.",
       "fr": "Nous voici parvenus au sommet de l’année catherinienne, cinquante ans après la proclamation de sainte Catherine de Sienne comme Docteur de l’Église. Ces pages exposent brièvement la signification canonique de ce titre : les conditions requises, son origine, la procédure et les raisons de la <i>Positio</i>.",
-      "en": "We have reached the high point of the Catherinian year, fifty years after the proclamation of Saint Catherine of Siena as Doctor of the Church. These pages briefly explain the canonical meaning of that title: the requirements, its origin, the procedure and the reasons given in the <i>Positio</i>."
+      "en": "We have reached the high point of the Catherinian year, fifty years after the proclamation of Saint Catherine of Siena as Doctor of the Church. These pages briefly explain the canonical meaning of that title: the requirements, its origin, the procedure and the reasons given in the <i>Positio</i>.",
+      "de": "Wir sind am Höhepunkt des Katharinenjahres angelangt, fünfzig Jahre nach der Erhebung der heiligen Katharina von Siena zur Kirchenlehrerin. Diese Seiten erläutern kurz die kanonistische Bedeutung dieses Titels: die Voraussetzungen, seinen Ursprung, das Verfahren und die Gründe der <i>Positio</i>."
      },
      "about": {
       "es": [
@@ -2656,6 +2785,12 @@
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
        "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno».",
+       "Ihre Ausbildung und ihre Erfahrung in den Bereichen des geweihten Lebens, des kanonischen Rechts und der Erziehung bilden den Rahmen ihrer Überlegungen zu den Fragen von Autorität und Gehorsam. In diesem Werk legt sie eine anthropologische, sittliche, theologische und rechtliche Untersuchung der menschlichen Freiheit, der rechtmäßigen Ausübung der Autorität und der Tugend des Gehorsams vor, mit besonderer Aufmerksamkeit für das Leben der Kirche und die Vorbeugung gegen Machtmissbrauch."
       ]
      },
      "year": {
@@ -2677,6 +2812,10 @@
       "en": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/en",
        "n": 26
+      },
+      "de": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/de",
+       "n": 28
       }
      }
     },
@@ -2687,32 +2826,44 @@
      "slug": {
       "es": "similis-gloria-in-caelo",
       "it": "similis-gloria-in-caelo",
-      "fr": "similis-gloria-in-caelo"
+      "fr": "similis-gloria-in-caelo",
+      "en": "similis-gloria-in-caelo",
+      "de": "similis-gloria-in-caelo"
      },
      "title": {
       "es": "<i>Similis Gloria in Caelo</i>",
       "it": "<i>Similis Gloria in Caelo</i>",
-      "fr": "<i>Similis Gloria in Caelo</i>"
+      "fr": "<i>Similis Gloria in Caelo</i>",
+      "en": "<i>Similis Gloria in Caelo</i>",
+      "de": "<i>Similis Gloria in Caelo</i>"
      },
      "subtitle": {
       "es": "Obra teatral",
       "it": "Opera teatrale",
-      "fr": "Pièce de théâtre"
+      "fr": "Pièce de théâtre",
+      "en": "A play",
+      "de": "Theaterstück"
      },
      "pdf": {
       "es": "sanctis/pdf/Similis-Gloria-in-Caelo-ES.pdf",
       "it": "sanctis/pdf/Similis-Gloria-in-Caelo-IT.pdf",
-      "fr": "sanctis/pdf/Similis-Gloria-in-Caelo-FR.pdf"
+      "fr": "sanctis/pdf/Similis-Gloria-in-Caelo-FR.pdf",
+      "en": "sanctis/pdf/Similis-Gloria-in-Caelo-EN.pdf",
+      "de": "sanctis/pdf/Similis-Gloria-in-Caelo-DE.pdf"
      },
      "pages": {
       "es": 23,
       "it": 23,
-      "fr": 23
+      "fr": 23,
+      "en": 23,
+      "de": 23
      },
      "cover": {
       "es": "sanctis/img/v-es.jpg",
       "it": "sanctis/img/v-it.jpg",
-      "fr": "sanctis/img/v-fr.jpg"
+      "fr": "sanctis/img/v-fr.jpg",
+      "en": "sanctis/img/v-en.jpg",
+      "de": "sanctis/img/v-de.jpg"
      },
      "toc": {
       "es": [
@@ -2756,12 +2907,42 @@
         "",
         "Troisième acte. Le couvent des dominicaines"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Act One. A heavenly visit: the promise of the same glory in Heaven"
+       ],
+       [
+        "",
+        "Act Two. Dialogue between Agnes and Catherine"
+       ],
+       [
+        "",
+        "Act Three. The convent of the Dominican nuns"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Erster Akt. Himmlischer Besuch: die Verheißung der gleichen Herrlichkeit im Himmel"
+       ],
+       [
+        "",
+        "Zweiter Akt. Gespräch zwischen Agnes und Katharina"
+       ],
+       [
+        "",
+        "Dritter Akt. Das Kloster der Dominikanerinnen"
+       ]
       ]
      },
      "excerpt": {
       "es": "Breve representación teatral que trata de la misma gloria en el Cielo que gozan santa Inés de Montepulciano y santa Catalina de Siena.",
       "it": "Breve rappresentazione teatrale sulla stessa gloria che godono in Cielo sant’Agnese da Montepulciano e santa Caterina da Siena.",
-      "fr": "Brève pièce de théâtre sur la même gloire dont jouissent au Ciel sainte Agnès de Montepulciano et sainte Catherine de Sienne."
+      "fr": "Brève pièce de théâtre sur la même gloire dont jouissent au Ciel sainte Agnès de Montepulciano et sainte Catherine de Sienne.",
+      "en": "A short play about the same glory that Saint Agnes of Montepulciano and Saint Catherine of Siena enjoy in Heaven.",
+      "de": "Kurzes Theaterstück über die gleiche Herrlichkeit, die die hl. Agnes von Montepulciano und die hl. Katharina von Siena im Himmel genießen."
      },
      "about": {
       "es": [
@@ -2780,6 +2961,18 @@
        "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
        "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno ».",
        "Sa formation et son expérience dans les domaines de la vie consacrée, du droit canonique et de l’éducation constituent le cadre de sa réflexion sur les questions de l’autorité et de l’obéissance. Dans cet ouvrage, elle propose une étude anthropologique, morale, théologique et juridique de la liberté humaine, de l’exercice légitime de l’autorité et de la vertu d’obéissance, en accordant une attention particulière à la vie de l’Église et à la prévention des abus de pouvoir."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”.",
+       "Her formation and her experience in the fields of consecrated life, canon law and education form the framework of her reflection on questions of authority and obedience. In this work, she offers an anthropological, moral, theological and juridical study of human freedom, of the legitimate exercise of authority and of the virtue of obedience, with particular attention to the life of the Church and to the prevention of abuses of power."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno».",
+       "Ihre Ausbildung und ihre Erfahrung in den Bereichen des geweihten Lebens, des kanonischen Rechts und der Erziehung bilden den Rahmen ihrer Überlegungen zu den Fragen von Autorität und Gehorsam. In diesem Werk legt sie eine anthropologische, sittliche, theologische und rechtliche Untersuchung der menschlichen Freiheit, der rechtmäßigen Ausübung der Autorität und der Tugend des Gehorsams vor, mit besonderer Aufmerksamkeit für das Leben der Kirche und die Vorbeugung gegen Machtmissbrauch."
       ]
      },
      "year": {
@@ -2788,7 +2981,9 @@
      "firsted": {
       "es": "Representada por primera vez en la Casa Procura, en Roma, el 29 de abril de 2020, fiesta de santa Catalina de Siena.",
       "it": "Rappresentata per la prima volta nella Casa Procura, a Roma, il 29 aprile 2020, festa di santa Caterina da Siena. Traduzione dallo spagnolo.",
-      "fr": "Représentée pour la première fois à la Casa Procura, à Rome, le 29 avril 2020, fête de sainte Catherine de Sienne. Traduit de l’espagnol."
+      "fr": "Représentée pour la première fois à la Casa Procura, à Rome, le 29 avril 2020, fête de sainte Catherine de Sienne. Traduit de l’espagnol.",
+      "en": "First performed at the Casa Procura in Rome on 29 April 2020, the feast of Saint Catherine of Siena. Translated from the Spanish.",
+      "de": "Uraufgeführt am 29. April 2020, dem Fest der hl. Katharina von Siena, in der Casa Procura in Rom. Aus dem Spanischen übersetzt."
      },
      "leaves": {
       "es": {
@@ -2801,6 +2996,14 @@
       },
       "fr": {
        "dir": "sanctis/hojas/similis-gloria-in-caelo/fr",
+       "n": 21
+      },
+      "en": {
+       "dir": "sanctis/hojas/similis-gloria-in-caelo/en",
+       "n": 21
+      },
+      "de": {
+       "dir": "sanctis/hojas/similis-gloria-in-caelo/de",
        "n": 21
       }
      }
@@ -2832,32 +3035,44 @@
      "slug": {
       "fr": "l-unite-de-la-potestas-sacra",
       "it": "l-unita-della-potestas-sacra",
-      "es": "la-unidad-de-la-potestas-sacra"
+      "es": "la-unidad-de-la-potestas-sacra",
+      "en": "the-unity-of-the-potestas-sacra",
+      "de": "die-einheit-der-potestas-sacra"
      },
      "title": {
       "fr": "L’unité de la <i>potestas sacra</i> dans l’ecclésiologie de Charles Journet",
       "it": "L’unità della <i>potestas sacra</i> nell’ecclesiologia di Charles Journet",
-      "es": "La unidad de la <i>potestas sacra</i> en la eclesiología de Charles Journet"
+      "es": "La unidad de la <i>potestas sacra</i> en la eclesiología de Charles Journet",
+      "en": "The Unity of the <i>potestas sacra</i> in the Ecclesiology of Charles Journet",
+      "de": "Die Einheit der <i>potestas sacra</i> in der Ekklesiologie von Charles Journet"
      },
      "subtitle": {
       "fr": "Pouvoir d’ordre, pouvoir de juridiction et participation aux <i>munera Christi</i>",
       "it": "Potestà d’ordine, potestà di giurisdizione e partecipazione ai <i>munera Christi</i>",
-      "es": "Potestad de orden, potestad de jurisdicción y participación en los <i>munera Christi</i>"
+      "es": "Potestad de orden, potestad de jurisdicción y participación en los <i>munera Christi</i>",
+      "en": "Power of Order, Power of Jurisdiction and Participation in the <i>munera Christi</i>",
+      "de": "Weihegewalt, Jurisdiktionsgewalt und Teilhabe an den <i>munera Christi</i>"
      },
      "pdf": {
       "fr": "iure/pdf/L-unite-de-la-potestas-sacra-FR.pdf",
       "it": "iure/pdf/L-unita-della-potestas-sacra-IT.pdf",
-      "es": "iure/pdf/La-unidad-de-la-potestas-sacra-ES.pdf"
+      "es": "iure/pdf/La-unidad-de-la-potestas-sacra-ES.pdf",
+      "en": "iure/pdf/The-Unity-of-the-potestas-sacra-EN.pdf",
+      "de": "iure/pdf/Die-Einheit-der-potestas-sacra-DE.pdf"
      },
      "pages": {
       "fr": 76,
       "it": 76,
-      "es": 76
+      "es": 76,
+      "en": "76",
+      "de": "80"
      },
      "cover": {
       "fr": "iure/img/i-fr.jpg",
       "it": "iure/img/i-it.jpg",
-      "es": "iure/img/i-es.jpg"
+      "es": "iure/img/i-es.jpg",
+      "en": "iure/img/i-en.jpg",
+      "de": "iure/img/i-de.jpg"
      },
      "toc": {
       "fr": [
@@ -2937,12 +3152,66 @@
         "",
         "Bibliografía"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "I",
+        "The Distinction of Powers in the Theological Tradition: Genesis, Tensions and Reconfiguration"
+       ],
+       [
+        "II",
+        "The Christological Foundation of the Unity of Power in Charles Journet"
+       ],
+       [
+        "III",
+        "Participation in the munera of Christ and the Unity of potestas in the Church"
+       ],
+       [
+        "",
+        "General Conclusion"
+       ],
+       [
+        "",
+        "Bibliography"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "I",
+        "Die Unterscheidung der Gewalten in der theologischen Tradition: Entstehung, Spannungen und Neugestaltung"
+       ],
+       [
+        "II",
+        "Die christologische Grundlegung der Einheit der Gewalt bei Charles Journet"
+       ],
+       [
+        "III",
+        "Die Teilhabe an den munera Christi und die Einheit der potestas in der Kirche"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Bibliographie"
+       ]
       ]
      },
      "excerpt": {
       "fr": "La question de la <i>potestas sacra</i> dans l’Église constitue un point de convergence particulièrement significatif entre théologie dogmatique et droit canonique. Elle engage l’intelligence du ministère ordonné, la structure hiérarchique de l’Église ainsi que la cohérence interne de son agir, en tant qu’il procède du Christ et se déploie dans des formes visibles et juridiquement déterminées. À cet égard, la distinction classique entre <i>potestas ordinis</i> et <i>potestas iurisdictionis</i>, reçue dans la tradition canonique et systématisée dans la théologie post-tridentine, demeure une clé d’interprétation majeure. Leur développement historique a souvent conduit à accentuer leur distinction au point d’en obscurcir l’unité théologique.",
       "it": "La questione della <i>potestas sacra</i> nella Chiesa costituisce un punto di convergenza particolarmente significativo tra teologia dogmatica e diritto canonico. Essa coinvolge l’intelligenza del ministero ordinato, la struttura gerarchica della Chiesa e la coerenza interna del suo agire, in quanto esso procede da Cristo e si dispiega in forme visibili e giuridicamente determinate. A questo riguardo, la distinzione classica tra <i>potestas ordinis</i> e <i>potestas iurisdictionis</i>, recepita nella tradizione canonica e sistematizzata nella teologia post-tridentina, rimane una chiave d’interpretazione di primaria importanza. Il loro sviluppo storico ha spesso condotto ad accentuarne la distinzione fino a oscurarne l’unità teologica.",
-      "es": "La cuestión de la <i>potestas sacra</i> en la Iglesia constituye un punto de convergencia particularmente significativo entre la teología dogmática y el derecho canónico. Compromete la inteligencia del ministerio ordenado, la estructura jerárquica de la Iglesia y la coherencia interna de su obrar, en cuanto procede de Cristo y se despliega en formas visibles y jurídicamente determinadas. A este respecto, la distinción clásica entre <i>potestas ordinis</i> y <i>potestas iurisdictionis</i>, recibida en la tradición canónica y sistematizada en la teología postridentina, sigue siendo una clave de interpretación principal. Su desarrollo histórico ha llevado a menudo a acentuar su distinción hasta el punto de oscurecer su unidad teológica."
+      "es": "La cuestión de la <i>potestas sacra</i> en la Iglesia constituye un punto de convergencia particularmente significativo entre la teología dogmática y el derecho canónico. Compromete la inteligencia del ministerio ordenado, la estructura jerárquica de la Iglesia y la coherencia interna de su obrar, en cuanto procede de Cristo y se despliega en formas visibles y jurídicamente determinadas. A este respecto, la distinción clásica entre <i>potestas ordinis</i> y <i>potestas iurisdictionis</i>, recibida en la tradición canónica y sistematizada en la teología postridentina, sigue siendo una clave de interpretación principal. Su desarrollo histórico ha llevado a menudo a acentuar su distinción hasta el punto de oscurecer su unidad teológica.",
+      "en": "The question of the <i>potestas sacra</i> in the Church is a point of convergence of particular significance between dogmatic theology and canon law. It involves the understanding of the ordained ministry, the hierarchical structure of the Church and the internal coherence of her action, insofar as that action proceeds from Christ and unfolds in visible and juridically determined forms. In this respect, the classical distinction between <i>potestas ordinis</i> and <i>potestas iurisdictionis</i>, received in the canonical tradition and systematized in post-Tridentine theology, remains a principal key of interpretation. Its historical development has often led to an emphasis on the distinction to the point of obscuring the theological unity of the two powers.",
+      "de": "Die Frage nach der <i>potestas sacra</i> in der Kirche ist ein besonders bedeutsamer Berührungspunkt zwischen dogmatischer Theologie und Kirchenrecht. Sie betrifft das Verständnis des geweihten Amtes, die hierarchische Struktur der Kirche und die innere Kohärenz ihres Handelns, insofern dieses von Christus ausgeht und sich in sichtbaren und rechtlich bestimmten Formen entfaltet. In dieser Hinsicht bleibt die klassische Unterscheidung zwischen <i>potestas ordinis</i> und <i>potestas iurisdictionis</i>, die in der kanonistischen Tradition rezipiert und in der nachtridentinischen Theologie systematisiert wurde, ein wichtiger Interpretationsschlüssel. Ihre geschichtliche Entwicklung hat oft dazu geführt, die Unterscheidung so stark zu betonen, dass ihre theologische Einheit verdunkelt wurde."
      },
      "about": {
       "es": [
@@ -2987,6 +3256,14 @@
       "es": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/es",
        "n": 74
+      },
+      "en": {
+       "dir": "iure/hojas/l-unite-de-la-potestas-sacra/en",
+       "n": 74
+      },
+      "de": {
+       "dir": "iure/hojas/l-unite-de-la-potestas-sacra/de",
+       "n": 78
       }
      }
     },
