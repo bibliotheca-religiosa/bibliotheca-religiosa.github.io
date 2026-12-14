@@ -1422,22 +1422,28 @@
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
      "slug": {
-      "es": "santa-catalina-de-siena-y-nuestro-derecho-propio"
+      "es": "santa-catalina-de-siena-y-nuestro-derecho-propio",
+      "it": "santa-caterina-da-siena-e-il-nostro-diritto-proprio"
      },
      "title": {
-      "es": "Santa Catalina de Siena y nuestro Derecho Propio"
+      "es": "Santa Catalina de Siena y nuestro Derecho Propio",
+      "it": "Santa Caterina da Siena e il nostro Diritto Proprio"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf"
+      "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf",
+      "it": "sanctis/pdf/Santa-Caterina-da-Siena-e-il-nostro-Diritto-Proprio-IT.pdf"
      },
      "pages": {
-      "es": 30
+      "es": 30,
+      "it": 32
      },
      "cover": {
-      "es": "sanctis/img/iii-es.jpg"
+      "es": "sanctis/img/iii-es.jpg",
+      "it": "sanctis/img/iii-it.jpg"
      },
      "toc": {
       "es": [
@@ -1469,16 +1475,52 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Prologo giuridico-carismatico"
+       ],
+       [
+        "",
+        "1. Santa Caterina nelle nostre costituzioni e nel nostro direttorio di spiritualità"
+       ],
+       [
+        "",
+        "2. Santa Caterina nel Direttorio di Vita Consacrata"
+       ],
+       [
+        "",
+        "3. Santa Caterina nel Direttorio di Direzione Spirituale"
+       ],
+       [
+        "",
+        "4. Santa Caterina nel Direttorio e nella <i>Ratio</i> di Formazione Permanente"
+       ],
+       [
+        "",
+        "5. Santa Caterina negli Scritti del Fondatore"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "La Divina Providencia ha querido que nuestro Derecho Propio fuera enriquecido en determinados aspectos por la doctrina de Santa Catalina de Siena. En cierto modo, se podría decir que la santa de Siena forma parte del patrimonio espiritual de nuestra Familia religiosa."
+      "es": "La Divina Providencia ha querido que nuestro Derecho Propio fuera enriquecido en determinados aspectos por la doctrina de Santa Catalina de Siena. En cierto modo, se podría decir que la santa de Siena forma parte del patrimonio espiritual de nuestra Familia religiosa.",
+      "it": "La Divina Provvidenza ha voluto che il nostro Diritto Proprio fosse arricchito in alcuni aspetti dalla dottrina di Santa Caterina da Siena. In un certo senso, si potrebbe dire che la santa senese fa parte del patrimonio spirituale della nostra Famiglia religiosa."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
@@ -1489,6 +1531,10 @@
       "es": {
        "dir": "sanctis/hojas/santa-catalina-de-siena-y-nuestro-derecho-propio/es",
        "n": 28
+      },
+      "it": {
+       "dir": "sanctis/hojas/santa-catalina-de-siena-y-nuestro-derecho-propio/it",
+       "n": 30
       }
      }
     },
