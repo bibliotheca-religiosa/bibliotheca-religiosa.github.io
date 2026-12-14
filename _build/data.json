@@ -2440,37 +2440,43 @@
       "es": "santa-catalina-de-siena-esposa-de-sangre",
       "it": "santa-caterina-da-siena-sposa-di-sangue",
       "fr": "sainte-catherine-de-sienne-epouse-de-sang",
-      "en": "saint-catherine-of-siena-bride-of-blood"
+      "en": "saint-catherine-of-siena-bride-of-blood",
+      "de": "die-heilige-katharina-von-siena-braut-des-blutes"
      },
      "title": {
       "es": "Santa Catalina de Siena, Esposa de Sangre",
       "it": "Santa Caterina da Siena, Sposa di Sangue",
       "fr": "Sainte Catherine de Sienne, Épouse de Sang",
-      "en": "Saint Catherine of Siena, Bride of Blood"
+      "en": "Saint Catherine of Siena, Bride of Blood",
+      "de": "Die heilige Katharina von Siena, Braut des Blutes"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-Esposa-de-Sangre-ES.pdf",
       "it": "sanctis/pdf/Santa-Caterina-da-Siena-Sposa-di-Sangue-IT.pdf",
       "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-Epouse-de-Sang-FR.pdf",
-      "en": "sanctis/pdf/Saint-Catherine-of-Siena-Bride-of-Blood-EN.pdf"
+      "en": "sanctis/pdf/Saint-Catherine-of-Siena-Bride-of-Blood-EN.pdf",
+      "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-Braut-des-Blutes-DE.pdf"
      },
      "pages": {
       "es": 73,
       "it": 73,
       "fr": 75,
-      "en": 75
+      "en": 75,
+      "de": 80
      },
      "cover": {
       "es": "sanctis/img/ii-es.jpg",
       "it": "sanctis/img/ii-it.jpg",
       "fr": "sanctis/img/ii-fr.jpg",
-      "en": "sanctis/img/ii-en.jpg"
+      "en": "sanctis/img/ii-en.jpg",
+      "de": "sanctis/img/ii-de.jpg"
      },
      "toc": {
       "es": [
@@ -2576,13 +2582,40 @@
         "",
         "Appendix: “blood” in the Old and New Testaments"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Christus: „Bräutigam des Blutes“"
+       ],
+       [
+        "",
+        "2. Die Kirche: „Braut des Blutes“"
+       ],
+       [
+        "",
+        "3. Katharina: „Braut des Blutes“"
+       ],
+       [
+        "",
+        "4. Katharina und die Kirche: „Bräute des Blutes“"
+       ],
+       [
+        "",
+        "Abschließender Ausruf"
+       ],
+       [
+        "",
+        "Anhang: Das „Blut“ im Alten und im Neuen Testament"
+       ]
       ]
      },
      "excerpt": {
       "es": "Dios quiso para nuestro bien, por una gracia del todo especial y misteriosa, hacer también de Catalina una “Esposa de Sangre” del Cordero que «como ebrio de amor […] despedazado el cuerpo, le preparó un baño con la sangre que vierte por todas partes».",
       "it": "Dio volle per il nostro bene, per una grazia del tutto speciale e misteriosa, fare anche di Caterina una “Sposa di Sangue” dell’Agnello che «come ebbro d’amore […] col corpo straziato, le preparò un bagno col sangue che versa da ogni parte».",
       "fr": "Dieu a voulu, pour notre bien, par une grâce tout à fait spéciale et mystérieuse, faire aussi de Catherine une “Épouse de Sang” de l’Agneau qui, « comme ivre d’amour […] le corps déchiré, lui a préparé un bain avec le sang qu’il répand de toutes parts ».",
-      "en": "God willed, for our good, by a wholly special and mysterious grace, to make Catherine too a “Bride of Blood” of the Lamb who, “as if drunk with love […] his body torn apart, prepared for her a bath with the blood he pours out on every side”."
+      "en": "God willed, for our good, by a wholly special and mysterious grace, to make Catherine too a “Bride of Blood” of the Lamb who, “as if drunk with love […] his body torn apart, prepared for her a bath with the blood he pours out on every side”.",
+      "de": "Gott wollte zu unserem Wohl, durch eine ganz besondere und geheimnisvolle Gnade, auch Katharina zu einer „Braut des Blutes“ des Lammes machen, das ihr, „wie trunken vor Liebe […] mit zerrissenem Leib, ein Bad bereitete mit dem Blut, das es nach allen Seiten vergießt“."
      },
      "about": {
       "es": [
@@ -2604,6 +2637,11 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
@@ -2626,6 +2664,10 @@
       "en": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/en",
        "n": 73
+      },
+      "de": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/de",
+       "n": 78
       }
      }
     },
