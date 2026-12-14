@@ -58,7 +58,7 @@ footer .brand { color: var(--ink); }
 .num { font-variant: small-caps; letter-spacing: .08em; color: var(--red); margin: 0 0 .3rem; text-transform: lowercase; }
 .num::first-letter { text-transform: uppercase; }
 .small { color: var(--grey); font-size: .9rem; }
-.clogo { width: 100%; max-width: 30rem; }
+.clogo { width: 100%; max-width: calc(30rem * var(--lw, 1)); }
 .cdesc { font-style: italic; color: var(--grey); max-width: var(--measure); }
 
 /* raíz: elección de lengua */
@@ -80,7 +80,7 @@ body.root main { min-height: 100vh; display: flex; flex-direction: column; justi
 .hero { text-align: center; padding: 4.5rem 0 2.5rem; border-bottom: 1px solid var(--line); }
 .hero .tagline { font-style: italic; font-size: 1.3rem; margin: 1.6rem 0 .3rem; }
 .coll { padding: 1rem 0 2rem; }
-.coll .clogo { max-width: 26rem; }
+.coll .clogo { max-width: calc(26rem * var(--lw, 1)); }
 .thumbs { display: flex; gap: 1.2rem; margin: 1.5rem 0 1rem; }
 .thumb { width: 9rem; box-shadow: 0 1px 2px rgba(42,35,28,.18), 0 6px 18px rgba(42,35,28,.10); }
 .count { font-variant: small-caps; letter-spacing: .06em; color: var(--grey); }
@@ -88,7 +88,7 @@ body.root main { min-height: 100vh; display: flex; flex-direction: column; justi
 /* página de colección */
 .chead { text-align: center; padding: 3.5rem 0 2rem; border-bottom: 1px solid var(--line); }
 .chead h1 { margin: 0; }
-.chead .clogo { margin: 0 auto; max-width: 36rem; }
+.chead .clogo { margin: 0 auto; max-width: calc(36rem * var(--lw, 1)); }
 .chead .cdesc { margin: 1.5rem auto 0; }
 .entries { list-style: none; padding: 0; margin: 2.5rem 0 0; }
 .entry { display: grid; grid-template-columns: 9rem 1fr; gap: 2rem; align-items: start; padding: 0 0 2.5rem; }
@@ -154,7 +154,7 @@ i .r { font-style: normal; }
 .motto p { font-style: italic; font-size: 1.5rem; margin: 0; }
 .motto cite { font-style: normal; color: var(--red); font-size: .9rem; letter-spacing: .06em; }
 .coll { background: #F7F4EF; padding: 3.5rem 2rem 3rem; text-align: center; margin: 0 -1.5rem; }
-.coll .clogo { margin: 0 auto; max-width: 30rem; }
+.coll .clogo { margin: 0 auto; max-width: calc(30rem * var(--lw, 1)); }
 .coll .cdesc { margin: 1.4rem auto 0; }
 .books { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem; margin: 2.8rem 0 2.2rem; }
 .book-card { width: 13rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; }

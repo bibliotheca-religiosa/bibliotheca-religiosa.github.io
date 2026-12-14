@@ -19,25 +19,28 @@ WM_ALPHA = 30                                # 0-255: discreta
 DPI = 130                                    # 5,5 in → 715 px de ancho
 SKIP = 2                                     # tapa + página blanca: no se muestran en el visor
 
-def watermark(im):
+def watermark(im, color=WM_COLOR):
     w, h = im.size
     layer = Image.new('RGBA', (w * 2, w * 2), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     font = ImageFont.truetype(FONT, int(w * 0.075))
     tw = d.textlength(WM_TEXT, font=font)
-    d.text(((w * 2 - tw) / 2, w - w * 0.05), WM_TEXT, font=font, fill=WM_COLOR + (WM_ALPHA,))
+    d.text(((w * 2 - tw) / 2, w - w * 0.05), WM_TEXT, font=font, fill=color + (WM_ALPHA,))
     layer = layer.rotate(55, resample=Image.BICUBIC)
     base = im.convert('RGBA')
     base.alpha_composite(layer, (int((w - w * 2) / 2), int((h - w * 2) / 2)))
     d = ImageDraw.Draw(base)
     f2 = ImageFont.truetype(FONT, int(w * 0.018))
     t2 = d.textlength(WM_FOOT, font=f2)
-    d.text(((w - t2) / 2, h - w * 0.032), WM_FOOT, font=f2, fill=WM_COLOR + (70,))
+    d.text(((w - t2) / 2, h - w * 0.032), WM_FOOT, font=f2, fill=color + (70,))
     return base.convert('RGB')
 
 def main():
     data = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
     for c in data['collections']:
+        # color de la colección (granate por defecto)
+        h = c.get('color', '#6E1F2B').lstrip('#')
+        col = tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
         for it in c['items']:
             it.setdefault('leaves', {})
             key = it['slug']['fr'] if 'fr' in it['slug'] else next(iter(it['slug'].values()))
@@ -56,7 +59,7 @@ def main():
                     files = sorted(glob.glob(tmp + '/p-*.jpg'))
                     files = files[SKIP:]
                     for n, f in enumerate(files, 1):
-                        watermark(Image.open(f)).save(f'{out}/{n:03d}.jpg', quality=62, optimize=True, progressive=True)
+                        watermark(Image.open(f), col).save(f'{out}/{n:03d}.jpg', quality=62, optimize=True, progressive=True)
                 it['leaves'][lang] = {'dir': f'{c["id"]}/hojas/{key}/{lang}', 'n': len(files)}
                 print(c['id'], key, lang, len(files))
     json.dump(data, open(os.path.join(ROOT, '_build', 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

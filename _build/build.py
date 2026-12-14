@@ -51,10 +51,10 @@ T = {
  'orig': {'es': 'Texto original', 'it': 'Testo originale', 'fr': 'Texte original', 'en': 'Original text', 'de': 'Originaltext'},
  'transl': {  # [lengua de la página][lengua original]
    'es': {'fr': 'Traducción del francés', 'it': 'Traducción del italiano'},
-   'it': {'fr': 'Traduzione dal francese'},
-   'fr': {'it': 'Traduit de l’italien'},
-   'en': {'fr': 'Translated from the French', 'it': 'Translated from the Italian'},
-   'de': {'fr': 'Aus dem Französischen übersetzt', 'it': 'Aus dem Italienischen übersetzt'}},
+   'it': {'fr': 'Traduzione dal francese', 'es': 'Traduzione dallo spagnolo'},
+   'fr': {'it': 'Traduit de l’italien', 'es': 'Traduit de l’espagnol'},
+   'en': {'fr': 'Translated from the French', 'it': 'Translated from the Italian', 'es': 'Translated from the Spanish'},
+   'de': {'fr': 'Aus dem Französischen übersetzt', 'it': 'Aus dem Italienischen übersetzt', 'es': 'Aus dem Spanischen übersetzt'}},
  'browse': {'de': 'Im Buch blättern', 'es': 'Hojear el libro', 'it': 'Sfoglia il libro', 'fr': 'Feuilleter le livre', 'en': 'Browse the book'},
  'prev': {'de': 'Zurück', 'es': 'Anterior', 'it': 'Precedente', 'fr': 'Précédente', 'en': 'Previous'},
  'next': {'de': 'Weiter', 'es': 'Siguiente', 'it': 'Successiva', 'fr': 'Suivante', 'en': 'Next'},
@@ -69,10 +69,17 @@ T = {
 def e(s):
     return html.escape(s, quote=True)
 
+def ti(s):
+    # como e(), pero deja pasar <i>…</i> (latín en cursiva en los títulos)
+    return e(s).replace('&lt;i&gt;', '<i>').replace('&lt;/i&gt;', '</i>')
+
+def plain(s):
+    return s.replace('<i>', '').replace('</i>', '')
+
 def rel(depth, path):
     return '../' * depth + path
 
-def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls=''):
+def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', accent=None):
     """alts: dict lang -> path (relative to site root) of the same page in each language."""
     p = lambda x: rel(depth, x)
     switch = ' '.join(
@@ -99,7 +106,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls=''):
 <link rel="stylesheet" href="{p('assets/fonts.css')}?v={ver('assets/fonts.css')}?v={ver('assets/fonts.css')}">
 <link rel="stylesheet" href="{p('assets/site.css')}?v={ver('assets/site.css')}?v={ver('assets/site.css')}">
 </head>
-<body class="{cls}">
+<body class="{cls}"{accent_style(accent)}>
 <header class="top">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
 <nav class="menu">{menu(lang, depth)}</nav>
@@ -119,6 +126,15 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls=''):
 </body>
 </html>
 '''
+
+def accent_style(color):
+    # cada colección puede tener su color (p. ej. azul para Opuscula de Sanctis)
+    return f' style="--red:{color}"' if color else ''
+
+def logo_img(c, depth, cls='clogo'):
+    w, h = c.get('logo_size', [551, 64])
+    return (f'<img class="{cls}" src="{rel(depth, c["logo"])}" alt="{e(c["name"])}" width="{w}" height="{h}" '
+            f'style="--lw:{w / 551:.3f}">')
 
 def menu(lang, depth):
     items = [(f'{lang}/', T['home'][lang])] + [(f"{lang}/{c['id']}/", c['short']) for c in DATA['collections']]
@@ -153,7 +169,7 @@ def n_items(coll, lang):
 
 def cover(it, lang, depth, cls='cover'):
     return (f'<img class="{cls}" src="{rel(depth, it["cover"][lang])}" '
-            f'alt="{e(T["cover"][lang] + " " + it["title"][lang])}" width="825" height="1275" loading="lazy">')
+            f'alt="{e(T["cover"][lang] + " " + plain(it["title"][lang]))}" width="825" height="1275" loading="lazy">')
 
 # ---------- raíz: elección de lengua ----------
 def build_root():
@@ -203,7 +219,7 @@ def build_root():
 </head>
 <body class="root">
 <main>
-<img class="clogo" src="../{c['logo']}" alt="{e(c['name'])}" width="551" height="64">
+{logo_img(c, 1)}
 <ul class="choose short">
 {rows}
 </ul>
@@ -217,10 +233,10 @@ def build_home(lang):
     cards = []
     for c in DATA['collections']:
         books = ''.join(f'''<a class="book-card" href="{('' if has(it, lang) else '../' + fb(it, lang) + '/') + c['id'] + '/' + it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1, "thumb")}
-<span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{e(it['title'][fb(it, lang)])}</span>
+<span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span>
 <span class="bc-sub">{e(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
-        cards.append(f'''<section class="coll">
-<a class="clogo-link" href="{c['id']}/"><img class="clogo" src="../{c['logo']}" alt="{e(c['name'])}" width="551" height="64"></a>
+        cards.append(f'''<section class="coll"{accent_style(c.get('color'))}>
+<a class="clogo-link" href="{c['id']}/">{logo_img(c, 1)}</a>
 <p class="cdesc">{c['desc'][lang]}</p>
 <div class="books">{books}</div>
 <p class="center"><a class="button ghost" href="{c['id']}/">{T['see_coll'][lang]}</a></p>
@@ -263,14 +279,14 @@ def build_collection(lang, c):
 <a href="{href}">{cover(it, fl, 2, 'thumb')}</a>
 <div>
 <p class="num">{T['opus'][lang]} {it['num']}</p>
-<h2 class="ititle" lang="{fl}"><a href="{href}">{e(it['title'][fl])}</a></h2>
+<h2 class="ititle" lang="{fl}"><a href="{href}">{ti(it['title'][fl])}</a></h2>
 <p class="isub" lang="{fl}">{sub}</p>
 <p class="iauth">{e(it['author'])}</p>
 <p class="ilinks">{links}</p>
 </div>
 </li>''')
     body = f'''<div class="chead">
-<h1><img class="clogo big" src="../../{c['logo']}" alt="{e(c['name'])}" width="551" height="64"></h1>
+<h1>{logo_img(c, 2, 'clogo big')}</h1>
 <p class="cdesc">{c['desc'][lang]}</p>
 </div>
 <ol class="entries">
@@ -278,7 +294,7 @@ def build_collection(lang, c):
 </ol>'''
     write(f'{lang}/{c["id"]}/index.html',
           page(lang, 2, f'{c["name"]} · Bibliotheca Religiosa', c['desc'][lang], body,
-               {l: f'{l}/{c["id"]}/' for l in LANGS}, canon=f'{lang}/{c["id"]}/'))
+               {l: f'{l}/{c["id"]}/' for l in LANGS}, canon=f'{lang}/{c["id"]}/', accent=c.get('color')))
 
 # ---------- ficha de un opúsculo ----------
 def build_item(lang, c, it):
@@ -291,7 +307,7 @@ def build_item(lang, c, it):
         for n, t in it['toc'][lang])
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
-        f'<a href="{rel(d, item_path(c, it, l))}" lang="{l}"><i>{e(it["title"][l])}</i></a></li>'
+        f'<a href="{rel(d, item_path(c, it, l))}" lang="{l}"><i>{e(plain(it["title"][l]))}</i></a></li>'
         for l in LANGS if l != lang and has(it, l)) or f'<li class="pend">{T["tr_pending"][lang]}</li>'
     origin = T['orig'][lang] if lang == it['orig'] else T['transl'][lang].get(it['orig'], '')
     about = '\n'.join(f'<p>{p}</p>' for p in it.get('about', {}).get(lang, []))
@@ -308,7 +324,7 @@ def build_item(lang, c, it):
 <div class="bcover">{cover(it, lang, d)}</div>
 <div class="binfo">
 <p class="num">{T['opus'][lang]} {it['num']}</p>
-<h1 class="btitle">{e(it['title'][lang])}</h1>
+<h1 class="btitle">{ti(it['title'][lang])}</h1>
 <p class="bsub">{e(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
@@ -328,10 +344,10 @@ def build_item(lang, c, it):
 <blockquote class="excerpt"><p>{it['excerpt'][lang]}</p></blockquote>
 {('<h2 class="label">' + T['about'][lang] + '</h2>' + chr(10) + '<div class="about">' + chr(10) + about + chr(10) + '</div>') if about else ''}
 </section>'''
-    title = f'{it["title"][lang]} · {c["name"]}'
+    title = f'{plain(it["title"][lang])} · {c["name"]}'
     write(item_path(c, it, lang) + 'index.html',
           page(lang, d, title, it['subtitle'][lang], body,
-               item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang)))
+               item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color')))
 
 def build_viewer(lang, c, it):
     if not it.get('leaves') or lang not in it['leaves']:
@@ -341,7 +357,7 @@ def build_viewer(lang, c, it):
     body = f'''<div class="viewer" data-dir="{rel(d, lv['dir'])}/" data-n="{lv['n']}">
 <div class="vbar">
 <a class="vback" href="../">← {T['back'][lang]}</a>
-<span class="vtitle"><i>{e(it['title'][lang])}</i></span>
+<span class="vtitle"><i>{e(plain(it['title'][lang]))}</i></span>
 <span class="vcount" aria-live="polite"></span>
 </div>
 <div class="stage" oncontextmenu="return false">
@@ -353,8 +369,8 @@ def build_viewer(lang, c, it):
 </div>
 <script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
     write(item_path(c, it, lang) + 'hojear/index.html',
-          page(lang, d, f'{T["browse"][lang]} · {it["title"][lang]}', it['subtitle'][lang], body,
-               item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/'))
+          page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', it['subtitle'][lang], body,
+               item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/', accent=c.get('color')))
 
 build_root()
 for lang in LANGS:
