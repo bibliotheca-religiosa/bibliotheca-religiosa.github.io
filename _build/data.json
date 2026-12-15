@@ -4918,6 +4918,89 @@
        "n": 33
       }
      }
+    },
+    {
+     "num": "VI",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "slug": {
+      "es": "el-principio-de-subsidiariedad"
+     },
+     "title": {
+      "es": "El principio de subsidiariedad en los institutos religiosos"
+     },
+     "subtitle": {
+      "es": "Fundamento, recepción canónica y aplicación al gobierno"
+     },
+     "pdf": {
+      "es": "iure/pdf/El-principio-de-subsidiariedad-ES.pdf"
+     },
+     "pages": {
+      "es": "40"
+     },
+     "cover": {
+      "es": "iure/img/vi-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Noción y fundamento"
+       ],
+       [
+        "",
+        "2. El principio en la doctrina social de la Iglesia"
+       ],
+       [
+        "",
+        "3. La aplicación del principio a la Iglesia"
+       ],
+       [
+        "",
+        "4. La subsidiariedad en el Código de Derecho Canónico"
+       ],
+       [
+        "",
+        "5. La subsidiariedad en los institutos religiosos"
+       ],
+       [
+        "",
+        "6. Los límites de la subsidiariedad en la vida religiosa"
+       ],
+       [
+        "",
+        "7. Subsidiariedad y abuso de autoridad"
+       ],
+       [
+        "",
+        "Conclusiones"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En la medida en que un instituto religioso crece, deberían ir afianzándose las estructuras de gobierno, que aseguran la transmisión del carisma por medio de normas. Los miembros custodian el espíritu con su vida, en fidelidad a las reglas; las estructuras jurídicas aseguran la continuidad de ese espíritu, para que no dependa solo de algunas personas ni de uno u otro sector del instituto.\n\nEs normal que un instituto que crece se encuentre ante dos exigencias a la vez. Por un lado, debe fortalecer las estructuras de gobierno que lo mantienen unido. Por otro, necesita respetar la autonomía de cada una de las instancias intermedias, para que puedan crecer sin asfixiarse en estructuras que ya les quedan estrechas, y al mismo tiempo con la tranquilidad que da el apoyo y la vigilancia de las instancias mayores de gobierno. Todo ello siempre bajo la obediencia, que es, en definitiva, la que nos asegura estar en el camino de la voluntad divina.\n\nEl criterio que permite armonizar ambas exigencias tiene un nombre en la doctrina social de la Iglesia: principio de subsidiariedad. Pío XI lo formuló en 1931 para las relaciones entre el Estado y los cuerpos sociales intermedios. Pío XII afirmó que vale también para la vida de la Iglesia, «sin perjuicio de su estructura jerárquica». Fue uno de los principios que orientaron la revisión del Código de Derecho Canónico, y los documentos de la Santa Sede sobre el gobierno religioso posteriores al Concilio lo mencionan expresamente. Su aplicación a la Iglesia, sin embargo, ha sido discutida, y en la vida religiosa no siempre se lo ha invocado con exactitud: se lo ha confundido con la descentralización, con la democracia o con una autonomía que dispensaría de la obediencia."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2026",
+      "this": "2026"
+     },
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/el-principio-de-subsidiariedad/es",
+       "n": 38
+      }
+     }
     }
    ]
   }
