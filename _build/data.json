@@ -7015,7 +7015,7 @@
     "es": "Textos del derecho propio del Instituto Servidoras del Señor y de la Virgen de Matará: Constituciones, directorios, reglamentos y otros documentos, en su texto original y en traducción.",
     "it": "Testi del diritto proprio dell’Istituto Serve del Signore e della Vergine di Matará: Costituzioni, direttori, regolamenti e altri documenti, nel testo originale e in traduzione.",
     "fr": "Textes du droit propre de l’Institut des Servantes du Seigneur et de la Vierge de Matará : Constitutions, directoires, règlements et autres documents, dans leur texte original et en traduction.",
-    "en": "Texts of the proper law of the Institute of the Servants of the Lord and the Virgin of Matará: Constitutions, directories, regulations and other documents, in the original text and in translation.",
+    "en": "Texts of the proper law of the Institute of the Servants of the Lord and of the Virgin of Matará: Constitutions, directories, regulations and other documents, in the original text and in translation.",
     "de": "Texte des Eigenrechts des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará: Konstitutionen, Direktorien, Ordnungen und weitere Dokumente, im Originaltext und in Übersetzung."
    },
    "items": [
@@ -7025,7 +7025,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7033,32 +7033,38 @@
      "slug": {
       "es": "constituciones",
       "it": "costituzioni-ssvm",
-      "fr": "constitutions-ssvm"
+      "fr": "constitutions-ssvm",
+      "en": "constitutions-ssvm"
      },
      "title": {
       "es": "Constituciones",
       "it": "Costituzioni",
-      "fr": "Constitutions"
+      "fr": "Constitutions",
+      "en": "Constitutions"
      },
      "subtitle": {
       "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará",
       "it": "dell’Istituto delle Serve del Signore e della Vergine di Matará",
-      "fr": "de l’Institut des Servantes du Seigneur et de la Vierge de Matará"
+      "fr": "de l’Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "of the Institute of the Servants of the Lord and of the Virgin of Matará"
      },
      "pdf": {
       "es": "documenta/pdf/Constituciones-SSVM-ES.pdf",
       "it": "documenta/pdf/Costituzioni-SSVM-IT.pdf",
-      "fr": "documenta/pdf/Constitutions-SSVM-FR.pdf"
+      "fr": "documenta/pdf/Constitutions-SSVM-FR.pdf",
+      "en": "documenta/pdf/Constitutions-SSVM-EN.pdf"
      },
      "pages": {
       "es": 140,
       "it": 139,
-      "fr": 144
+      "fr": 144,
+      "en": 141
      },
      "cover": {
       "es": "documenta/img/constituciones-es.jpg",
       "it": "documenta/img/constituciones-it.jpg",
-      "fr": "documenta/img/constituciones-fr.jpg"
+      "fr": "documenta/img/constituciones-fr.jpg",
+      "en": "documenta/img/constituciones-en.jpg"
      },
      "toc": {
       "es": [
@@ -7198,12 +7204,59 @@
         "",
         "Partie XI — L’obligation d’observer les constitutions"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Part I — Introduction"
+       ],
+       [
+        "",
+        "Part II — Nature and purpose of the institute"
+       ],
+       [
+        "",
+        "Part III — Spirituality"
+       ],
+       [
+        "",
+        "Part IV — Consecrated life"
+       ],
+       [
+        "",
+        "Part V — Community life"
+       ],
+       [
+        "",
+        "Part VI — Apostolate"
+       ],
+       [
+        "",
+        "Part VII — Formation of the members"
+       ],
+       [
+        "",
+        "Part VIII — Government of the institute"
+       ],
+       [
+        "",
+        "Part IX — Administration of goods"
+       ],
+       [
+        "",
+        "Part X — Separation from the institute"
+       ],
+       [
+        "",
+        "Part XI — Obligation to observe the constitutions"
+       ]
       ]
      },
      "excerpt": {
       "es": "Confesamos que Dios es el Señor y Padre de todas las cosas, principio y fin de todas ellas, que su Hijo Jesucristo Nuestro Señor se encarnó, murió y resucitó para salvar a todos los hombres, que el Espíritu Santo es Señor y dador de vida y que, para gloria de la Trinidad Santísima, mayor manifestación del Verbo Encarnado y honra de la Iglesia fundada por Cristo que “permanece en la Iglesia Católica gobernada por el sucesor de Pedro y los Obispos en comunión con él”, queremos dar el “testimonio de que el mundo no puede ser transformado ni ofrecido a Dios sin el espíritu de las bienaventuranzas”. Pedimos a la Santísima Virgen María nos alcance la gracia de perseverar en este propósito hasta la muerte.",
       "it": "Confessiamo che Dio è il Signore e Padre di tutte le cose, principio e fine di tutte esse, che suo Figlio Gesù Cristo Nostro Signore si è incarnato, è morto ed è risorto per salvare tutti gli uomini, che lo Spirito Santo è Signore e dà la vita e che, per la gloria della Santissima Trinità, per una maggiore manifestazione del Verbo Incarnato e ad onore della Chiesa fondata da Cristo, che “sussiste nella Chiesa cattolica, governata dal successore di Pietro e dai Vescovi in comunione con lui”, vogliamo dare la “testimonianza che il mondo non può essere trasfigurato e offerto a Dio senza lo spirito delle beatitudini”. Chiediamo alla Santissima Vergine Maria di ottenerci la grazia di perseverare in questo proposito fino alla morte.",
-      "fr": "Nous confessons que Dieu est le Seigneur et le Père de toutes choses, principe et fin de toutes choses, que son Fils Jésus-Christ Notre-Seigneur s’est incarné, est mort et ressuscité pour sauver tous les hommes, que l’Esprit Saint est Seigneur et qu’il donne la vie, et que, pour la gloire de la Très Sainte Trinité, pour une plus grande manifestation du Verbe Incarné et pour l’honneur de l’Église fondée par le Christ, qui « subsiste dans l’Église catholique gouvernée par le successeur de Pierre et les Évêques en communion avec lui », nous voulons rendre le « témoignage que le monde ne peut être transfiguré et offert à Dieu sans l’esprit des béatitudes ». Nous demandons à la Très Sainte Vierge Marie de nous obtenir la grâce de persévérer dans ce propos jusqu’à la mort."
+      "fr": "Nous confessons que Dieu est le Seigneur et le Père de toutes choses, principe et fin de toutes choses, que son Fils Jésus-Christ Notre-Seigneur s’est incarné, est mort et ressuscité pour sauver tous les hommes, que l’Esprit Saint est Seigneur et qu’il donne la vie, et que, pour la gloire de la Très Sainte Trinité, pour une plus grande manifestation du Verbe Incarné et pour l’honneur de l’Église fondée par le Christ, qui « subsiste dans l’Église catholique gouvernée par le successeur de Pierre et les Évêques en communion avec lui », nous voulons rendre le « témoignage que le monde ne peut être transfiguré et offert à Dieu sans l’esprit des béatitudes ». Nous demandons à la Très Sainte Vierge Marie de nous obtenir la grâce de persévérer dans ce propos jusqu’à la mort.",
+      "en": "We profess that God is the Lord and Father of all things, the beginning and end of everything; that His Son, Our Lord Jesus Christ, was made flesh, died, and rose from the dead to save all men; and that the Holy Spirit is the Lord and giver of life. For the glory of the Holy Trinity, for a greater manifestation of the Incarnate Word, and for the honor of the Church founded by Christ which “subsists in the Catholic Church which is governed by the successor of Peter and by the bishops in communion with him,” we want to give “testimony that the world can neither be transfigured nor offered to God without the spirit of the beatitudes.” We ask the Blessed Virgin Mary to grant us the grace to persevere in this purpose until death."
      },
      "year": {
       "first": 2004,
@@ -7216,7 +7269,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7333,7 +7386,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7474,7 +7527,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7551,7 +7604,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7644,7 +7697,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7705,7 +7758,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7774,7 +7827,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -7903,7 +7956,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8028,7 +8081,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8125,7 +8178,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8194,7 +8247,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8299,7 +8352,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8408,7 +8461,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8529,7 +8582,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8626,7 +8679,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -8803,7 +8856,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9100,7 +9153,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9205,7 +9258,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9346,7 +9399,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9499,7 +9552,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9580,7 +9633,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9661,7 +9714,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9774,7 +9827,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9814,7 +9867,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9863,7 +9916,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9920,7 +9973,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -9977,7 +10030,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -10034,7 +10087,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -10087,7 +10140,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -10152,7 +10205,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -10365,7 +10418,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -10430,7 +10483,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -10511,7 +10564,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
@@ -10580,7 +10633,7 @@
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "orig": "es",
