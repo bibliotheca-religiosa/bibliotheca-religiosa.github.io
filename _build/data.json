@@ -2541,6 +2541,417 @@
        "n": 52
       }
      }
+    },
+    {
+     "num": "IX",
+     "author": {
+      "es": "Santa Catalina de Siena",
+      "it": "Santa Caterina da Siena",
+      "fr": "Sainte Catherine de Sienne",
+      "en": "Saint Catherine of Siena",
+      "de": "Heilige Katharina von Siena"
+     },
+     "orig": "es",
+     "slug": {
+      "es": "cartas-sobre-la-vida-religiosa"
+     },
+     "title": {
+      "es": "Colección de cartas sobre la vida religiosa"
+     },
+     "subtitle": {
+      "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM"
+     },
+     "pdf": {
+      "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf"
+     },
+     "pages": {
+      "es": "370"
+     },
+     "cover": {
+      "es": "opuscula/img/ix-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "Carta 4",
+        "La utilidad del dolor"
+       ],
+       [
+        "Carta 12",
+        "Cuidado de las almas"
+       ],
+       [
+        "Carta 15",
+        "Sobre la virtud de la perseverancia"
+       ],
+       [
+        "Carta 16",
+        "Tener hambre de almas a semejanza de Cristo"
+       ],
+       [
+        "Carta 17",
+        "Aceptación de la voluntad de Dios en los sufrimientos"
+       ],
+       [
+        "Carta 22",
+        "Cuidar el jardín como buen hortelano"
+       ],
+       [
+        "Carta 25",
+        "Cómo sacar beneficios de los sufrimientos"
+       ],
+       [
+        "Carta 26",
+        "Consejos para la vida religiosa"
+       ],
+       [
+        "Carta 27",
+        "Injertarse en Cristo crucificado"
+       ],
+       [
+        "Carta 30",
+        "Consejos para la vida espiritual"
+       ],
+       [
+        "Carta 32",
+        "Confianza en Dios durante los sufrimientos"
+       ],
+       [
+        "Carta 33",
+        "Sobre la virtud de la caridad"
+       ],
+       [
+        "Carta 34",
+        "Como buen y viril pastor de sus ovejas"
+       ],
+       [
+        "Carta 36",
+        "Instrucción espiritual sobre la vida religiosa"
+       ],
+       [
+        "Carta 37",
+        "Para llegar al conocimiento de sí y de Dios"
+       ],
+       [
+        "Carta 38",
+        "Conformidad con la voluntad de Dios"
+       ],
+       [
+        "Carta 39",
+        "Hay que tolerar los defectos de los demás"
+       ],
+       [
+        "Carta 47",
+        "La perseverancia y la confianza en Dios"
+       ],
+       [
+        "Carta 50",
+        "Del amor a Dios nace el amor al prójimo"
+       ],
+       [
+        "Carta 52",
+        "Modo de llegar a la perfección"
+       ],
+       [
+        "Carta 53",
+        "Relación entre el amor a Dios y el amor al prójimo"
+       ],
+       [
+        "Carta 55",
+        "Consejos para el gobierno de la orden"
+       ],
+       [
+        "Carta 56",
+        "La meditación sobre la sangre de Cristo"
+       ],
+       [
+        "Carta 58",
+        "Seguir el ejemplo de humildad de Santa Inés"
+       ],
+       [
+        "Carta 61",
+        "Santa Magdalena, discípula enamorada de Nuestro Señor"
+       ],
+       [
+        "Carta 67",
+        "La vida religiosa y los tres votos"
+       ],
+       [
+        "Carta 69",
+        "Fe y confianza en Dios"
+       ],
+       [
+        "Carta 71",
+        "Cómo se consigue la unión con Dios"
+       ],
+       [
+        "Carta 72",
+        "Sobre la virtud de la obediencia"
+       ],
+       [
+        "Carta 73",
+        "La meditación de la sangre de Cristo, medio de santificación"
+       ],
+       [
+        "Carta 74",
+        "Importancia de las tribulaciones"
+       ],
+       [
+        "Carta 75",
+        "Obediencia a la nueva abadesa"
+       ],
+       [
+        "Carta 76",
+        "Perseverancia en la obediencia"
+       ],
+       [
+        "Carta 79",
+        "Entrega total a Dios"
+       ],
+       [
+        "Carta 84",
+        "Recomienda muy encarecidamente la obediencia"
+       ],
+       [
+        "Carta 85",
+        "Se recomienda la entrega total a Dios"
+       ],
+       [
+        "Carta 86",
+        "Guardar las observancias del monasterio"
+       ],
+       [
+        "Carta 87",
+        "Reverencia y empaparse de la sangre de Cristo"
+       ],
+       [
+        "Carta 95",
+        "Les alienta en la vocación"
+       ],
+       [
+        "Carta 96",
+        "Exhortación a perfeccionarse en el amor a Dios"
+       ],
+       [
+        "Carta 97",
+        "Exhortación al amor de Dios"
+       ],
+       [
+        "Carta 98",
+        "Exhortación al sufrimiento por amor de Dios"
+       ],
+       [
+        "Carta 99",
+        "Inestimable y amada caridad"
+       ],
+       [
+        "Carta 102",
+        "Exhortación a conocerse a sí mismo"
+       ],
+       [
+        "Carta 109",
+        "La vida por la Santa Iglesia"
+       ],
+       [
+        "Carta 110",
+        "Paciencia y confianza en Dios"
+       ],
+       [
+        "Carta 111",
+        "Despojarse del mundo y confiar en Dios"
+       ],
+       [
+        "Carta 112",
+        "Exhortación a seguir la vocación religiosa"
+       ],
+       [
+        "Carta 113",
+        "Sobre la vocación religiosa"
+       ],
+       [
+        "Carta 114",
+        "No oponerse a la vocación religiosa"
+       ],
+       [
+        "Carta 125",
+        "El bien de las ovejas"
+       ],
+       [
+        "Carta 134",
+        "La perfección de amor a Dios"
+       ],
+       [
+        "Carta 154",
+        "Consejos sobre la vida religiosa"
+       ],
+       [
+        "Carta 165",
+        "Cómo seguir a Jesucristo"
+       ],
+       [
+        "Carta 169",
+        "La lucha contra las tentaciones"
+       ],
+       [
+        "Carta 173",
+        "Volver al redil"
+       ],
+       [
+        "Carta 184",
+        "Oraciones por la reforma de la Iglesia"
+       ],
+       [
+        "Carta 194",
+        "Invitación a la oración continua"
+       ],
+       [
+        "Carta 199",
+        "Sobre la perseverancia"
+       ],
+       [
+        "Carta 203",
+        "Exhortación a la gratitud, a la obediencia y a la oración"
+       ],
+       [
+        "Carta 213",
+        "Las penitencias corporales son un medio para adquirir la perfección"
+       ],
+       [
+        "Carta 214",
+        "Oraciones por la cristiandad"
+       ],
+       [
+        "Carta 215",
+        "Sobre la reforma de un monasterio"
+       ],
+       [
+        "Carta 216",
+        "Oración por la reforma de la Iglesia"
+       ],
+       [
+        "Carta 217",
+        "Sobre la perfección Religiosa"
+       ],
+       [
+        "Carta 221",
+        "Utilidad de las tentaciones"
+       ],
+       [
+        "Carta 225",
+        "Utilidad de los sufrimientos"
+       ],
+       [
+        "Carta 244",
+        "Al pecado hay que aborrecerlo por su gravedad"
+       ],
+       [
+        "Carta 245",
+        "Apartarse de las ocasiones de pecado"
+       ],
+       [
+        "Carta 246",
+        "Utilidad de sufrir contradicciones"
+       ],
+       [
+        "Carta 248",
+        "Exhortación al amor a Dios"
+       ],
+       [
+        "Carta 250",
+        "La luz de la fe"
+       ],
+       [
+        "Carta 258",
+        "Consejos espirituales a un seglar"
+       ],
+       [
+        "Carta 260",
+        "Exhortación a sufrir pensando en Cristo"
+       ],
+       [
+        "Carta 262",
+        "Esposa de Cristo crucificado"
+       ],
+       [
+        "Carta 263",
+        "Sobre el amor divino y la perfección cristiana"
+       ],
+       [
+        "Carta 266",
+        "Sobre la contrición previa a la comunión"
+       ],
+       [
+        "Carta 296",
+        "Sobre los pecados del mundo"
+       ],
+       [
+        "Carta 314",
+        "Confianza en la misericordia divina"
+       ],
+       [
+        "Carta 316",
+        "Consulta sobre si debía seguir la llamada de Dios o la opinión de los demás"
+       ],
+       [
+        "Carta 318",
+        "El Crucificado, libro de perfección"
+       ],
+       [
+        "Carta 321",
+        "Trabajador de dos viñas"
+       ],
+       [
+        "Carta 322",
+        "Sobre la divina caridad"
+       ],
+       [
+        "Carta 323",
+        "Al servicio de la Iglesia"
+       ],
+       [
+        "Carta 336",
+        "La profesión religiosa"
+       ],
+       [
+        "Carta 340",
+        "La penitencia solamente es un instrumento para conseguir la perfección"
+       ],
+       [
+        "Carta 342",
+        "La unión con Dios por medio de la caridad"
+       ],
+       [
+        "Carta 343",
+        "Sobre los escrúpulos"
+       ],
+       [
+        "Carta 353",
+        "La comida angelical"
+       ],
+       [
+        "Carta 366",
+        "Sobre el amor a Dios y al prójimo"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "A usted, el más querido y querido hermano en Cristo Jesús, yo Catalina, sierva y esclava de los siervos de Dios, os escribo y os consuelo en la preciosa sangre de su Hijo; con el deseo de ver vuestro corazón y alma unidos y transformados en el amor consumado del Hijo de Dios, porque sin este verdadero amor no podemos tener la vida de la gracia, ni llevar las cargas con una buena y perfecta paciencia. Y no veo cómo podamos tener esta verdadera caridad, querido hermano, si el alma no considera el inestimable amor que Dios ha tenido por usted; particularmente verlo desangrado sobre el leño de la santísima cruz, donde solo el amor lo ha mantenido clavado y traspasado."
+     },
+     "about": {},
+     "motto": {},
+     "year": {
+      "first": 2020,
+      "this": 2026
+     },
+     "firsted": {
+      "es": "Primera edición: Casa Generalicia de las Servidoras del Señor y de la Virgen de Matará, Roma 2020 (colección «La Mística del Verbo Encarnado», 6)."
+     },
+     "leaves": {
+      "es": {
+       "dir": "opuscula/hojas/cartas-sobre-la-vida-religiosa/es",
+       "n": 368
+      }
+     }
     }
    ],
    "desc": {

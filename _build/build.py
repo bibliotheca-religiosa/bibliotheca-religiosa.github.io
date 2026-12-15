@@ -305,7 +305,7 @@ def build_collection(lang, c):
 <p class="num">{T['opus'][lang]} {it['num']}</p>
 <h2 class="ititle" lang="{fl}"><a href="{href}">{ti(it['title'][fl])}</a></h2>
 <p class="isub" lang="{fl}">{sub}</p>
-<p class="iauth">{e(it['author'])}</p>
+<p class="iauth">{e(it['author'][fl] if isinstance(it['author'],dict) else it['author'])}</p>
 <p class="ilinks">{links}</p>
 </div>
 </li>''')
@@ -354,7 +354,7 @@ def build_item(lang, c, it):
 <p class="num">{T['opus'][lang]} {it['num']}</p>
 <h1 class="btitle">{ti(it['title'][lang])}</h1>
 <p class="bsub">{ti(it['subtitle'][lang])}</p>
-<p class="bauth">{e(it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
+<p class="bauth">{e(it['author'].get(lang,it['author'][it['orig']]) if isinstance(it['author'],dict) else it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>{('<p class="firsted">' + (it['firsted'].get(lang, '') if isinstance(it['firsted'], dict) else it['firsted']) + '</p>') if it.get('firsted') and (not isinstance(it['firsted'], dict) or lang in it['firsted']) else ''}
 <h2 class="label">{T['other'][lang]}</h2>
