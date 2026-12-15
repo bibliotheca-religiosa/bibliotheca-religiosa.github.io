@@ -6283,28 +6283,34 @@
      "orig": "es",
      "type": "constituciones",
      "slug": {
-      "es": "constituciones"
+      "es": "constituciones",
+      "it": "costituzioni-ssvm"
      },
      "title": {
-      "es": "Constituciones"
+      "es": "Constituciones",
+      "it": "Costituzioni"
      },
      "subtitle": {
-      "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará"
+      "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará",
+      "it": "dell’Istituto delle Serve del Signore e della Vergine di Matará"
      },
      "pdf": {
-      "es": "documenta/pdf/Constituciones-SSVM-ES.pdf"
+      "es": "documenta/pdf/Constituciones-SSVM-ES.pdf",
+      "it": "documenta/pdf/Costituzioni-SSVM-IT.pdf"
      },
      "pages": {
-      "es": 140
+      "es": 140,
+      "it": 139
      },
      "cover": {
-      "es": "documenta/img/constituciones-es.jpg"
+      "es": "documenta/img/constituciones-es.jpg",
+      "it": "documenta/img/constituciones-it.jpg"
      },
      "toc": {
       "es": [
        [
         "",
-        "Parte i — introducción"
+        "Parte I — introducción"
        ],
        [
         "",
@@ -6320,36 +6326,83 @@
        ],
        [
         "",
-        "Parte v — vida comunitaria"
+        "Parte V — vida comunitaria"
        ],
        [
         "",
-        "Parte vi — apostolado"
+        "Parte VI — apostolado"
        ],
        [
         "",
-        "Parte vii — formación de los miembros"
+        "Parte VII — formación de los miembros"
        ],
        [
         "",
-        "Parte viii — gobierno del instituto"
+        "Parte VIII — gobierno del instituto"
        ],
        [
         "",
-        "Parte ix — administración de bienes"
+        "Parte IX — administración de bienes"
        ],
        [
         "",
-        "Parte x — separación del instituto"
+        "Parte X — separación del instituto"
        ],
        [
         "",
-        "Parte xi — la obligación de observar las constituciones"
+        "Parte XI — la obligación de observar las constituciones"
+       ]
+      ],
+      "it": [
+       [
+        "",
+        "Parte I — introduzione"
+       ],
+       [
+        "",
+        "Parte II — natura e fine dell’istituto"
+       ],
+       [
+        "",
+        "Parte III — spiritualità"
+       ],
+       [
+        "",
+        "Parte IV — vita consacrata"
+       ],
+       [
+        "",
+        "Parte V — vita comunitaria"
+       ],
+       [
+        "",
+        "Parte VI — apostolato"
+       ],
+       [
+        "",
+        "Parte VII — formazione dei membri"
+       ],
+       [
+        "",
+        "Parte VIII — governo dell’istituto"
+       ],
+       [
+        "",
+        "Parte IX — amministrazione dei beni"
+       ],
+       [
+        "",
+        "Parte X — separazione dall’istituto"
+       ],
+       [
+        "",
+        "Parte XI — l’obbligo di osservare le costituzioni"
        ]
       ]
      },
      "excerpt": {
-      "es": "AG Decreto sobre la actividad misionera de la Iglesia Ad gentes divinitus, 1965."
+      "es": "Confesamos que Dios es el Señor y Padre de todas las cosas, principio y fin de todas ellas, que su Hijo Jesucristo Nuestro Señor se encarnó, murió y resucitó para salvar a todos los hombres, que el Espíritu Santo es Señor y dador de vida y que, para gloria de la Trinidad Santísima, mayor manifestación del Verbo Encarnado y honra de la Iglesia fundada por Cristo que “permanece en la Iglesia Católica gobernada por el sucesor de Pedro y los Obispos en comunión con él”, queremos dar el “testimonio de que el mundo no puede ser transformado ni ofrecido a Dios sin el espíritu de las bienaventuranzas”. Pedimos a la Santísima Virgen María nos alcance la gracia de perseverar en este propósito hasta la muerte.",
+      "it": "Confessiamo che Dio è il Signore e Padre di tutte le cose, principio e fine di tutte esse, che suo Figlio Gesù Cristo Nostro Signore si è incarnato, è morto ed è risorto per salvare tutti gli uomini, che lo Spirito Santo è Signore e dà la vita e che, per la gloria della Santissima Trinità, per una maggiore manifestazione del Verbo Incarnato e ad onore della Chiesa fondata da Cristo, che “sussiste nella Chiesa cattolica, governata dal successore di Pietro e dai Vescovi in comunione con lui”, vogliamo dare la “testimonianza che il mondo non può essere trasfigurato e offerto a Dio senza lo spirito delle beatitudini”. Chiediamo alla Santissima Vergine Maria di ottenerci la grazia di perseverare in questo proposito fino alla morte."
      },
      "year": {
       "first": 2004,
