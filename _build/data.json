@@ -7415,7 +7415,7 @@
       "es": "Constituciones y Directorio de Espiritualidad",
       "it": "Costituzioni",
       "fr": "Constitutions",
-      "en": "Constitutions",
+      "en": "Constitutions and Directory of Spirituality",
       "de": "Konstitutionen"
      },
      "subtitle": {
@@ -7436,7 +7436,7 @@
       "es": 273,
       "it": 139,
       "fr": 144,
-      "en": 141,
+      "en": 254,
       "de": 149
      },
      "cover": {
@@ -7637,6 +7637,10 @@
        [
         "",
         "Part XI — Obligation to observe the constitutions"
+       ],
+       [
+        "",
+        "Directory of spirituality"
        ]
       ],
       "de": [
