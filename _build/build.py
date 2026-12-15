@@ -69,6 +69,21 @@ T = {
  'motto_ref': {'de': 'Eph 1,10', 'es': 'Ef 1, 10', 'it': 'Ef 1,10', 'fr': 'Ep 1, 10', 'en': 'Eph 1:10'},
  'see_coll': {'de': 'Zur Reihe', 'es': 'Ver la colección', 'it': 'Vedi la collana', 'fr': 'Voir la collection', 'en': 'View the collection'},
  'read': {'de': 'Zur Beschreibung', 'es': 'Ver la ficha', 'it': 'Vai alla scheda', 'fr': 'Voir la fiche', 'en': 'View details'},
+ 'excerpt_doc': {'de': 'Beginn des Textes', 'es': 'Comienzo del texto', 'it': 'Inizio del testo', 'fr': 'Début du texte', 'en': 'Opening of the text'},
+ 'doc': {'de': 'Dokument', 'es': 'Documento', 'it': 'Documento', 'fr': 'Document', 'en': 'Document'},
+ 'n_doc': {'de': ('Dokument', 'Dokumente'), 'es': ('documento', 'documentos'), 'it': ('documento', 'documenti'),
+           'fr': ('document', 'documents'), 'en': ('document', 'documents')},
+ 'doctypes': {
+   'constituciones': {'es': 'Constituciones', 'it': 'Costituzioni', 'fr': 'Constitutions', 'en': 'Constitutions', 'de': 'Konstitutionen'},
+   'directorios': {'es': 'Directorios', 'it': 'Direttori', 'fr': 'Directoires', 'en': 'Directories', 'de': 'Direktorien'},
+   'reglamentos': {'es': 'Reglamentos', 'it': 'Regolamenti', 'fr': 'Règlements', 'en': 'Regulations', 'de': 'Ordnungen'},
+   'instructivo': {'es': 'Instructivos', 'it': 'Istruzioni pratiche', 'fr': 'Instructions pratiques', 'en': 'Practical instructions', 'de': 'Praktische Anweisungen'},
+   'lineamientos': {'es': 'Lineamientos', 'it': 'Linee guida', 'fr': 'Lignes directrices', 'en': 'Guidelines', 'de': 'Leitlinien'},
+   'ratio': {'es': 'Ratio', 'it': 'Ratio', 'fr': 'Ratio', 'en': 'Ratio', 'de': 'Ratio'},
+   'praxis': {'es': 'Praxis', 'it': 'Praxis', 'fr': 'Praxis', 'en': 'Praxis', 'de': 'Praxis'},
+   'otros': {'es': 'Otros documentos', 'it': 'Altri documenti', 'fr': 'Autres documents', 'en': 'Other documents', 'de': 'Weitere Dokumente'},
+   'conclusiones': {'es': 'Conclusiones de los Capítulos', 'it': 'Conclusioni dei Capitoli', 'fr': 'Conclusions des Chapitres', 'en': 'Conclusions of the Chapters', 'de': 'Beschlüsse der Kapitel'},
+   'cartas': {'es': 'Cartas circulares', 'it': 'Lettere circolari', 'fr': 'Lettres circulaires', 'en': 'Circular letters', 'de': 'Rundschreiben'}},
  'cover': {'de': 'Umschlag von', 'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
 }
 
@@ -142,11 +157,18 @@ def logo_img(c, depth, cls='clogo'):
     return (f'<img class="{cls}" src="{rel(depth, c["logo"])}" alt="{e(c["name"])}" width="{w}" height="{h}" '
             f'style="--lw:{w / 551:.3f}">')
 
+def opus_colls():
+    return [c for c in DATA['collections'] if c.get('kind') != 'documenta']
+
+def doc_colls():
+    return [c for c in DATA['collections'] if c.get('kind') == 'documenta']
+
 def menu(lang, depth):
-    # Inicio · OPUSCULA: De Vita Religiosa · De Sanctis · ...
-    series = ''.join(f'<a class="mser" href="{rel(depth, lang + "/" + c["id"] + "/")}">{c["short"]}</a>' for c in DATA['collections'])
+    # Inicio · OPUSCULA: De Vita Religiosa · De Sanctis · ... | Documenta SSVM
+    series = ''.join(f'<a class="mser" href="{rel(depth, lang + "/" + c["id"] + "/")}">{c["short"]}</a>' for c in opus_colls())
+    docs = ''.join(f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/" + c["id"] + "/")}">{c["short"]}</a></span>' for c in doc_colls())
     return (f'<a href="{rel(depth, lang + "/")}">{T["home"][lang]}</a>'
-            f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/series/")}">Opuscula</a>{series}</span>')
+            f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/series/")}">Opuscula</a>{series}</span>{docs}')
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -172,7 +194,7 @@ def item_path(coll, it, lang):
 
 def n_items(coll, lang):
     n = len(coll['items'])
-    w = T['n_opus'][lang][0 if n == 1 else 1]
+    w = T['n_doc' if coll.get('kind') == 'documenta' else 'n_opus'][lang][0 if n == 1 else 1]
     return f'{n} {w}'
 
 def cover(it, lang, depth, cls='cover'):
@@ -240,10 +262,14 @@ def build_root():
 def coll_cards(lang, up='', band=False):
     # tarjetas de las series; up='../' desde /{lang}/series/
     cards = []
-    for c in DATA['collections']:
+    for c in (DATA['collections'] if band and not up else opus_colls()):
         books = ''.join(f'''<a class="book-card" href="{up}{('' if has(it, lang) else '../' + fb(it, lang) + '/') + c['id'] + '/' + it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1 + (1 if up else 0), "thumb")}
 <span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span>
 <span class="bc-sub">{ti(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
+        if c.get('kind') == 'documenta':
+            books = ''.join(f'''<a class="book-card" href="{up}{c['id']}/{it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1 + (1 if up else 0), "thumb")}
+<span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span></a>''' for it in c['items'][:6] if has(it, fb(it, lang)) and has(it, lang)) if any(has(it, lang) for it in c['items']) else ''.join(f'''<a class="book-card" href="{up}{c['id']}/">{cover(it, it['orig'], 1 + (1 if up else 0), "thumb")}
+<span class="bc-num">{it['num']}</span><span class="bc-title" lang="{it['orig']}">{ti(it['title'][it['orig']])}</span></a>''' for it in c['items'][:6])
         cards.append(f'''<section class="coll{' band band-tint' if band else ''}"{accent_style(c.get('color'))}>
 <a class="clogo-link" href="{up}{c['id']}/">{logo_img(c, 1 + (1 if up else 0))}</a>
 <p class="cdesc">{c['desc'][lang]}</p>
@@ -302,14 +328,29 @@ def build_collection(lang, c):
         rows.append(f'''<li class="entry">
 <a href="{href}">{cover(it, fl, 2, 'thumb')}</a>
 <div>
-<p class="num">{T['opus'][lang]} {it['num']}</p>
+<p class="num">{T['doc' if c.get('kind') == 'documenta' else 'opus'][lang]} {it['num']}</p>
 <h2 class="ititle" lang="{fl}"><a href="{href}">{ti(it['title'][fl])}</a></h2>
 <p class="isub" lang="{fl}">{sub}</p>
 <p class="iauth">{e(it['author'][fl] if isinstance(it['author'],dict) else it['author'])}</p>
 <p class="ilinks">{links}</p>
 </div>
 </li>''')
-    body = f'''<div class="chead">
+    if c.get('kind') == 'documenta':
+        groups = []
+        for ty in T['doctypes']:
+            rr = [r for r, it in zip(rows, c['items']) if it.get('type') == ty]
+            if rr:
+                groups.append(f'<h2 class="dtype">{T["doctypes"][ty][lang]}</h2>\n<ol class="entries">\n' + ''.join(rr) + '\n</ol>')
+        nav = ' · '.join(f'<a href="#t-{ty}">{T["doctypes"][ty][lang]}</a>' for ty in T['doctypes'] if any(it.get('type') == ty for it in c['items']))
+        groups = [g.replace('<h2 class="dtype">', f'<h2 class="dtype" id="t-{ty}">', 1) for g, ty in zip(groups, [t for t in T['doctypes'] if any(it.get('type') == t for it in c['items'])])]
+        body = f'''<div class="chead">
+<h1>{logo_img(c, 2, 'clogo big')}</h1>
+<p class="cdesc">{c['desc'][lang]}</p>
+<p class="dnav">{nav}</p>
+</div>
+{''.join(groups)}'''
+    else:
+        body = f'''<div class="chead">
 <p class="crumb"><a href="../series/" title="{T['all_series'][lang]}">Opuscula</a></p>
 <h1>{logo_img(c, 2, 'clogo big')}</h1>
 <p class="cdesc">{c['desc'][lang]}</p>
@@ -351,7 +392,7 @@ def build_item(lang, c, it):
 <article class="book">
 <div class="bcover">{cover(it, lang, d)}</div>
 <div class="binfo">
-<p class="num">{T['opus'][lang]} {it['num']}</p>
+<p class="num">{T['doc' if c.get('kind') == 'documenta' else 'opus'][lang]} {it['num']}</p>
 <h1 class="btitle">{ti(it['title'][lang])}</h1>
 <p class="bsub">{ti(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'].get(lang,it['author'][it['orig']]) if isinstance(it['author'],dict) else it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
@@ -368,7 +409,7 @@ def build_item(lang, c, it):
 <ol class="toc">
 {toc}
 </ol>
-<h2 class="label">{T['excerpt'][lang]}</h2>
+<h2 class="label">{T['excerpt_doc' if c.get('kind') == 'documenta' else 'excerpt'][lang]}</h2>
 <blockquote class="excerpt"><p>{it['excerpt'][lang]}</p></blockquote>
 {('<h2 class="label">' + T['about'][lang] + '</h2>' + chr(10) + '<div class="about">' + chr(10) + about + chr(10) + '</div>') if about else ''}
 </section>'''

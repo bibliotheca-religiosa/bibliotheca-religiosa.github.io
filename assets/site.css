@@ -256,3 +256,8 @@ body.home .top { max-width: none; padding-left: max(1.5rem, calc((100% - 65rem) 
 .opus-head { padding-bottom: 3rem; }
 .opus-head .cdesc { margin-bottom: 0; }
 body.series .top { background: #fff; border-bottom: 1px solid var(--line); }
+/* Documenta SSVM: colección agrupada por tipos de documento */
+.dtype { font-family: var(--serif, inherit); font-weight: 400; font-size: 1.05rem; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin: 3rem 0 0; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.dtype + .entries { margin-top: 1.8rem; }
+.dnav { font-size: .95rem; line-height: 1.8; }
+.dnav a { white-space: nowrap; }
