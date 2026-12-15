@@ -8437,27 +8437,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-aspirantado",
-      "it": "direttorio-aspirantato"
+      "it": "direttorio-aspirantato",
+      "fr": "directoire-aspirantat"
      },
      "title": {
       "es": "Directorio de Aspirantado",
-      "it": "Direttorio dell’Aspirantato"
+      "it": "Direttorio dell’Aspirantato",
+      "fr": "Directoire de l’Aspirantat"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Aspirantado-ES.pdf",
-      "it": "documenta/pdf/Direttorio-dell-Aspirantato-IT.pdf"
+      "it": "documenta/pdf/Direttorio-dell-Aspirantato-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-l-Aspirantat-FR.pdf"
      },
      "pages": {
       "es": 64,
-      "it": 63
+      "it": 63,
+      "fr": 66
      },
      "cover": {
       "es": "documenta/img/directorio-aspirantado-es.jpg",
-      "it": "documenta/img/directorio-aspirantado-it.jpg"
+      "it": "documenta/img/directorio-aspirantado-it.jpg",
+      "fr": "documenta/img/directorio-aspirantado-fr.jpg"
      },
      "toc": {
       "es": [
@@ -8663,11 +8669,114 @@
         "",
         "Preventivo utili per le formatrici e le collaboratrici"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Nécessité et nature de l’aspirantat"
+       ],
+       [
+        "",
+        "La formation à l’aspirantat"
+       ],
+       [
+        "",
+        "1. Vie spirituelle et liturgique"
+       ],
+       [
+        "",
+        "2. Formation à la vertu"
+       ],
+       [
+        "",
+        "Les moyens"
+       ],
+       [
+        "",
+        "Le collège"
+       ],
+       [
+        "",
+        "Autres activités intellectuelles et culturelles"
+       ],
+       [
+        "",
+        "La musique"
+       ],
+       [
+        "",
+        "Le théâtre"
+       ],
+       [
+        "",
+        "Conséquence de la négligence dans la formation de"
+       ],
+       [
+        "",
+        "La volonté"
+       ],
+       [
+        "",
+        "Les moyens"
+       ],
+       [
+        "",
+        "Quelques vertus à mettre en relief"
+       ],
+       [
+        "",
+        "3. Vie communautaire"
+       ],
+       [
+        "",
+        "4. L’apostolat"
+       ],
+       [
+        "",
+        "La communauté de l’aspirantat"
+       ],
+       [
+        "",
+        "1. Les formatrices"
+       ],
+       [
+        "",
+        "Charges de la supérieure"
+       ],
+       [
+        "",
+        "2. Les assistantes"
+       ],
+       [
+        "",
+        "Quelques charges des assistantes"
+       ],
+       [
+        "",
+        "3. Le conseiller spirituel"
+       ],
+       [
+        "",
+        "4. Le directeur spirituel"
+       ],
+       [
+        "",
+        "5. Les aspirantes"
+       ],
+       [
+        "",
+        "6. Quelques principes de la méthode"
+       ],
+       [
+        "",
+        "Préventive utiles aux formatrices et aux collaboratrices"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Iglesia siempre ha velado por las vocaciones. Ha rezado pidiéndolas, las ha fomentado y ayudado a discernir y a fortalecer.",
-      "it": "La Chiesa ha sempre vegliato sulle vocazioni. Ha pregato per chiederle, le ha promosse e ha aiutato a discernerle e a fortificarle."
+      "it": "La Chiesa ha sempre vegliato sulle vocazioni. Ha pregato per chiederle, le ha promosse e ha aiutato a discernerle e a fortificarle.",
+      "fr": "L’Église a toujours veillé sur les vocations. Elle a prié pour les demander, elle les a favorisées et a aidé à les discerner et à les fortifier."
      },
      "year": {
       "first": 2016,
