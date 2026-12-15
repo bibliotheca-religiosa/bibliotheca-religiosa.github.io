@@ -11258,22 +11258,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-ecumenismo"
+      "es": "directorio-ecumenismo",
+      "it": "direttorio-ecumenismo"
      },
      "title": {
-      "es": "Directorio de Ecumenismo"
+      "es": "Directorio de Ecumenismo",
+      "it": "Direttorio di Ecumenismo"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Ecumenismo-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Ecumenismo-ES.pdf",
+      "it": "documenta/pdf/Direttorio-di-Ecumenismo-IT.pdf"
      },
      "pages": {
-      "es": 48
+      "es": 48,
+      "it": 48
      },
      "cover": {
-      "es": "documenta/img/directorio-ecumenismo-es.jpg"
+      "es": "documenta/img/directorio-ecumenismo-es.jpg",
+      "it": "documenta/img/directorio-ecumenismo-it.jpg"
      },
      "toc": {
       "es": [
@@ -11305,10 +11311,29 @@
         "",
         "3. Falsas concepciones sobre el ecumenismo"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Nozione cattolica di ecumenismo"
+       ],
+       [
+        "",
+        "2. L’esercizio dell’ecumenismo"
+       ],
+       [
+        "",
+        "3. False concezioni dell’ecumenismo"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El misterio de la Iglesia se sitúa en el misterio de sabiduría y de la bondad de Dios, que atrae a toda la familia humana e incluso a la creación entera a la unidad hacia Él."
+      "es": "El misterio de la Iglesia se sitúa en el misterio de sabiduría y de la bondad de Dios, que atrae a toda la familia humana e incluso a la creación entera a la unidad hacia Él.",
+      "it": "Il mistero della Chiesa si colloca nel mistero della sapienza e della bontà di Dio, che attira tutta la famiglia umana e perfino la creazione intera all’unità verso di Lui."
      },
      "year": {
       "first": 2015,
