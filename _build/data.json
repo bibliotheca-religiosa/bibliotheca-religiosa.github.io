@@ -7982,37 +7982,43 @@
       "es": "directorio-anuncio-palabra",
       "it": "direttorio-annuncio-parola",
       "fr": "directoire-annonce-parole",
-      "en": "directory-announcing-word"
+      "en": "directory-announcing-word",
+      "de": "direktorium-verkuendigung-wort"
      },
      "title": {
       "es": "Directorio de Anuncio de la Palabra de Dios",
       "it": "Direttorio dell’Annuncio della Parola di Dio",
       "fr": "Directoire de l’Annonce de la Parole de Dieu",
-      "en": "Directory of the Announcing of the Word of God"
+      "en": "Directory of the Announcing of the Word of God",
+      "de": "Direktorium der Verkündigung des Wortes Gottes"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Annuncio-della-Parola-di-Dio-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-l-Annonce-de-la-Parole-de-Dieu-FR.pdf",
-      "en": "documenta/pdf/Directory-of-the-Announcing-of-the-Word-of-God-EN.pdf"
+      "en": "documenta/pdf/Directory-of-the-Announcing-of-the-Word-of-God-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-Verkuendigung-des-Wortes-Gottes-DE.pdf"
      },
      "pages": {
       "es": 47,
       "it": 47,
       "fr": 48,
-      "en": 47
+      "en": 47,
+      "de": 50
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
       "it": "documenta/img/directorio-anuncio-palabra-it.jpg",
       "fr": "documenta/img/directorio-anuncio-palabra-fr.jpg",
-      "en": "documenta/img/directorio-anuncio-palabra-en.jpg"
+      "en": "documenta/img/directorio-anuncio-palabra-en.jpg",
+      "de": "documenta/img/directorio-anuncio-palabra-de.jpg"
      },
      "toc": {
       "es": [
@@ -8326,13 +8332,92 @@
         "",
         "9. Times and means"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Die christliche predigt"
+       ],
+       [
+        "",
+        "2. Das wort gottes"
+       ],
+       [
+        "",
+        "Die wahrheit der heiligen schrift"
+       ],
+       [
+        "",
+        "Die autorität der heiligen schrift"
+       ],
+       [
+        "",
+        "Der nutzen der heiligen schrift"
+       ],
+       [
+        "",
+        "Sie erleuchtet den verstand"
+       ],
+       [
+        "",
+        "Sie entflammt das herz"
+       ],
+       [
+        "",
+        "Sie gibt der seele kraft"
+       ],
+       [
+        "",
+        "3. Die ziele der verkündigung"
+       ],
+       [
+        "",
+        "4. Der wert der verkündigung"
+       ],
+       [
+        "",
+        "5. Der stoff der verkündigung"
+       ],
+       [
+        "",
+        "6. Der verkünder"
+       ],
+       [
+        "",
+        "Hl. gregor der grosse"
+       ],
+       [
+        "",
+        "Hl. ludwig maria grignion von montfort"
+       ],
+       [
+        "",
+        "Hl. antonius maria claret"
+       ],
+       [
+        "",
+        "Hl. pius x."
+       ],
+       [
+        "",
+        "7. Merkmale der verkündigung"
+       ],
+       [
+        "",
+        "8. Hindernisse für die verkündigung"
+       ],
+       [
+        "",
+        "9. Zeiten und mittel"
+       ]
       ]
      },
      "excerpt": {
       "es": "Benedicto XV en la encíclica Humani Generis Redemptionem expone cuatro ideas fundamentales, sobre las que descansa el concepto genuino de la predicación sagrada:",
       "it": "Benedetto XV nell’enciclica Humani Generis Redemptionem espone quattro idee fondamentali, sulle quali poggia il concetto genuino della sacra predicazione:",
       "fr": "Benoît XV, dans l’encyclique Humani Generis Redemptionem, expose quatre idées fondamentales sur lesquelles repose la notion authentique de la prédication sacrée :",
-      "en": "Benedict XV, in the encyclical Humani Generis Redemptionem, sets forth four fundamental ideas on which the genuine concept of sacred preaching rests:"
+      "en": "Benedict XV, in the encyclical Humani Generis Redemptionem, sets forth four fundamental ideas on which the genuine concept of sacred preaching rests:",
+      "de": "Benedikt XV. legt in der Enzyklika Humani Generis Redemptionem vier grundlegende Gedanken dar, auf denen der echte Begriff der heiligen Predigt beruht:"
      },
      "year": {
       "first": 2015,
