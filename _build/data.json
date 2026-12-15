@@ -6224,14 +6224,10 @@
       ]
      },
      "year": {
-      "first": "2026",
+      "first": "2021",
       "this": "2026"
      },
      "leaves": {
-      "es": {
-       "dir": "iure/hojas/el-principio-de-subsidiariedad/es",
-       "n": 38
-      },
       "it": {
        "dir": "iure/hojas/el-principio-de-subsidiariedad/it",
        "n": 38
@@ -6247,6 +6243,10 @@
       "de": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/de",
        "n": 41
+      },
+      "es": {
+       "dir": "iure/hojas/le-principe-de-subsidiarite/es",
+       "n": 38
       }
      }
     }
@@ -6407,6 +6407,12 @@
      "year": {
       "first": 2004,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/constituciones/es",
+       "n": 138
+      }
      }
     },
     {
@@ -6524,6 +6530,12 @@
      "year": {
       "first": 2015,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-anuncio-palabra/es",
+       "n": 45
+      }
      }
     },
     {
@@ -6665,6 +6677,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-aspirantado/es",
+       "n": 62
+      }
      }
     },
     {
@@ -6742,6 +6760,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-casas-acogida/es",
+       "n": 46
+      }
      }
     },
     {
@@ -6835,6 +6859,12 @@
      "year": {
       "first": 2015,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-colegios/es",
+       "n": 60
+      }
      }
     },
     {
@@ -6896,6 +6926,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-direccion-espiritual/es",
+       "n": 28
+      }
      }
     },
     {
@@ -6965,6 +7001,12 @@
      "year": {
       "first": 2015,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-ecumenismo/es",
+       "n": 46
+      }
      }
     },
     {
@@ -7094,6 +7136,12 @@
      "year": {
       "first": 2015,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-formacion-intelectual/es",
+       "n": 43
+      }
      }
     },
     {
@@ -7219,6 +7267,12 @@
      "year": {
       "first": 2017,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-formacion-permanente/es",
+       "n": 38
+      }
      }
     },
     {
@@ -7316,6 +7370,12 @@
      "year": {
       "first": 2015,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-gobierno/es",
+       "n": 49
+      }
      }
     },
     {
@@ -7385,6 +7445,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-liturgia/es",
+       "n": 43
+      }
      }
     },
     {
@@ -7490,6 +7556,12 @@
      "year": {
       "first": 2015,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-mision-ad-gentes/es",
+       "n": 57
+      }
      }
     },
     {
@@ -7599,6 +7671,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-noviciado/es",
+       "n": 75
+      }
      }
     },
     {
@@ -7720,6 +7798,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-obras-misericordia/es",
+       "n": 142
+      }
      }
     },
     {
@@ -7817,6 +7901,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-oratorio/es",
+       "n": 59
+      }
      }
     },
     {
@@ -7994,6 +8084,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-parroquias/es",
+       "n": 52
+      }
      }
     },
     {
@@ -8291,6 +8387,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-rama-oriental/es",
+       "n": 81
+      }
      }
     },
     {
@@ -8396,6 +8498,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-tercera-orden/es",
+       "n": 233
+      }
      }
     },
     {
@@ -8537,6 +8645,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-vida-consagrada/es",
+       "n": 149
+      }
      }
     },
     {
@@ -8690,6 +8804,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-vida-fraterna/es",
+       "n": 43
+      }
      }
     },
     {
@@ -8771,6 +8891,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/directorio-vocaciones/es",
+       "n": 46
+      }
      }
     },
     {
@@ -8852,6 +8978,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/reglamento-administracion/es",
+       "n": 26
+      }
      }
     },
     {
@@ -8965,6 +9097,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/reglamento-liturgia/es",
+       "n": 151
+      }
      }
     },
     {
@@ -9005,6 +9143,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/reglamento-cartas-annuas/es",
+       "n": 10
+      }
      }
     },
     {
@@ -9054,6 +9198,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/reglamento-medios-comunicacion/es",
+       "n": 18
+      }
      }
     },
     {
@@ -9111,6 +9261,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/reglamento-vehiculos/es",
+       "n": 10
+      }
      }
     },
     {
@@ -9168,6 +9324,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/instructivo-secretaria/es",
+       "n": 23
+      }
      }
     },
     {
@@ -9225,6 +9387,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/lineamientos-menores/es",
+       "n": 22
+      }
      }
     },
     {
@@ -9278,6 +9446,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/ratio-formacion-permanente/es",
+       "n": 20
+      }
      }
     },
     {
@@ -9343,6 +9517,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/praxis-administrativa/es",
+       "n": 67
+      }
      }
     },
     {
@@ -9556,6 +9736,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/regla-monastica/es",
+       "n": 101
+      }
      }
     },
     {
@@ -9621,6 +9807,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/coloquio/es",
+       "n": 18
+      }
      }
     },
     {
@@ -9702,6 +9894,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/instruccion-consejo-local/es",
+       "n": 13
+      }
      }
     },
     {
@@ -9771,6 +9969,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/instruccion-consejos-provinciales/es",
+       "n": 32
+      }
      }
     },
     {
@@ -9876,6 +10080,12 @@
      "year": {
       "first": 2016,
       "this": 2026
+     },
+     "leaves": {
+      "es": {
+       "dir": "documenta/hojas/conclusiones-iv-cgo/es",
+       "n": 39
+      }
      }
     }
    ]
