@@ -7034,37 +7034,43 @@
       "es": "constituciones",
       "it": "costituzioni-ssvm",
       "fr": "constitutions-ssvm",
-      "en": "constitutions-ssvm"
+      "en": "constitutions-ssvm",
+      "de": "konstitutionen-ssvm"
      },
      "title": {
       "es": "Constituciones",
       "it": "Costituzioni",
       "fr": "Constitutions",
-      "en": "Constitutions"
+      "en": "Constitutions",
+      "de": "Konstitutionen"
      },
      "subtitle": {
       "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará",
       "it": "dell’Istituto delle Serve del Signore e della Vergine di Matará",
       "fr": "de l’Institut des Servantes du Seigneur et de la Vierge de Matará",
-      "en": "of the Institute of the Servants of the Lord and of the Virgin of Matará"
+      "en": "of the Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará"
      },
      "pdf": {
       "es": "documenta/pdf/Constituciones-SSVM-ES.pdf",
       "it": "documenta/pdf/Costituzioni-SSVM-IT.pdf",
       "fr": "documenta/pdf/Constitutions-SSVM-FR.pdf",
-      "en": "documenta/pdf/Constitutions-SSVM-EN.pdf"
+      "en": "documenta/pdf/Constitutions-SSVM-EN.pdf",
+      "de": "documenta/pdf/Konstitutionen-SSVM-DE.pdf"
      },
      "pages": {
       "es": 140,
       "it": 139,
       "fr": 144,
-      "en": 141
+      "en": 141,
+      "de": 149
      },
      "cover": {
       "es": "documenta/img/constituciones-es.jpg",
       "it": "documenta/img/constituciones-it.jpg",
       "fr": "documenta/img/constituciones-fr.jpg",
-      "en": "documenta/img/constituciones-en.jpg"
+      "en": "documenta/img/constituciones-en.jpg",
+      "de": "documenta/img/constituciones-de.jpg"
      },
      "toc": {
       "es": [
@@ -7250,13 +7256,60 @@
         "",
         "Part XI — Obligation to observe the constitutions"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Teil I — Einführung"
+       ],
+       [
+        "",
+        "Teil II — Wesen und zweck des instituts"
+       ],
+       [
+        "",
+        "Teil III — Spiritualität"
+       ],
+       [
+        "",
+        "Teil IV — Geweihtes leben"
+       ],
+       [
+        "",
+        "Teil V — Gemeinschaftsleben"
+       ],
+       [
+        "",
+        "Teil VI — Apostolat"
+       ],
+       [
+        "",
+        "Teil VII — Ausbildung der mitglieder"
+       ],
+       [
+        "",
+        "Teil VIII — Leitung des instituts"
+       ],
+       [
+        "",
+        "Teil IX — Verwaltung der güter"
+       ],
+       [
+        "",
+        "Teil X — Trennung vom institut"
+       ],
+       [
+        "",
+        "Teil XI — Die verpflichtung, die konstitutionen zu beobachten"
+       ]
       ]
      },
      "excerpt": {
       "es": "Confesamos que Dios es el Señor y Padre de todas las cosas, principio y fin de todas ellas, que su Hijo Jesucristo Nuestro Señor se encarnó, murió y resucitó para salvar a todos los hombres, que el Espíritu Santo es Señor y dador de vida y que, para gloria de la Trinidad Santísima, mayor manifestación del Verbo Encarnado y honra de la Iglesia fundada por Cristo que “permanece en la Iglesia Católica gobernada por el sucesor de Pedro y los Obispos en comunión con él”, queremos dar el “testimonio de que el mundo no puede ser transformado ni ofrecido a Dios sin el espíritu de las bienaventuranzas”. Pedimos a la Santísima Virgen María nos alcance la gracia de perseverar en este propósito hasta la muerte.",
       "it": "Confessiamo che Dio è il Signore e Padre di tutte le cose, principio e fine di tutte esse, che suo Figlio Gesù Cristo Nostro Signore si è incarnato, è morto ed è risorto per salvare tutti gli uomini, che lo Spirito Santo è Signore e dà la vita e che, per la gloria della Santissima Trinità, per una maggiore manifestazione del Verbo Incarnato e ad onore della Chiesa fondata da Cristo, che “sussiste nella Chiesa cattolica, governata dal successore di Pietro e dai Vescovi in comunione con lui”, vogliamo dare la “testimonianza che il mondo non può essere trasfigurato e offerto a Dio senza lo spirito delle beatitudini”. Chiediamo alla Santissima Vergine Maria di ottenerci la grazia di perseverare in questo proposito fino alla morte.",
       "fr": "Nous confessons que Dieu est le Seigneur et le Père de toutes choses, principe et fin de toutes choses, que son Fils Jésus-Christ Notre-Seigneur s’est incarné, est mort et ressuscité pour sauver tous les hommes, que l’Esprit Saint est Seigneur et qu’il donne la vie, et que, pour la gloire de la Très Sainte Trinité, pour une plus grande manifestation du Verbe Incarné et pour l’honneur de l’Église fondée par le Christ, qui « subsiste dans l’Église catholique gouvernée par le successeur de Pierre et les Évêques en communion avec lui », nous voulons rendre le « témoignage que le monde ne peut être transfiguré et offert à Dieu sans l’esprit des béatitudes ». Nous demandons à la Très Sainte Vierge Marie de nous obtenir la grâce de persévérer dans ce propos jusqu’à la mort.",
-      "en": "We profess that God is the Lord and Father of all things, the beginning and end of everything; that His Son, Our Lord Jesus Christ, was made flesh, died, and rose from the dead to save all men; and that the Holy Spirit is the Lord and giver of life. For the glory of the Holy Trinity, for a greater manifestation of the Incarnate Word, and for the honor of the Church founded by Christ which “subsists in the Catholic Church which is governed by the successor of Peter and by the bishops in communion with him,” we want to give “testimony that the world can neither be transfigured nor offered to God without the spirit of the beatitudes.” We ask the Blessed Virgin Mary to grant us the grace to persevere in this purpose until death."
+      "en": "We profess that God is the Lord and Father of all things, the beginning and end of everything; that His Son, Our Lord Jesus Christ, was made flesh, died, and rose from the dead to save all men; and that the Holy Spirit is the Lord and giver of life. For the glory of the Holy Trinity, for a greater manifestation of the Incarnate Word, and for the honor of the Church founded by Christ which “subsists in the Catholic Church which is governed by the successor of Peter and by the bishops in communion with him,” we want to give “testimony that the world can neither be transfigured nor offered to God without the spirit of the beatitudes.” We ask the Blessed Virgin Mary to grant us the grace to persevere in this purpose until death.",
+      "de": "Wir bekennen, dass Gott der Herr und Vater aller Dinge ist, ihr Ursprung und ihr Ziel; dass sein Sohn Jesus Christus, unser Herr, Mensch geworden, gestorben und auferstanden ist, um alle Menschen zu retten; dass der Heilige Geist Herr ist und lebendig macht; und zur Ehre der Heiligsten Dreifaltigkeit, zur größeren Offenbarung des Inkarnierten Wortes und zur Ehre der von Christus gegründeten Kirche, die „verwirklicht ist in der katholischen Kirche, die vom Nachfolger Petri und von den Bischöfen in Gemeinschaft mit ihm geleitet wird“, wollen wir das „Zeugnis dafür geben, dass die Welt nicht ohne den Geist der Seligpreisungen verwandelt und Gott dargebracht werden kann“. Wir bitten die allerseligste Jungfrau Maria, uns die Gnade zu erlangen, in diesem Vorsatz bis zum Tod auszuharren."
      },
      "year": {
       "first": 2004,
