@@ -6251,6 +6251,3581 @@
      }
     }
    ]
+  },
+  {
+   "id": "documenta",
+   "kind": "documenta",
+   "name": "Documenta SSVM",
+   "short": "Documenta SSVM",
+   "color": "#7E5A1C",
+   "logo": "assets/img/documenta-logo-web.svg",
+   "logo_size": [
+    323.8,
+    63.6
+   ],
+   "desc": {
+    "es": "Textos del derecho propio del Instituto Servidoras del Señor y de la Virgen de Matará: Constituciones, directorios, reglamentos y otros documentos, en su texto original y en traducción.",
+    "it": "Testi del diritto proprio dell’Istituto Serve del Signore e della Vergine di Matará: Costituzioni, direttori, regolamenti e altri documenti, nel testo originale e in traduzione.",
+    "fr": "Textes du droit propre de l’Institut des Servantes du Seigneur et de la Vierge de Matará : Constitutions, directoires, règlements et autres documents, dans leur texte original et en traduction.",
+    "en": "Texts of the proper law of the Institute of the Servants of the Lord and the Virgin of Matará: Constitutions, directories, regulations and other documents, in the original text and in translation.",
+    "de": "Texte des Eigenrechts des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará: Konstitutionen, Direktorien, Ordnungen und weitere Dokumente, im Originaltext und in Übersetzung."
+   },
+   "items": [
+    {
+     "num": "I",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "constituciones",
+     "slug": {
+      "es": "constituciones"
+     },
+     "title": {
+      "es": "Constituciones"
+     },
+     "subtitle": {
+      "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará"
+     },
+     "pdf": {
+      "es": "documenta/pdf/Constituciones-SSVM-ES.pdf"
+     },
+     "pages": {
+      "es": 140
+     },
+     "cover": {
+      "es": "documenta/img/constituciones-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Parte i — introducción"
+       ],
+       [
+        "",
+        "Parte II — naturaleza y fin del instituto"
+       ],
+       [
+        "",
+        "Parte III — espiritualidad"
+       ],
+       [
+        "",
+        "Parte IV — vida consagrada"
+       ],
+       [
+        "",
+        "Parte v — vida comunitaria"
+       ],
+       [
+        "",
+        "Parte vi — apostolado"
+       ],
+       [
+        "",
+        "Parte vii — formación de los miembros"
+       ],
+       [
+        "",
+        "Parte viii — gobierno del instituto"
+       ],
+       [
+        "",
+        "Parte ix — administración de bienes"
+       ],
+       [
+        "",
+        "Parte x — separación del instituto"
+       ],
+       [
+        "",
+        "Parte xi — la obligación de observar las constituciones"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "AG Decreto sobre la actividad misionera de la Iglesia Ad gentes divinitus, 1965."
+     },
+     "year": {
+      "first": 2004,
+      "this": 2026
+     }
+    },
+    {
+     "num": "II",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-anuncio-palabra"
+     },
+     "title": {
+      "es": "Directorio de Anuncio de la Palabra de Dios"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf"
+     },
+     "pages": {
+      "es": 47
+     },
+     "cover": {
+      "es": "documenta/img/directorio-anuncio-palabra-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. La predicación cristiana"
+       ],
+       [
+        "",
+        "2. La palabra de dios"
+       ],
+       [
+        "",
+        "La verdad de la sagrada escritura"
+       ],
+       [
+        "",
+        "La autoridad de la sagrada escritura"
+       ],
+       [
+        "",
+        "La utilidad de la sagrada escritura"
+       ],
+       [
+        "",
+        "Ilumina el entendimiento"
+       ],
+       [
+        "",
+        "Inflama el corazón"
+       ],
+       [
+        "",
+        "Da vigor al alma"
+       ],
+       [
+        "",
+        "3. Los fines del anuncio"
+       ],
+       [
+        "",
+        "4. Valor del anuncio"
+       ],
+       [
+        "",
+        "5. Materia del anuncio"
+       ],
+       [
+        "",
+        "6. El anunciante"
+       ],
+       [
+        "",
+        "San gregorio magno"
+       ],
+       [
+        "",
+        "San luis maría grignion de montfort"
+       ],
+       [
+        "",
+        "San antonio maría claret"
+       ],
+       [
+        "",
+        "San pío x"
+       ],
+       [
+        "",
+        "7. Características del anuncio"
+       ],
+       [
+        "",
+        "8. Obstáculos al anuncio"
+       ],
+       [
+        "",
+        "9. Tiempos y medios"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Benedicto XV en la encíclica Humani Generis Redemptionem expone cuatro ideas fundamentales, sobre las que descansa el concepto genuino de la predicación sagrada:"
+     },
+     "year": {
+      "first": 2015,
+      "this": 2026
+     }
+    },
+    {
+     "num": "III",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-aspirantado"
+     },
+     "title": {
+      "es": "Directorio de Aspirantado"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Aspirantado-ES.pdf"
+     },
+     "pages": {
+      "es": 64
+     },
+     "cover": {
+      "es": "documenta/img/directorio-aspirantado-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Necesidad y naturaleza del aspirantado"
+       ],
+       [
+        "",
+        "La formación en el aspirantado"
+       ],
+       [
+        "",
+        "1. Vida espiritual y litúrgica"
+       ],
+       [
+        "",
+        "2. Formación en la virtud"
+       ],
+       [
+        "",
+        "Los medios"
+       ],
+       [
+        "",
+        "El colegio"
+       ],
+       [
+        "",
+        "Otras actividades intelectuales y culturales"
+       ],
+       [
+        "",
+        "La música"
+       ],
+       [
+        "",
+        "El teatro"
+       ],
+       [
+        "",
+        "Consecuencia del descuido de la formación de"
+       ],
+       [
+        "",
+        "La voluntad"
+       ],
+       [
+        "",
+        "Los medios"
+       ],
+       [
+        "",
+        "Algunas virtudes para destacar"
+       ],
+       [
+        "",
+        "3. Vida comunitaria"
+       ],
+       [
+        "",
+        "4. El apostolado"
+       ],
+       [
+        "",
+        "La comunidad del aspirantado"
+       ],
+       [
+        "",
+        "1. Los formadores"
+       ],
+       [
+        "",
+        "Oficios de la superiora"
+       ],
+       [
+        "",
+        "2. Las bedeles"
+       ],
+       [
+        "",
+        "Algunos oficios de las bedeles"
+       ],
+       [
+        "",
+        "3. El consejero espiritual"
+       ],
+       [
+        "",
+        "4. El director espiritual"
+       ],
+       [
+        "",
+        "5. Las aspirantes"
+       ],
+       [
+        "",
+        "6. Algunos principios del método"
+       ],
+       [
+        "",
+        "Preventivo útiles para las formadoras y colaboradoras"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La Iglesia siempre ha velado por las vocaciones. Ha rezado pidiéndolas, las ha fomentado y ayudado a discernir y a fortalecer."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "IV",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-casas-acogida"
+     },
+     "title": {
+      "es": "Directorio de Casas de Acogida para jóvenes"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Casas-de-Acogida-para-jovenes-ES.pdf"
+     },
+     "pages": {
+      "es": 48
+     },
+     "cover": {
+      "es": "documenta/img/directorio-casas-acogida-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. Naturaleza y finalidad de las casas de"
+       ],
+       [
+        "",
+        "2. Principios fundamentales en la formación"
+       ],
+       [
+        "",
+        "3. Ámbitos de la formación"
+       ],
+       [
+        "",
+        "4. La comunidad de las casas de acogida para"
+       ],
+       [
+        "",
+        "5. Seguimiento de las jóvenes después de su"
+       ],
+       [
+        "",
+        "6. Disciplina interna"
+       ],
+       [
+        "",
+        "Anexos"
+       ],
+       [
+        "",
+        "Modelo de compromiso de residencia para jóvenes (mayores de edad)"
+       ],
+       [
+        "",
+        "Acta de pedido de salida voluntaria modelo (mayores de edad)"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Estamos convencidas de la importancia que tiene la guía y la conducción de la juventud, en especial de las jóvenes abandonadas. Es al mismo Jesús a quien queremos servir en cada una de las jóvenes que se nos confían: Aquello que hicisteis por estos mis humildes pequeños, por Mí lo hicisteis (Mt 25,40). Por esto buscamos darles los medios necesarios para un sano desarrollo humano en orden a la salvación de sus almas."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "VI",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-colegios"
+     },
+     "title": {
+      "es": "Directorio de Colegios"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf"
+     },
+     "pages": {
+      "es": 62
+     },
+     "cover": {
+      "es": "documenta/img/directorio-colegios-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Misión salvífica de la iglesia"
+       ],
+       [
+        "",
+        "Educación integral"
+       ],
+       [
+        "",
+        "Educación sobrenatural"
+       ],
+       [
+        "",
+        "Educación natural"
+       ],
+       [
+        "",
+        "La familia (en cuanto a su naturaleza y desafíos en la actualidad)"
+       ],
+       [
+        "",
+        "La sociedad civil (problemas actuales)"
+       ],
+       [
+        "",
+        "La escuela católica"
+       ],
+       [
+        "",
+        "Naturaleza de la escuela católica"
+       ],
+       [
+        "",
+        "2. La educación en nuestro instituto"
+       ],
+       [
+        "",
+        "Personal del colegio y sus funciones"
+       ],
+       [
+        "",
+        "Conclusión"
+       ],
+       [
+        "",
+        "Anexo de gobierno"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Dicen nuestras Constituciones: “Queremos, como fin específico y singular, dedicarnos a la evangelización de la cultura, es decir, trabajar para ‘transformar con la fuerza del Evangelio los criterios de juicio, los valores determinantes, los puntos de interés, las líneas de pensamiento, las fuentes inspiradoras, los modelos de vida de la humanidad’; ‘para que estén imbuidos de la fuerza del Evangelio, los modos de pensar, los criterios de juicio, las normas de acción’”."
+     },
+     "year": {
+      "first": 2015,
+      "this": 2026
+     }
+    },
+    {
+     "num": "VII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-direccion-espiritual"
+     },
+     "title": {
+      "es": "Directorio de Dirección Espiritual"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Direccion-Espiritual-ES.pdf"
+     },
+     "pages": {
+      "es": 30
+     },
+     "cover": {
+      "es": "documenta/img/directorio-direccion-espiritual-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Fundamento y naturaleza teológica de la"
+       ],
+       [
+        "",
+        "2. Modo de hacer dirección espiritual"
+       ],
+       [
+        "",
+        "3. Objeto de la dirección espiritual"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Ha sido siempre costumbre en la Iglesia el crecer a la sombra de los Apóstoles, de los padres del desierto, de los santos, de los hombres espirituales. No menos en nuestro tiempo la Iglesia recomienda la práctica de la dirección espiritual."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "VIII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-ecumenismo"
+     },
+     "title": {
+      "es": "Directorio de Ecumenismo"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Ecumenismo-ES.pdf"
+     },
+     "pages": {
+      "es": 48
+     },
+     "cover": {
+      "es": "documenta/img/directorio-ecumenismo-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Noción católica de ecumenismo"
+       ],
+       [
+        "",
+        "El fundamento"
+       ],
+       [
+        "",
+        "La certeza"
+       ],
+       [
+        "",
+        "El objeto de la esperanza de la iglesia"
+       ],
+       [
+        "",
+        "2. El ejercicio del ecumenismo"
+       ],
+       [
+        "",
+        "3. Falsas concepciones sobre el ecumenismo"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El misterio de la Iglesia se sitúa en el misterio de sabiduría y de la bondad de Dios, que atrae a toda la familia humana e incluso a la creación entera a la unidad hacia Él."
+     },
+     "year": {
+      "first": 2015,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XI",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-formacion-intelectual"
+     },
+     "title": {
+      "es": "Directorio de Formación intelectual"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Formacion-intelectual-ES.pdf"
+     },
+     "pages": {
+      "es": 45
+     },
+     "cover": {
+      "es": "documenta/img/directorio-formacion-intelectual-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. El estudio"
+       ],
+       [
+        "",
+        "2. Las virtudes para la adquisición"
+       ],
+       [
+        "",
+        "De la verdad"
+       ],
+       [
+        "",
+        "3. La tarea intelectual"
+       ],
+       [
+        "",
+        "4. El plan de formación"
+       ],
+       [
+        "",
+        "La sagrada escritura"
+       ],
+       [
+        "",
+        "El magisterio"
+       ],
+       [
+        "",
+        "La sagrada teología"
+       ],
+       [
+        "",
+        "Cultura general"
+       ],
+       [
+        "",
+        "Las lenguas"
+       ],
+       [
+        "",
+        "Noviciado"
+       ],
+       [
+        "",
+        "Estudiantado"
+       ],
+       [
+        "",
+        "La formación intelectual dentro de la formación permanente"
+       ],
+       [
+        "",
+        "Los estudios de postgrado:"
+       ],
+       [
+        "",
+        "Los grupos de estudio"
+       ],
+       [
+        "",
+        "Mensuales"
+       ],
+       [
+        "",
+        "Quaestiones disputatae"
+       ],
+       [
+        "",
+        "Jornadas tomistas"
+       ],
+       [
+        "",
+        "Juegos florales"
+       ],
+       [
+        "",
+        "Otras actividades"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Tanto el período de formación inicial de la religiosa (noviciado y estudiantado) como la formación permanente (licenciatura, doctorado y posteriores estudios personales), implican un amplio y profundo trabajo de desarrollo intelectual, que debe estar en perfecto equilibrio con el desarrollo moral y afectivo (virtudes morales y educación de la afectividad) y con el espiritual (vida teologal)."
+     },
+     "year": {
+      "first": 2015,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-formacion-permanente"
+     },
+     "title": {
+      "es": "Directorio de Formación permanente"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf"
+     },
+     "pages": {
+      "es": 40
+     },
+     "cover": {
+      "es": "documenta/img/directorio-formacion-permanente-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. Naturaleza de la formación permanente"
+       ],
+       [
+        "",
+        "Continua conversión"
+       ],
+       [
+        "",
+        "Renovación de la llamada"
+       ],
+       [
+        "",
+        "Garantías de perseverancia en la fidelidad"
+       ],
+       [
+        "",
+        "2. Razones de la formación permanente"
+       ],
+       [
+        "",
+        "Razones teológicas"
+       ],
+       [
+        "",
+        "Razones pastorales"
+       ],
+       [
+        "",
+        "Razones humanas"
+       ],
+       [
+        "",
+        "3. Dimensiones y contenido de la formación permanente"
+       ],
+       [
+        "",
+        "Dimensión espiritual"
+       ],
+       [
+        "",
+        "Dimensión humana y fraterna"
+       ],
+       [
+        "",
+        "Dimensión pastoral"
+       ],
+       [
+        "",
+        "Dimensión intelectual"
+       ],
+       [
+        "",
+        "Dimensión del carisma"
+       ],
+       [
+        "",
+        "4. Tiempos de la formación permanente"
+       ],
+       [
+        "",
+        "En cualquier período de la vida"
+       ],
+       [
+        "",
+        "Tiempos fuertes de la formación continua"
+       ],
+       [
+        "",
+        "5. Responsables de la formación permanente"
+       ],
+       [
+        "",
+        "Las superioras"
+       ],
+       [
+        "",
+        "El instituto"
+       ],
+       [
+        "",
+        "Las religiosas"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "“Aspiramos a formar para la Iglesia Católica religiosas (…) deseosas de la formación permanente”. El “ansia de crecer”, debe caracterizar nuestras religiosas, a imitación de Cristo, que crecía en sabiduría, edad y gracia (Lc 2,52), convencidas de que es posible donarse en mayor plenitud e intensidad, bajo la acción del Espíritu Santo: “¡Vosotros no solamente tenéis una historia gloriosa que recordar y contar, sino una gran historia que construir! Poned los ojos en el futuro, hacia el que el Espíritu os impulsa para seguir haciendo con vosotros grandes cosas”."
+     },
+     "year": {
+      "first": 2017,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XIII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-gobierno"
+     },
+     "title": {
+      "es": "Directorio de Gobierno"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Gobierno-ES.pdf"
+     },
+     "pages": {
+      "es": 51
+     },
+     "cover": {
+      "es": "documenta/img/directorio-gobierno-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "El oficio sagrado de gobernar"
+       ],
+       [
+        "",
+        "1. De los capítulos generales"
+       ],
+       [
+        "",
+        "De la elección de las delegadas al capítulo general"
+       ],
+       [
+        "",
+        "De la celebración del capítulo general"
+       ],
+       [
+        "",
+        "2. De las conferencias generales"
+       ],
+       [
+        "",
+        "3. Del gobierno general"
+       ],
+       [
+        "",
+        "4. Del gobierno provincial"
+       ],
+       [
+        "",
+        "5. De las visitas canónicas"
+       ],
+       [
+        "",
+        "6. De las comunidades locales"
+       ],
+       [
+        "",
+        "7. Rama contemplativa"
+       ],
+       [
+        "",
+        "8. Rama masculina"
+       ],
+       [
+        "",
+        "9. Tercera orden"
+       ],
+       [
+        "",
+        "10. Junta coordinadora general"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del Instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad."
+     },
+     "year": {
+      "first": 2015,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XIV",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-liturgia"
+     },
+     "title": {
+      "es": "Directorio de Liturgia"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Liturgia-ES.pdf"
+     },
+     "pages": {
+      "es": 45
+     },
+     "cover": {
+      "es": "documenta/img/directorio-liturgia-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. La participación litúrgica"
+       ],
+       [
+        "",
+        "2. Palabras y gestos"
+       ],
+       [
+        "",
+        "3. Otras celebraciones litúrgicas"
+       ],
+       [
+        "",
+        "4. Diversos ritos y culturas"
+       ],
+       [
+        "",
+        "5. Formación permanente"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La finalidad de este Directorio no es la de hacer teología litúrgica, ni sustituir ninguna rúbrica aprobada; sino, en la medida de lo posible, marcar un “estilo” de celebraciones sacrales dignas, sobrias, solemnes, con ritmo litúrgico, fáusticas, vivas, fieles y creativas… No triviales ni superficialmente bullangueras, no secularizadas ni desacralizadas, no chabacanas ni pueriles, no aparatosas ni acartonadas. Y, además, por este Directorio queremos remarcar la importancia, no sólo cultual sino también educativa, que debe tener la Sagrada Liturgia en nuestra Familia Religiosa."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XV",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-mision-ad-gentes"
+     },
+     "title": {
+      "es": "Directorio de Misiones Ad Gentes"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Misiones-Ad-Gentes-ES.pdf"
+     },
+     "pages": {
+      "es": 59
+     },
+     "cover": {
+      "es": "documenta/img/directorio-mision-ad-gentes-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Naturaleza, origen y fin"
+       ],
+       [
+        "",
+        "De la misión ad gentes"
+       ],
+       [
+        "",
+        "2. El espíritu santo, alma de la misión"
+       ],
+       [
+        "",
+        "3. Los destinatarios de la evangelización"
+       ],
+       [
+        "",
+        "Ámbitos territoriales"
+       ],
+       [
+        "",
+        "De la misión"
+       ],
+       [
+        "",
+        "4. Objetivos primordiales"
+       ],
+       [
+        "",
+        "5. Los misioneros"
+       ],
+       [
+        "",
+        "Que seamos servidores de la verdad"
+       ],
+       [
+        "",
+        "Animados por el amor"
+       ],
+       [
+        "",
+        "Con el fervor de los santos"
+       ],
+       [
+        "",
+        "Cada uno según su condición y capacidad"
+       ],
+       [
+        "",
+        "Cooperación y animación misionera"
+       ],
+       [
+        "",
+        "6. María, modelo del misionero"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "“Cristo resucitado, como indican los cuatro evangelistas, nos da el mandato de la misión: Como el Padre me envió, así os envío yo (Jn 20,21)… Para no ser esquivos a la aventura misionera, y mover a otros muchos a ella, hay que tener algo de poeta, ya que a los pueblos no los han movido más que los poetas, ¡y qué poeta más grande que Jesucristo!, ¡y qué poesía más grande que gritarnos: Navega mar adentro ¡Duc in altum! (Lc 5,4)… Es una invitación a realizar grandes obras, empresas extraordinarias donde hay mucho de aventura, de vértigo, de peligro, donde las olas sacuden la barca, el agua salada salpica el rostro, la proa va abriéndose paso por vez primera, donde no hay huellas y las referencias sólo son las estrellas, donde la quilla es sacudida por remolinos encontrados, las velas desplegadas reciben el furor del viento, los mástiles crujen… y el alma se estremece… ¡Mar adentro!, lejos […]"
+     },
+     "year": {
+      "first": 2015,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XVII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-noviciado"
+     },
+     "title": {
+      "es": "Directorio de Noviciados"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Noviciados-ES.pdf"
+     },
+     "pages": {
+      "es": 77
+     },
+     "cover": {
+      "es": "documenta/img/directorio-noviciado-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Naturaleza"
+       ],
+       [
+        "",
+        "2. Admisión al noviciado"
+       ],
+       [
+        "",
+        "3. Distintas etapas"
+       ],
+       [
+        "",
+        "4. Las formadoras"
+       ],
+       [
+        "",
+        "5. Contenidos y medios"
+       ],
+       [
+        "",
+        "De formación"
+       ],
+       [
+        "",
+        "Primer punto: doctrinal"
+       ],
+       [
+        "",
+        "Segundo punto: capítulo de faltas"
+       ],
+       [
+        "",
+        "Tercer punto: de orden práctico"
+       ],
+       [
+        "",
+        "6. Las novicias"
+       ],
+       [
+        "",
+        "7. Conclusión del noviciado"
+       ],
+       [
+        "",
+        "Anexo reglamento modelo para noviciado"
+       ],
+       [
+        "",
+        "Plan de estudios"
+       ],
+       [
+        "",
+        "Anexo al Reglamento"
+       ],
+       [
+        "",
+        "Horarios de la casa horario tentativo de postulantado"
+       ],
+       [
+        "",
+        "Horario tentativo de noviciado"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Cuando Santo Tomás habla de los consejos evangélicos insiste en el adverbio “totalmente” como distintivo entre consejos y preceptos. La historia de los apóstoles, los primeros religiosos, se abre con un relictis omnibus –dejadas todas las cosas–, que subraya el evangelio de San Lucas (cf. 5,11). El desvío hacia las cosas mundanas envenena el amor que debemos enderezar a Dios en toda su pureza. Siempre en esta vertiente negativa, ascética, de la vida religiosa, no hay más que una sola actitud: es necesario destruir totalmente el apego a las cosas del mundo; dicho en otros términos: el apego a las cosas terrenas frena el impulso hacia el ideal, impidiendo que el hombre se entregue totalmente al servicio de Dios. El"
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XVIII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-obras-misericordia"
+     },
+     "title": {
+      "es": "Directorio de Obras de misericordia"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf"
+     },
+     "pages": {
+      "es": 144
+     },
+     "cover": {
+      "es": "documenta/img/directorio-obras-misericordia-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Doctrina sobre la misericordia"
+       ],
+       [
+        "",
+        "2. Las obras de misericordia en las servidoras del señor y de la virgen de matará"
+       ],
+       [
+        "",
+        "3. Elementos sobre la “ciudad de la caridad”"
+       ],
+       [
+        "",
+        "Apéndice 1 otros elementos"
+       ],
+       [
+        "",
+        "Apéndice 2 la iglesia no tributaria es la que sirve a cristo"
+       ],
+       [
+        "",
+        "Anexo modelo de reglamento"
+       ],
+       [
+        "",
+        "La ciudad de la caridad"
+       ],
+       [
+        "",
+        "Trabajo con los ancianos desarrollo"
+       ],
+       [
+        "",
+        "Trabajo en hospitales"
+       ],
+       [
+        "",
+        "Trabajo en hogares de niños abandonados"
+       ],
+       [
+        "",
+        "Trabajo en hogar de niños"
+       ],
+       [
+        "",
+        "Trabajo en las guarderías infantiles"
+       ],
+       [
+        "",
+        "Elementos comunes"
+       ],
+       [
+        "",
+        "A las obras de misericordia"
+       ],
+       [
+        "",
+        "1. De la comunidad de religiosas"
+       ],
+       [
+        "",
+        "2. Del voluntariado social"
+       ],
+       [
+        "",
+        "3. Del trabajo con personal laico"
+       ],
+       [
+        "",
+        "4. Aspecto legal"
+       ],
+       [
+        "",
+        "5. Administración y economía"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "**1.* Dios es amor* (1Jn 4,16) y ama todo lo existente, ya que Dios crea todas las cosas por su voluntad, es decir, todo lo que tiene ser es querido por Dios y como amar no es otra cosa que desear el bien a alguien resulta evidente que todas las cosas existen porque Dios las ama."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XIX",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-oratorio"
+     },
+     "title": {
+      "es": "Directorio de Oratorio"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Oratorio-ES.pdf"
+     },
+     "pages": {
+      "es": 61
+     },
+     "cover": {
+      "es": "documenta/img/directorio-oratorio-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "El Oratorio"
+       ],
+       [
+        "",
+        "1. Naturaleza"
+       ],
+       [
+        "",
+        "2. Importancia"
+       ],
+       [
+        "",
+        "3. Fines del oratorio"
+       ],
+       [
+        "",
+        "4. Ambiente del oratorio"
+       ],
+       [
+        "",
+        "El fundamento: los valores eternos"
+       ],
+       [
+        "",
+        "La pedagogía de los novísimos"
+       ],
+       [
+        "",
+        "5. El juego en el sistema de don bosco"
+       ],
+       [
+        "",
+        "6. Cualidades de quienes trabajan en el oratorio"
+       ],
+       [
+        "",
+        "El espíritu oratoriano"
+       ],
+       [
+        "",
+        "1. Lugares y tiempos"
+       ],
+       [
+        "",
+        "2. Aplicaciones del espíritu oratoriano"
+       ],
+       [
+        "",
+        "Bibliografía recomendada para quienes ejercen el apostolado de los oratorios"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Afirman nuestras Constituciones que “sigue siendo muy actual el Oratorio”; se entiende, por lo dicho inmediatamente antes, que se trata del Oratorio “según el espíritu de San Felipe Neri y de San Juan Bosco”. Fue la primera institución educativa de este último y la de mayor importancia apostólica."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XX",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-parroquias"
+     },
+     "title": {
+      "es": "Directorio de Parroquias"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf"
+     },
+     "pages": {
+      "es": 54
+     },
+     "cover": {
+      "es": "documenta/img/directorio-parroquias-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. La vida religiosa en la parroquia"
+       ],
+       [
+        "",
+        "A. gobierno"
+       ],
+       [
+        "",
+        "B. las súbditas"
+       ],
+       [
+        "",
+        "Construir la comunidad"
+       ],
+       [
+        "",
+        "2. La vida pastoral"
+       ],
+       [
+        "",
+        "Todo trabajo parroquial debe estar informado"
+       ],
+       [
+        "",
+        "Por el espíritu religioso"
+       ],
+       [
+        "",
+        "Debe brotar y conducir a la unión con dios"
+       ],
+       [
+        "",
+        "Debe llevarse a cabo en unión con la iglesia"
+       ],
+       [
+        "",
+        "La práctica pastoral"
+       ],
+       [
+        "",
+        "3. Las almas a nosotras"
+       ],
+       [
+        "",
+        "Encomendadas"
+       ],
+       [
+        "",
+        "El niño"
+       ],
+       [
+        "",
+        "El joven"
+       ],
+       [
+        "",
+        "Los adultos"
+       ],
+       [
+        "",
+        "Los ancianos"
+       ],
+       [
+        "",
+        "Las vocaciones a la vida consagrada"
+       ],
+       [
+        "",
+        "Los esposos"
+       ],
+       [
+        "",
+        "Los ricos y los pobres"
+       ],
+       [
+        "",
+        "Los doctos y los ignorantes"
+       ],
+       [
+        "",
+        "Los profesionales"
+       ],
+       [
+        "",
+        "Los trabajadores en general"
+       ],
+       [
+        "",
+        "Los reclusos"
+       ],
+       [
+        "",
+        "Los enfermos"
+       ],
+       [
+        "",
+        "Los pecadores"
+       ],
+       [
+        "",
+        "Los inocentes"
+       ],
+       [
+        "",
+        "Conclusión"
+       ],
+       [
+        "",
+        "Anexo 1 la parroquia religiosa"
+       ],
+       [
+        "",
+        "Entendimiento entre los obispos y"
+       ],
+       [
+        "",
+        "Los superiores en la organización del apostolado de los religiosos"
+       ],
+       [
+        "",
+        "Cooperación en la acción apostólica bajo la guía del obispo (CIC, can. 680)."
+       ],
+       [
+        "",
+        "Encargo de obras y conferimiento de oficios (CIC, cc. 681 y 682)"
+       ],
+       [
+        "",
+        "Anexo 2 posible guía para tener en cuenta sobre el trabajo de las SSVM en una parroquia"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En el número 173 de las Constituciones se lee: “Atendiendo a los pedidos de Obispos, podrá aceptarse la ayuda en parroquias, preferentemente en zonas misioneras o más necesitadas”."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXI",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-rama-oriental"
+     },
+     "title": {
+      "es": "Directorio de la Rama oriental"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-la-Rama-oriental-ES.pdf"
+     },
+     "pages": {
+      "es": 83
+     },
+     "cover": {
+      "es": "documenta/img/directorio-rama-oriental-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Nota"
+       ],
+       [
+        "",
+        "Organización de las iglesias católicas orientales"
+       ],
+       [
+        "",
+        "Iglesias Patriarcales"
+       ],
+       [
+        "",
+        "Iglesias arzobispales mayores"
+       ],
+       [
+        "",
+        "Iglesias metropolitanas sui iuris"
+       ],
+       [
+        "",
+        "Otras iglesias orientales sui iuris"
+       ],
+       [
+        "",
+        "Iglesias con jerarquía propia"
+       ],
+       [
+        "",
+        "Iglesias sin jerarquía propia"
+       ],
+       [
+        "",
+        "Reseña histórica de algunas uniones con el Romano Pontífice CONCILIO DE LYON"
+       ],
+       [
+        "",
+        "Concilio de florencia"
+       ],
+       [
+        "",
+        "Unión de brest"
+       ],
+       [
+        "",
+        "Unión de uzhorod"
+       ],
+       [
+        "",
+        "La unión de la iglesia copta"
+       ],
+       [
+        "",
+        "Liturgia, ritos e Iglesias"
+       ],
+       [
+        "",
+        "Origen de los ritos"
+       ],
+       [
+        "",
+        "Origen de las Iglesias"
+       ],
+       [
+        "",
+        "Diferentes ritos e Iglesias católicas orientales"
+       ],
+       [
+        "",
+        "Ritos de Antioquía"
+       ],
+       [
+        "",
+        "Rito de siria occidental"
+       ],
+       [
+        "",
+        "Rito de siria oriental"
+       ],
+       [
+        "",
+        "Ritos bizantinos"
+       ],
+       [
+        "",
+        "Rito armenio"
+       ],
+       [
+        "",
+        "Rito bizantino"
+       ],
+       [
+        "",
+        "Ritos alejandrinos"
+       ],
+       [
+        "",
+        "Liturgia copta"
+       ],
+       [
+        "",
+        "Liturgia bizantina"
+       ],
+       [
+        "",
+        "Colosal evangelización de los Santos Cirilo y Metodio"
+       ],
+       [
+        "",
+        "Liturgia maronita"
+       ],
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Principios teológicos"
+       ],
+       [
+        "",
+        "2. Disciplina canónica y culto litúrgico"
+       ],
+       [
+        "",
+        "Observancia de los ritos"
+       ],
+       [
+        "",
+        "Conservación y estima del propio rito"
+       ],
+       [
+        "",
+        "Erección-supresión"
+       ],
+       [
+        "",
+        "Superiores mayores y jerarcas del lugar"
+       ],
+       [
+        "",
+        "Casas de vida contemplativa"
+       ],
+       [
+        "",
+        "Aspirantados"
+       ],
+       [
+        "",
+        "Postulantado"
+       ],
+       [
+        "",
+        "Noviciados"
+       ],
+       [
+        "",
+        "Estudiantado"
+       ],
+       [
+        "",
+        "Importancia del estudio de Santo Tomás para la formación según el Cardenal Slipyj"
+       ],
+       [
+        "",
+        "Formación permanente de las religiosas de la Iglesia oriental"
+       ],
+       [
+        "",
+        "Votos públicos"
+       ],
+       [
+        "",
+        "Profesión temporal"
+       ],
+       [
+        "",
+        "Profesión perpetua"
+       ],
+       [
+        "",
+        "Clausura"
+       ],
+       [
+        "",
+        "Hábito religioso"
+       ],
+       [
+        "",
+        "Exclaustración y salida"
+       ],
+       [
+        "",
+        "Expulsión del instituto"
+       ],
+       [
+        "",
+        "3. Aspectos pastorales y disciplina"
+       ],
+       [
+        "",
+        "Sacramental"
+       ],
+       [
+        "",
+        "Carisma propio"
+       ],
+       [
+        "",
+        "Selección de ministerios"
+       ],
+       [
+        "",
+        "De los bautizados acatólicos que llegan a la plena comunión con la iglesia católica"
+       ],
+       [
+        "",
+        "Las grandes migraciones fieles orientales confiados al cuidado"
+       ],
+       [
+        "",
+        "Pastoral de párrocos latinos"
+       ],
+       [
+        "",
+        "Apostolados con fieles latinos en territorios"
+       ],
+       [
+        "",
+        "Orientales"
+       ],
+       [
+        "",
+        "Apostolados con fieles orientales en"
+       ],
+       [
+        "",
+        "Territorios latinos"
+       ],
+       [
+        "",
+        "Con mayores"
+       ],
+       [
+        "",
+        "Relación con los metropolitas sui iuris"
+       ],
+       [
+        "",
+        "Relación con los obispos eparquiales"
+       ],
+       [
+        "",
+        "Relación con los exarcas"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Este Directorio consta de un largo preámbulo que no forma parte propiamente de la normativa, pero que es importante para entender el mundo oriental."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-tercera-orden"
+     },
+     "title": {
+      "es": "Directorio de Tercera Orden"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Tercera-Orden-ES.pdf"
+     },
+     "pages": {
+      "es": 235
+     },
+     "cover": {
+      "es": "documenta/img/directorio-tercera-orden-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Naturaleza y fin"
+       ],
+       [
+        "",
+        "2. Espiritualidad el misterio del verbo"
+       ],
+       [
+        "",
+        "El misterio del verbo encarnado"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "3. La vocación"
+       ],
+       [
+        "",
+        "4. Vida fraterna"
+       ],
+       [
+        "",
+        "5. Apostolado"
+       ],
+       [
+        "",
+        "6. Formación"
+       ],
+       [
+        "",
+        "7. Gobierno"
+       ],
+       [
+        "",
+        "Apéndice normas complementarias"
+       ],
+       [
+        "",
+        "1. Especificaciones sobre la naturaleza de la tercera orden secular"
+       ],
+       [
+        "",
+        "2. Los miembros de la tercera orden secular y la familia del verbo encarnado"
+       ],
+       [
+        "",
+        "3. La familia del verbo encarnado y los miembros de la tercera orden secular"
+       ],
+       [
+        "",
+        "Ritual"
+       ],
+       [
+        "",
+        "Apéndice 1"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Con el fin de dar una respuesta a las múltiples y polifacéticas “vocaciones, o sea a los diversos caminos espirituales y apostólicos que afectan a cada uno de los fieles laicos”, tal como nos urge insistentemente la Iglesia y el Papa, damos origen a la Tercera Orden Secular u orden laical de la Familia Religiosa del Verbo Encarnado."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXIII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-vida-consagrada"
+     },
+     "title": {
+      "es": "Directorio de Vida consagrada"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf"
+     },
+     "pages": {
+      "es": 151
+     },
+     "cover": {
+      "es": "documenta/img/directorio-vida-consagrada-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "Consagración religiosa"
+       ],
+       [
+        "",
+        "1. Naturaleza"
+       ],
+       [
+        "",
+        "2. Vida religiosa y santidad"
+       ],
+       [
+        "",
+        "3. Imitación de cristo"
+       ],
+       [
+        "",
+        "Los votos"
+       ],
+       [
+        "",
+        "1. Los votos en general"
+       ],
+       [
+        "",
+        "1. Voto"
+       ],
+       [
+        "",
+        "2. Consejos evangélicos"
+       ],
+       [
+        "",
+        "2."
+       ],
+       [
+        "",
+        "Los votos en particular"
+       ],
+       [
+        "",
+        "Caracteres particulares"
+       ],
+       [
+        "",
+        "De la consagración religiosa"
+       ],
+       [
+        "",
+        "1. Carácter cristologico"
+       ],
+       [
+        "",
+        "De la vida consagrada"
+       ],
+       [
+        "",
+        "2. Carácter trinitario"
+       ],
+       [
+        "",
+        "De la vida consagrada"
+       ],
+       [
+        "",
+        "3. Esposa de cristo"
+       ],
+       [
+        "",
+        "4. La esposa de cristo y la humanidad de jesús"
+       ],
+       [
+        "",
+        "5. La maternidad espiritual"
+       ],
+       [
+        "",
+        "Apostolado"
+       ],
+       [
+        "",
+        "Vida religiosa y carisma"
+       ],
+       [
+        "",
+        "1. Carismas de los institutos"
+       ],
+       [
+        "",
+        "2. Carisma de nuestro instituto"
+       ],
+       [
+        "",
+        "3. Algunos aspectos característicos"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En relación a la vida consagrada y a nuestra propia configuración espiritual como Instituto religioso, según el carisma recibido del Fundador, contamos en primer lugar y principalmente con las Constituciones y el Directorio de Espiritualidad, como fuentes escritas. En otro nivel, específicamente distinto pero complementario, contamos con los Directorios relativos a la formación correspondiente a un Instituto religioso: noviciados, estudiantados, formación intelectual; también los Directorios de gobierno, de vida fraterna en común, de evangelización de la cultura, etc."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXIV",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-vida-fraterna"
+     },
+     "title": {
+      "es": "Directorio de Vida fraterna en común"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf"
+     },
+     "pages": {
+      "es": 45
+     },
+     "cover": {
+      "es": "documenta/img/directorio-vida-fraterna-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. Necesidad e importancia"
+       ],
+       [
+        "",
+        "2. Naturaleza"
+       ],
+       [
+        "",
+        "De la vida comunitaria"
+       ],
+       [
+        "",
+        "3. Crecimiento"
+       ],
+       [
+        "",
+        "De la vida comunitaria"
+       ],
+       [
+        "",
+        "Dimensión comunitaria"
+       ],
+       [
+        "",
+        "De los consejos evangélicos"
+       ],
+       [
+        "",
+        "El carisma"
+       ],
+       [
+        "",
+        "La autoridad al servicio de la fraternidad"
+       ],
+       [
+        "",
+        "Los súbditos"
+       ],
+       [
+        "",
+        "Algunos miembros especiales"
+       ],
+       [
+        "",
+        "Medios sobrenaturales:"
+       ],
+       [
+        "",
+        "Espiritualidad y oración común"
+       ],
+       [
+        "",
+        "Medios naturales o humanos"
+       ],
+       [
+        "",
+        "La murmuración es una falta grave"
+       ],
+       [
+        "",
+        "Para la comunidad donde se vive"
+       ],
+       [
+        "",
+        "La murmuración es causa de infinidad de males"
+       ],
+       [
+        "",
+        "Medios para evitar la murmuración en la"
+       ],
+       [
+        "",
+        "Comunidad"
+       ],
+       [
+        "",
+        "4. Efectos de la vida comunitaria"
+       ],
+       [
+        "",
+        "En la iglesia particular"
+       ],
+       [
+        "",
+        "En la parroquia"
+       ],
+       [
+        "",
+        "Los movimientos eclesiales"
+       ],
+       [
+        "",
+        "La inserción en los ambientes populares"
+       ],
+       [
+        "",
+        "Pequeñas comunidades"
+       ],
+       [
+        "",
+        "Religiosos que viven solos"
+       ],
+       [
+        "",
+        "En los territorios de misión"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En nuestras Constituciones ponemos a la vida fraterna en común como una nota distintiva de nuestro Instituto, que lo vuelve peculiar: “Es justamente por la vida fraterna por la que nos mostramos, unidos en Cristo: todos vosotros sois uno en Cristo Jesús (Gal 3,28), como una Familia Religiosa peculiar…”."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXV",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "directorios",
+     "slug": {
+      "es": "directorio-vocaciones"
+     },
+     "title": {
+      "es": "Directorio de Vocaciones"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf"
+     },
+     "pages": {
+      "es": 48
+     },
+     "cover": {
+      "es": "documenta/img/directorio-vocaciones-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Los llamados"
+       ],
+       [
+        "",
+        "2. El llamado en sí"
+       ],
+       [
+        "",
+        "3. ¿Cómo llama dios?"
+       ],
+       [
+        "",
+        "4. Astutas objeciones"
+       ],
+       [
+        "",
+        "Engaños que afectan a la inteligencia"
+       ],
+       [
+        "",
+        "Engaños que más afectan a la voluntad"
+       ],
+       [
+        "",
+        "Engaños que más afectan a la sensibilidad"
+       ],
+       [
+        "",
+        "5. La perseverancia en la vocación"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La abundancia de vocaciones es algo que ha caracterizado a nuestra Familia Religiosa en los primeros años de vida. Hemos de ser conscientes de que es un don gratuito de Dios para nuestros Institutos, y en lo que nos es dado, tenemos que preguntarnos las razones del beneplácito divino, para responder con fidelidad. Pensamos que son:"
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXVI",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "reglamentos",
+     "slug": {
+      "es": "reglamento-administracion"
+     },
+     "title": {
+      "es": "Reglamento de Administración"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Reglamento-de-Administracion-ES.pdf"
+     },
+     "pages": {
+      "es": 28
+     },
+     "cover": {
+      "es": "documenta/img/reglamento-administracion-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Modo de vivir la pobreza"
+       ],
+       [
+        "",
+        "2. Administración de los bienes"
+       ],
+       [
+        "",
+        "3. Los informes económicos"
+       ],
+       [
+        "",
+        "4. Actos administrativos"
+       ],
+       [
+        "",
+        "5. Documentación"
+       ],
+       [
+        "",
+        "6. Diezmo"
+       ],
+       [
+        "",
+        "7. Bienhechores"
+       ],
+       [
+        "",
+        "Anexos de posibles modelos de: renuncia de bienes, testamento, cesión de administración, y de declaración."
+       ],
+       [
+        "",
+        "Anexo 2 protocolo para construcciones"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En el número 68 de nuestras Constituciones se dice que aspiramos a vivir más intensamente el cuarto grado de pobreza, es decir desprendiéndonos de todo, no sólo de los bienes materiales sino de todo cuanto no sea el mismo Dios. De modo que queremos vivir la perfecta pobreza, cada uno y todos como Congregación. Es importante resaltar el modo como, de hecho, nosotros vivimos la pobreza. Antiguamente las abadías y monasterios tenían en su poder grandes campos y propiedades de cuya renta vivían. Las órdenes mendicantes revolucionaron este aspecto, y abandonando estas propiedades vivían de la limosna de los fieles. Tal género de vida despertó la simpatía de los cristianos conquistando para Cristo muchas almas y suscitando gran admiración. Pero también como siempre ocurre despertó la envidia de muchos otros, de modo que estas órdenes que nacían fueron atacadas principalmente en el modo como […]"
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXVII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "reglamentos",
+     "slug": {
+      "es": "reglamento-liturgia"
+     },
+     "title": {
+      "es": "Reglamento de Liturgia"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Reglamento-de-Liturgia-ES.pdf"
+     },
+     "pages": {
+      "es": 153
+     },
+     "cover": {
+      "es": "documenta/img/reglamento-liturgia-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Normas generales para las celebraciones litúrgicas en nuestro instituto"
+       ],
+       [
+        "",
+        "2. El culto a la santísima eucaristía"
+       ],
+       [
+        "",
+        "3. La liturgia de las horas"
+       ],
+       [
+        "",
+        "4. De otras celebraciones litúrgicas"
+       ],
+       [
+        "",
+        "5. Solemnidades y celebraciones"
+       ],
+       [
+        "",
+        "6. Etapas de la vida religiosa en nuestro instituto: ceremonias propias"
+       ],
+       [
+        "",
+        "7. La liturgia en la rama contemplativa"
+       ],
+       [
+        "",
+        "8. Organización de la liturgia en nuestro instituto"
+       ],
+       [
+        "",
+        "Conclusión"
+       ],
+       [
+        "",
+        "Anexos"
+       ],
+       [
+        "",
+        "Guía para las ceremonias propias del instituto"
+       ],
+       [
+        "",
+        "Devocionario del instituto servidoras del señor y de la virgen de matará "
+       ],
+       [
+        "",
+        "Misa propia de nuestra señora de luján"
+       ],
+       [
+        "",
+        "Oficio propio de nuestra señora de luján –solemnidad–"
+       ],
+       [
+        "",
+        "Misa propia de san juan pablo II -memoria-"
+       ],
+       [
+        "",
+        "Oficio propio de san juan pablo II -memoria-"
+       ],
+       [
+        "",
+        "Subsidio para la atención de una religiosa servidora del señor y de la virgen de matará en los momentos de enfermedad"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La Liturgia, por ser obra de Cristo sacerdote y de su Cuerpo, que es la Iglesia, “es acción sagrada por excelencia, cuya eficacia, con el mismo título y en el mismo grado no la iguala ninguna otra acción de la Iglesia”."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXVIII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "reglamentos",
+     "slug": {
+      "es": "reglamento-cartas-annuas"
+     },
+     "title": {
+      "es": "Reglamento para Cartas Annuas"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Reglamento-para-Cartas-Annuas-ES.pdf"
+     },
+     "pages": {
+      "es": 12
+     },
+     "cover": {
+      "es": "documenta/img/reglamento-cartas-annuas-es.jpg"
+     },
+     "toc": {
+      "es": []
+     },
+     "excerpt": {
+      "es": "Viendo el crecimiento que Dios Nuestro Señor está dando a nuestro Instituto, y la variadísima actividad que están desarrollando nuestras hermanas en sus distintos destinos, parece conveniente dejar establecido cada año lo que han hecho ese año, de modo que por medio de estas Cartas puedan ser edificadas las almas, y se dé gloria a Dios Nuestro Señor, como decía San Ignacio de Loyola al instituir esta costumbre en la Compañía de Jesús: “Y así os exhorto, como soy tenido a mayor gloria de Dios Nuestro Señor, y os ruego por sólo su amor y reverencia, os enmendéis en vuestro escribir, preciándoos dello, y deseando edificar a vuestros hermanos y a los otros prójimos con vuestras letras, que la hora que en esto gastáredes, vaya sobre mí, que será bien gasta en el Señor”. Esto mismo se aplica a nuestras religiosas."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXIX",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "reglamentos",
+     "slug": {
+      "es": "reglamento-medios-comunicacion"
+     },
+     "title": {
+      "es": "Reglamento para el uso de los medios de comunicación"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf"
+     },
+     "pages": {
+      "es": 20
+     },
+     "cover": {
+      "es": "documenta/img/reglamento-medios-comunicacion-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Parte doctrinal"
+       ],
+       [
+        "",
+        "Parte normativa"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El progreso de la tecnología influye profundamente en la sociedad de nuestros días al ofrecer constantemente nuevos instrumentos que poco a poco van modificando el modo de trabajar, la mentalidad, los pasatiempos, en una palabra, las costumbres. Este progreso es particularmente notable en la tecnología electrónica que va poniendo a disposición de la sociedad medios de comunicación cada vez más potentes y universales. La vida religiosa no está exenta del influjo de estos avances tecnológicos, que pueden ciertamente influir en el modo de vida y en los criterios de pensamiento dentro de las comunidades."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXX",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "reglamentos",
+     "slug": {
+      "es": "reglamento-vehiculos"
+     },
+     "title": {
+      "es": "Reglamento para el uso de vehículos"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Reglamento-para-el-uso-de-vehiculos-ES.pdf"
+     },
+     "pages": {
+      "es": 12
+     },
+     "cover": {
+      "es": "documenta/img/reglamento-vehiculos-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Normas relativas a los vehículos"
+       ],
+       [
+        "",
+        "Normas relativas al conductor"
+       ],
+       [
+        "",
+        "Normas relativas a las cosas"
+       ],
+       [
+        "",
+        "Transportadas"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Dado el número creciente de los miembros del Instituto, y el multiplicarse, por consiguiente, de los viajes y de los vehículos, se ve necesario establecer algunas normas para garantizar la seguridad y evitar, en la medida de lo posible, que los miembros del Instituto o terceras personas se vean afectados por accidentes. Al mismo tiempo se quiere evitar que el Instituto o alguno de sus miembros queden involucrados en cuestiones legales de esta especie."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXI",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "instructivo",
+     "slug": {
+      "es": "instructivo-secretaria"
+     },
+     "title": {
+      "es": "Instructivo de Secretaría Local y Provincial"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf"
+     },
+     "pages": {
+      "es": 25
+     },
+     "cover": {
+      "es": "documenta/img/instructivo-secretaria-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Documentación del archivo local"
+       ],
+       [
+        "",
+        "Documentación del archivo provincial"
+       ],
+       [
+        "",
+        "Datos que tiene que tener cada hermana en"
+       ],
+       [
+        "",
+        "Informe anual de la secretaría provincial a"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "a. De nombramiento de la Superiora local y aceptación de parte de la Superiora."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "lineamientos",
+     "slug": {
+      "es": "lineamientos-menores"
+     },
+     "title": {
+      "es": "Lineamientos para el trabajo con menores y ante acusaciones"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf"
+     },
+     "pages": {
+      "es": 24
+     },
+     "cover": {
+      "es": "documenta/img/lineamientos-menores-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Lineamientos preventivos"
+       ],
+       [
+        "",
+        "2. Procedimiento interno"
+       ],
+       [
+        "",
+        "3. Procedimiento público"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "“La Religiosa sobre todo debe ser madre, ya que engendra hijos por la cruz, por la oración, por el celo apostólico, por el ejemplo, por el anuncio”."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXIII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "ratio",
+     "slug": {
+      "es": "ratio-formacion-permanente"
+     },
+     "title": {
+      "es": "Ratio de Formación Permanente"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Ratio-de-Formacion-Permanente-ES.pdf"
+     },
+     "pages": {
+      "es": 22
+     },
+     "cover": {
+      "es": "documenta/img/ratio-formacion-permanente-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Principios generales"
+       ],
+       [
+        "",
+        "2. Normas generales"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Cada Instituto debe, según la prescripción del derecho universal, definir, establecer, elaborar las propias directivas y programa de formación (ratio) para sus miembros, no sólo en las etapas iniciales de la vida religiosa sino también, y en particular, para la formación permanente."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXIV",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "praxis",
+     "slug": {
+      "es": "praxis-administrativa"
+     },
+     "title": {
+      "es": "Praxis administrativa en el gobierno de la Provincia religiosa"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Praxis-administrativa-en-el-gobierno-de-la-Provincia-religiosa-ES.pdf"
+     },
+     "pages": {
+      "es": 69
+     },
+     "cover": {
+      "es": "documenta/img/praxis-administrativa-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. La superiora provincial y su consejo"
+       ],
+       [
+        "",
+        "2. Admisión al instituto"
+       ],
+       [
+        "",
+        "Anexo 1 pautas para preparar los informes"
+       ],
+       [
+        "",
+        "Anexo 2 delega de la superiora provincial"
+       ],
+       [
+        "",
+        "3 Separación del instituto"
+       ],
+       [
+        "",
+        "Apéndice formularios modelos"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En nuestras Constituciones se establece que “con el fin de hacer más fácil y eficaz el régimen del Instituto Servidoras del Señor y de la Virgen de Matará, se establece en el mismo de modo permanente, según las diversas condiciones de personas, lugares y tiempo, divisiones territoriales que se llaman Provincias” (Constituciones, 339)."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXV",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "otros",
+     "slug": {
+      "es": "regla-monastica"
+     },
+     "title": {
+      "es": "Regla Monástica"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Regla-Monastica-ES.pdf"
+     },
+     "pages": {
+      "es": 103
+     },
+     "cover": {
+      "es": "documenta/img/regla-monastica-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Naturaleza y fin"
+       ],
+       [
+        "",
+        "Espiritualidad"
+       ],
+       [
+        "",
+        "1. La vida de oración"
+       ],
+       [
+        "",
+        "2. La penitencia"
+       ],
+       [
+        "",
+        "3. Vida de silencio"
+       ],
+       [
+        "",
+        "4. La celda"
+       ],
+       [
+        "",
+        "Vida comunitaria"
+       ],
+       [
+        "",
+        "1. Constitución orgánica de la"
+       ],
+       [
+        "",
+        "2. El trabajo"
+       ],
+       [
+        "",
+        "3. El refectorio"
+       ],
+       [
+        "",
+        "4. La recreación"
+       ],
+       [
+        "",
+        "5. El apostolado"
+       ],
+       [
+        "",
+        "Formación"
+       ],
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Naturaleza"
+       ],
+       [
+        "",
+        "2. Itinerario de formación"
+       ],
+       [
+        "",
+        "3. Estudio y vida contemplativa"
+       ],
+       [
+        "",
+        "4. La contemplativa y la cultura"
+       ],
+       [
+        "",
+        "Clausura"
+       ],
+       [
+        "",
+        "1. Noción y sentido de la clausura"
+       ],
+       [
+        "",
+        "2. Normas generales"
+       ],
+       [
+        "",
+        "Ingreso, admisión y separación de miembros"
+       ],
+       [
+        "",
+        "1. Ingreso al monasterio"
+       ],
+       [
+        "",
+        "2. Admisión definitiva"
+       ],
+       [
+        "",
+        "3. Separación de la vida monástica"
+       ],
+       [
+        "",
+        "Gobierno"
+       ],
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. De las superioras"
+       ],
+       [
+        "",
+        "2. De los capítulos"
+       ],
+       [
+        "",
+        "3. Del gobierno del monasterio"
+       ],
+       [
+        "",
+        "De la representante"
+       ],
+       [
+        "",
+        "De la representante"
+       ],
+       [
+        "",
+        "Anexos"
+       ],
+       [
+        "",
+        "Cosas a tener en cuenta"
+       ],
+       [
+        "",
+        "Reglamento sobre el modo de celebrar las"
+       ],
+       [
+        "",
+        "En los monasterios de las SSVM"
+       ],
+       [
+        "",
+        "Clausura carta circular por permisos de salidas"
+       ],
+       [
+        "",
+        "Reglamento modelo"
+       ],
+       [
+        "",
+        "Rito de admisión a la vida"
+       ],
+       [
+        "",
+        "Ratio studiorum para noviciado y"
+       ],
+       [
+        "",
+        "Estudiantado monástico"
+       ],
+       [
+        "",
+        "Plan de formación para la vida monástica (para las hermanas que ya han terminado la formación inicial)"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Toda la vida de los religiosos debe ordenarse a la contemplación como elemento constitutivo de la perfección cristiana; sin embargo, “…es necesario que algunos fieles expresen esta nota contemplativa de la Iglesia viviendo de modo peculiar, recogiéndose realmente en la soledad…”. En esta perspectiva las monjas contemplativas son testigos de lo trascendente, pues proclaman con su vocación y género de vida que Dios es todo y que debe ser todo en todos. Ellas están a la vanguardia del movimiento de retorno de toda la creación al Creador y tienen prisa de llevarlo a término renunciando a todo y apuntando directamente al Fin."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXVI",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "otros",
+     "slug": {
+      "es": "coloquio"
+     },
+     "title": {
+      "es": "El coloquio con la Superiora"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/El-coloquio-con-la-Superiora-ES.pdf"
+     },
+     "pages": {
+      "es": 20
+     },
+     "cover": {
+      "es": "documenta/img/coloquio-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "Naturaleza e importancia"
+       ],
+       [
+        "",
+        "Requisitos fundamentales"
+       ],
+       [
+        "",
+        "Frecuencia"
+       ],
+       [
+        "",
+        "Materia y modo del coloquio"
+       ],
+       [
+        "",
+        "Límites del coloquio"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Las Constituciones de las Servidoras del Señor y de la Virgen de Matará establecen en el número 146 la práctica del diálogo o coloquio que los miembros de una comunidad deben tener regularmente con la propia Superiora. El presente escrito tiene por objeto explicar en qué consiste esta práctica y mostrar su utilidad y límites, de manera que tanto las superioras como las demás hermanas puedan usar de ella de manera correcta y benéfica, obteniendo los frutos de santidad esperados."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXVII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "otros",
+     "slug": {
+      "es": "instruccion-consejo-local"
+     },
+     "title": {
+      "es": "Instrucción sobre el Consejo Local"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Instruccion-sobre-el-Consejo-Local-ES.pdf"
+     },
+     "pages": {
+      "es": 15
+     },
+     "cover": {
+      "es": "documenta/img/instruccion-consejo-local-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1. Acerca de la razón del consejo local"
+       ],
+       [
+        "",
+        "2. Acerca de los miembros del consejo local"
+       ],
+       [
+        "",
+        "El consejero local del IVE"
+       ],
+       [
+        "",
+        "3. Acerca de las funciones del consejo local"
+       ],
+       [
+        "",
+        "Vida cotidiana en la comunidad"
+       ],
+       [
+        "",
+        "Vida litúrgica"
+       ],
+       [
+        "",
+        "Orientación de la acción pastoral"
+       ],
+       [
+        "",
+        "Formación permanente"
+       ],
+       [
+        "",
+        "Economía de la casa"
+       ],
+       [
+        "",
+        "Reglamento local"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El Código de Derecho Canónico, al mismo tiempo que reivindica el rol específico del Superior, reclama también la responsabilidad de todos los miembros a la vida del Instituto y a la participación."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXVIII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "otros",
+     "slug": {
+      "es": "instruccion-consejos-provinciales"
+     },
+     "title": {
+      "es": "Instrucción sobre los Consejos Provinciales"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Instruccion-sobre-los-Consejos-Provinciales-ES.pdf"
+     },
+     "pages": {
+      "es": 34
+     },
+     "cover": {
+      "es": "documenta/img/instruccion-consejos-provinciales-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "El Oficio Sagrado de Gobernar"
+       ],
+       [
+        "",
+        "1. El consejo provincial en el CIC"
+       ],
+       [
+        "",
+        "2. El consejo provincial en las constituciones y directorios de las SSVM"
+       ],
+       [
+        "",
+        "3. Las consejeras provinciales"
+       ],
+       [
+        "",
+        "4. La reunión de consejo provincial"
+       ],
+       [
+        "",
+        "Apéndice dificultades particulares"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad. Es por esto que el gobierno de un instituto tiene dimensiones trascendentes, ya que de una buena, correcta y eficaz ejecución del gobierno por parte de los superiores depende en gran medida, la vitalidad del instituto mismo, cuyo fin principal es la santificación de sus miembros."
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    },
+    {
+     "num": "XXXIX",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "conclusiones",
+     "slug": {
+      "es": "conclusiones-iv-cgo"
+     },
+     "title": {
+      "es": "Conclusiones del IV Capítulo General Ordinario"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Conclusiones-del-IV-Capitulo-General-Ordinario-ES.pdf"
+     },
+     "pages": {
+      "es": 41
+     },
+     "cover": {
+      "es": "documenta/img/conclusiones-iv-cgo-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Conclusiones"
+       ],
+       [
+        "",
+        "Del IV capítulo general ordinario 2016"
+       ],
+       [
+        "",
+        "Del instituto servidoras del señor y la virgen de matará"
+       ],
+       [
+        "",
+        "Vida religiosa"
+       ],
+       [
+        "",
+        "Casas de formación"
+       ],
+       [
+        "",
+        "Trabajo con vocaciones y ejercicios espirituales"
+       ],
+       [
+        "",
+        "Formación permanente"
+       ],
+       [
+        "",
+        "Gobierno"
+       ],
+       [
+        "",
+        "Patrimonio del instituto"
+       ],
+       [
+        "",
+        "Unidad"
+       ],
+       [
+        "",
+        "Vida contemplativa"
+       ],
+       [
+        "",
+        "Misión y apostolados"
+       ],
+       [
+        "",
+        "Medios de comunicación"
+       ],
+       [
+        "",
+        "Economía y administración"
+       ],
+       [
+        "",
+        "Secretaría y archivos"
+       ],
+       [
+        "",
+        "Expansión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La vida consagrada se nutre de una sólida vida espiritual. Cada Instituto y comunidad"
+     },
+     "year": {
+      "first": 2016,
+      "this": 2026
+     }
+    }
+   ]
   }
  ]
 }
