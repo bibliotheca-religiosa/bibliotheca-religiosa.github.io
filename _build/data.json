@@ -2531,37 +2531,43 @@
       "es": "cartas-sobre-la-vida-religiosa",
       "it": "lettere-sulla-vita-religiosa",
       "fr": "lettres-sur-la-vie-religieuse",
-      "en": "letters-on-the-religious-life"
+      "en": "letters-on-the-religious-life",
+      "de": "briefe-ueber-das-ordensleben"
      },
      "title": {
       "es": "Colección de cartas sobre la vida religiosa",
       "it": "Raccolta di lettere sulla vita religiosa",
       "fr": "Recueil de lettres sur la vie religieuse",
-      "en": "Collection of Letters on the Religious Life"
+      "en": "Collection of Letters on the Religious Life",
+      "de": "Sammlung von Briefen über das Ordensleben"
      },
      "subtitle": {
       "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM",
       "it": "Selezione di María Vergine dei Tramonti Simmermacher, SSVM",
       "fr": "Sélection de María Vergine dei Tramonti Simmermacher, SSVM",
-      "en": "Selection by María Vergine dei Tramonti Simmermacher, SSVM"
+      "en": "Selection by María Vergine dei Tramonti Simmermacher, SSVM",
+      "de": "Auswahl von María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
       "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf",
       "it": "opuscula/pdf/Raccolta-di-lettere-sulla-vita-religiosa-IT.pdf",
       "fr": "opuscula/pdf/Recueil-de-lettres-sur-la-vie-religieuse-FR.pdf",
-      "en": "opuscula/pdf/Collection-of-Letters-on-the-Religious-Life-EN.pdf"
+      "en": "opuscula/pdf/Collection-of-Letters-on-the-Religious-Life-EN.pdf",
+      "de": "opuscula/pdf/Sammlung-von-Briefen-ueber-das-Ordensleben-DE.pdf"
      },
      "pages": {
       "es": "370",
       "it": "357",
       "fr": "381",
-      "en": "370"
+      "en": "370",
+      "de": "412"
      },
      "cover": {
       "es": "opuscula/img/ix-es.jpg",
       "it": "opuscula/img/ix-it.jpg",
       "fr": "opuscula/img/ix-fr.jpg",
-      "en": "opuscula/img/ix-en.jpg"
+      "en": "opuscula/img/ix-en.jpg",
+      "de": "opuscula/img/ix-de.jpg"
      },
      "toc": {
       "es": [
@@ -4011,13 +4017,376 @@
         "Letter 366",
         "On the love of God and of the neighbour"
        ]
+      ],
+      "de": [
+       [
+        "Brief 4",
+        "Der Nutzen des Schmerzes"
+       ],
+       [
+        "Brief 12",
+        "Die Sorge für die Seelen"
+       ],
+       [
+        "Brief 15",
+        "Über die Tugend der Beharrlichkeit"
+       ],
+       [
+        "Brief 16",
+        "Hunger nach Seelen haben nach dem Bild Christi"
+       ],
+       [
+        "Brief 17",
+        "Annahme des Willens Gottes in den Leiden"
+       ],
+       [
+        "Brief 22",
+        "Den Garten pflegen wie ein guter Gärtner"
+       ],
+       [
+        "Brief 25",
+        "Wie man aus den Leiden Nutzen zieht"
+       ],
+       [
+        "Brief 26",
+        "Ratschläge für das Ordensleben"
+       ],
+       [
+        "Brief 27",
+        "Sich in Christus, den Gekreuzigten, einpfropfen"
+       ],
+       [
+        "Brief 30",
+        "Ratschläge für das geistliche Leben"
+       ],
+       [
+        "Brief 32",
+        "Vertrauen auf Gott in den Leiden"
+       ],
+       [
+        "Brief 33",
+        "Über die Tugend der Liebe"
+       ],
+       [
+        "Brief 34",
+        "Als guter und mannhafter Hirt seiner Schafe"
+       ],
+       [
+        "Brief 36",
+        "Geistliche Unterweisung über das Ordensleben"
+       ],
+       [
+        "Brief 37",
+        "Um zur Erkenntnis seiner selbst und Gottes zu gelangen"
+       ],
+       [
+        "Brief 38",
+        "Gleichförmigkeit mit dem Willen Gottes"
+       ],
+       [
+        "Brief 39",
+        "Man muss die Fehler der anderen ertragen"
+       ],
+       [
+        "Brief 47",
+        "Die Beharrlichkeit und das Vertrauen auf Gott"
+       ],
+       [
+        "Brief 50",
+        "Aus der Liebe zu Gott entsteht die Liebe zum Nächsten"
+       ],
+       [
+        "Brief 52",
+        "Der Weg zur Vollkommenheit"
+       ],
+       [
+        "Brief 53",
+        "Das Verhältnis zwischen der Liebe zu Gott und der Liebe zum Nächsten"
+       ],
+       [
+        "Brief 55",
+        "Ratschläge für die Leitung des Ordens"
+       ],
+       [
+        "Brief 56",
+        "Die Betrachtung des Blutes Christi"
+       ],
+       [
+        "Brief 58",
+        "Dem Beispiel der Demut der heiligen Agnes folgen"
+       ],
+       [
+        "Brief 61",
+        "Die heilige Magdalena, verliebte Jüngerin unseres Herrn"
+       ],
+       [
+        "Brief 67",
+        "Das Ordensleben und die drei Gelübde"
+       ],
+       [
+        "Brief 69",
+        "Glaube und Vertrauen auf Gott"
+       ],
+       [
+        "Brief 71",
+        "Wie man die Vereinigung mit Gott erlangt"
+       ],
+       [
+        "Brief 72",
+        "Über die Tugend des Gehorsams"
+       ],
+       [
+        "Brief 73",
+        "Die Betrachtung des Blutes Christi, Mittel der Heiligung"
+       ],
+       [
+        "Brief 74",
+        "Die Bedeutung der Drangsale"
+       ],
+       [
+        "Brief 75",
+        "Gehorsam gegenüber der neuen Äbtissin"
+       ],
+       [
+        "Brief 76",
+        "Beharrlichkeit im Gehorsam"
+       ],
+       [
+        "Brief 79",
+        "Völlige Hingabe an Gott"
+       ],
+       [
+        "Brief 84",
+        "Sie empfiehlt den Gehorsam aufs Eindringlichste"
+       ],
+       [
+        "Brief 85",
+        "Empfehlung der völligen Hingabe an Gott"
+       ],
+       [
+        "Brief 86",
+        "Die Observanzen des Klosters halten"
+       ],
+       [
+        "Brief 87",
+        "Ehrfurcht und Durchtränktwerden vom Blut Christi"
+       ],
+       [
+        "Brief 95",
+        "Sie ermutigt sie in der Berufung"
+       ],
+       [
+        "Brief 96",
+        "Ermahnung, sich in der Liebe zu Gott zu vervollkommnen"
+       ],
+       [
+        "Brief 97",
+        "Ermahnung zur Liebe Gottes"
+       ],
+       [
+        "Brief 98",
+        "Ermahnung zum Leiden aus Liebe zu Gott"
+       ],
+       [
+        "Brief 99",
+        "Unschätzbare und geliebte Liebe"
+       ],
+       [
+        "Brief 102",
+        "Ermahnung zur Selbsterkenntnis"
+       ],
+       [
+        "Brief 109",
+        "Das Leben für die heilige Kirche"
+       ],
+       [
+        "Brief 110",
+        "Geduld und Vertrauen auf Gott"
+       ],
+       [
+        "Brief 111",
+        "Sich der Welt entkleiden und auf Gott vertrauen"
+       ],
+       [
+        "Brief 112",
+        "Ermahnung, der Ordensberufung zu folgen"
+       ],
+       [
+        "Brief 113",
+        "Über die Ordensberufung"
+       ],
+       [
+        "Brief 114",
+        "Sich der Ordensberufung nicht widersetzen"
+       ],
+       [
+        "Brief 125",
+        "Das Wohl der Schafe"
+       ],
+       [
+        "Brief 134",
+        "Die Vollkommenheit der Liebe zu Gott"
+       ],
+       [
+        "Brief 154",
+        "Ratschläge über das Ordensleben"
+       ],
+       [
+        "Brief 165",
+        "Wie man Jesus Christus folgt"
+       ],
+       [
+        "Brief 169",
+        "Der Kampf gegen die Versuchungen"
+       ],
+       [
+        "Brief 173",
+        "Zurück in den Schafstall"
+       ],
+       [
+        "Brief 184",
+        "Gebete für die Reform der Kirche"
+       ],
+       [
+        "Brief 194",
+        "Einladung zum beständigen Gebet"
+       ],
+       [
+        "Brief 199",
+        "Über die Beharrlichkeit"
+       ],
+       [
+        "Brief 203",
+        "Ermahnung zur Dankbarkeit, zum Gehorsam und zum Gebet"
+       ],
+       [
+        "Brief 213",
+        "Die leiblichen Bußen sind ein Mittel, um die Vollkommenheit zu erwerben"
+       ],
+       [
+        "Brief 214",
+        "Gebete für die Christenheit"
+       ],
+       [
+        "Brief 215",
+        "Über die Reform eines Klosters"
+       ],
+       [
+        "Brief 216",
+        "Gebet für die Reform der Kirche"
+       ],
+       [
+        "Brief 217",
+        "Über die klösterliche Vollkommenheit"
+       ],
+       [
+        "Brief 221",
+        "Nutzen der Versuchungen"
+       ],
+       [
+        "Brief 225",
+        "Nutzen der Leiden"
+       ],
+       [
+        "Brief 244",
+        "Die Sünde ist wegen ihrer Schwere zu verabscheuen"
+       ],
+       [
+        "Brief 245",
+        "Die Gelegenheiten zur Sünde meiden"
+       ],
+       [
+        "Brief 246",
+        "Nutzen des Erleidens von Widrigkeiten"
+       ],
+       [
+        "Brief 248",
+        "Ermahnung zur Liebe zu Gott"
+       ],
+       [
+        "Brief 250",
+        "Das Licht des Glaubens"
+       ],
+       [
+        "Brief 258",
+        "Geistliche Ratschläge für einen Laien"
+       ],
+       [
+        "Brief 260",
+        "Ermahnung, im Gedanken an Christus zu leiden"
+       ],
+       [
+        "Brief 262",
+        "Braut des gekreuzigten Christus"
+       ],
+       [
+        "Brief 263",
+        "Über die göttliche Liebe und die christliche Vollkommenheit"
+       ],
+       [
+        "Brief 266",
+        "Über die Zerknirschung vor der Kommunion"
+       ],
+       [
+        "Brief 296",
+        "Über die Sünden der Welt"
+       ],
+       [
+        "Brief 314",
+        "Vertrauen auf die göttliche Barmherzigkeit"
+       ],
+       [
+        "Brief 316",
+        "Anfrage, ob sie dem Ruf Gottes oder der Meinung der anderen folgen solle"
+       ],
+       [
+        "Brief 318",
+        "Der Gekreuzigte, Buch der Vollkommenheit"
+       ],
+       [
+        "Brief 321",
+        "Arbeiter in zwei Weinbergen"
+       ],
+       [
+        "Brief 322",
+        "Über die göttliche Liebe"
+       ],
+       [
+        "Brief 323",
+        "Im Dienst der Kirche"
+       ],
+       [
+        "Brief 336",
+        "Die Ordensprofess"
+       ],
+       [
+        "Brief 340",
+        "Die Buße ist nur ein Werkzeug, um die Vollkommenheit zu erlangen"
+       ],
+       [
+        "Brief 342",
+        "Die Vereinigung mit Gott durch die Liebe"
+       ],
+       [
+        "Brief 343",
+        "Über die Skrupel"
+       ],
+       [
+        "Brief 353",
+        "Die Engelsspeise"
+       ],
+       [
+        "Brief 366",
+        "Über die Liebe zu Gott und zum Nächsten"
+       ]
       ]
      },
      "excerpt": {
       "es": "A usted, el más querido y querido hermano en Cristo Jesús, yo Catalina, sierva y esclava de los siervos de Dios, os escribo y os consuelo en la preciosa sangre de su Hijo; con el deseo de ver vuestro corazón y alma unidos y transformados en el amor consumado del Hijo de Dios, porque sin este verdadero amor no podemos tener la vida de la gracia, ni llevar las cargas con una buena y perfecta paciencia. Y no veo cómo podamos tener esta verdadera caridad, querido hermano, si el alma no considera el inestimable amor que Dios ha tenido por usted; particularmente verlo desangrado sobre el leño de la santísima cruz, donde solo el amor lo ha mantenido clavado y traspasado.",
       "it": "A voi, carissimo e dilettissimo fratello in Cristo Gesù, io Caterina, serva e schiava dei servi di Dio, scrivo e vi conforto nel prezioso sangue del suo Figliuolo; con desiderio di vedere il vostro cuore e la vostra anima uniti e trasformati nell’amore consumato del Figliuolo di Dio, perché senza questo vero amore non possiamo avere la vita della grazia, né portare i pesi con buona e perfetta pazienza. E non vedo come possiamo avere questa vera carità, caro fratello, se l’anima non considera l’inestimabile amore che Dio ha avuto per voi; particolarmente vederlo dissanguato sul legno della santissima croce, dove solo l’amore lo ha tenuto inchiodato e trafitto.",
       "fr": "À vous, très cher et bien-aimé frère dans le Christ Jésus, moi Catherine, servante et esclave des serviteurs de Dieu, je vous écris et vous réconforte dans le sang précieux de son Fils, avec le désir de voir votre cœur et votre âme unis et transformés dans l’amour consommé du Fils de Dieu ; car sans ce véritable amour nous ne pouvons avoir la vie de la grâce, ni porter les fardeaux avec une bonne et parfaite patience. Et je ne vois pas comment nous pourrions avoir cette vraie charité, cher frère, si l’âme ne considère pas l’amour inestimable que Dieu a eu pour vous ; particulièrement en le voyant vidé de son sang sur le bois de la très sainte croix, où seul l’amour l’a tenu cloué et transpercé.",
-      "en": "To you, my dearest and most beloved brother in Christ Jesus, I, Catherine, servant and slave of the servants of God, write and give comfort in the precious blood of his Son, with the desire to see your heart and soul united and transformed in the consummate love of the Son of God, for without this true love we cannot have the life of grace, nor bear our burdens with good and perfect patience. And I do not see how we can have this true charity, dear brother, unless the soul considers the inestimable love that God has had for you, and in particular sees him drained of blood on the wood of the most holy cross, where love alone held him nailed and pierced."
+      "en": "To you, my dearest and most beloved brother in Christ Jesus, I, Catherine, servant and slave of the servants of God, write and give comfort in the precious blood of his Son, with the desire to see your heart and soul united and transformed in the consummate love of the Son of God, for without this true love we cannot have the life of grace, nor bear our burdens with good and perfect patience. And I do not see how we can have this true charity, dear brother, unless the soul considers the inestimable love that God has had for you, and in particular sees him drained of blood on the wood of the most holy cross, where love alone held him nailed and pierced.",
+      "de": "Euch, liebster und geliebtester Bruder in Christus Jesus, schreibe ich, Katharina, Dienerin und Sklavin der Diener Gottes, und tröste Euch im kostbaren Blut seines Sohnes, mit dem Wunsch, Euer Herz und Eure Seele vereint und verwandelt zu sehen in der vollendeten Liebe des Sohnes Gottes; denn ohne diese wahre Liebe können wir weder das Leben der Gnade haben noch die Lasten mit guter und vollkommener Geduld tragen. Und ich sehe nicht, wie wir diese wahre Liebe haben könnten, lieber Bruder, wenn die Seele nicht die unschätzbare Liebe betrachtet, die Gott zu Euch gehabt hat; besonders wenn sie ihn ausgeblutet auf dem Holz des heiligsten Kreuzes sieht, wo allein die Liebe ihn angenagelt und durchbohrt festgehalten hat."
      },
      "about": {},
      "motto": {},
@@ -4029,7 +4398,8 @@
       "es": "Primera edición: Casa Generalicia de las Servidoras del Señor y de la Virgen de Matará, Roma 2020 (colección «La Mística del Verbo Encarnado», 6).",
       "it": "Prima edizione (in spagnolo): Casa Generalizia delle Serve del Signore e della Vergine di Matará, Roma 2020 (collana «La Mística del Verbo Encarnado», 6).",
       "fr": "Première édition (en espagnol) : Maison généralice des Servantes du Seigneur et de la Vierge de Matará, Rome 2020 (collection « La Mística del Verbo Encarnado », 6).",
-      "en": "First edition (in Spanish): General House of the Servants of the Lord and of the Virgin of Matará, Rome 2020 (series “La Mística del Verbo Encarnado”, 6)."
+      "en": "First edition (in Spanish): General House of the Servants of the Lord and of the Virgin of Matará, Rome 2020 (series “La Mística del Verbo Encarnado”, 6).",
+      "de": "Erstausgabe (auf Spanisch): Generalhaus der Dienerinnen des Herrn und der Jungfrau von Matará, Rom 2020 (Reihe „La Mística del Verbo Encarnado“, 6)."
      },
      "leaves": {
       "es": {
@@ -4047,6 +4417,10 @@
       "en": {
        "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/en",
        "n": 368
+      },
+      "de": {
+       "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/de",
+       "n": 410
       }
      }
     }
