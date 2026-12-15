@@ -7960,32 +7960,38 @@
      "slug": {
       "es": "directorio-anuncio-palabra",
       "it": "direttorio-annuncio-parola",
-      "fr": "directoire-annonce-parole"
+      "fr": "directoire-annonce-parole",
+      "en": "directory-announcing-word"
      },
      "title": {
       "es": "Directorio de Anuncio de la Palabra de Dios",
       "it": "Direttorio dell’Annuncio della Parola di Dio",
-      "fr": "Directoire de l’Annonce de la Parole de Dieu"
+      "fr": "Directoire de l’Annonce de la Parole de Dieu",
+      "en": "Directory of the Announcing of the Word of God"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Annuncio-della-Parola-di-Dio-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-l-Annonce-de-la-Parole-de-Dieu-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-l-Annonce-de-la-Parole-de-Dieu-FR.pdf",
+      "en": "documenta/pdf/Directory-of-the-Announcing-of-the-Word-of-God-EN.pdf"
      },
      "pages": {
       "es": 47,
       "it": 47,
-      "fr": 48
+      "fr": 48,
+      "en": 47
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
       "it": "documenta/img/directorio-anuncio-palabra-it.jpg",
-      "fr": "documenta/img/directorio-anuncio-palabra-fr.jpg"
+      "fr": "documenta/img/directorio-anuncio-palabra-fr.jpg",
+      "en": "documenta/img/directorio-anuncio-palabra-en.jpg"
      },
      "toc": {
       "es": [
@@ -8221,12 +8227,91 @@
         "",
         "9. Temps et moyens"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Christian preaching"
+       ],
+       [
+        "",
+        "2. The word of god"
+       ],
+       [
+        "",
+        "The truth of sacred scripture"
+       ],
+       [
+        "",
+        "The authority of sacred scripture"
+       ],
+       [
+        "",
+        "The usefulness of sacred scripture"
+       ],
+       [
+        "",
+        "It illumines the intellect"
+       ],
+       [
+        "",
+        "It inflames the heart"
+       ],
+       [
+        "",
+        "It gives vigor to the soul"
+       ],
+       [
+        "",
+        "3. The ends of the announcing"
+       ],
+       [
+        "",
+        "4. The value of the announcing"
+       ],
+       [
+        "",
+        "5. The subject matter of the announcing"
+       ],
+       [
+        "",
+        "6. The one who announces"
+       ],
+       [
+        "",
+        "Saint gregory the great"
+       ],
+       [
+        "",
+        "Saint louis mary grignion de montfort"
+       ],
+       [
+        "",
+        "Saint anthony mary claret"
+       ],
+       [
+        "",
+        "Saint pius x"
+       ],
+       [
+        "",
+        "7. Characteristics of the announcing"
+       ],
+       [
+        "",
+        "8. Obstacles to the announcing"
+       ],
+       [
+        "",
+        "9. Times and means"
+       ]
       ]
      },
      "excerpt": {
       "es": "Benedicto XV en la encíclica Humani Generis Redemptionem expone cuatro ideas fundamentales, sobre las que descansa el concepto genuino de la predicación sagrada:",
       "it": "Benedetto XV nell’enciclica Humani Generis Redemptionem espone quattro idee fondamentali, sulle quali poggia il concetto genuino della sacra predicazione:",
-      "fr": "Benoît XV, dans l’encyclique Humani Generis Redemptionem, expose quatre idées fondamentales sur lesquelles repose la notion authentique de la prédication sacrée :"
+      "fr": "Benoît XV, dans l’encyclique Humani Generis Redemptionem, expose quatre idées fondamentales sur lesquelles repose la notion authentique de la prédication sacrée :",
+      "en": "Benedict XV, in the encyclical Humani Generis Redemptionem, sets forth four fundamental ideas on which the genuine concept of sacred preaching rests:"
      },
      "year": {
       "first": 2015,
