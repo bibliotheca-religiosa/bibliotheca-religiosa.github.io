@@ -486,13 +486,13 @@ def extra_dl(it, lang, d):
             f'<span class="meta">{x["pages"]} {T["pages"][lang]} · {fsize(x["pdf"])}{(" · " + note) if note else ""}</span></p>\n')
 
 def can_view(c, it, lang):
-    return lang in it.get('leaves', {}) or ((c.get('kind') == 'documenta' or it.get('pdfview')) and lang in it.get('pdf', {}))
+    return lang in (it.get('leaves') or {}) or ((c.get('kind') == 'documenta' or it.get('pdfview')) and lang in it.get('pdf', {}))
 
 def build_viewer(lang, c, it):
     if not can_view(c, it, lang):
         return
     d = 4
-    if lang in it.get('leaves', {}):
+    if lang in (it.get('leaves') or {}):
         lv = it['leaves'][lang]
         src = f'data-dir="{rel(d, lv['dir'])}/" data-n="{lv['n']}"'
         n = lv['n']
