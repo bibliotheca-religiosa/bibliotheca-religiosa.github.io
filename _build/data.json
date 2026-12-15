@@ -10319,22 +10319,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-casas-acogida"
+      "es": "directorio-casas-acogida",
+      "it": "direttorio-case-accoglienza"
      },
      "title": {
-      "es": "Directorio de Casas de Acogida para jóvenes"
+      "es": "Directorio de Casas de Acogida para jóvenes",
+      "it": "Direttorio delle Case di Accoglienza per giovani"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Casas-de-Acogida-para-jovenes-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Casas-de-Acogida-para-jovenes-ES.pdf",
+      "it": "documenta/pdf/Direttorio-delle-Case-di-Accoglienza-per-giovani-IT.pdf"
      },
      "pages": {
-      "es": 48
+      "es": 48,
+      "it": 47
      },
      "cover": {
-      "es": "documenta/img/directorio-casas-acogida-es.jpg"
+      "es": "documenta/img/directorio-casas-acogida-es.jpg",
+      "it": "documenta/img/directorio-casas-acogida-it.jpg"
      },
      "toc": {
       "es": [
@@ -10374,10 +10380,49 @@
         "",
         "Acta de pedido de salida voluntaria modelo (mayores de edad)"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. Natura e finalità delle case di"
+       ],
+       [
+        "",
+        "2. Principi fondamentali nella formazione"
+       ],
+       [
+        "",
+        "3. Ambiti della formazione"
+       ],
+       [
+        "",
+        "4. La comunità delle case di accoglienza per"
+       ],
+       [
+        "",
+        "5. Accompagnamento delle giovani dopo la loro"
+       ],
+       [
+        "",
+        "6. Disciplina interna"
+       ],
+       [
+        "",
+        "Allegati"
+       ],
+       [
+        "",
+        "Modello di impegno di residenza per giovani (maggiorenni)"
+       ],
+       [
+        "",
+        "Verbale modello di richiesta di uscita volontaria (maggiorenni)"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Estamos convencidas de la importancia que tiene la guía y la conducción de la juventud, en especial de las jóvenes abandonadas. Es al mismo Jesús a quien queremos servir en cada una de las jóvenes que se nos confían: Aquello que hicisteis por estos mis humildes pequeños, por Mí lo hicisteis (Mt 25,40). Por esto buscamos darles los medios necesarios para un sano desarrollo humano en orden a la salvación de sus almas."
+      "es": "Estamos convencidas de la importancia que tiene la guía y la conducción de la juventud, en especial de las jóvenes abandonadas. Es al mismo Jesús a quien queremos servir en cada una de las jóvenes que se nos confían: Aquello que hicisteis por estos mis humildes pequeños, por Mí lo hicisteis (Mt 25,40). Por esto buscamos darles los medios necesarios para un sano desarrollo humano en orden a la salvación de sus almas.",
+      "it": "Siamo convinte dell’importanza della guida e dell’accompagnamento della gioventù, specialmente delle giovani abbandonate. È Gesù stesso che vogliamo servire in ciascuna delle giovani che ci vengono affidate: Ogni volta che avete fatto queste cose a uno solo di questi miei fratelli più piccoli, l’avete fatto a me (Mt 25,40). Per questo cerchiamo di dare loro i mezzi necessari per un sano sviluppo umano in ordine alla salvezza delle loro anime."
      },
      "year": {
       "first": 2016,
