@@ -11084,37 +11084,43 @@
       "es": "directorio-direccion-espiritual",
       "it": "direttorio-direzione-spirituale",
       "fr": "directoire-direction-spirituelle",
-      "en": "directory-spiritual-direction"
+      "en": "directory-spiritual-direction",
+      "de": "direktorium-geistliche-begleitung"
      },
      "title": {
       "es": "Directorio de Dirección Espiritual",
       "it": "Direttorio di Direzione Spirituale",
       "fr": "Directoire de Direction spirituelle",
-      "en": "Directory of Spiritual Direction"
+      "en": "Directory of Spiritual Direction",
+      "de": "Direktorium der geistlichen Begleitung"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Direccion-Espiritual-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Direzione-Spirituale-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-Direction-Spirituelle-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Spiritual-Direction-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Spiritual-Direction-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-geistlichen-Begleitung-DE.pdf"
      },
      "pages": {
       "es": 30,
       "it": 30,
       "fr": 31,
-      "en": 30
+      "en": 30,
+      "de": 33
      },
      "cover": {
       "es": "documenta/img/directorio-direccion-espiritual-es.jpg",
       "it": "documenta/img/directorio-direccion-espiritual-it.jpg",
       "fr": "documenta/img/directorio-direccion-espiritual-fr.jpg",
-      "en": "documenta/img/directorio-direccion-espiritual-en.jpg"
+      "en": "documenta/img/directorio-direccion-espiritual-en.jpg",
+      "de": "documenta/img/directorio-direccion-espiritual-de.jpg"
      },
      "toc": {
       "es": [
@@ -11204,13 +11210,36 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einführung"
+       ],
+       [
+        "",
+        "1. Theologische grundlage und wesen der geistlichen begleitung"
+       ],
+       [
+        "",
+        "2. Die art und weise der geistlichen begleitung"
+       ],
+       [
+        "",
+        "3. Gegenstand der geistlichen begleitung"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "Ha sido siempre costumbre en la Iglesia el crecer a la sombra de los Apóstoles, de los padres del desierto, de los santos, de los hombres espirituales. No menos en nuestro tiempo la Iglesia recomienda la práctica de la dirección espiritual.",
       "it": "È sempre stata consuetudine nella Chiesa crescere all’ombra degli Apostoli, dei padri del deserto, dei santi, degli uomini spirituali. Non meno nel nostro tempo la Chiesa raccomanda la pratica della direzione spirituale.",
       "fr": "L’Église a toujours eu coutume de grandir à l’ombre des Apôtres, des pères du désert, des saints, des hommes spirituels. Notre temps ne fait pas exception : l’Église recommande la pratique de la direction spirituelle.",
-      "en": "It has always been the custom in the Church to grow in the shadow of the Apostles, of the Desert Fathers, of the saints, of spiritual men. In our time no less, the Church recommends the practice of spiritual direction."
+      "en": "It has always been the custom in the Church to grow in the shadow of the Apostles, of the Desert Fathers, of the saints, of spiritual men. In our time no less, the Church recommends the practice of spiritual direction.",
+      "de": "Es war in der Kirche immer Brauch, im Schatten der Apostel, der Wüstenväter, der Heiligen, der geistlichen Menschen heranzuwachsen. Nicht weniger empfiehlt die Kirche in unserer Zeit die Übung der geistlichen Begleitung."
      },
      "year": {
       "first": 2016,
