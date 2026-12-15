@@ -5065,27 +5065,33 @@
      "orig": "fr",
      "slug": {
       "fr": "la-continuite-de-la-vie-monastique",
-      "es": "la-continuidad-de-la-vida-monastica"
+      "es": "la-continuidad-de-la-vida-monastica",
+      "it": "la-continuita-della-vita-monastica"
      },
      "title": {
       "fr": "La continuité de la vie monastique en Europe",
-      "es": "La continuidad de la vida monástica en Europa"
+      "es": "La continuidad de la vida monástica en Europa",
+      "it": "La continuità della vita monastica in Europa"
      },
      "subtitle": {
       "fr": "Cohabitation de communautés de charismes différents en contexte de diminution des vocations",
-      "es": "Cohabitación de comunidades de carismas diferentes en un contexto de disminución de las vocaciones"
+      "es": "Cohabitación de comunidades de carismas diferentes en un contexto de disminución de las vocaciones",
+      "it": "Coabitazione di comunità di carismi diversi in un contesto di diminuzione delle vocazioni"
      },
      "pdf": {
       "fr": "opuscula/pdf/La-continuite-de-la-vie-monastique-FR.pdf",
-      "es": "opuscula/pdf/La-continuidad-de-la-vida-monastica-ES.pdf"
+      "es": "opuscula/pdf/La-continuidad-de-la-vida-monastica-ES.pdf",
+      "it": "opuscula/pdf/La-continuita-della-vita-monastica-IT.pdf"
      },
      "pages": {
       "fr": 35,
-      "es": 35
+      "es": 35,
+      "it": 35
      },
      "cover": {
       "fr": "opuscula/img/xi-fr.jpg",
-      "es": "opuscula/img/xi-es.jpg"
+      "es": "opuscula/img/xi-es.jpg",
+      "it": "opuscula/img/xi-it.jpg"
      },
      "toc": {
       "fr": [
@@ -5203,11 +5209,70 @@
         "",
         "Fotografías"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Presentazione delle persone intervistate e metodologia"
+       ],
+       [
+        "",
+        "2. Parte tematica 1: L’importanza del monastero per la società locale"
+       ],
+       [
+        "",
+        "2.1. Il monastero come punto di riferimento storico e simbolico: il caso di Svitto"
+       ],
+       [
+        "",
+        "2.2. Una presenza spirituale riconosciuta al di là della pratica religiosa"
+       ],
+       [
+        "",
+        "2.3. Riconoscimento sociale e sfide della continuità"
+       ],
+       [
+        "",
+        "3. Parte tematica 2: Continuità della vita monastica e coabitazione di comunità"
+       ],
+       [
+        "",
+        "3.1. Continuità e limiti di una comunità unica: il caso di Svitto"
+       ],
+       [
+        "",
+        "3.2. La coabitazione intercongregazionale come risposta concreta: il caso di Valkenburg"
+       ],
+       [
+        "",
+        "3.3. Continuità, economia e servizi resi all’ambiente locale"
+       ],
+       [
+        "",
+        "3.4. Una soluzione praticabile, ma non priva di tensioni"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Prospettiva teologica complementare: la figura dell’innesto"
+       ],
+       [
+        "",
+        "Fotografie"
+       ]
       ]
      },
      "excerpt": {
       "fr": "Au cours des dernières décennies, le monachisme européen est confronté à des transformations profondes. La diminution des vocations dans les congrégations anciennes, le vieillissement avancé de nombreuses communautés et la fermeture progressive de monastères ont modifié de manière visible le paysage religieux du continent. Pourtant, malgré cette fragilisation institutionnelle, la présence monastique ne disparaît pas purement et simplement : elle se transforme. Dans certains lieux, des formes nouvelles de continuité apparaissent, parmi lesquelles la cohabitation de communautés appartenant à des congrégations et à des charismes différents au sein d’un même monastère.",
-      "es": "En las últimas décadas, el monacato europeo se enfrenta a transformaciones profundas. La disminución de las vocaciones en las congregaciones antiguas, el envejecimiento avanzado de numerosas comunidades y el cierre progresivo de monasterios han modificado de manera visible el paisaje religioso del continente. Sin embargo, a pesar de esta fragilización institucional, la presencia monástica no desaparece sin más: se transforma. En algunos lugares aparecen formas nuevas de continuidad, entre ellas la cohabitación, dentro de un mismo monasterio, de comunidades que pertenecen a congregaciones y carismas diferentes."
+      "es": "En las últimas décadas, el monacato europeo se enfrenta a transformaciones profundas. La disminución de las vocaciones en las congregaciones antiguas, el envejecimiento avanzado de numerosas comunidades y el cierre progresivo de monasterios han modificado de manera visible el paisaje religioso del continente. Sin embargo, a pesar de esta fragilización institucional, la presencia monástica no desaparece sin más: se transforma. En algunos lugares aparecen formas nuevas de continuidad, entre ellas la cohabitación, dentro de un mismo monasterio, de comunidades que pertenecen a congregaciones y carismas diferentes.",
+      "it": "Negli ultimi decenni il monachesimo europeo si trova di fronte a trasformazioni profonde. La diminuzione delle vocazioni nelle congregazioni antiche, l’invecchiamento avanzato di numerose comunità e la chiusura progressiva di monasteri hanno modificato in modo visibile il paesaggio religioso del continente. Eppure, nonostante questo indebolimento istituzionale, la presenza monastica non scompare puramente e semplicemente: si trasforma. In alcuni luoghi compaiono forme nuove di continuità, tra cui la coabitazione, all’interno di uno stesso monastero, di comunità appartenenti a congregazioni e a carismi diversi."
      },
      "about": {
       "es": [
@@ -5246,7 +5311,8 @@
      },
      "firsted": {
       "fr": "Travail de validation présenté pour le cours « Monachisme global » de la professeure Isabelle Jonveaux, Faculté de théologie de l’Université de Fribourg (Suisse), semestre d’automne 2025.",
-      "es": "Trabajo de validación presentado para el curso «Monachisme global» de la profesora Isabelle Jonveaux, Facultad de Teología de la Universidad de Friburgo (Suiza), semestre de otoño de 2025."
+      "es": "Trabajo de validación presentado para el curso «Monachisme global» de la profesora Isabelle Jonveaux, Facultad de Teología de la Universidad de Friburgo (Suiza), semestre de otoño de 2025.",
+      "it": "Lavoro di convalida presentato per il corso «Monachisme global» della professoressa Isabelle Jonveaux, Facoltà di teologia dell’Università di Friburgo (Svizzera), semestre autunnale 2025."
      },
      "leaves": {
       "fr": {
@@ -5255,6 +5321,10 @@
       },
       "es": {
        "dir": "opuscula/hojas/la-continuite-de-la-vie-monastique/es",
+       "n": 33
+      },
+      "it": {
+       "dir": "opuscula/hojas/la-continuite-de-la-vie-monastique/it",
        "n": 33
       }
      }
