@@ -4443,22 +4443,28 @@
      },
      "orig": "it",
      "slug": {
-      "it": "catechesi-sulla-vita-consacrata"
+      "it": "catechesi-sulla-vita-consacrata",
+      "de": "katechesen-ueber-das-gottgeweihte-leben"
      },
      "title": {
-      "it": "Catechesi sulla vita consacrata"
+      "it": "Catechesi sulla vita consacrata",
+      "de": "Katechesen über das gottgeweihte Leben"
      },
      "subtitle": {
-      "it": "Settembre 1994 – marzo 1995, con le omelie e gli Angelus del Sinodo dei Vescovi. Edizione e presentazione di María Vergine dei Tramonti Simmermacher, SSVM"
+      "it": "Settembre 1994 – marzo 1995, con le omelie e gli Angelus del Sinodo dei Vescovi. Edizione e presentazione di María Vergine dei Tramonti Simmermacher, SSVM",
+      "de": "September 1994 – März 1995, mit den Predigten und Angelusansprachen der Bischofssynode. Herausgegeben und eingeleitet von María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
-      "it": "opuscula/pdf/Catechesi-sulla-vita-consacrata-IT.pdf"
+      "it": "opuscula/pdf/Catechesi-sulla-vita-consacrata-IT.pdf",
+      "de": "opuscula/pdf/Katechesen-ueber-das-gottgeweihte-Leben-DE.pdf"
      },
      "pages": {
-      "it": "125"
+      "it": "125",
+      "de": "136"
      },
      "cover": {
-      "it": "opuscula/img/x-it.jpg"
+      "it": "opuscula/img/x-it.jpg",
+      "de": "opuscula/img/x-de.jpg"
      },
      "toc": {
       "it": [
@@ -4566,10 +4572,117 @@
         "Angelus",
         "Al termine del Sinodo dei Vescovi dedicato alla vita consacrata"
        ]
+      ],
+      "de": [
+       [
+        "Katechese 1",
+        "Das gottgeweihte Leben in der Kirche"
+       ],
+       [
+        "Katechese 2",
+        "Die Formen des gottgeweihten Lebens: Entwicklung und Tendenzen in jüngster Zeit"
+       ],
+       [
+        "Katechese 3",
+        "Der Stifterwille Christi"
+       ],
+       [
+        "Katechese 4",
+        "Die Förderung der Berufungen zum gottgeweihten Leben"
+       ],
+       [
+        "Katechese 5",
+        "Der wesentliche Wert des gottgeweihten Lebens: die Gelübde"
+       ],
+       [
+        "Katechese 6",
+        "Der Weg der Vollkommenheit: der Weg der evangelischen Räte, Stand der Vollkommenheit oder Vollkommenheit der Liebe"
+       ],
+       [
+        "Katechese 7",
+        "Die gottgeweihte Keuschheit: die Gabe der Jungfräulichkeit und des Zölibats"
+       ],
+       [
+        "Katechese 8",
+        "Christus, der Bräutigam: die gottgeweihte Keuschheit in der bräutlichen Vereinigung Christi mit der Kirche"
+       ],
+       [
+        "Katechese 9",
+        "Das Gelübde der Armut: die evangelische Armut als wesentliche Bedingung des gottgeweihten Lebens"
+       ],
+       [
+        "Katechese 10",
+        "Der evangelische Gehorsam im gottgeweihten Leben"
+       ],
+       [
+        "Katechese 11",
+        "Das gemeinsame Leben im Licht des Evangeliums"
+       ],
+       [
+        "Katechese 12",
+        "Kontemplatives Leben: die Verpflichtung zum Gebet im gottgeweihten Leben"
+       ],
+       [
+        "Katechese 13",
+        "Apostolisches Leben: das gottgeweihte Leben im Dienst der Kirche"
+       ],
+       [
+        "Katechese 14",
+        "Das gottgeweihte Leben, Zeichen und Zeugnis des Reiches Christi"
+       ],
+       [
+        "Katechese 15",
+        "Die Ordenspriester"
+       ],
+       [
+        "Katechese 16",
+        "Das gottgeweihte Leben der Brüder, die nicht Priester sind"
+       ],
+       [
+        "Katechese 17",
+        "Das gottgeweihte Leben der Frau"
+       ],
+       [
+        "Katechese 18",
+        "Das Wirken des Heiligen Geistes im gottgeweihten Leben"
+       ],
+       [
+        "Katechese 19",
+        "Die allerseligste Jungfrau Maria und das gottgeweihte Leben"
+       ],
+       [
+        "Predigt",
+        "Feierliche Eröffnung der IX. Ordentlichen Generalversammlung der Bischofssynode"
+       ],
+       [
+        "Angelus",
+        "Nach der heiligen Messe zur Eröffnung der Bischofssynode"
+       ],
+       [
+        "Predigt",
+        "Seligsprechung von fünf Ordensleuten während der Bischofssynode"
+       ],
+       [
+        "Angelus",
+        "Nach der heiligen Messe zur Seligsprechung von fünf Ordensleuten, während der Bischofssynode"
+       ],
+       [
+        "Angelus",
+        "Am Weltmissionssonntag, während der Bischofssynode"
+       ],
+       [
+        "Predigt",
+        "Feierliche Konzelebration zum Abschluss der IX. Ordentlichen Generalversammlung der Bischofssynode"
+       ],
+       [
+        "Angelus",
+        "Zum Abschluss der Bischofssynode über das gottgeweihte Leben"
+       ]
       ]
      },
      "excerpt": {
-      "it": "L’Assemblea Generale Ordinaria del Sinodo dei Vescovi, riunita a Roma nel mese di ottobre 1994 e presieduta dal Santo Padre Giovanni Paolo II per riflettere sul tema «La vita consacrata e la sua missione nella Chiesa e nel mondo», ebbe come prezioso frutto l’Esortazione apostolica postsinodale Vita consecrata (VC). In occasione del 25° anniversario della pubblicazione di questo straordinario documento, presentiamo qui altri preziosi testi dottrinali sulla vita consacrata, che costituiscono una delle fonti principali dell’Esortazione: le sue Catechesi sulla vita consacrata."
+      "it": "L’Assemblea Generale Ordinaria del Sinodo dei Vescovi, riunita a Roma nel mese di ottobre 1994 e presieduta dal Santo Padre Giovanni Paolo II per riflettere sul tema «La vita consacrata e la sua missione nella Chiesa e nel mondo», ebbe come prezioso frutto l’Esortazione apostolica postsinodale Vita consecrata (VC). In occasione del 25° anniversario della pubblicazione di questo straordinario documento, presentiamo qui altri preziosi testi dottrinali sulla vita consacrata, che costituiscono una delle fonti principali dell’Esortazione: le sue Catechesi sulla vita consacrata.",
+      "de": "Die Ordentliche Generalversammlung der Bischofssynode, die im Oktober 1994 in Rom unter dem Vorsitz des Heiligen Vaters Johannes Paul II. zusammentrat, um über das Thema „Das gottgeweihte Leben und seine Sendung in Kirche und Welt“ nachzudenken, brachte als kostbare Frucht das nachsynodale Apostolische Schreiben Vita consecrata (VC) hervor. Aus Anlass des 25. Jahrestages der Veröffentlichung dieses außerordentlichen Dokuments legen wir hier weitere wertvolle Lehrtexte über das gottgeweihte Leben vor, die eine der Hauptquellen des Schreibens bilden: seine Katechesen über das gottgeweihte Leben."
      },
      "about": {},
      "motto": {},
@@ -4578,12 +4691,17 @@
       "this": 2026
      },
      "firsted": {
-      "it": "Prima edizione della raccolta (in spagnolo): 2021. Testi di Giovanni Paolo II © Libreria Editrice Vaticana; originali su www.vatican.va."
+      "it": "Prima edizione della raccolta (in spagnolo): 2021. Testi di Giovanni Paolo II © Libreria Editrice Vaticana; originali su www.vatican.va.",
+      "de": "Erstausgabe der Sammlung (auf Spanisch): 2021. Texte von Johannes Paul II. © Libreria Editrice Vaticana; Originale auf www.vatican.va. Die Predigten und Angelusansprachen, für die es keine offizielle deutsche Fassung gibt, wurden für diese Ausgabe aus dem Italienischen übersetzt."
      },
      "leaves": {
       "it": {
        "dir": "opuscula/hojas/catechesi-sulla-vita-consacrata/it",
        "n": 123
+      },
+      "de": {
+       "dir": "opuscula/hojas/catechesi-sulla-vita-consacrata/de",
+       "n": 134
       }
      }
     }
@@ -5981,7 +6099,8 @@
        "en": "images of the original pages",
        "de": "Bilder der Originalblätter"
       }
-     }
+     },
+     "leaves": null
     }
    ]
   },
@@ -8282,7 +8401,8 @@
      "year": {
       "first": 2004,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "II",
@@ -8739,7 +8859,8 @@
      "year": {
       "first": 2015,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "III",
@@ -9098,7 +9219,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "IV",
@@ -9175,7 +9297,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "VI",
@@ -9268,7 +9391,8 @@
      "year": {
       "first": 2015,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "VII",
@@ -9329,7 +9453,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "VIII",
@@ -9398,7 +9523,8 @@
      "year": {
       "first": 2015,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XI",
@@ -9527,7 +9653,8 @@
      "year": {
       "first": 2015,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XII",
@@ -9652,7 +9779,8 @@
      "year": {
       "first": 2017,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XIII",
@@ -9749,7 +9877,8 @@
      "year": {
       "first": 2015,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XIV",
@@ -9818,7 +9947,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XV",
@@ -9923,7 +10053,8 @@
      "year": {
       "first": 2015,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XVII",
@@ -10032,7 +10163,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XVIII",
@@ -10153,7 +10285,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XIX",
@@ -10250,7 +10383,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XX",
@@ -10427,7 +10561,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXI",
@@ -10724,7 +10859,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXII",
@@ -10829,7 +10965,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXIII",
@@ -10970,7 +11107,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXIV",
@@ -11123,7 +11261,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXV",
@@ -11204,7 +11343,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXVI",
@@ -11285,7 +11425,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXVII",
@@ -11398,7 +11539,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXVIII",
@@ -11438,7 +11580,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXIX",
@@ -11487,7 +11630,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXX",
@@ -11544,7 +11688,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXI",
@@ -11601,7 +11746,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXII",
@@ -11658,7 +11804,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXIII",
@@ -11711,7 +11858,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXIV",
@@ -11776,7 +11924,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXV",
@@ -11989,7 +12138,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXVI",
@@ -12054,7 +12204,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXVII",
@@ -12135,7 +12286,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXVIII",
@@ -12204,7 +12356,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     },
     {
      "num": "XXXIX",
@@ -12309,7 +12462,8 @@
      "year": {
       "first": 2016,
       "this": 2026
-     }
+     },
+     "leaves": null
     }
    ]
   }
