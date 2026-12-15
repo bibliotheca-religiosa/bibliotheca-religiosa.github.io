@@ -4948,19 +4948,22 @@
       "es": "iure/pdf/La-readmision-al-instituto-religioso-ES.pdf",
       "it": "iure/pdf/La-riammissione-nell-istituto-religioso-IT.pdf",
       "fr": "iure/pdf/La-readmission-dans-l-institut-religieux-FR.pdf",
-      "en": "iure/pdf/Readmission-to-the-Religious-Institute-EN.pdf"
+      "en": "iure/pdf/Readmission-to-the-Religious-Institute-EN.pdf",
+      "de": "iure/pdf/Die-Wiederaufnahme-in-das-Ordensinstitut-DE.pdf"
      },
      "pages": {
       "es": "26",
       "it": "27",
       "fr": "27",
-      "en": "26"
+      "en": "26",
+      "de": "27"
      },
      "cover": {
       "es": "iure/img/iv-es.jpg",
       "it": "iure/img/iv-it.jpg",
       "fr": "iure/img/iv-fr.jpg",
-      "en": "iure/img/iv-en.jpg"
+      "en": "iure/img/iv-en.jpg",
+      "de": "iure/img/iv-de.jpg"
      },
      "toc": {
       "es": [
@@ -5146,13 +5149,60 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Der Text von can. 690"
+       ],
+       [
+        "",
+        "2. Vorgeschichte und Quellen"
+       ],
+       [
+        "",
+        "3. Rechtliche Natur: eine Befugnis, kein Recht"
+       ],
+       [
+        "",
+        "4. Wer wieder aufgenommen werden kann"
+       ],
+       [
+        "",
+        "5. Die zuständige Autorität"
+       ],
+       [
+        "",
+        "6. Das Verfahren"
+       ],
+       [
+        "",
+        "7. Die Erprobung und die zeitliche Profess"
+       ],
+       [
+        "",
+        "8. Die Wiederaufnahme im Eigenrecht der SSVM"
+       ],
+       [
+        "",
+        "9. Die ostkirchliche Disziplin"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "Quien ha dejado legítimamente un instituto religioso puede, con el tiempo, desear volver a él. El Código de 1983 regula esta situación en el can. 690, que permite al Superior general, con el consentimiento de su consejo, readmitir a un antiguo miembro sin obligarle a repetir el noviciado. La norma es breve, pero plantea varias cuestiones: quién puede beneficiarse de ella, qué naturaleza tiene la decisión del superior, cómo se determina el tiempo de prueba y si los años de profesión anteriores a la salida pueden tenerse en cuenta.\n\nEste estudio expone el texto del canon (§ 1) y sus antecedentes (§ 2), la naturaleza jurídica de la readmisión (§ 3), los sujetos que pueden pedirla (§ 4), la autoridad competente (§ 5), el procedimiento (§ 6) y el régimen de la prueba y de la profesión temporal (§ 7). Después se examina cómo recoge la norma el derecho propio de las Servidoras del Señor y de la Virgen de Matará (§ 8) y se compara con la disciplina del Código de los Cánones de las Iglesias Orientales (§ 9).",
       "it": "Chi ha lasciato legittimamente un istituto religioso può, con il tempo, desiderare di tornarvi. Il Codice del 1983 regola questa situazione nel can. 690, che consente al Moderatore supremo, con il consenso del suo consiglio, di riammettere un antico membro senza obbligarlo a ripetere il noviziato. La norma è breve, ma pone diverse questioni: chi può beneficiarne, quale natura ha la decisione del superiore, come si determina il tempo di prova e se gli anni di professione anteriori all’uscita possano essere presi in considerazione.\n\nQuesto studio espone il testo del canone (§ 1) e i suoi antecedenti (§ 2), la natura giuridica della riammissione (§ 3), i soggetti che possono chiederla (§ 4), l’autorità competente (§ 5), la procedura (§ 6) e il regime della prova e della professione temporanea (§ 7). Si esamina poi come la norma sia recepita nel diritto proprio delle Serve del Signore e della Vergine di Matará (§ 8) e la si confronta con la disciplina del Codice dei Canoni delle Chiese Orientali (§ 9).",
       "fr": "Celui qui a quitté légitimement un institut religieux peut, avec le temps, désirer y revenir. Le Code de 1983 règle cette situation au can. 690, qui permet au Modérateur suprême, avec le consentement de son conseil, de réadmettre un ancien membre sans l’obliger à refaire le noviciat. La norme est brève, mais elle soulève plusieurs questions : qui peut en bénéficier, quelle est la nature de la décision du supérieur, comment se détermine le temps de probation et si les années de profession antérieures à la sortie peuvent être prises en compte.\n\nCette étude présente le texte du canon (§ 1) et ses antécédents (§ 2), la nature juridique de la réadmission (§ 3), les sujets qui peuvent la demander (§ 4), l’autorité compétente (§ 5), la procédure (§ 6) et le régime de la probation et de la profession temporaire (§ 7). On examine ensuite comment le droit propre des Servantes du Seigneur et de la Vierge de Matará reçoit la norme (§ 8), puis on la compare avec la discipline du Code des canons des Églises orientales (§ 9).",
-      "en": "A person who has lawfully left a religious institute may, in time, wish to return to it. The 1983 Code regulates this situation in can. 690, which allows the supreme moderator, with the consent of the council, to readmit a former member without requiring the novitiate to be repeated. The norm is brief, but it raises several questions: who may benefit from it, what kind of decision the superior makes, how the period of probation is determined, and whether years of profession before departure may be taken into account.\n\nThis study sets out the text of the canon (§ 1) and its antecedents (§ 2), the juridical nature of readmission (§ 3), the persons who may request it (§ 4), the competent authority (§ 5), the procedure (§ 6), and the rules governing probation and temporary profession (§ 7). It then examines how the proper law of the Servants of the Lord and the Virgin of Matará receives the norm (§ 8) and compares it with the discipline of the Code of Canons of the Eastern Churches (§ 9)."
+      "en": "A person who has lawfully left a religious institute may, in time, wish to return to it. The 1983 Code regulates this situation in can. 690, which allows the supreme moderator, with the consent of the council, to readmit a former member without requiring the novitiate to be repeated. The norm is brief, but it raises several questions: who may benefit from it, what kind of decision the superior makes, how the period of probation is determined, and whether years of profession before departure may be taken into account.\n\nThis study sets out the text of the canon (§ 1) and its antecedents (§ 2), the juridical nature of readmission (§ 3), the persons who may request it (§ 4), the competent authority (§ 5), the procedure (§ 6), and the rules governing probation and temporary profession (§ 7). It then examines how the proper law of the Servants of the Lord and the Virgin of Matará receives the norm (§ 8) and compares it with the discipline of the Code of Canons of the Eastern Churches (§ 9).",
+      "de": "Wer ein Ordensinstitut rechtmäßig verlassen hat, kann mit der Zeit den Wunsch haben, dorthin zurückzukehren. Der Codex von 1983 regelt diese Lage in can. 690, der dem obersten Leiter erlaubt, mit Zustimmung seines Rates ein früheres Mitglied wieder aufzunehmen, ohne ihm die Wiederholung des Noviziats aufzuerlegen. Die Norm ist kurz, wirft aber mehrere Fragen auf: wer sie in Anspruch nehmen kann, welche Natur die Entscheidung des Oberen hat, wie die Erprobungszeit bestimmt wird und ob die vor dem Austritt verbrachten Professjahre berücksichtigt werden können.\n\nDie vorliegende Studie stellt den Text des Canons (§ 1) und seine Vorgeschichte (§ 2) dar, die rechtliche Natur der Wiederaufnahme (§ 3), die Personen, die sie erbitten können (§ 4), die zuständige Autorität (§ 5), das Verfahren (§ 6) sowie die Regelung der Erprobung und der zeitlichen Profess (§ 7). Anschließend wird untersucht, wie das Eigenrecht der Dienerinnen des Herrn und der Jungfrau von Matará die Norm aufnimmt (§ 8), und sie wird mit der Disziplin des Codex der Kanones der Ostkirchen verglichen (§ 9)."
      },
      "about": {
       "es": [
@@ -5201,6 +5251,10 @@
       "en": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/en",
        "n": 24
+      },
+      "de": {
+       "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/de",
+       "n": 25
       }
      }
     },
