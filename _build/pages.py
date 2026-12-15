@@ -49,7 +49,7 @@ def main():
             for lang, pdf in it['pdf'].items():
                 if ONLY and lang not in ONLY:
                     continue
-                if lang in it['leaves'] and not os.environ.get('FORCE'):
+                if lang in (it.get('leaves') or {}) and not os.environ.get('FORCE'):
                     continue  # ya generadas; FORCE=1 para rehacerlas
                 out = os.path.join(ROOT, c['id'], 'hojas', key, lang)
                 os.makedirs(out, exist_ok=True)
@@ -62,7 +62,7 @@ def main():
                     files = files[SKIP:]
                     for n, f in enumerate(files, 1):
                         watermark(Image.open(f), col).save(f'{out}/{n:03d}.jpg', quality=62, optimize=True, progressive=True)
-                it['leaves'][lang] = {'dir': f'{c["id"]}/hojas/{key}/{lang}', 'n': len(files)}
+                it['leaves'] = it.get('leaves') or {}; it['leaves'][lang] = {'dir': f'{c["id"]}/hojas/{key}/{lang}', 'n': len(files)}
                 print(c['id'], key, lang, len(files))
     json.dump(data, open(os.path.join(ROOT, '_build', 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 

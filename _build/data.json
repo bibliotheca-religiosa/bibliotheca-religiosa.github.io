@@ -5948,37 +5948,43 @@
       "es": "el-oficio-principal",
       "it": "l-ufficio-principale",
       "fr": "l-office-principal",
-      "en": "the-principal-office"
+      "en": "the-principal-office",
+      "de": "das-vornehmste-amt"
      },
      "title": {
       "es": "El oficio principal",
       "it": "L’ufficio principale",
       "fr": "L’office principal",
-      "en": "The Principal Office"
+      "en": "The Principal Office",
+      "de": "Das vornehmste Amt"
      },
      "subtitle": {
       "es": "Recreación piadosa. Diálogos sobre la vida religiosa entre santa Matilde de Hackeborn y santa Gertrudis",
       "it": "Ricreazione pia. Dialoghi sulla vita religiosa tra santa Matilde di Hackeborn e santa Geltrude",
       "fr": "Récréation pieuse. Dialogues sur la vie religieuse entre sainte Mechtilde de Hackeborn et sainte Gertrude",
-      "en": "A pious recreation. Dialogues on religious life between Saint Mechtilde of Hackeborn and Saint Gertrude"
+      "en": "A pious recreation. Dialogues on religious life between Saint Mechtilde of Hackeborn and Saint Gertrude",
+      "de": "Eine fromme Rekreation. Zwiegespräche über das Ordensleben zwischen der heiligen Mechthild von Hackeborn und der heiligen Gertrud"
      },
      "pdf": {
       "es": "sanctis/pdf/El-oficio-principal-ES.pdf",
       "it": "sanctis/pdf/L-ufficio-principale-IT.pdf",
       "fr": "sanctis/pdf/L-office-principal-FR.pdf",
-      "en": "sanctis/pdf/The-Principal-Office-EN.pdf"
+      "en": "sanctis/pdf/The-Principal-Office-EN.pdf",
+      "de": "sanctis/pdf/Das-vornehmste-Amt-DE.pdf"
      },
      "pages": {
       "es": 23,
       "it": 23,
       "fr": 23,
-      "en": 23
+      "en": 23,
+      "de": 25
      },
      "cover": {
       "es": "sanctis/img/vi-es.jpg",
       "it": "sanctis/img/vi-it.jpg",
       "fr": "sanctis/img/vi-fr.jpg",
-      "en": "sanctis/img/vi-en.jpg"
+      "en": "sanctis/img/vi-en.jpg",
+      "de": "sanctis/img/vi-de.jpg"
      },
      "toc": {
       "es": [
@@ -6084,13 +6090,40 @@
         "",
         "Scene 5"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Ort und Geschichte"
+       ],
+       [
+        "",
+        "Szene 1"
+       ],
+       [
+        "",
+        "Szene 2"
+       ],
+       [
+        "",
+        "Szene 3"
+       ],
+       [
+        "",
+        "Szene 4"
+       ],
+       [
+        "",
+        "Szene 5"
+       ]
       ]
      },
      "excerpt": {
       "es": "He aquí nuestra principal ocupación, nuestro oficio principal como religiosas, como esposas del Verbo Encarnado: consolar el divino Corazón de Jesús, que es frecuentemente ofendido por los hombres. Por eso Él desea encontrar corazones donde reposar suavemente, de modo que pueda hacer allí su obra.",
       "it": "Ecco la nostra principale occupazione, il nostro ufficio principale come religiose, come spose del Verbo Incarnato: consolare il divino Cuore di Gesù, che è spesso offeso dagli uomini. Per questo Egli desidera trovare cuori dove riposare dolcemente, così da potervi compiere la sua opera.",
       "fr": "Voici notre principale occupation, notre office principal comme religieuses, comme épouses du Verbe incarné : consoler le divin Cœur de Jésus, qui est souvent offensé par les hommes. C’est pourquoi Il désire trouver des cœurs où reposer doucement, afin de pouvoir y faire son œuvre.",
-      "en": "Here is our chief occupation, our principal office as religious, as brides of the Incarnate Word: to console the divine Heart of Jesus, which is so often offended by men. That is why He longs to find hearts where He may rest gently, so that He can do His work there."
+      "en": "Here is our chief occupation, our principal office as religious, as brides of the Incarnate Word: to console the divine Heart of Jesus, which is so often offended by men. That is why He longs to find hearts where He may rest gently, so that He can do His work there.",
+      "de": "Hier ist unsere wichtigste Beschäftigung, unser vornehmstes Amt als Ordensfrauen, als Bräute des menschgewordenen Wortes: das göttliche Herz Jesu zu trösten, das von den Menschen so oft beleidigt wird. Darum sehnt Er sich danach, Herzen zu finden, in denen Er sanft ruhen kann, um dort sein Werk zu wirken."
      },
      "about": {
       "es": [
@@ -6112,6 +6145,11 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {},
@@ -6119,7 +6157,8 @@
       "es": "Recreación piadosa para novicias, con arreglos de María de las Virtudes Maggi, SSVM (versión mecanografiada, 2020). Se ofrece también el facsímil del manuscrito autógrafo, primera redacción del texto.",
       "it": "Ricreazione pia per novizie, con adattamenti di María de las Virtudes Maggi, SSVM (versione dattiloscritta, 2020). Si offre anche il facsimile del manoscritto autografo (in spagnolo), prima stesura del testo. Traduzione dallo spagnolo.",
       "fr": "Récréation pieuse pour novices, avec des adaptations de María de las Virtudes Maggi, SSVM (version dactylographiée, 2020). On propose aussi le fac-similé du manuscrit autographe (en espagnol), première rédaction du texte. Traduit de l’espagnol.",
-      "en": "A pious recreation for novices, with adaptations by María de las Virtudes Maggi, SSVM (typed version, 2020). The facsimile of the autograph manuscript (in Spanish), the first draft of the text, is also offered. Translated from the Spanish."
+      "en": "A pious recreation for novices, with adaptations by María de las Virtudes Maggi, SSVM (typed version, 2020). The facsimile of the autograph manuscript (in Spanish), the first draft of the text, is also offered. Translated from the Spanish.",
+      "de": "Eine fromme Rekreation für Novizinnen, mit Bearbeitungen von María de las Virtudes Maggi, SSVM (maschinenschriftliche Fassung, 2020). Angeboten wird auch das Faksimile der eigenhändigen Handschrift (spanisch), der ersten Fassung des Textes. Aus dem Spanischen übersetzt."
      },
      "extra": {
       "pdf": "sanctis/pdf/El-oficio-principal-manuscrito-facsimil.pdf",
