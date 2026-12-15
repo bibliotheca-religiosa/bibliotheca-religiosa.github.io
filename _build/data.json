@@ -1268,43 +1268,50 @@
       "it": "la-natura-della-vita-consacrata",
       "es": "la-naturaleza-de-la-vida-consagrada",
       "fr": "la-nature-de-la-vie-consacree",
-      "en": "the-nature-of-consecrated-life"
+      "en": "the-nature-of-consecrated-life",
+      "de": "die-natur-des-geweihten-lebens"
      },
      "title": {
       "it": "La natura della vita consacrata",
       "es": "La naturaleza de la vida consagrada",
       "fr": "La nature de la vie consacrée",
-      "en": "The Nature of Consecrated Life"
+      "en": "The Nature of Consecrated Life",
+      "de": "Die Natur des geweihten Lebens"
      },
      "subtitle": {
       "it": "Uno studio teologico-giuridico sull’ecclesialità della vita consacrata (can. 207, CIC 1983) · Versione provvisoria (dicembre 2026)",
       "es": "Estudio teológico-jurídico sobre la eclesialidad de la vida consagrada (can. 207, CIC 1983) · Versión provisional (diciembre de 2026)",
       "fr": "Étude théologico-juridique sur l’ecclésialité de la vie consacrée (can. 207, CIC 1983) · Version provisoire (décembre 2026)",
-      "en": "A Theological-Juridical Study on the Ecclesiality of Consecrated Life (can. 207, CIC 1983) · Provisional version (December 2026)"
+      "en": "A Theological-Juridical Study on the Ecclesiality of Consecrated Life (can. 207, CIC 1983) · Provisional version (December 2026)",
+      "de": "Eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens (can. 207, CIC 1983) · Vorläufige Fassung (Dezember 2026)"
      },
      "preface": {
       "it": "Presentazione di P. Domingo Andrés Gutiérrez",
       "es": "Presentación del P. Domingo Andrés Gutiérrez",
       "fr": "Présentation du P. Domingo Andrés Gutiérrez (en espagnol)",
-      "en": "Presentation by Fr Domingo Andrés Gutiérrez (in Spanish)"
+      "en": "Presentation by Fr Domingo Andrés Gutiérrez (in Spanish)",
+      "de": "Vorstellung von P. Domingo Andrés Gutiérrez (auf Spanisch)"
      },
      "pdf": {
       "it": "opuscula/pdf/La-natura-della-vita-consacrata-IT-provvisoria.pdf",
       "es": "opuscula/pdf/La-naturaleza-de-la-vida-consagrada-ES-provisional.pdf",
       "fr": "opuscula/pdf/La-nature-de-la-vie-consacree-FR-provisoire.pdf",
-      "en": "opuscula/pdf/The-Nature-of-Consecrated-Life-EN-provisional.pdf"
+      "en": "opuscula/pdf/The-Nature-of-Consecrated-Life-EN-provisional.pdf",
+      "de": "opuscula/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf"
      },
      "pages": {
       "it": 870,
       "es": 880,
       "fr": 886,
-      "en": 870
+      "en": 870,
+      "de": 940
      },
      "cover": {
       "it": "opuscula/img/v-it.jpg",
       "es": "opuscula/img/v-es.jpg",
       "fr": "opuscula/img/v-fr.jpg",
-      "en": "opuscula/img/v-en.jpg"
+      "en": "opuscula/img/v-en.jpg",
+      "de": "opuscula/img/v-de.jpg"
      },
      "toc": {
       "it": [
@@ -1442,13 +1449,48 @@
         "",
         "General Conclusions"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "Erster Teil",
+        "Die Kirchlichkeit des „Ordensstandes“ und der anderen rechtlichen Stände der Vollkommenheit in der vorkonziliaren Zeit"
+       ],
+       [
+        "Kapitel I",
+        "Der <i>Codex Iuris Canonici</i> von 1917"
+       ],
+       [
+        "Kapitel II",
+        "Das Lehramt Pius’ XII."
+       ],
+       [
+        "Zweiter Teil",
+        "Die Kirchlichkeit des „Ordensstandes“ oder des „Standes des geweihten Lebens“ im Zweiten Vatikanischen Konzil und im CIC 1983"
+       ],
+       [
+        "Kapitel I",
+        "Die Kirchlichkeit des „Ordensstandes“ im Zweiten Vatikanischen Konzil"
+       ],
+       [
+        "Kapitel II",
+        "Die Kirchlichkeit des „Standes des geweihten Lebens“ im <i>Codex Iuris Canonici</i> von 1983"
+       ],
+       [
+        "",
+        "Allgemeine Schlussfolgerungen"
+       ]
       ]
      },
      "excerpt": {
       "it": "<i>Operari sequitur esse</i>. L’opera presenta uno studio teologico-giuridico sull’ecclesialità della vita consacrata. L’ecclesialità è in stretto rapporto con l’essenza, con la natura della vita consacrata, viene definita da essa. Lo studio di tutte le fonti canoniche e teologiche del can. 207, CIC 1983 e il paragone con il Codice dei Canoni della Chiese Orientali ci permette di comprendere in profondità e definire nitidamente – e dunque, di vivere, con piena consapevolezza – ciò che chiamiamo la “vita consacrata per mezzo dei consigli evangelici”.",
       "es": "<i>Operari sequitur esse</i>. La obra presenta un estudio teológico-jurídico sobre la eclesialidad de la vida consagrada. La eclesialidad guarda estrecha relación con la esencia, con la naturaleza de la vida consagrada, y es definida por ella. El estudio de todas las fuentes canónicas y teológicas del can. 207, CIC 1983, y la comparación con el Código de los Cánones de las Iglesias Orientales nos permiten comprender en profundidad y definir con nitidez –y, por tanto, vivir con plena conciencia– lo que llamamos la “vida consagrada por medio de los consejos evangélicos”.",
       "fr": "<i>Operari sequitur esse</i>. L’ouvrage présente une étude théologico-juridique sur l’ecclésialité de la vie consacrée. L’ecclésialité est étroitement liée à l’essence, à la nature de la vie consacrée, et elle est définie par elle. L’étude de toutes les sources canoniques et théologiques du can. 207, CIC 1983, et la comparaison avec le Code des canons des Églises orientales nous permettent de comprendre en profondeur et de définir avec netteté – et donc de vivre en pleine conscience – ce que nous appelons la « vie consacrée par les conseils évangéliques ».",
-      "en": "<i>Operari sequitur esse</i>. The work presents a theological-juridical study on the ecclesiality of consecrated life. Ecclesiality is closely linked to the essence, to the nature of consecrated life, and is defined by it. The study of all the canonical and theological sources of can. 207, CIC 1983, and the comparison with the Code of Canons of the Eastern Churches allow us to understand in depth and to define clearly – and therefore to live in full awareness – what we call “consecrated life through the evangelical counsels”."
+      "en": "<i>Operari sequitur esse</i>. The work presents a theological-juridical study on the ecclesiality of consecrated life. Ecclesiality is closely linked to the essence, to the nature of consecrated life, and is defined by it. The study of all the canonical and theological sources of can. 207, CIC 1983, and the comparison with the Code of Canons of the Eastern Churches allow us to understand in depth and to define clearly – and therefore to live in full awareness – what we call “consecrated life through the evangelical counsels”.",
+      "de": "<i>Operari sequitur esse</i>. Das Werk legt eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens vor. Die Kirchlichkeit ist eng mit dem Wesen, mit der Natur des geweihten Lebens verbunden und wird von ihr bestimmt. Die Untersuchung aller kanonischen und theologischen Quellen des can. 207 CIC 1983 und der Vergleich mit dem Kodex der Canones der Ostkirchen erlauben es, das, was wir „geweihtes Leben durch die evangelischen Räte“ nennen, tief zu verstehen und klar zu bestimmen – und es daher in vollem Bewusstsein zu leben."
      },
      "about": {
       "it": [
@@ -1470,6 +1512,11 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "motto": {
@@ -1492,6 +1539,10 @@
       "en": {
        "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/en",
        "n": 868
+      },
+      "de": {
+       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/de",
+       "n": 938
       }
      },
      "year": {
@@ -1502,7 +1553,8 @@
       "it": "La prima edizione è stata pubblicata da Editrice del Verbo Incarnato (ED.IVI), Roma 2021. <a href=\"https://amzn.eu/d/0dqAhqMc\" target=\"_blank\" rel=\"noopener\">Acquista il libro a stampa</a>",
       "es": "La primera edición fue publicada por Editrice del Verbo Incarnato (ED.IVI), Roma 2021.",
       "fr": "La première édition a été publiée par Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
-      "en": "The first edition was published by Editrice del Verbo Incarnato (ED.IVI), Rome 2021."
+      "en": "The first edition was published by Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
+      "de": "Die Erstausgabe ist bei der Editrice del Verbo Incarnato (ED.IVI), Rom 2021, erschienen."
      }
     },
     {
