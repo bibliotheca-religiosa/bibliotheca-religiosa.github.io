@@ -5043,6 +5043,325 @@
      }
     },
     {
+     "num": "V",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "slug": {
+      "es": "el-capitulo-de-culpas",
+      "it": "il-capitolo-delle-colpe",
+      "fr": "le-chapitre-des-coulpes",
+      "en": "the-chapter-of-faults",
+      "de": "das-schuldkapitel"
+     },
+     "title": {
+      "es": "El capítulo de culpas",
+      "it": "Il capitolo delle colpe",
+      "fr": "Le chapitre des coulpes",
+      "en": "The Chapter of Faults",
+      "de": "Das Schuldkapitel"
+     },
+     "subtitle": {
+      "es": "Un instrumento de comunión y de misericordia en la vida religiosa",
+      "it": "Uno strumento di comunione e di misericordia nella vita religiosa",
+      "fr": "Un instrument de communion et de miséricorde dans la vie religieuse",
+      "en": "An Instrument of Communion and Mercy in Religious Life",
+      "de": "Ein Werkzeug der Gemeinschaft und der Barmherzigkeit im Ordensleben"
+     },
+     "pdf": {
+      "es": "iure/pdf/El-capitulo-de-culpas-ES.pdf",
+      "it": "iure/pdf/Il-capitolo-delle-colpe-IT.pdf",
+      "fr": "iure/pdf/Le-chapitre-des-coulpes-FR.pdf",
+      "en": "iure/pdf/The-Chapter-of-Faults-EN.pdf",
+      "de": "iure/pdf/Das-Schuldkapitel-DE.pdf"
+     },
+     "pages": {
+      "es": "35",
+      "it": "35",
+      "fr": "36",
+      "en": "35",
+      "de": "36"
+     },
+     "cover": {
+      "es": "iure/img/v-es.jpg",
+      "it": "iure/img/v-it.jpg",
+      "fr": "iure/img/v-fr.jpg",
+      "en": "iure/img/v-en.jpg",
+      "de": "iure/img/v-de.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. Noción"
+       ],
+       [
+        "",
+        "2. Historia"
+       ],
+       [
+        "",
+        "3. Fundamento bíblico y espiritual"
+       ],
+       [
+        "",
+        "4. Naturaleza jurídica"
+       ],
+       [
+        "",
+        "5. El capítulo de culpas en las Constituciones SSVM"
+       ],
+       [
+        "",
+        "6. El capítulo de culpas y la renovación conciliar"
+       ],
+       [
+        "",
+        "7. Objeciones y causas del abandono"
+       ],
+       [
+        "",
+        "Conclusión"
+       ],
+       [
+        "",
+        "Apéndices"
+       ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Nozione"
+       ],
+       [
+        "",
+        "2. Storia"
+       ],
+       [
+        "",
+        "3. Fondamento biblico e spirituale"
+       ],
+       [
+        "",
+        "4. Natura giuridica"
+       ],
+       [
+        "",
+        "5. Il capitolo delle colpe nelle Costituzioni SSVM"
+       ],
+       [
+        "",
+        "6. Il capitolo delle colpe e il rinnovamento conciliare"
+       ],
+       [
+        "",
+        "7. Obiezioni e cause dell’abbandono"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Appendici"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Notion"
+       ],
+       [
+        "",
+        "2. Histoire"
+       ],
+       [
+        "",
+        "3. Fondement biblique et spirituel"
+       ],
+       [
+        "",
+        "4. Nature juridique"
+       ],
+       [
+        "",
+        "5. Le chapitre des coulpes dans les Constitutions SSVM"
+       ],
+       [
+        "",
+        "6. Le chapitre des coulpes et la rénovation conciliaire"
+       ],
+       [
+        "",
+        "7. Objections et causes de l’abandon"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Annexes"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Notion"
+       ],
+       [
+        "",
+        "2. History"
+       ],
+       [
+        "",
+        "3. Biblical and spiritual foundation"
+       ],
+       [
+        "",
+        "4. Juridical nature"
+       ],
+       [
+        "",
+        "5. The chapter of faults in the SSVM Constitutions"
+       ],
+       [
+        "",
+        "6. The chapter of faults and conciliar renewal"
+       ],
+       [
+        "",
+        "7. Objections and reasons for its abandonment"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Appendices"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Begriff"
+       ],
+       [
+        "",
+        "2. Geschichte"
+       ],
+       [
+        "",
+        "3. Biblische und geistliche Grundlage"
+       ],
+       [
+        "",
+        "4. Rechtsnatur"
+       ],
+       [
+        "",
+        "5. Das Schuldkapitel in den Konstitutionen der SSVM"
+       ],
+       [
+        "",
+        "6. Das Schuldkapitel und die konziliare Erneuerung"
+       ],
+       [
+        "",
+        "7. Einwände und Gründe für die Aufgabe"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Anhang"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El capítulo de culpas es una de las prácticas comunitarias más antiguas de la vida religiosa. Consiste en que los miembros de una comunidad, reunidos bajo la presidencia de la superiora, reconocen públicamente las faltas exteriores cometidas contra la regla y la vida común y piden perdón por ellas. Durante siglos fue un elemento ordinario de la disciplina de monasterios, órdenes y congregaciones. Después del Concilio Vaticano II muchos institutos lo abandonaron o lo transformaron; otros, en cambio, lo conservan en su derecho propio, a veces con otro nombre.",
+      "it": "Il capitolo delle colpe è una delle pratiche comunitarie più antiche della vita religiosa. Consiste nel fatto che i membri di una comunità, riuniti sotto la presidenza della superiora, riconoscono pubblicamente le colpe esteriori commesse contro la regola e la vita comune e ne chiedono perdono. Per secoli fu un elemento ordinario della disciplina di monasteri, ordini e congregazioni. Dopo il Concilio Vaticano II molti istituti lo abbandonarono o lo trasformarono; altri, invece, lo conservano nel loro diritto proprio, talvolta con un altro nome.",
+      "fr": "Le chapitre des coulpes est l’une des plus anciennes pratiques communautaires de la vie religieuse. Les membres d’une communauté, réunis sous la présidence de la supérieure, y reconnaissent publiquement les fautes extérieures commises contre la règle et la vie commune et en demandent pardon. Pendant des siècles, il fut un élément ordinaire de la discipline des monastères, des ordres et des congrégations. Après le concile Vatican II, beaucoup d’instituts l’ont abandonné ou transformé ; d’autres le conservent dans leur droit propre, parfois sous un autre nom.",
+      "en": "The chapter of faults is one of the oldest community practices of religious life. The members of a community, gathered under the presidency of the superior, publicly acknowledge the external faults they have committed against the rule and the common life and ask forgiveness for them. For centuries it was an ordinary element of the discipline of monasteries, orders and congregations. After the Second Vatican Council many institutes abandoned or transformed it; others, on the contrary, keep it in their proper law, sometimes under another name.",
+      "de": "Das Schuldkapitel gehört zu den ältesten gemeinschaftlichen Übungen des Ordenslebens. Die Mitglieder einer Gemeinschaft, unter dem Vorsitz der Oberin versammelt, bekennen öffentlich die äußeren Verfehlungen, die sie gegen die Regel und das gemeinsame Leben begangen haben, und bitten dafür um Verzeihung. Jahrhundertelang war es ein gewöhnlicher Bestandteil der Disziplin der Klöster, Orden und Kongregationen. Nach dem Zweiten Vatikanischen Konzil haben viele Institute es aufgegeben oder umgestaltet; andere bewahren es dagegen in ihrem Eigenrecht, bisweilen unter einem anderen Namen."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2026",
+      "this": "2026"
+     },
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/le-chapitre-des-coulpes/es",
+       "n": 33
+      },
+      "it": {
+       "dir": "iure/hojas/le-chapitre-des-coulpes/it",
+       "n": 33
+      },
+      "fr": {
+       "dir": "iure/hojas/le-chapitre-des-coulpes/fr",
+       "n": 34
+      },
+      "en": {
+       "dir": "iure/hojas/le-chapitre-des-coulpes/en",
+       "n": 33
+      },
+      "de": {
+       "dir": "iure/hojas/le-chapitre-des-coulpes/de",
+       "n": 34
+      }
+     }
+    },
+    {
      "num": "VI",
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
