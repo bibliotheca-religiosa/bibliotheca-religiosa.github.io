@@ -7546,7 +7546,7 @@
       "it": "Costituzioni e Direttorio di Spiritualità",
       "fr": "Constitutions et Directoire de Spiritualité",
       "en": "Constitutions and Directory of Spirituality",
-      "de": "Konstitutionen"
+      "de": "Konstitutionen und Direktorium der Spiritualität"
      },
      "subtitle": {
       "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará",
@@ -7567,7 +7567,7 @@
       "it": 249,
       "fr": 259,
       "en": 254,
-      "de": 149
+      "de": 272
      },
      "cover": {
       "es": "documenta/img/constituciones-es.jpg",
@@ -7825,6 +7825,10 @@
        [
         "",
         "Teil XI — Die verpflichtung, die konstitutionen zu beobachten"
+       ],
+       [
+        "",
+        "Direktorium der spiritualität"
        ]
       ]
      },
