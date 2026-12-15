@@ -5958,11 +5958,11 @@
       "de": "iure/pdf/Das-Verwaltungsdekret-bei-der-Entlassung-DE.pdf"
      },
      "pages": {
-      "it": "27",
-      "es": "27",
-      "fr": "27",
-      "en": "27",
-      "de": "29"
+      "it": "28",
+      "es": "28",
+      "fr": "28",
+      "en": "28",
+      "de": "30"
      },
      "cover": {
       "it": "iure/img/ii-it.jpg",
@@ -5988,6 +5988,10 @@
        [
         "",
         "Conclusione"
+       ],
+       [
+        "",
+        "Nota di aggiornamento (2026)"
        ]
       ],
       "es": [
@@ -6006,6 +6010,10 @@
        [
         "",
         "Conclusión"
+       ],
+       [
+        "",
+        "Nota de actualización (2026)"
        ]
       ],
       "fr": [
@@ -6024,6 +6032,10 @@
        [
         "",
         "Conclusion"
+       ],
+       [
+        "",
+        "Note de mise à jour (2026)"
        ]
       ],
       "en": [
@@ -6042,6 +6054,10 @@
        [
         "",
         "Conclusion"
+       ],
+       [
+        "",
+        "Update Note (2026)"
        ]
       ],
       "de": [
@@ -6060,6 +6076,10 @@
        [
         "",
         "Schluss"
+       ],
+       [
+        "",
+        "Hinweis zur Aktualisierung (2026)"
        ]
       ]
      },
@@ -6104,23 +6124,23 @@
      "leaves": {
       "it": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/it",
-       "n": 25
+       "n": 26
       },
       "es": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/es",
-       "n": 25
+       "n": 26
       },
       "fr": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/fr",
-       "n": 25
+       "n": 26
       },
       "en": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/en",
-       "n": 25
+       "n": 26
       },
       "de": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/de",
-       "n": 27
+       "n": 28
       }
      }
     },
@@ -7602,7 +7622,8 @@
      "year": {
       "first": "2025",
       "this": "2026"
-     }
+     },
+     "leaves": {}
     }
    ]
   },
@@ -7960,32 +7981,44 @@
      "slug": {
       "es": "directorio-anuncio-palabra",
       "it": "direttorio-annuncio-parola",
-      "fr": "directoire-annonce-parole"
+      "fr": "directoire-annonce-parole",
+      "en": "directory-announcing-word",
+      "de": "direktorium-verkuendigung-wort"
      },
      "title": {
       "es": "Directorio de Anuncio de la Palabra de Dios",
       "it": "Direttorio dell’Annuncio della Parola di Dio",
-      "fr": "Directoire de l’Annonce de la Parole de Dieu"
+      "fr": "Directoire de l’Annonce de la Parole de Dieu",
+      "en": "Directory of the Announcing of the Word of God",
+      "de": "Direktorium der Verkündigung des Wortes Gottes"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Annuncio-della-Parola-di-Dio-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-l-Annonce-de-la-Parole-de-Dieu-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-l-Annonce-de-la-Parole-de-Dieu-FR.pdf",
+      "en": "documenta/pdf/Directory-of-the-Announcing-of-the-Word-of-God-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-Verkuendigung-des-Wortes-Gottes-DE.pdf"
      },
      "pages": {
       "es": 47,
       "it": 47,
-      "fr": 48
+      "fr": 48,
+      "en": 47,
+      "de": 50
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
       "it": "documenta/img/directorio-anuncio-palabra-it.jpg",
-      "fr": "documenta/img/directorio-anuncio-palabra-fr.jpg"
+      "fr": "documenta/img/directorio-anuncio-palabra-fr.jpg",
+      "en": "documenta/img/directorio-anuncio-palabra-en.jpg",
+      "de": "documenta/img/directorio-anuncio-palabra-de.jpg"
      },
      "toc": {
       "es": [
@@ -8221,12 +8254,170 @@
         "",
         "9. Temps et moyens"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Christian preaching"
+       ],
+       [
+        "",
+        "2. The word of god"
+       ],
+       [
+        "",
+        "The truth of sacred scripture"
+       ],
+       [
+        "",
+        "The authority of sacred scripture"
+       ],
+       [
+        "",
+        "The usefulness of sacred scripture"
+       ],
+       [
+        "",
+        "It illumines the intellect"
+       ],
+       [
+        "",
+        "It inflames the heart"
+       ],
+       [
+        "",
+        "It gives vigor to the soul"
+       ],
+       [
+        "",
+        "3. The ends of the announcing"
+       ],
+       [
+        "",
+        "4. The value of the announcing"
+       ],
+       [
+        "",
+        "5. The subject matter of the announcing"
+       ],
+       [
+        "",
+        "6. The one who announces"
+       ],
+       [
+        "",
+        "Saint gregory the great"
+       ],
+       [
+        "",
+        "Saint louis mary grignion de montfort"
+       ],
+       [
+        "",
+        "Saint anthony mary claret"
+       ],
+       [
+        "",
+        "Saint pius x"
+       ],
+       [
+        "",
+        "7. Characteristics of the announcing"
+       ],
+       [
+        "",
+        "8. Obstacles to the announcing"
+       ],
+       [
+        "",
+        "9. Times and means"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Die christliche predigt"
+       ],
+       [
+        "",
+        "2. Das wort gottes"
+       ],
+       [
+        "",
+        "Die wahrheit der heiligen schrift"
+       ],
+       [
+        "",
+        "Die autorität der heiligen schrift"
+       ],
+       [
+        "",
+        "Der nutzen der heiligen schrift"
+       ],
+       [
+        "",
+        "Sie erleuchtet den verstand"
+       ],
+       [
+        "",
+        "Sie entflammt das herz"
+       ],
+       [
+        "",
+        "Sie gibt der seele kraft"
+       ],
+       [
+        "",
+        "3. Die ziele der verkündigung"
+       ],
+       [
+        "",
+        "4. Der wert der verkündigung"
+       ],
+       [
+        "",
+        "5. Der stoff der verkündigung"
+       ],
+       [
+        "",
+        "6. Der verkünder"
+       ],
+       [
+        "",
+        "Hl. gregor der grosse"
+       ],
+       [
+        "",
+        "Hl. ludwig maria grignion von montfort"
+       ],
+       [
+        "",
+        "Hl. antonius maria claret"
+       ],
+       [
+        "",
+        "Hl. pius x."
+       ],
+       [
+        "",
+        "7. Merkmale der verkündigung"
+       ],
+       [
+        "",
+        "8. Hindernisse für die verkündigung"
+       ],
+       [
+        "",
+        "9. Zeiten und mittel"
+       ]
       ]
      },
      "excerpt": {
       "es": "Benedicto XV en la encíclica Humani Generis Redemptionem expone cuatro ideas fundamentales, sobre las que descansa el concepto genuino de la predicación sagrada:",
       "it": "Benedetto XV nell’enciclica Humani Generis Redemptionem espone quattro idee fondamentali, sulle quali poggia il concetto genuino della sacra predicazione:",
-      "fr": "Benoît XV, dans l’encyclique Humani Generis Redemptionem, expose quatre idées fondamentales sur lesquelles repose la notion authentique de la prédication sacrée :"
+      "fr": "Benoît XV, dans l’encyclique Humani Generis Redemptionem, expose quatre idées fondamentales sur lesquelles repose la notion authentique de la prédication sacrée :",
+      "en": "Benedict XV, in the encyclical Humani Generis Redemptionem, sets forth four fundamental ideas on which the genuine concept of sacred preaching rests:",
+      "de": "Benedikt XV. legt in der Enzyklika Humani Generis Redemptionem vier grundlegende Gedanken dar, auf denen der echte Begriff der heiligen Predigt beruht:"
      },
      "year": {
       "first": 2015,
