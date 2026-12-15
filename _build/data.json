@@ -10744,22 +10744,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-colegios"
+      "es": "directorio-colegios",
+      "it": "direttorio-collegi"
      },
      "title": {
-      "es": "Directorio de Colegios"
+      "es": "Directorio de Colegios",
+      "it": "Direttorio dei Collegi"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf",
+      "it": "documenta/pdf/Direttorio-dei-Collegi-IT.pdf"
      },
      "pages": {
-      "es": 62
+      "es": 62,
+      "it": 60
      },
      "cover": {
-      "es": "documenta/img/directorio-colegios-es.jpg"
+      "es": "documenta/img/directorio-colegios-es.jpg",
+      "it": "documenta/img/directorio-colegios-it.jpg"
      },
      "toc": {
       "es": [
@@ -10815,10 +10821,65 @@
         "",
         "Anexo de gobierno"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Missione salvifica della chiesa"
+       ],
+       [
+        "",
+        "Educazione integrale"
+       ],
+       [
+        "",
+        "Educazione soprannaturale"
+       ],
+       [
+        "",
+        "Educazione naturale"
+       ],
+       [
+        "",
+        "La famiglia (quanto alla sua natura e alle sfide attuali)"
+       ],
+       [
+        "",
+        "La società civile (problemi attuali)"
+       ],
+       [
+        "",
+        "La scuola cattolica"
+       ],
+       [
+        "",
+        "Natura della scuola cattolica"
+       ],
+       [
+        "",
+        "2. L’educazione nel nostro istituto"
+       ],
+       [
+        "",
+        "Personale del collegio e sue funzioni"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Allegato sul governo"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Dicen nuestras Constituciones: “Queremos, como fin específico y singular, dedicarnos a la evangelización de la cultura, es decir, trabajar para ‘transformar con la fuerza del Evangelio los criterios de juicio, los valores determinantes, los puntos de interés, las líneas de pensamiento, las fuentes inspiradoras, los modelos de vida de la humanidad’; ‘para que estén imbuidos de la fuerza del Evangelio, los modos de pensar, los criterios de juicio, las normas de acción’”."
+      "es": "Dicen nuestras Constituciones: “Queremos, como fin específico y singular, dedicarnos a la evangelización de la cultura, es decir, trabajar para ‘transformar con la fuerza del Evangelio los criterios de juicio, los valores determinantes, los puntos de interés, las líneas de pensamiento, las fuentes inspiradoras, los modelos de vida de la humanidad’; ‘para que estén imbuidos de la fuerza del Evangelio, los modos de pensar, los criterios de juicio, las normas de acción’”.",
+      "it": "Dicono le nostre Costituzioni: «Vogliamo, come fine specifico e singolare, dedicarci all’evangelizzazione della cultura, cioè lavorare per ‘trasformare con la forza del Vangelo i criteri di giudizio, i valori determinanti, i punti di interesse, le linee di pensiero, le fonti ispiratrici e i modelli di vita dell’umanità’; ‘perché siano impregnati della forza del Vangelo i modi di pensare, i criteri di giudizio, le norme di azione’»."
      },
      "year": {
       "first": 2015,
