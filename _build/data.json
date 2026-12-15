@@ -10747,37 +10747,43 @@
       "es": "directorio-colegios",
       "it": "direttorio-collegi",
       "fr": "directoire-colleges",
-      "en": "directory-schools"
+      "en": "directory-schools",
+      "de": "direktorium-schulen"
      },
      "title": {
       "es": "Directorio de Colegios",
       "it": "Direttorio dei Collegi",
       "fr": "Directoire des Collèges",
-      "en": "Directory of Schools"
+      "en": "Directory of Schools",
+      "de": "Direktorium der Schulen"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf",
       "it": "documenta/pdf/Direttorio-dei-Collegi-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Colleges-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Schools-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Schools-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-Schulen-DE.pdf"
      },
      "pages": {
       "es": 62,
       "it": 60,
       "fr": 63,
-      "en": 61
+      "en": 61,
+      "de": 67
      },
      "cover": {
       "es": "documenta/img/directorio-colegios-es.jpg",
       "it": "documenta/img/directorio-colegios-it.jpg",
       "fr": "documenta/img/directorio-colegios-fr.jpg",
-      "en": "documenta/img/directorio-colegios-en.jpg"
+      "en": "documenta/img/directorio-colegios-en.jpg",
+      "de": "documenta/img/directorio-colegios-de.jpg"
      },
      "toc": {
       "es": [
@@ -10995,13 +11001,68 @@
         "",
         "Appendix on government"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einführung"
+       ],
+       [
+        "",
+        "1. Heilssendung der kirche"
+       ],
+       [
+        "",
+        "Ganzheitliche erziehung"
+       ],
+       [
+        "",
+        "Übernatürliche erziehung"
+       ],
+       [
+        "",
+        "Natürliche erziehung"
+       ],
+       [
+        "",
+        "Die familie (ihr wesen und ihre herausforderungen heute)"
+       ],
+       [
+        "",
+        "Die bürgerliche gesellschaft (aktuelle probleme)"
+       ],
+       [
+        "",
+        "Die katholische schule"
+       ],
+       [
+        "",
+        "Wesen der katholischen schule"
+       ],
+       [
+        "",
+        "2. Die erziehung in unserem institut"
+       ],
+       [
+        "",
+        "Das personal der schule und seine aufgaben"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Anhang über die leitung"
+       ]
       ]
      },
      "excerpt": {
       "es": "Dicen nuestras Constituciones: “Queremos, como fin específico y singular, dedicarnos a la evangelización de la cultura, es decir, trabajar para ‘transformar con la fuerza del Evangelio los criterios de juicio, los valores determinantes, los puntos de interés, las líneas de pensamiento, las fuentes inspiradoras, los modelos de vida de la humanidad’; ‘para que estén imbuidos de la fuerza del Evangelio, los modos de pensar, los criterios de juicio, las normas de acción’”.",
       "it": "Dicono le nostre Costituzioni: «Vogliamo, come fine specifico e singolare, dedicarci all’evangelizzazione della cultura, cioè lavorare per ‘trasformare con la forza del Vangelo i criteri di giudizio, i valori determinanti, i punti di interesse, le linee di pensiero, le fonti ispiratrici e i modelli di vita dell’umanità’; ‘perché siano impregnati della forza del Vangelo i modi di pensare, i criteri di giudizio, le norme di azione’».",
       "fr": "Nos Constitutions disent : « Nous voulons, comme fin spécifique et singulière, nous consacrer à l’évangélisation de la culture, c’est-à-dire travailler à ‘bouleverser par la force de l’Évangile les critères de jugement, les valeurs déterminantes, les points d’intérêt, les lignes de pensée, les sources inspiratrices et les modèles de vie de l’humanité’ ; ‘afin que les manières de penser, les critères de jugement, les normes d’action soient imprégnés de la force de l’Évangile’ ».",
-      "en": "Our Constitutions say: “As our specific and singular end, we want to dedicate ourselves to the evangelization of culture, that is, to work to ‘transform by the power of the Gospel humanity’s criteria of judgment, determining values, points of interest, lines of thought, sources of inspiration and models of life’; ‘so that the ways of thinking, the criteria of judgment, the norms of action may be imbued with the power of the Gospel.’”"
+      "en": "Our Constitutions say: “As our specific and singular end, we want to dedicate ourselves to the evangelization of culture, that is, to work to ‘transform by the power of the Gospel humanity’s criteria of judgment, determining values, points of interest, lines of thought, sources of inspiration and models of life’; ‘so that the ways of thinking, the criteria of judgment, the norms of action may be imbued with the power of the Gospel.’”",
+      "de": "Unsere Konstitutionen sagen: „Als spezifisches und besonderes Ziel wollen wir uns der Evangelisierung der Kultur widmen, das heißt, daran arbeiten, ‚die Urteilskriterien, die bestimmenden Werte, die Interessenpunkte, die Denkweisen, die Quellen der Inspiration und die Lebensmodelle der Menschheit mit der Kraft des Evangeliums umzuwandeln‘; ‚damit die Denkweisen, die Urteilskriterien und die Handlungsnormen von der Kraft des Evangeliums durchdrungen werden‘“."
      },
      "year": {
       "first": 2015,
