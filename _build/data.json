@@ -7959,27 +7959,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-anuncio-palabra",
-      "it": "direttorio-annuncio-parola"
+      "it": "direttorio-annuncio-parola",
+      "fr": "directoire-annonce-parole"
      },
      "title": {
       "es": "Directorio de Anuncio de la Palabra de Dios",
-      "it": "Direttorio dell’Annuncio della Parola di Dio"
+      "it": "Direttorio dell’Annuncio della Parola di Dio",
+      "fr": "Directoire de l’Annonce de la Parole de Dieu"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
-      "it": "documenta/pdf/Direttorio-dell-Annuncio-della-Parola-di-Dio-IT.pdf"
+      "it": "documenta/pdf/Direttorio-dell-Annuncio-della-Parola-di-Dio-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-l-Annonce-de-la-Parole-de-Dieu-FR.pdf"
      },
      "pages": {
       "es": 47,
-      "it": 47
+      "it": 47,
+      "fr": 48
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
-      "it": "documenta/img/directorio-anuncio-palabra-it.jpg"
+      "it": "documenta/img/directorio-anuncio-palabra-it.jpg",
+      "fr": "documenta/img/directorio-anuncio-palabra-fr.jpg"
      },
      "toc": {
       "es": [
@@ -8137,11 +8143,90 @@
         "",
         "9. Tempi e mezzi"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. La prédication chrétienne"
+       ],
+       [
+        "",
+        "2. La parole de dieu"
+       ],
+       [
+        "",
+        "La vérité de la sainte écriture"
+       ],
+       [
+        "",
+        "L’autorité de la sainte écriture"
+       ],
+       [
+        "",
+        "L’utilité de la sainte écriture"
+       ],
+       [
+        "",
+        "Il éclaire l’intelligence"
+       ],
+       [
+        "",
+        "Il enflamme le cœur"
+       ],
+       [
+        "",
+        "Il donne de la vigueur à l’âme"
+       ],
+       [
+        "",
+        "3. Les fins de l’annonce"
+       ],
+       [
+        "",
+        "4. Valeur de l’annonce"
+       ],
+       [
+        "",
+        "5. Matière de l’annonce"
+       ],
+       [
+        "",
+        "6. Celui qui annonce"
+       ],
+       [
+        "",
+        "Saint grégoire le grand"
+       ],
+       [
+        "",
+        "Saint louis-marie grignion de montfort"
+       ],
+       [
+        "",
+        "Saint antoine-marie claret"
+       ],
+       [
+        "",
+        "Saint pie x"
+       ],
+       [
+        "",
+        "7. Caractéristiques de l’annonce"
+       ],
+       [
+        "",
+        "8. Obstacles à l’annonce"
+       ],
+       [
+        "",
+        "9. Temps et moyens"
+       ]
       ]
      },
      "excerpt": {
       "es": "Benedicto XV en la encíclica Humani Generis Redemptionem expone cuatro ideas fundamentales, sobre las que descansa el concepto genuino de la predicación sagrada:",
-      "it": "Benedetto XV nell’enciclica Humani Generis Redemptionem espone quattro idee fondamentali, sulle quali poggia il concetto genuino della sacra predicazione:"
+      "it": "Benedetto XV nell’enciclica Humani Generis Redemptionem espone quattro idee fondamentali, sulle quali poggia il concetto genuino della sacra predicazione:",
+      "fr": "Benoît XV, dans l’encyclique Humani Generis Redemptionem, expose quatre idées fondamentales sur lesquelles repose la notion authentique de la prédication sacrée :"
      },
      "year": {
       "first": 2015,
