@@ -2,7 +2,7 @@
    o dibujadas desde el PDF con pdf.js (documenta). Con zoom. */
 (function () {
   var v = document.querySelector('.viewer'); if (!v) return;
-  var dir = v.dataset.dir, n = +v.dataset.n, pdfUrl = v.dataset.pdf, skip = +(v.dataset.skip || 0);
+  var dir = v.dataset.dir, n = +v.dataset.n, pdfUrl = v.dataset.pdf, skip = +(v.dataset.skip || 0), wm = v.dataset.wm;
   var L = v.querySelector('.leaf.l'), R = v.querySelector('.leaf.r');
   var count = v.querySelector('.vcount'), range = v.querySelector('.vrange');
   var st = v.querySelector('.stage'), sc = v.querySelector('.scroll') || st, sp = v.querySelector('.spread');
@@ -19,10 +19,20 @@
       var vp0 = pg.getViewport({ scale: 1 }), vp = pg.getViewport({ scale: Math.max(1, h / vp0.height) });
       var cv = document.createElement('canvas'); cv.width = vp.width; cv.height = vp.height;
       return pg.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise.then(function () {
+        if (wm) mark(cv);
         return new Promise(function (ok) { cv.toBlob(function (b) { ok(URL.createObjectURL(b)); }, 'image/jpeg', 0.9); });
       });
     });
     return cache[key];
+  }
+  // marca de agua (opuscula vistos desde el PDF): la misma que _build/pages.py quema en los JPG
+  function mark(cv) {
+    var c = cv.getContext('2d'), w = cv.width, h = cv.height;
+    c.save(); c.translate(w / 2, h / 2); c.rotate(-55 * Math.PI / 180);
+    c.font = Math.round(w * 0.075) + 'px Cinzel, serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillStyle = wm; c.globalAlpha = 30 / 255; c.fillText('BIBLIOTHECA · RELIGIOSA', 0, 0); c.restore();
+    c.save(); c.font = Math.round(w * 0.018) + 'px Cinzel, serif'; c.textAlign = 'center'; c.fillStyle = wm; c.globalAlpha = 70 / 255;
+    c.fillText('bibliotheca-religiosa.github.io', w / 2, h - w * 0.02); c.restore();
   }
   function src(i) { return pdfUrl ? render(i) : Promise.resolve(jpg(i)); }
   function preload(i) { if (pdfUrl) render(i); else new Image().src = jpg(i); }
@@ -104,7 +114,8 @@
   s.src = lib + 'pdf.min.js';
   s.onload = function () {
     pdfjsLib.GlobalWorkerOptions.workerSrc = lib + 'pdf.worker.min.js';
-    pdfjsLib.getDocument(pdfUrl).promise.then(function (d) { doc = d; n = d.numPages - skip; start(); });
+    var go = function () { pdfjsLib.getDocument(pdfUrl).promise.then(function (d) { doc = d; n = d.numPages - skip; start(); }); };
+    if (wm && document.fonts && document.fonts.load) document.fonts.load('40px Cinzel').then(go, go); else go();
   };
   document.head.appendChild(s);
 })();
