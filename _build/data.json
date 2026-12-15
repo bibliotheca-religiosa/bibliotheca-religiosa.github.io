@@ -7038,7 +7038,7 @@
       "de": "konstitutionen-ssvm"
      },
      "title": {
-      "es": "Constituciones",
+      "es": "Constituciones y Directorio de Espiritualidad",
       "it": "Costituzioni",
       "fr": "Constitutions",
       "en": "Constitutions",
@@ -7059,7 +7059,7 @@
       "de": "documenta/pdf/Konstitutionen-SSVM-DE.pdf"
      },
      "pages": {
-      "es": 140,
+      "es": 251,
       "it": 139,
       "fr": 144,
       "en": 141,
@@ -7117,6 +7117,10 @@
        [
         "",
         "Parte XI — La obligación de observar las constituciones"
+       ],
+       [
+        "",
+        "Directorio de espiritualidad"
        ]
       ],
       "it": [
