@@ -4441,30 +4441,36 @@
       "en": "Saint John Paul II",
       "de": "Heiliger Johannes Paul II."
      },
-     "orig": "it",
+     "orig": "es",
      "slug": {
       "it": "catechesi-sulla-vita-consacrata",
-      "de": "katechesen-ueber-das-gottgeweihte-leben"
+      "de": "katechesen-ueber-das-gottgeweihte-leben",
+      "es": "catequesis-sobre-la-vida-consagrada"
      },
      "title": {
       "it": "Catechesi sulla vita consacrata",
-      "de": "Katechesen über das gottgeweihte Leben"
+      "de": "Katechesen über das gottgeweihte Leben",
+      "es": "Catequesis sobre la vida consagrada"
      },
      "subtitle": {
       "it": "Settembre 1994 – marzo 1995, con le omelie e gli Angelus del Sinodo dei Vescovi. Edizione e presentazione di María Vergine dei Tramonti Simmermacher, SSVM",
-      "de": "September 1994 – März 1995, mit den Predigten und Angelusansprachen der Bischofssynode. Herausgegeben und eingeleitet von María Vergine dei Tramonti Simmermacher, SSVM"
+      "de": "September 1994 – März 1995, mit den Predigten und Angelusansprachen der Bischofssynode. Herausgegeben und eingeleitet von María Vergine dei Tramonti Simmermacher, SSVM",
+      "es": "Septiembre de 1994 – marzo de 1995, con las homilías y los Angelus del Sínodo de los Obispos. Edición y presentación de María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
       "it": "opuscula/pdf/Catechesi-sulla-vita-consacrata-IT.pdf",
-      "de": "opuscula/pdf/Katechesen-ueber-das-gottgeweihte-Leben-DE.pdf"
+      "de": "opuscula/pdf/Katechesen-ueber-das-gottgeweihte-Leben-DE.pdf",
+      "es": "opuscula/pdf/Catequesis-sobre-la-vida-consagrada-ES.pdf"
      },
      "pages": {
       "it": "125",
-      "de": "136"
+      "de": "136",
+      "es": "129"
      },
      "cover": {
       "it": "opuscula/img/x-it.jpg",
-      "de": "opuscula/img/x-de.jpg"
+      "de": "opuscula/img/x-de.jpg",
+      "es": "opuscula/img/x-es.jpg"
      },
      "toc": {
       "it": [
@@ -4678,11 +4684,118 @@
         "Angelus",
         "Zum Abschluss der Bischofssynode über das gottgeweihte Leben"
        ]
+      ],
+      "es": [
+       [
+        "Catequesis 1",
+        "La vida consagrada en la Iglesia"
+       ],
+       [
+        "Catequesis 2",
+        "Las formas de vida consagrada: Desarrollo y tendencias de la vida consagrada en los tiempos recientes"
+       ],
+       [
+        "Catequesis 3",
+        "Voluntad fundadora de Cristo"
+       ],
+       [
+        "Catequesis 4",
+        "La promoción de las vocaciones a la vida consagrada"
+       ],
+       [
+        "Catequesis 5",
+        "Valor esencial de la vida consagrada: los votos"
+       ],
+       [
+        "Catequesis 6",
+        "El camino de perfección: la vía de los consejos evangélicos, estado de perfección o perfección de la caridad"
+       ],
+       [
+        "Catequesis 7",
+        "La castidad consagrada: el don de la virginidad y del celibato"
+       ],
+       [
+        "Catequesis 8",
+        "Cristo Esposo: La castidad consagrada en la unión nupcial de Cristo y de la Iglesia"
+       ],
+       [
+        "Catequesis 9",
+        "El voto de pobreza: La pobreza evangélica condición esencial de la vida consagrada"
+       ],
+       [
+        "Catequesis 10",
+        "La obediencia evangélica en la vida consagrada"
+       ],
+       [
+        "Catequesis 11",
+        "La vida común a la luz del Evangelio"
+       ],
+       [
+        "Catequesis 12",
+        "Vida contemplativa: El compromiso de la oración en la vida consagrada"
+       ],
+       [
+        "Catequesis 13",
+        "Vida apostólica: La vida consagrada al servicio de la Iglesia"
+       ],
+       [
+        "Catequesis 14",
+        "La vida consagrada, signo y testimonio del reino de Cristo"
+       ],
+       [
+        "Catequesis 15",
+        "Los religiosos sacerdotes"
+       ],
+       [
+        "Catequesis 16",
+        "La vida consagrada de los hermanos no sacerdotes"
+       ],
+       [
+        "Catequesis 17",
+        "La vida consagrada femenina"
+       ],
+       [
+        "Catequesis 18",
+        "El influjo del Espíritu Santo en la vida consagrada"
+       ],
+       [
+        "Catequesis 19",
+        "La santísima Virgen María y la vida consagrada"
+       ],
+       [
+        "Homilía",
+        "Apertura solemne de la IX Asamblea General Ordinaria del Sínodo de los Obispos"
+       ],
+       [
+        "Angelus",
+        "Después de la Santa Misa que dio inicio al Sínodo de Obispos"
+       ],
+       [
+        "Homilía",
+        "Beatificación de cinco religiosos durante el Sínodo de Obispos"
+       ],
+       [
+        "Angelus",
+        "Después de la Santa Misa de beatificación de 5 religiosos, durante el Sínodo de Obispos"
+       ],
+       [
+        "Angelus",
+        "En la Jornada Mundial de las misiones, durante el Sínodo de Obispos"
+       ],
+       [
+        "Homilía",
+        "Concelebración solemne en la clausura de la IX Asamblea General Ordinaria del Sínodo de los Obispos"
+       ],
+       [
+        "Angelus",
+        "Al finalizar el Sínodo de los Obispos dedicado a la vida consagrada"
+       ]
       ]
      },
      "excerpt": {
       "it": "L’Assemblea Generale Ordinaria del Sinodo dei Vescovi, riunita a Roma nel mese di ottobre 1994 e presieduta dal Santo Padre Giovanni Paolo II per riflettere sul tema «La vita consacrata e la sua missione nella Chiesa e nel mondo», ebbe come prezioso frutto l’Esortazione apostolica postsinodale Vita consecrata (VC). In occasione del 25° anniversario della pubblicazione di questo straordinario documento, presentiamo qui altri preziosi testi dottrinali sulla vita consacrata, che costituiscono una delle fonti principali dell’Esortazione: le sue Catechesi sulla vita consacrata.",
-      "de": "Die Ordentliche Generalversammlung der Bischofssynode, die im Oktober 1994 in Rom unter dem Vorsitz des Heiligen Vaters Johannes Paul II. zusammentrat, um über das Thema „Das gottgeweihte Leben und seine Sendung in Kirche und Welt“ nachzudenken, brachte als kostbare Frucht das nachsynodale Apostolische Schreiben Vita consecrata (VC) hervor. Aus Anlass des 25. Jahrestages der Veröffentlichung dieses außerordentlichen Dokuments legen wir hier weitere wertvolle Lehrtexte über das gottgeweihte Leben vor, die eine der Hauptquellen des Schreibens bilden: seine Katechesen über das gottgeweihte Leben."
+      "de": "Die Ordentliche Generalversammlung der Bischofssynode, die im Oktober 1994 in Rom unter dem Vorsitz des Heiligen Vaters Johannes Paul II. zusammentrat, um über das Thema „Das gottgeweihte Leben und seine Sendung in Kirche und Welt“ nachzudenken, brachte als kostbare Frucht das nachsynodale Apostolische Schreiben Vita consecrata (VC) hervor. Aus Anlass des 25. Jahrestages der Veröffentlichung dieses außerordentlichen Dokuments legen wir hier weitere wertvolle Lehrtexte über das gottgeweihte Leben vor, die eine der Hauptquellen des Schreibens bilden: seine Katechesen über das gottgeweihte Leben.",
+      "es": "La Asamblea General Ordinaria del Sínodo de los Obispos, reunida en Roma en el mes de octubre de 1994 y presidida por el Santo Padre Juan Pablo II para reflexionar sobre el tema “La vida consagrada y su misión en la Iglesia y en el mundo”, tuvo como precioso fruto la Exhortación apostólica post-sinodal Vita consecrata (VC). En ocasión del 25 aniversario de publicación de este extraordinario documento, presentamos aquí en español, otros valiosos textos en materia doctrinal sobre la vida consagrada, los cuales constituyen una de las fuentes principales de la Exhortación: sus Catequesis sobre la vida consagrada."
      },
      "about": {},
      "motto": {},
@@ -4692,7 +4805,8 @@
      },
      "firsted": {
       "it": "Prima edizione della raccolta (in spagnolo): 2021. Testi di Giovanni Paolo II © Libreria Editrice Vaticana; originali su www.vatican.va.",
-      "de": "Erstausgabe der Sammlung (auf Spanisch): 2021. Texte von Johannes Paul II. © Libreria Editrice Vaticana; Originale auf www.vatican.va. Die Predigten und Angelusansprachen, für die es keine offizielle deutsche Fassung gibt, wurden für diese Ausgabe aus dem Italienischen übersetzt."
+      "de": "Erstausgabe der Sammlung (auf Spanisch): 2021. Texte von Johannes Paul II. © Libreria Editrice Vaticana; Originale auf www.vatican.va. Die Predigten und Angelusansprachen, für die es keine offizielle deutsche Fassung gibt, wurden für diese Ausgabe aus dem Italienischen übersetzt.",
+      "es": "Primera edición: 2021. Textos de Juan Pablo II © Libreria Editrice Vaticana; originales y traducciones oficiales en www.vatican.va. Las homilías del 2 y del 29 de octubre de 1994, sin versión española oficial, se tradujeron del italiano para esta edición."
      },
      "leaves": {
       "it": {
@@ -4702,6 +4816,10 @@
       "de": {
        "dir": "opuscula/hojas/catechesi-sulla-vita-consacrata/de",
        "n": 134
+      },
+      "es": {
+       "dir": "opuscula/hojas/catechesi-sulla-vita-consacrata/es",
+       "n": 127
       }
      }
     }
