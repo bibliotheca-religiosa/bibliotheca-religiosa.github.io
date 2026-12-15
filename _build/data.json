@@ -7544,7 +7544,7 @@
      "title": {
       "es": "Constituciones y Directorio de Espiritualidad",
       "it": "Costituzioni e Direttorio di Spiritualità",
-      "fr": "Constitutions",
+      "fr": "Constitutions et Directoire de Spiritualité",
       "en": "Constitutions and Directory of Spirituality",
       "de": "Konstitutionen"
      },
@@ -7565,7 +7565,7 @@
      "pages": {
       "es": 273,
       "it": 249,
-      "fr": 144,
+      "fr": 259,
       "en": 254,
       "de": 149
      },
@@ -7725,6 +7725,10 @@
        [
         "",
         "Partie XI — L’obligation d’observer les constitutions"
+       ],
+       [
+        "",
+        "Directoire de spiritualité"
        ]
       ],
       "en": [
