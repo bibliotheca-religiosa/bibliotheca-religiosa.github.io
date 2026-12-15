@@ -300,3 +300,5 @@ body.series .top { background: #fff; border-bottom: 1px solid var(--line); }
 .menu { gap: 1.2rem; font-size: .92rem; }
 .mgroup { gap: .9rem; padding-left: 1.2rem; }
 @media (max-width: 1100px) { .top { flex-wrap: wrap; } .menu { order: 3; flex-basis: 100%; flex-wrap: wrap; } }
+
+.dl.extra .button.ghost { margin-left: 0; }
