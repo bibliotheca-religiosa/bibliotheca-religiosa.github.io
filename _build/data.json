@@ -4945,13 +4945,16 @@
       "de": "Kommentar zu can. 690 des Codex des kanonischen Rechtes"
      },
      "pdf": {
-      "es": "iure/pdf/La-readmision-al-instituto-religioso-ES.pdf"
+      "es": "iure/pdf/La-readmision-al-instituto-religioso-ES.pdf",
+      "it": "iure/pdf/La-riammissione-nell-istituto-religioso-IT.pdf"
      },
      "pages": {
-      "es": "26"
+      "es": "26",
+      "it": "27"
      },
      "cover": {
-      "es": "iure/img/iv-es.jpg"
+      "es": "iure/img/iv-es.jpg",
+      "it": "iure/img/iv-it.jpg"
      },
      "toc": {
       "es": [
@@ -4999,10 +5002,57 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Il testo del can. 690"
+       ],
+       [
+        "",
+        "2. Antecedenti e fonti"
+       ],
+       [
+        "",
+        "3. Natura giuridica: una facoltà, non un diritto"
+       ],
+       [
+        "",
+        "4. Chi può essere riammesso"
+       ],
+       [
+        "",
+        "5. L’autorità competente"
+       ],
+       [
+        "",
+        "6. La procedura"
+       ],
+       [
+        "",
+        "7. La prova e la professione temporanea"
+       ],
+       [
+        "",
+        "8. La riammissione nel diritto proprio delle SSVM"
+       ],
+       [
+        "",
+        "9. La disciplina orientale"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Quien ha dejado legítimamente un instituto religioso puede, con el tiempo, desear volver a él. El Código de 1983 regula esta situación en el can. 690, que permite al Superior general, con el consentimiento de su consejo, readmitir a un antiguo miembro sin obligarle a repetir el noviciado. La norma es breve, pero plantea varias cuestiones: quién puede beneficiarse de ella, qué naturaleza tiene la decisión del superior, cómo se determina el tiempo de prueba y si los años de profesión anteriores a la salida pueden tenerse en cuenta.\n\nEste estudio expone el texto del canon (§ 1) y sus antecedentes (§ 2), la naturaleza jurídica de la readmisión (§ 3), los sujetos que pueden pedirla (§ 4), la autoridad competente (§ 5), el procedimiento (§ 6) y el régimen de la prueba y de la profesión temporal (§ 7). Después se examina cómo recoge la norma el derecho propio de las Servidoras del Señor y de la Virgen de Matará (§ 8) y se compara con la disciplina del Código de los Cánones de las Iglesias Orientales (§ 9)."
+      "es": "Quien ha dejado legítimamente un instituto religioso puede, con el tiempo, desear volver a él. El Código de 1983 regula esta situación en el can. 690, que permite al Superior general, con el consentimiento de su consejo, readmitir a un antiguo miembro sin obligarle a repetir el noviciado. La norma es breve, pero plantea varias cuestiones: quién puede beneficiarse de ella, qué naturaleza tiene la decisión del superior, cómo se determina el tiempo de prueba y si los años de profesión anteriores a la salida pueden tenerse en cuenta.\n\nEste estudio expone el texto del canon (§ 1) y sus antecedentes (§ 2), la naturaleza jurídica de la readmisión (§ 3), los sujetos que pueden pedirla (§ 4), la autoridad competente (§ 5), el procedimiento (§ 6) y el régimen de la prueba y de la profesión temporal (§ 7). Después se examina cómo recoge la norma el derecho propio de las Servidoras del Señor y de la Virgen de Matará (§ 8) y se compara con la disciplina del Código de los Cánones de las Iglesias Orientales (§ 9).",
+      "it": "Chi ha lasciato legittimamente un istituto religioso può, con il tempo, desiderare di tornarvi. Il Codice del 1983 regola questa situazione nel can. 690, che consente al Moderatore supremo, con il consenso del suo consiglio, di riammettere un antico membro senza obbligarlo a ripetere il noviziato. La norma è breve, ma pone diverse questioni: chi può beneficiarne, quale natura ha la decisione del superiore, come si determina il tempo di prova e se gli anni di professione anteriori all’uscita possano essere presi in considerazione.\n\nQuesto studio espone il testo del canone (§ 1) e i suoi antecedenti (§ 2), la natura giuridica della riammissione (§ 3), i soggetti che possono chiederla (§ 4), l’autorità competente (§ 5), la procedura (§ 6) e il regime della prova e della professione temporanea (§ 7). Si esamina poi come la norma sia recepita nel diritto proprio delle Serve del Signore e della Vergine di Matará (§ 8) e la si confronta con la disciplina del Codice dei Canoni delle Chiese Orientali (§ 9)."
      },
      "about": {
       "es": [
@@ -5039,6 +5089,10 @@
       "es": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/es",
        "n": 24
+      },
+      "it": {
+       "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/it",
+       "n": 25
       }
      }
     },
