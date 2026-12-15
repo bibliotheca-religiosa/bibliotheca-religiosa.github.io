@@ -38,6 +38,8 @@ def watermark(im, color=WM_COLOR):
 def main():
     data = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
     for c in data['collections']:
+        if c.get('kind') == 'documenta':
+            continue  # los Documenta se hojean desde el PDF (pdf.js), sin imágenes
         # color de la colección (granate por defecto)
         h = c.get('color', '#6E1F2B').lstrip('#')
         col = tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))

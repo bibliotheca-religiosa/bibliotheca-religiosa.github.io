@@ -6224,14 +6224,10 @@
       ]
      },
      "year": {
-      "first": "2026",
+      "first": "2021",
       "this": "2026"
      },
      "leaves": {
-      "es": {
-       "dir": "iure/hojas/el-principio-de-subsidiariedad/es",
-       "n": 38
-      },
       "it": {
        "dir": "iure/hojas/el-principio-de-subsidiariedad/it",
        "n": 38
@@ -6247,6 +6243,10 @@
       "de": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/de",
        "n": 41
+      },
+      "es": {
+       "dir": "iure/hojas/le-principe-de-subsidiarite/es",
+       "n": 38
       }
      }
     }
