@@ -10745,27 +10745,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-colegios",
-      "it": "direttorio-collegi"
+      "it": "direttorio-collegi",
+      "fr": "directoire-colleges"
      },
      "title": {
       "es": "Directorio de Colegios",
-      "it": "Direttorio dei Collegi"
+      "it": "Direttorio dei Collegi",
+      "fr": "Directoire des Collèges"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf",
-      "it": "documenta/pdf/Direttorio-dei-Collegi-IT.pdf"
+      "it": "documenta/pdf/Direttorio-dei-Collegi-IT.pdf",
+      "fr": "documenta/pdf/Directoire-des-Colleges-FR.pdf"
      },
      "pages": {
       "es": 62,
-      "it": 60
+      "it": 60,
+      "fr": 63
      },
      "cover": {
       "es": "documenta/img/directorio-colegios-es.jpg",
-      "it": "documenta/img/directorio-colegios-it.jpg"
+      "it": "documenta/img/directorio-colegios-it.jpg",
+      "fr": "documenta/img/directorio-colegios-fr.jpg"
      },
      "toc": {
       "es": [
@@ -10875,11 +10881,66 @@
         "",
         "Allegato sul governo"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Mission salvifique de l’église"
+       ],
+       [
+        "",
+        "Éducation intégrale"
+       ],
+       [
+        "",
+        "Éducation surnaturelle"
+       ],
+       [
+        "",
+        "Éducation naturelle"
+       ],
+       [
+        "",
+        "La famille (quant à sa nature et aux défis actuels)"
+       ],
+       [
+        "",
+        "La société civile (problèmes actuels)"
+       ],
+       [
+        "",
+        "L’école catholique"
+       ],
+       [
+        "",
+        "Nature de l’école catholique"
+       ],
+       [
+        "",
+        "2. L’éducation dans notre institut"
+       ],
+       [
+        "",
+        "Personnel du collège et ses fonctions"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Annexe sur le gouvernement"
+       ]
       ]
      },
      "excerpt": {
       "es": "Dicen nuestras Constituciones: “Queremos, como fin específico y singular, dedicarnos a la evangelización de la cultura, es decir, trabajar para ‘transformar con la fuerza del Evangelio los criterios de juicio, los valores determinantes, los puntos de interés, las líneas de pensamiento, las fuentes inspiradoras, los modelos de vida de la humanidad’; ‘para que estén imbuidos de la fuerza del Evangelio, los modos de pensar, los criterios de juicio, las normas de acción’”.",
-      "it": "Dicono le nostre Costituzioni: «Vogliamo, come fine specifico e singolare, dedicarci all’evangelizzazione della cultura, cioè lavorare per ‘trasformare con la forza del Vangelo i criteri di giudizio, i valori determinanti, i punti di interesse, le linee di pensiero, le fonti ispiratrici e i modelli di vita dell’umanità’; ‘perché siano impregnati della forza del Vangelo i modi di pensare, i criteri di giudizio, le norme di azione’»."
+      "it": "Dicono le nostre Costituzioni: «Vogliamo, come fine specifico e singolare, dedicarci all’evangelizzazione della cultura, cioè lavorare per ‘trasformare con la forza del Vangelo i criteri di giudizio, i valori determinanti, i punti di interesse, le linee di pensiero, le fonti ispiratrici e i modelli di vita dell’umanità’; ‘perché siano impregnati della forza del Vangelo i modi di pensare, i criteri di giudizio, le norme di azione’».",
+      "fr": "Nos Constitutions disent : « Nous voulons, comme fin spécifique et singulière, nous consacrer à l’évangélisation de la culture, c’est-à-dire travailler à ‘bouleverser par la force de l’Évangile les critères de jugement, les valeurs déterminantes, les points d’intérêt, les lignes de pensée, les sources inspiratrices et les modèles de vie de l’humanité’ ; ‘afin que les manières de penser, les critères de jugement, les normes d’action soient imprégnés de la force de l’Évangile’ »."
      },
      "year": {
       "first": 2015,
