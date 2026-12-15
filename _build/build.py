@@ -456,7 +456,7 @@ def build_item(lang, c, it):
 <p class="bauth">{e(it['author'].get(lang,it['author'][it['orig']]) if isinstance(it['author'],dict) else it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse_doc' if c.get('kind') == 'documenta' else 'browse'][lang] + '</a>') if can_view(c, it, lang) else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>{('<p class="firsted">' + (it['firsted'].get(lang, '') if isinstance(it['firsted'], dict) else it['firsted']) + '</p>') if it.get('firsted') and (not isinstance(it['firsted'], dict) or lang in it['firsted']) else ''}
-<h2 class="label">{T['other'][lang]}</h2>
+{extra_dl(it, lang, d)}<h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
 {others}
 </ul>
@@ -475,6 +475,15 @@ def build_item(lang, c, it):
     write(item_path(c, it, lang) + 'index.html',
           page(lang, d, title, plain(it['subtitle'][lang]), body,
                item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color')))
+
+def extra_dl(it, lang, d):
+    # Descarga adicional opcional (p. ej. facsímil de un manuscrito): it['extra'] = {pdf, pages, label{lang}, note{lang}}
+    x = it.get('extra')
+    if not x: return ''
+    lab = x['label'].get(lang, x['label'][it['orig']])
+    note = x.get('note', {}).get(lang, '')
+    return (f'<p class="dl extra"><a class="button ghost" href="{rel(d, x["pdf"])}" download>{lab}</a>'
+            f'<span class="meta">{x["pages"]} {T["pages"][lang]} · {fsize(x["pdf"])}{(" · " + note) if note else ""}</span></p>\n')
 
 def can_view(c, it, lang):
     return lang in it.get('leaves', {}) or ((c.get('kind') == 'documenta' or it.get('pdfview')) and lang in it.get('pdf', {}))
