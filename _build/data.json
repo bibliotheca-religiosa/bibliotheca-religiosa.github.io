@@ -9305,32 +9305,38 @@
      "slug": {
       "es": "directorio-aspirantado",
       "it": "direttorio-aspirantato",
-      "fr": "directoire-aspirantat"
+      "fr": "directoire-aspirantat",
+      "en": "directory-aspirancy"
      },
      "title": {
       "es": "Directorio de Aspirantado",
       "it": "Direttorio dell’Aspirantato",
-      "fr": "Directoire de l’Aspirantat"
+      "fr": "Directoire de l’Aspirantat",
+      "en": "Directory of the Aspirancy"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Aspirantado-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Aspirantato-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-l-Aspirantat-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-l-Aspirantat-FR.pdf",
+      "en": "documenta/pdf/Directory-of-the-Aspirancy-EN.pdf"
      },
      "pages": {
       "es": 64,
       "it": 63,
-      "fr": 66
+      "fr": 66,
+      "en": 64
      },
      "cover": {
       "es": "documenta/img/directorio-aspirantado-es.jpg",
       "it": "documenta/img/directorio-aspirantado-it.jpg",
-      "fr": "documenta/img/directorio-aspirantado-fr.jpg"
+      "fr": "documenta/img/directorio-aspirantado-fr.jpg",
+      "en": "documenta/img/directorio-aspirantado-en.jpg"
      },
      "toc": {
       "es": [
@@ -9638,12 +9644,115 @@
         "",
         "Préventive utiles aux formatrices et aux collaboratrices"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Necessity and nature of the aspirancy"
+       ],
+       [
+        "",
+        "Formation in the aspirancy"
+       ],
+       [
+        "",
+        "1. Spiritual and liturgical life"
+       ],
+       [
+        "",
+        "2. Formation in virtue"
+       ],
+       [
+        "",
+        "The means"
+       ],
+       [
+        "",
+        "The school"
+       ],
+       [
+        "",
+        "Other intellectual and cultural activities"
+       ],
+       [
+        "",
+        "Music"
+       ],
+       [
+        "",
+        "Theater"
+       ],
+       [
+        "",
+        "Consequence of neglecting the formation of"
+       ],
+       [
+        "",
+        "The will"
+       ],
+       [
+        "",
+        "The means"
+       ],
+       [
+        "",
+        "Some virtues to be emphasized"
+       ],
+       [
+        "",
+        "3. Community life"
+       ],
+       [
+        "",
+        "4. The apostolate"
+       ],
+       [
+        "",
+        "The community of the aspirancy"
+       ],
+       [
+        "",
+        "1. The formators"
+       ],
+       [
+        "",
+        "Duties of the superior"
+       ],
+       [
+        "",
+        "2. The assistants"
+       ],
+       [
+        "",
+        "Some duties of the assistants"
+       ],
+       [
+        "",
+        "3. The spiritual counselor"
+       ],
+       [
+        "",
+        "4. The spiritual director"
+       ],
+       [
+        "",
+        "5. The aspirants"
+       ],
+       [
+        "",
+        "6. Some principles of the"
+       ],
+       [
+        "",
+        "Preventive method useful for formators and collaborators"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Iglesia siempre ha velado por las vocaciones. Ha rezado pidiéndolas, las ha fomentado y ayudado a discernir y a fortalecer.",
       "it": "La Chiesa ha sempre vegliato sulle vocazioni. Ha pregato per chiederle, le ha promosse e ha aiutato a discernerle e a fortificarle.",
-      "fr": "L’Église a toujours veillé sur les vocations. Elle a prié pour les demander, elle les a favorisées et a aidé à les discerner et à les fortifier."
+      "fr": "L’Église a toujours veillé sur les vocations. Elle a prié pour les demander, elle les a favorisées et a aidé à les discerner et à les fortifier.",
+      "en": "The Church has always watched over vocations. She has prayed for them, fostered them, and helped to discern and strengthen them."
      },
      "year": {
       "first": 2016,
