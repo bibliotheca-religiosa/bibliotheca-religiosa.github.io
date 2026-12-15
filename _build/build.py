@@ -62,6 +62,23 @@ T = {
    'en': {'fr': 'Translated from the French', 'it': 'Translated from the Italian', 'es': 'Translated from the Spanish'},
    'de': {'fr': 'Aus dem Französischen übersetzt', 'it': 'Aus dem Italienischen übersetzt', 'es': 'Aus dem Spanischen übersetzt'}},
  'browse': {'de': 'Im Buch blättern', 'es': 'Hojear el libro', 'it': 'Sfoglia il libro', 'fr': 'Feuilleter le livre', 'en': 'Browse the book'},
+ 'search': {'es': 'Buscar en los documentos', 'it': 'Cerca nei documenti', 'fr': 'Rechercher dans les documents',
+            'en': 'Search the documents', 'de': 'In den Dokumenten suchen'},
+ 'search_ph': {'es': 'Palabras o «frase exacta»', 'it': 'Parole o «frase esatta»', 'fr': 'Mots ou « phrase exacte »',
+               'en': 'Words or "exact phrase"', 'de': 'Wörter oder „genauer Wortlaut“'},
+ 'search_btn': {'es': 'Buscar', 'it': 'Cerca', 'fr': 'Rechercher', 'en': 'Search', 'de': 'Suchen'},
+ 'search_lang': {'es': 'Documentos en', 'it': 'Documenti in', 'fr': 'Documents en', 'en': 'Documents in', 'de': 'Dokumente auf'},
+ 'search_help': {'es': 'Se busca en el texto completo de los documentos. Las mayúsculas y los acentos no cuentan.',
+                 'it': 'La ricerca avviene nel testo completo dei documenti. Maiuscole e accenti non contano.',
+                 'fr': 'La recherche porte sur le texte intégral des documents. Majuscules et accents sont ignorés.',
+                 'en': 'Searches the full text of the documents. Capitals and accents are ignored.',
+                 'de': 'Durchsucht wird der vollständige Text der Dokumente. Groß-/Kleinschreibung und Akzente zählen nicht.'},
+ 'search_js': {  # textos que usa assets/buscar.js
+   'es': {'loading': 'Cargando el índice…', 'none': 'Ningún resultado.', 'n1': 'resultado', 'nn': 'resultados', 'in': 'en', 'docs1': 'documento', 'docsn': 'documentos', 'para': 'n.', 'page': 'pág.', 'open': 'Abrir', 'more': 'Ver más resultados'},
+   'it': {'loading': 'Caricamento dell’indice…', 'none': 'Nessun risultato.', 'n1': 'risultato', 'nn': 'risultati', 'in': 'in', 'docs1': 'documento', 'docsn': 'documenti', 'para': 'n.', 'page': 'p.', 'open': 'Apri', 'more': 'Altri risultati'},
+   'fr': {'loading': 'Chargement de l’index…', 'none': 'Aucun résultat.', 'n1': 'résultat', 'nn': 'résultats', 'in': 'dans', 'docs1': 'document', 'docsn': 'documents', 'para': 'n.', 'page': 'p.', 'open': 'Ouvrir', 'more': 'Plus de résultats'},
+   'en': {'loading': 'Loading the index…', 'none': 'No results.', 'n1': 'result', 'nn': 'results', 'in': 'in', 'docs1': 'document', 'docsn': 'documents', 'para': 'no.', 'page': 'p.', 'open': 'Open', 'more': 'More results'},
+   'de': {'loading': 'Index wird geladen …', 'none': 'Keine Treffer.', 'n1': 'Treffer', 'nn': 'Treffer', 'in': 'in', 'docs1': 'Dokument', 'docsn': 'Dokumenten', 'para': 'Nr.', 'page': 'S.', 'open': 'Öffnen', 'more': 'Weitere Treffer'}},
  'browse_doc': {'de': 'Im Dokument blättern', 'es': 'Hojear el documento', 'it': 'Sfoglia il documento', 'fr': 'Feuilleter le document', 'en': 'Browse the document'},
  'zin': {'de': 'Vergrößern', 'es': 'Ampliar', 'it': 'Ingrandisci', 'fr': 'Agrandir', 'en': 'Zoom in'},
  'zout': {'de': 'Verkleinern', 'es': 'Reducir', 'it': 'Riduci', 'fr': 'Réduire', 'en': 'Zoom out'},
@@ -313,6 +330,43 @@ def build_series(lang):
           page(lang, 2, 'Opuscula · Bibliotheca Religiosa', T['opuscula_intro'][lang].replace('<i>', '').replace('</i>', ''), body,
                {l: f'{l}/series/' for l in LANGS}, canon=f'{lang}/series/', cls='home series'))
 
+# ---------- buscador de los Documenta ----------
+def search_langs():
+    d = os.path.join(ROOT, 'documenta', 'buscar')
+    return [l for l in LANGS if os.path.exists(os.path.join(d, f'index-{l}.json'))]
+
+def search_form(lang, action):
+    if not search_langs():
+        return ''
+    return (f'<form class="dsearch" action="{action}" role="search">'
+            f'<input type="search" name="q" placeholder="{e(T["search_ph"][lang])}" aria-label="{T["search"][lang]}">'
+            f'<button class="button">{T["search_btn"][lang]}</button></form>')
+
+def build_search(lang):
+    sl = search_langs()
+    docs = [c for c in DATA['collections'] if c.get('kind') == 'documenta']
+    if not sl or not docs:
+        return
+    c = docs[0]
+    d = 3
+    default = lang if lang in sl else ('es' if 'es' in sl else sl[0])
+    opts = ''.join(f'<option value="{l}"' + (' selected' if l == default else '') + f'>{LNAME[l]}</option>' for l in sl)
+    body = f'''<div class="chead">
+<p class="crumb"><a href="../">{e(c['name'])}</a></p>
+<h1 class="libname search-title">{T['search'][lang]}</h1>
+<form class="dsearch big" role="search">
+<input type="search" name="q" placeholder="{e(T['search_ph'][lang])}" aria-label="{T['search'][lang]}" autofocus>
+<select name="l" aria-label="{T['search_lang'][lang]}">{opts}</select>
+<button class="button">{T['search_btn'][lang]}</button>
+</form>
+<p class="small">{T['search_help'][lang]}</p>
+</div>
+<div class="sresults" aria-live="polite" data-index="{rel(d, 'documenta/buscar/')}" data-root="{rel(d, '')}" data-t='{e(json.dumps(T["search_js"][lang], ensure_ascii=False))}'></div>
+<script src="{rel(d, 'assets/buscar.js')}?v={ver('assets/buscar.js')}"></script>'''
+    write(f'{lang}/{c["id"]}/buscar/index.html',
+          page(lang, d, f'{T["search"][lang]} · {c["name"]}', T['search_help'][lang], body,
+               {l: f'{l}/{c["id"]}/buscar/' for l in LANGS}, canon=f'{lang}/{c["id"]}/buscar/', accent=c.get('color')))
+
 # ---------- página de colección ----------
 def build_collection(lang, c):
     rows = []
@@ -349,6 +403,7 @@ def build_collection(lang, c):
         body = f'''<div class="chead">
 <h1>{logo_img(c, 2, 'clogo big')}</h1>
 <p class="cdesc">{c['desc'][lang]}</p>
+{search_form(lang, 'buscar/')}
 <p class="dnav">{nav}</p>
 </div>
 {''.join(groups)}'''
@@ -454,10 +509,16 @@ def build_viewer(lang, c, it):
           page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', plain(it['subtitle'][lang]), body,
                item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/', accent=c.get('color')))
 
+# el índice del buscador se rehace siempre, para que siga a los PDF de los Documenta
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location('search_index', os.path.join(ROOT, '_build', 'search_index.py'))
+_si = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_si); _si.main()
+
 build_root()
 for lang in LANGS:
     build_home(lang)
     build_series(lang)
+    build_search(lang)
     for c in DATA['collections']:
         build_collection(lang, c)
         for it in c['items']:

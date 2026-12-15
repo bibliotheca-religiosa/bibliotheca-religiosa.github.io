@@ -272,3 +272,31 @@ body.series .top { background: #fff; border-bottom: 1px solid var(--line); }
 .dtype + .entries { margin-top: 1.8rem; }
 .dnav { font-size: .95rem; line-height: 1.8; }
 .dnav a { white-space: nowrap; }
+
+/* buscador de los Documenta */
+.dsearch { display: flex; gap: .6rem; justify-content: center; max-width: 34rem; margin: 1.6rem auto .4rem; }
+.dsearch input, .dsearch select { font: inherit; padding: .5rem .8rem; border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 1px; }
+.dsearch input { flex: 1; min-width: 0; }
+.dsearch input:focus, .dsearch select:focus { outline: 2px solid color-mix(in srgb, var(--red) 40%, #fff); }
+.dsearch .button { border: 0; font: inherit; cursor: pointer; }
+.dsearch.big { max-width: 44rem; }
+.sresults { max-width: var(--measure); margin: 2rem auto 0; }
+.scount { color: var(--grey); text-align: center; }
+.snone { text-align: center; font-style: italic; color: var(--grey); }
+.slist { list-style: none; padding: 0; margin: 0; }
+.sdoc { margin: 2.2rem 0 .6rem; font-size: 1.25rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+.sdoc a { text-decoration: none; color: var(--red); }
+.shit a { display: block; text-decoration: none; padding: .7rem 0; border-bottom: 1px dotted var(--line); }
+.shit a:hover .stext { color: var(--ink); }
+.sref { display: block; font-variant: small-caps; letter-spacing: .05em; color: var(--red); font-size: .9rem; }
+.stext { color: #3d352d; line-height: 1.5; }
+.stext mark { background: color-mix(in srgb, var(--red) 18%, #fff); color: inherit; padding: 0 .1em; }
+.smore { display: block; margin: 1.5rem auto 0; cursor: pointer; font: inherit; }
+@media (max-width: 720px) { .dsearch { flex-wrap: wrap; } .dsearch input { flex-basis: 100%; } }
+.search-title { font-size: clamp(1.6rem, 3.6vw, 2.3rem); }
+.menu a { white-space: nowrap; }
+.brand, .langs, .mhead, .mser { white-space: nowrap; }
+.top { max-width: 76rem; gap: 1.6rem; }
+.menu { gap: 1.2rem; font-size: .92rem; }
+.mgroup { gap: .9rem; padding-left: 1.2rem; }
+@media (max-width: 1100px) { .top { flex-wrap: wrap; } .menu { order: 3; flex-basis: 100%; flex-wrap: wrap; } }
