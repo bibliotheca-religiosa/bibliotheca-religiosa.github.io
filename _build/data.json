@@ -2528,22 +2528,28 @@
      },
      "orig": "es",
      "slug": {
-      "es": "cartas-sobre-la-vida-religiosa"
+      "es": "cartas-sobre-la-vida-religiosa",
+      "it": "lettere-sulla-vita-religiosa"
      },
      "title": {
-      "es": "Colección de cartas sobre la vida religiosa"
+      "es": "Colección de cartas sobre la vida religiosa",
+      "it": "Raccolta di lettere sulla vita religiosa"
      },
      "subtitle": {
-      "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM"
+      "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM",
+      "it": "Selezione di María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
-      "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf"
+      "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf",
+      "it": "opuscula/pdf/Raccolta-di-lettere-sulla-vita-religiosa-IT.pdf"
      },
      "pages": {
-      "es": "370"
+      "es": "370",
+      "it": "357"
      },
      "cover": {
-      "es": "opuscula/img/ix-es.jpg"
+      "es": "opuscula/img/ix-es.jpg",
+      "it": "opuscula/img/ix-it.jpg"
      },
      "toc": {
       "es": [
@@ -2907,10 +2913,373 @@
         "Carta 366",
         "Sobre el amor a Dios y al prójimo"
        ]
+      ],
+      "it": [
+       [
+        "Lettera 4",
+        "L’utilità del dolore"
+       ],
+       [
+        "Lettera 12",
+        "La cura delle anime"
+       ],
+       [
+        "Lettera 15",
+        "La virtù della perseveranza"
+       ],
+       [
+        "Lettera 16",
+        "Avere fame delle anime a somiglianza di Cristo"
+       ],
+       [
+        "Lettera 17",
+        "Accettare la volontà di Dio nelle sofferenze"
+       ],
+       [
+        "Lettera 22",
+        "Coltivare il giardino come buon ortolano"
+       ],
+       [
+        "Lettera 25",
+        "Come trarre profitto dalle sofferenze"
+       ],
+       [
+        "Lettera 26",
+        "Consigli per la vita religiosa"
+       ],
+       [
+        "Lettera 27",
+        "Innestarsi in Cristo crocifisso"
+       ],
+       [
+        "Lettera 30",
+        "Consigli per la vita spirituale"
+       ],
+       [
+        "Lettera 32",
+        "Fiducia in Dio nelle sofferenze"
+       ],
+       [
+        "Lettera 33",
+        "La virtù della carità"
+       ],
+       [
+        "Lettera 34",
+        "Come buono e virile pastore delle sue pecorelle"
+       ],
+       [
+        "Lettera 36",
+        "Istruzione spirituale sulla vita religiosa"
+       ],
+       [
+        "Lettera 37",
+        "Giungere alla conoscenza di sé e di Dio"
+       ],
+       [
+        "Lettera 38",
+        "Conformità alla volontà di Dio"
+       ],
+       [
+        "Lettera 39",
+        "Bisogna sopportare i difetti degli altri"
+       ],
+       [
+        "Lettera 47",
+        "La perseveranza e la fiducia in Dio"
+       ],
+       [
+        "Lettera 50",
+        "Dall’amore di Dio nasce l’amore del prossimo"
+       ],
+       [
+        "Lettera 52",
+        "Il modo di giungere alla perfezione"
+       ],
+       [
+        "Lettera 53",
+        "L’amore di Dio e l’amore del prossimo"
+       ],
+       [
+        "Lettera 55",
+        "Consigli per il governo dell’Ordine"
+       ],
+       [
+        "Lettera 56",
+        "La meditazione del sangue di Cristo"
+       ],
+       [
+        "Lettera 58",
+        "Seguire l’esempio di umiltà di sant’Agnese"
+       ],
+       [
+        "Lettera 61",
+        "Santa Maddalena, discepola innamorata di nostro Signore"
+       ],
+       [
+        "Lettera 67",
+        "La vita religiosa e i tre voti"
+       ],
+       [
+        "Lettera 69",
+        "Fede e fiducia in Dio"
+       ],
+       [
+        "Lettera 71",
+        "Come si giunge all’unione con Dio"
+       ],
+       [
+        "Lettera 72",
+        "Sulla virtù dell’obbedienza"
+       ],
+       [
+        "Lettera 73",
+        "La meditazione del sangue di Cristo, mezzo di santificazione"
+       ],
+       [
+        "Lettera 74",
+        "Importanza delle tribolazioni"
+       ],
+       [
+        "Lettera 75",
+        "Obbedienza alla nuova badessa"
+       ],
+       [
+        "Lettera 76",
+        "Perseveranza nell’obbedienza"
+       ],
+       [
+        "Lettera 79",
+        "Donazione totale a Dio"
+       ],
+       [
+        "Lettera 84",
+        "Raccomanda caldamente l’obbedienza"
+       ],
+       [
+        "Lettera 85",
+        "Raccomanda la donazione totale a Dio"
+       ],
+       [
+        "Lettera 86",
+        "Osservare le osservanze del monastero"
+       ],
+       [
+        "Lettera 87",
+        "Riverenza e lasciarsi impregnare dal sangue di Cristo"
+       ],
+       [
+        "Lettera 95",
+        "Li incoraggia nella vocazione"
+       ],
+       [
+        "Lettera 96",
+        "Esortazione a perfezionarsi nell’amore di Dio"
+       ],
+       [
+        "Lettera 97",
+        "Esortazione all’amore di Dio"
+       ],
+       [
+        "Lettera 98",
+        "Esortazione a patire per amore di Dio"
+       ],
+       [
+        "Lettera 99",
+        "Inestimabile e amata carità"
+       ],
+       [
+        "Lettera 102",
+        "Esortazione a conoscere se stesso"
+       ],
+       [
+        "Lettera 109",
+        "La vita per la Santa Chiesa"
+       ],
+       [
+        "Lettera 110",
+        "Pazienza e fiducia in Dio"
+       ],
+       [
+        "Lettera 111",
+        "Spogliarsi del mondo e confidare in Dio"
+       ],
+       [
+        "Lettera 112",
+        "Esortazione a seguire la vocazione religiosa"
+       ],
+       [
+        "Lettera 113",
+        "Sulla vocazione religiosa"
+       ],
+       [
+        "Lettera 114",
+        "Non opporsi alla vocazione religiosa"
+       ],
+       [
+        "Lettera 125",
+        "Il bene delle pecorelle"
+       ],
+       [
+        "Lettera 134",
+        "La perfezione dell’amore di Dio"
+       ],
+       [
+        "Lettera 154",
+        "Consigli sulla vita religiosa"
+       ],
+       [
+        "Lettera 165",
+        "Come seguire Gesù Cristo"
+       ],
+       [
+        "Lettera 169",
+        "La lotta contro le tentazioni"
+       ],
+       [
+        "Lettera 173",
+        "Tornare all’ovile"
+       ],
+       [
+        "Lettera 184",
+        "Orazioni per la riforma della Chiesa"
+       ],
+       [
+        "Lettera 194",
+        "Invito all’orazione continua"
+       ],
+       [
+        "Lettera 199",
+        "Sulla perseveranza"
+       ],
+       [
+        "Lettera 203",
+        "Esortazione alla gratitudine, all’obbedienza e all’orazione"
+       ],
+       [
+        "Lettera 213",
+        "Le penitenze corporali sono un mezzo per acquistare la perfezione"
+       ],
+       [
+        "Lettera 214",
+        "Orazioni per la cristianità"
+       ],
+       [
+        "Lettera 215",
+        "Sulla riforma di un monastero"
+       ],
+       [
+        "Lettera 216",
+        "Orazione per la riforma della Chiesa"
+       ],
+       [
+        "Lettera 217",
+        "Sulla perfezione religiosa"
+       ],
+       [
+        "Lettera 221",
+        "Utilità delle tentazioni"
+       ],
+       [
+        "Lettera 225",
+        "Utilità delle pene"
+       ],
+       [
+        "Lettera 244",
+        "Il peccato va odiato per la sua gravità"
+       ],
+       [
+        "Lettera 245",
+        "Allontanarsi dalle occasioni di peccato"
+       ],
+       [
+        "Lettera 246",
+        "Utilità del sopportare le contrarietà"
+       ],
+       [
+        "Lettera 248",
+        "Esortazione all’amore di Dio"
+       ],
+       [
+        "Lettera 250",
+        "La luce della fede"
+       ],
+       [
+        "Lettera 258",
+        "Consigli spirituali a un secolare"
+       ],
+       [
+        "Lettera 260",
+        "Esortazione a soffrire pensando a Cristo"
+       ],
+       [
+        "Lettera 262",
+        "Sposa di Cristo crocifisso"
+       ],
+       [
+        "Lettera 263",
+        "Sull’amore divino e la perfezione cristiana"
+       ],
+       [
+        "Lettera 266",
+        "Sulla contrizione che precede la comunione"
+       ],
+       [
+        "Lettera 296",
+        "Sui peccati del mondo"
+       ],
+       [
+        "Lettera 314",
+        "Fiducia nella misericordia divina"
+       ],
+       [
+        "Lettera 316",
+        "Consulta se dovesse seguire la chiamata di Dio o il parere degli altri"
+       ],
+       [
+        "Lettera 318",
+        "Il Crocifisso, libro di perfezione"
+       ],
+       [
+        "Lettera 321",
+        "Lavoratore di due vigne"
+       ],
+       [
+        "Lettera 322",
+        "Sulla divina carità"
+       ],
+       [
+        "Lettera 323",
+        "Al servizio della Chiesa"
+       ],
+       [
+        "Lettera 336",
+        "La professione religiosa"
+       ],
+       [
+        "Lettera 340",
+        "La penitenza è solo uno strumento per giungere alla perfezione"
+       ],
+       [
+        "Lettera 342",
+        "L’unione con Dio per mezzo della carità"
+       ],
+       [
+        "Lettera 343",
+        "Sugli scrupoli"
+       ],
+       [
+        "Lettera 353",
+        "Il cibo angelico"
+       ],
+       [
+        "Lettera 366",
+        "Sull’amore di Dio e del prossimo"
+       ]
       ]
      },
      "excerpt": {
-      "es": "A usted, el más querido y querido hermano en Cristo Jesús, yo Catalina, sierva y esclava de los siervos de Dios, os escribo y os consuelo en la preciosa sangre de su Hijo; con el deseo de ver vuestro corazón y alma unidos y transformados en el amor consumado del Hijo de Dios, porque sin este verdadero amor no podemos tener la vida de la gracia, ni llevar las cargas con una buena y perfecta paciencia. Y no veo cómo podamos tener esta verdadera caridad, querido hermano, si el alma no considera el inestimable amor que Dios ha tenido por usted; particularmente verlo desangrado sobre el leño de la santísima cruz, donde solo el amor lo ha mantenido clavado y traspasado."
+      "es": "A usted, el más querido y querido hermano en Cristo Jesús, yo Catalina, sierva y esclava de los siervos de Dios, os escribo y os consuelo en la preciosa sangre de su Hijo; con el deseo de ver vuestro corazón y alma unidos y transformados en el amor consumado del Hijo de Dios, porque sin este verdadero amor no podemos tener la vida de la gracia, ni llevar las cargas con una buena y perfecta paciencia. Y no veo cómo podamos tener esta verdadera caridad, querido hermano, si el alma no considera el inestimable amor que Dios ha tenido por usted; particularmente verlo desangrado sobre el leño de la santísima cruz, donde solo el amor lo ha mantenido clavado y traspasado.",
+      "it": "A voi, carissimo e dilettissimo fratello in Cristo Gesù, io Caterina, serva e schiava dei servi di Dio, scrivo e vi conforto nel prezioso sangue del suo Figliuolo; con desiderio di vedere il vostro cuore e la vostra anima uniti e trasformati nell’amore consumato del Figliuolo di Dio, perché senza questo vero amore non possiamo avere la vita della grazia, né portare i pesi con buona e perfetta pazienza. E non vedo come possiamo avere questa vera carità, caro fratello, se l’anima non considera l’inestimabile amore che Dio ha avuto per voi; particolarmente vederlo dissanguato sul legno della santissima croce, dove solo l’amore lo ha tenuto inchiodato e trafitto."
      },
      "about": {},
      "motto": {},
@@ -2919,12 +3288,17 @@
       "this": 2026
      },
      "firsted": {
-      "es": "Primera edición: Casa Generalicia de las Servidoras del Señor y de la Virgen de Matará, Roma 2020 (colección «La Mística del Verbo Encarnado», 6)."
+      "es": "Primera edición: Casa Generalicia de las Servidoras del Señor y de la Virgen de Matará, Roma 2020 (colección «La Mística del Verbo Encarnado», 6).",
+      "it": "Prima edizione (in spagnolo): Casa Generalizia delle Serve del Signore e della Vergine di Matará, Roma 2020 (collana «La Mística del Verbo Encarnado», 6)."
      },
      "leaves": {
       "es": {
        "dir": "opuscula/hojas/cartas-sobre-la-vida-religiosa/es",
        "n": 368
+      },
+      "it": {
+       "dir": "opuscula/hojas/cartas-sobre-la-vida-religiosa/it",
+       "n": 355
       }
      }
     }
@@ -4948,19 +5322,22 @@
       "es": "iure/pdf/La-readmision-al-instituto-religioso-ES.pdf",
       "it": "iure/pdf/La-riammissione-nell-istituto-religioso-IT.pdf",
       "fr": "iure/pdf/La-readmission-dans-l-institut-religieux-FR.pdf",
-      "en": "iure/pdf/Readmission-to-the-Religious-Institute-EN.pdf"
+      "en": "iure/pdf/Readmission-to-the-Religious-Institute-EN.pdf",
+      "de": "iure/pdf/Die-Wiederaufnahme-in-das-Ordensinstitut-DE.pdf"
      },
      "pages": {
       "es": "26",
       "it": "27",
       "fr": "27",
-      "en": "26"
+      "en": "26",
+      "de": "27"
      },
      "cover": {
       "es": "iure/img/iv-es.jpg",
       "it": "iure/img/iv-it.jpg",
       "fr": "iure/img/iv-fr.jpg",
-      "en": "iure/img/iv-en.jpg"
+      "en": "iure/img/iv-en.jpg",
+      "de": "iure/img/iv-de.jpg"
      },
      "toc": {
       "es": [
@@ -5146,13 +5523,60 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Der Text von can. 690"
+       ],
+       [
+        "",
+        "2. Vorgeschichte und Quellen"
+       ],
+       [
+        "",
+        "3. Rechtliche Natur: eine Befugnis, kein Recht"
+       ],
+       [
+        "",
+        "4. Wer wieder aufgenommen werden kann"
+       ],
+       [
+        "",
+        "5. Die zuständige Autorität"
+       ],
+       [
+        "",
+        "6. Das Verfahren"
+       ],
+       [
+        "",
+        "7. Die Erprobung und die zeitliche Profess"
+       ],
+       [
+        "",
+        "8. Die Wiederaufnahme im Eigenrecht der SSVM"
+       ],
+       [
+        "",
+        "9. Die ostkirchliche Disziplin"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "Quien ha dejado legítimamente un instituto religioso puede, con el tiempo, desear volver a él. El Código de 1983 regula esta situación en el can. 690, que permite al Superior general, con el consentimiento de su consejo, readmitir a un antiguo miembro sin obligarle a repetir el noviciado. La norma es breve, pero plantea varias cuestiones: quién puede beneficiarse de ella, qué naturaleza tiene la decisión del superior, cómo se determina el tiempo de prueba y si los años de profesión anteriores a la salida pueden tenerse en cuenta.\n\nEste estudio expone el texto del canon (§ 1) y sus antecedentes (§ 2), la naturaleza jurídica de la readmisión (§ 3), los sujetos que pueden pedirla (§ 4), la autoridad competente (§ 5), el procedimiento (§ 6) y el régimen de la prueba y de la profesión temporal (§ 7). Después se examina cómo recoge la norma el derecho propio de las Servidoras del Señor y de la Virgen de Matará (§ 8) y se compara con la disciplina del Código de los Cánones de las Iglesias Orientales (§ 9).",
       "it": "Chi ha lasciato legittimamente un istituto religioso può, con il tempo, desiderare di tornarvi. Il Codice del 1983 regola questa situazione nel can. 690, che consente al Moderatore supremo, con il consenso del suo consiglio, di riammettere un antico membro senza obbligarlo a ripetere il noviziato. La norma è breve, ma pone diverse questioni: chi può beneficiarne, quale natura ha la decisione del superiore, come si determina il tempo di prova e se gli anni di professione anteriori all’uscita possano essere presi in considerazione.\n\nQuesto studio espone il testo del canone (§ 1) e i suoi antecedenti (§ 2), la natura giuridica della riammissione (§ 3), i soggetti che possono chiederla (§ 4), l’autorità competente (§ 5), la procedura (§ 6) e il regime della prova e della professione temporanea (§ 7). Si esamina poi come la norma sia recepita nel diritto proprio delle Serve del Signore e della Vergine di Matará (§ 8) e la si confronta con la disciplina del Codice dei Canoni delle Chiese Orientali (§ 9).",
       "fr": "Celui qui a quitté légitimement un institut religieux peut, avec le temps, désirer y revenir. Le Code de 1983 règle cette situation au can. 690, qui permet au Modérateur suprême, avec le consentement de son conseil, de réadmettre un ancien membre sans l’obliger à refaire le noviciat. La norme est brève, mais elle soulève plusieurs questions : qui peut en bénéficier, quelle est la nature de la décision du supérieur, comment se détermine le temps de probation et si les années de profession antérieures à la sortie peuvent être prises en compte.\n\nCette étude présente le texte du canon (§ 1) et ses antécédents (§ 2), la nature juridique de la réadmission (§ 3), les sujets qui peuvent la demander (§ 4), l’autorité compétente (§ 5), la procédure (§ 6) et le régime de la probation et de la profession temporaire (§ 7). On examine ensuite comment le droit propre des Servantes du Seigneur et de la Vierge de Matará reçoit la norme (§ 8), puis on la compare avec la discipline du Code des canons des Églises orientales (§ 9).",
-      "en": "A person who has lawfully left a religious institute may, in time, wish to return to it. The 1983 Code regulates this situation in can. 690, which allows the supreme moderator, with the consent of the council, to readmit a former member without requiring the novitiate to be repeated. The norm is brief, but it raises several questions: who may benefit from it, what kind of decision the superior makes, how the period of probation is determined, and whether years of profession before departure may be taken into account.\n\nThis study sets out the text of the canon (§ 1) and its antecedents (§ 2), the juridical nature of readmission (§ 3), the persons who may request it (§ 4), the competent authority (§ 5), the procedure (§ 6), and the rules governing probation and temporary profession (§ 7). It then examines how the proper law of the Servants of the Lord and the Virgin of Matará receives the norm (§ 8) and compares it with the discipline of the Code of Canons of the Eastern Churches (§ 9)."
+      "en": "A person who has lawfully left a religious institute may, in time, wish to return to it. The 1983 Code regulates this situation in can. 690, which allows the supreme moderator, with the consent of the council, to readmit a former member without requiring the novitiate to be repeated. The norm is brief, but it raises several questions: who may benefit from it, what kind of decision the superior makes, how the period of probation is determined, and whether years of profession before departure may be taken into account.\n\nThis study sets out the text of the canon (§ 1) and its antecedents (§ 2), the juridical nature of readmission (§ 3), the persons who may request it (§ 4), the competent authority (§ 5), the procedure (§ 6), and the rules governing probation and temporary profession (§ 7). It then examines how the proper law of the Servants of the Lord and the Virgin of Matará receives the norm (§ 8) and compares it with the discipline of the Code of Canons of the Eastern Churches (§ 9).",
+      "de": "Wer ein Ordensinstitut rechtmäßig verlassen hat, kann mit der Zeit den Wunsch haben, dorthin zurückzukehren. Der Codex von 1983 regelt diese Lage in can. 690, der dem obersten Leiter erlaubt, mit Zustimmung seines Rates ein früheres Mitglied wieder aufzunehmen, ohne ihm die Wiederholung des Noviziats aufzuerlegen. Die Norm ist kurz, wirft aber mehrere Fragen auf: wer sie in Anspruch nehmen kann, welche Natur die Entscheidung des Oberen hat, wie die Erprobungszeit bestimmt wird und ob die vor dem Austritt verbrachten Professjahre berücksichtigt werden können.\n\nDie vorliegende Studie stellt den Text des Canons (§ 1) und seine Vorgeschichte (§ 2) dar, die rechtliche Natur der Wiederaufnahme (§ 3), die Personen, die sie erbitten können (§ 4), die zuständige Autorität (§ 5), das Verfahren (§ 6) sowie die Regelung der Erprobung und der zeitlichen Profess (§ 7). Anschließend wird untersucht, wie das Eigenrecht der Dienerinnen des Herrn und der Jungfrau von Matará die Norm aufnimmt (§ 8), und sie wird mit der Disziplin des Codex der Kanones der Ostkirchen verglichen (§ 9)."
      },
      "about": {
       "es": [
@@ -5201,6 +5625,10 @@
       "en": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/en",
        "n": 24
+      },
+      "de": {
+       "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/de",
+       "n": 25
       }
      }
     },
