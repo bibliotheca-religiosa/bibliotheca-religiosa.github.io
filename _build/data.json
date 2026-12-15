@@ -10390,27 +10390,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-casas-acogida",
-      "it": "direttorio-case-accoglienza"
+      "it": "direttorio-case-accoglienza",
+      "fr": "directoire-maisons-accueil"
      },
      "title": {
       "es": "Directorio de Casas de Acogida para jóvenes",
-      "it": "Direttorio delle Case di Accoglienza per giovani"
+      "it": "Direttorio delle Case di Accoglienza per giovani",
+      "fr": "Directoire des Maisons d’accueil pour jeunes filles"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Casas-de-Acogida-para-jovenes-ES.pdf",
-      "it": "documenta/pdf/Direttorio-delle-Case-di-Accoglienza-per-giovani-IT.pdf"
+      "it": "documenta/pdf/Direttorio-delle-Case-di-Accoglienza-per-giovani-IT.pdf",
+      "fr": "documenta/pdf/Directoire-des-Maisons-d-Accueil-pour-jeunes-filles-FR.pdf"
      },
      "pages": {
       "es": 48,
-      "it": 47
+      "it": 47,
+      "fr": 48
      },
      "cover": {
       "es": "documenta/img/directorio-casas-acogida-es.jpg",
-      "it": "documenta/img/directorio-casas-acogida-it.jpg"
+      "it": "documenta/img/directorio-casas-acogida-it.jpg",
+      "fr": "documenta/img/directorio-casas-acogida-fr.jpg"
      },
      "toc": {
       "es": [
@@ -10488,11 +10494,50 @@
         "",
         "Verbale modello di richiesta di uscita volontaria (maggiorenni)"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. Nature et finalité des maisons d’accueil"
+       ],
+       [
+        "",
+        "2. Principes fondamentaux dans la formation"
+       ],
+       [
+        "",
+        "3. Domaines de la formation"
+       ],
+       [
+        "",
+        "4. La communauté des maisons d’accueil pour"
+       ],
+       [
+        "",
+        "5. Suivi des jeunes filles après leur"
+       ],
+       [
+        "",
+        "6. Discipline interne"
+       ],
+       [
+        "",
+        "Annexes"
+       ],
+       [
+        "",
+        "Modèle d’engagement de résidence pour jeunes filles (majeures)"
+       ],
+       [
+        "",
+        "Procès-verbal modèle de demande de départ volontaire (majeures)"
+       ]
       ]
      },
      "excerpt": {
       "es": "Estamos convencidas de la importancia que tiene la guía y la conducción de la juventud, en especial de las jóvenes abandonadas. Es al mismo Jesús a quien queremos servir en cada una de las jóvenes que se nos confían: Aquello que hicisteis por estos mis humildes pequeños, por Mí lo hicisteis (Mt 25,40). Por esto buscamos darles los medios necesarios para un sano desarrollo humano en orden a la salvación de sus almas.",
-      "it": "Siamo convinte dell’importanza della guida e dell’accompagnamento della gioventù, specialmente delle giovani abbandonate. È Gesù stesso che vogliamo servire in ciascuna delle giovani che ci vengono affidate: Ogni volta che avete fatto queste cose a uno solo di questi miei fratelli più piccoli, l’avete fatto a me (Mt 25,40). Per questo cerchiamo di dare loro i mezzi necessari per un sano sviluppo umano in ordine alla salvezza delle loro anime."
+      "it": "Siamo convinte dell’importanza della guida e dell’accompagnamento della gioventù, specialmente delle giovani abbandonate. È Gesù stesso che vogliamo servire in ciascuna delle giovani che ci vengono affidate: Ogni volta che avete fatto queste cose a uno solo di questi miei fratelli più piccoli, l’avete fatto a me (Mt 25,40). Per questo cerchiamo di dare loro i mezzi necessari per un sano sviluppo umano in ordine alla salvezza delle loro anime.",
+      "fr": "Nous sommes convaincues de l’importance de guider et de conduire la jeunesse, en particulier les jeunes filles abandonnées. C’est Jésus lui-même que nous voulons servir en chacune des jeunes filles qui nous sont confiées : Chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait (Mt 25, 40). C’est pourquoi nous cherchons à leur donner les moyens nécessaires à un sain développement humain en vue du salut de leur âme."
      },
      "year": {
       "first": 2016,
