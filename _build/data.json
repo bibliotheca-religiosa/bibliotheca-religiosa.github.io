@@ -5958,11 +5958,11 @@
       "de": "iure/pdf/Das-Verwaltungsdekret-bei-der-Entlassung-DE.pdf"
      },
      "pages": {
-      "it": "27",
-      "es": "27",
-      "fr": "27",
-      "en": "27",
-      "de": "29"
+      "it": "28",
+      "es": "28",
+      "fr": "28",
+      "en": "28",
+      "de": "30"
      },
      "cover": {
       "it": "iure/img/ii-it.jpg",
@@ -5988,6 +5988,10 @@
        [
         "",
         "Conclusione"
+       ],
+       [
+        "",
+        "Nota di aggiornamento (2026)"
        ]
       ],
       "es": [
@@ -6006,6 +6010,10 @@
        [
         "",
         "Conclusión"
+       ],
+       [
+        "",
+        "Nota de actualización (2026)"
        ]
       ],
       "fr": [
@@ -6024,6 +6032,10 @@
        [
         "",
         "Conclusion"
+       ],
+       [
+        "",
+        "Note de mise à jour (2026)"
        ]
       ],
       "en": [
@@ -6042,6 +6054,10 @@
        [
         "",
         "Conclusion"
+       ],
+       [
+        "",
+        "Update Note (2026)"
        ]
       ],
       "de": [
@@ -6060,6 +6076,10 @@
        [
         "",
         "Schluss"
+       ],
+       [
+        "",
+        "Hinweis zur Aktualisierung (2026)"
        ]
       ]
      },
@@ -6104,23 +6124,23 @@
      "leaves": {
       "it": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/it",
-       "n": 25
+       "n": 26
       },
       "es": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/es",
-       "n": 25
+       "n": 26
       },
       "fr": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/fr",
-       "n": 25
+       "n": 26
       },
       "en": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/en",
-       "n": 25
+       "n": 26
       },
       "de": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/de",
-       "n": 27
+       "n": 28
       }
      }
     },
@@ -7602,7 +7622,8 @@
      "year": {
       "first": "2025",
       "this": "2026"
-     }
+     },
+     "leaves": {}
     }
    ]
   },
