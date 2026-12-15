@@ -255,3 +255,4 @@ body.home .top { max-width: none; padding-left: max(1.5rem, calc((100% - 65rem) 
 .band-tint .button.ghost:hover { background: var(--red); }
 .opus-head { padding-bottom: 3rem; }
 .opus-head .cdesc { margin-bottom: 0; }
+body.series .top { background: #fff; border-bottom: 1px solid var(--line); }

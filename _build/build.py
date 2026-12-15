@@ -275,14 +275,14 @@ def build_home(lang):
 
 # ---------- página «Opuscula»: todas las series ----------
 def build_series(lang):
-    body = f'''<section class="band band-cream opus-head">
+    body = f'''<section class="band band-white opus-head">
 <h1 class="libname small-name">Opuscula</h1>
 <p class="cdesc center-block">{T['opuscula_intro'][lang]}</p>
 </section>
 {coll_cards(lang, '../', band=True)}'''
     write(f'{lang}/series/index.html',
           page(lang, 2, 'Opuscula · Bibliotheca Religiosa', T['opuscula_intro'][lang].replace('<i>', '').replace('</i>', ''), body,
-               {l: f'{l}/series/' for l in LANGS}, canon=f'{lang}/series/', cls='home'))
+               {l: f'{l}/series/' for l in LANGS}, canon=f'{lang}/series/', cls='home series'))
 
 # ---------- página de colección ----------
 def build_collection(lang, c):
