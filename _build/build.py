@@ -477,7 +477,7 @@ def build_item(lang, c, it):
                item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color')))
 
 def can_view(c, it, lang):
-    return lang in it.get('leaves', {}) or (c.get('kind') == 'documenta' and lang in it.get('pdf', {}))
+    return lang in it.get('leaves', {}) or ((c.get('kind') == 'documenta' or it.get('pdfview')) and lang in it.get('pdf', {}))
 
 def build_viewer(lang, c, it):
     if not can_view(c, it, lang):
@@ -490,6 +490,7 @@ def build_viewer(lang, c, it):
     else:  # documenta: el visor dibuja las páginas desde el PDF (pdf.js), sin la tapa ni la blanca
         n = max(1, it['pages'][lang] - 2) if isinstance(it.get('pages', {}).get(lang), int) else 1
         src = f'data-pdf="{rel(d, it['pdf'][lang])}" data-skip="2" data-n="{n}" data-lib="{rel(d, 'assets/pdfjs/')}"'
+        if it.get('pdfview'): src += f' data-wm="{c.get("color", "#6E1F2B")}"'
     body = f'''<div class="viewer" {src}>
 <div class="vbar">
 <a class="vback" href="../">← {T['back'][lang]}</a>
