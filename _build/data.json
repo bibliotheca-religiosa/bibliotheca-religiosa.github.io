@@ -4431,6 +4431,161 @@
        "n": 410
       }
      }
+    },
+    {
+     "num": "X",
+     "author": {
+      "es": "San Juan Pablo II",
+      "it": "San Giovanni Paolo II",
+      "fr": "Saint Jean-Paul II",
+      "en": "Saint John Paul II",
+      "de": "Heiliger Johannes Paul II."
+     },
+     "orig": "it",
+     "slug": {
+      "it": "catechesi-sulla-vita-consacrata"
+     },
+     "title": {
+      "it": "Catechesi sulla vita consacrata"
+     },
+     "subtitle": {
+      "it": "Settembre 1994 – marzo 1995, con le omelie e gli Angelus del Sinodo dei Vescovi. Edizione e presentazione di María Vergine dei Tramonti Simmermacher, SSVM"
+     },
+     "pdf": {
+      "it": "opuscula/pdf/Catechesi-sulla-vita-consacrata-IT.pdf"
+     },
+     "pages": {
+      "it": "125"
+     },
+     "cover": {
+      "it": "opuscula/img/x-it.jpg"
+     },
+     "toc": {
+      "it": [
+       [
+        "Catechesi 1",
+        "La vita consacrata nella Chiesa"
+       ],
+       [
+        "Catechesi 2",
+        "Le forme di vita consacrata: sviluppo e tendenze della vita consacrata nei tempi recenti"
+       ],
+       [
+        "Catechesi 3",
+        "Volontà fondatrice di Cristo"
+       ],
+       [
+        "Catechesi 4",
+        "La promozione delle vocazioni alla vita consacrata"
+       ],
+       [
+        "Catechesi 5",
+        "Valore essenziale della vita consacrata: i voti"
+       ],
+       [
+        "Catechesi 6",
+        "Il cammino di perfezione: la via dei consigli evangelici, stato di perfezione o perfezione della carità"
+       ],
+       [
+        "Catechesi 7",
+        "La castità consacrata: il dono della verginità e del celibato"
+       ],
+       [
+        "Catechesi 8",
+        "Cristo Sposo: la castità consacrata nell’unione nuziale di Cristo e della Chiesa"
+       ],
+       [
+        "Catechesi 9",
+        "Il voto di povertà: la povertà evangelica, condizione essenziale della vita consacrata"
+       ],
+       [
+        "Catechesi 10",
+        "L’obbedienza evangelica nella vita consacrata"
+       ],
+       [
+        "Catechesi 11",
+        "La vita comune alla luce del Vangelo"
+       ],
+       [
+        "Catechesi 12",
+        "Vita contemplativa: l’impegno della preghiera nella vita consacrata"
+       ],
+       [
+        "Catechesi 13",
+        "Vita apostolica: la vita consacrata al servizio della Chiesa"
+       ],
+       [
+        "Catechesi 14",
+        "La vita consacrata, segno e testimonianza del regno di Cristo"
+       ],
+       [
+        "Catechesi 15",
+        "I religiosi sacerdoti"
+       ],
+       [
+        "Catechesi 16",
+        "La vita consacrata dei fratelli non sacerdoti"
+       ],
+       [
+        "Catechesi 17",
+        "La vita consacrata femminile"
+       ],
+       [
+        "Catechesi 18",
+        "L’influsso dello Spirito Santo nella vita consacrata"
+       ],
+       [
+        "Catechesi 19",
+        "La santissima Vergine Maria e la vita consacrata"
+       ],
+       [
+        "Omelia",
+        "Apertura solenne della IX Assemblea Generale Ordinaria del Sinodo dei Vescovi"
+       ],
+       [
+        "Angelus",
+        "Dopo la santa Messa di apertura del Sinodo dei Vescovi"
+       ],
+       [
+        "Omelia",
+        "Beatificazione di cinque religiosi durante il Sinodo dei Vescovi"
+       ],
+       [
+        "Angelus",
+        "Dopo la santa Messa di beatificazione di cinque religiosi, durante il Sinodo dei Vescovi"
+       ],
+       [
+        "Angelus",
+        "Nella Giornata Missionaria Mondiale, durante il Sinodo dei Vescovi"
+       ],
+       [
+        "Omelia",
+        "Solenne concelebrazione a conclusione della IX Assemblea Generale Ordinaria del Sinodo dei Vescovi"
+       ],
+       [
+        "Angelus",
+        "Al termine del Sinodo dei Vescovi dedicato alla vita consacrata"
+       ]
+      ]
+     },
+     "excerpt": {
+      "it": "L’Assemblea Generale Ordinaria del Sinodo dei Vescovi, riunita a Roma nel mese di ottobre 1994 e presieduta dal Santo Padre Giovanni Paolo II per riflettere sul tema «La vita consacrata e la sua missione nella Chiesa e nel mondo», ebbe come prezioso frutto l’Esortazione apostolica postsinodale Vita consecrata (VC). In occasione del 25° anniversario della pubblicazione di questo straordinario documento, presentiamo qui altri preziosi testi dottrinali sulla vita consacrata, che costituiscono una delle fonti principali dell’Esortazione: le sue Catechesi sulla vita consacrata."
+     },
+     "about": {},
+     "motto": {},
+     "year": {
+      "first": 2021,
+      "this": 2026
+     },
+     "firsted": {
+      "it": "Prima edizione della raccolta (in spagnolo): 2021. Testi di Giovanni Paolo II © Libreria Editrice Vaticana; originali su www.vatican.va."
+     },
+     "leaves": {
+      "it": {
+       "dir": "opuscula/hojas/catechesi-sulla-vita-consacrata/it",
+       "n": 123
+      }
+     }
     }
    ],
    "desc": {
