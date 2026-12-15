@@ -4445,32 +4445,44 @@
      "slug": {
       "it": "catechesi-sulla-vita-consacrata",
       "de": "katechesen-ueber-das-gottgeweihte-leben",
-      "es": "catequesis-sobre-la-vida-consagrada"
+      "es": "catequesis-sobre-la-vida-consagrada",
+      "fr": "catecheses-sur-la-vie-consacree",
+      "en": "catecheses-on-the-consecrated-life"
      },
      "title": {
       "it": "Catechesi sulla vita consacrata",
       "de": "Katechesen über das gottgeweihte Leben",
-      "es": "Catequesis sobre la vida consagrada"
+      "es": "Catequesis sobre la vida consagrada",
+      "fr": "Catéchèses sur la vie consacrée",
+      "en": "Catecheses on the Consecrated Life"
      },
      "subtitle": {
       "it": "Settembre 1994 – marzo 1995, con le omelie e gli Angelus del Sinodo dei Vescovi. Edizione e presentazione di María Vergine dei Tramonti Simmermacher, SSVM",
       "de": "September 1994 – März 1995, mit den Predigten und Angelusansprachen der Bischofssynode. Herausgegeben und eingeleitet von María Vergine dei Tramonti Simmermacher, SSVM",
-      "es": "Septiembre de 1994 – marzo de 1995, con las homilías y los Angelus del Sínodo de los Obispos. Edición y presentación de María Vergine dei Tramonti Simmermacher, SSVM"
+      "es": "Septiembre de 1994 – marzo de 1995, con las homilías y los Angelus del Sínodo de los Obispos. Edición y presentación de María Vergine dei Tramonti Simmermacher, SSVM",
+      "fr": "Septembre 1994 – mars 1995, avec les homélies et les Angélus du Synode des évêques. Édition et présentation de María Vergine dei Tramonti Simmermacher, SSVM",
+      "en": "September 1994 – March 1995, with the homilies and Angelus addresses of the Synod of Bishops. Edited and introduced by María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
       "it": "opuscula/pdf/Catechesi-sulla-vita-consacrata-IT.pdf",
       "de": "opuscula/pdf/Katechesen-ueber-das-gottgeweihte-Leben-DE.pdf",
-      "es": "opuscula/pdf/Catequesis-sobre-la-vida-consagrada-ES.pdf"
+      "es": "opuscula/pdf/Catequesis-sobre-la-vida-consagrada-ES.pdf",
+      "fr": "opuscula/pdf/Catecheses-sur-la-vie-consacree-FR.pdf",
+      "en": "opuscula/pdf/Catecheses-on-the-Consecrated-Life-EN.pdf"
      },
      "pages": {
       "it": "125",
       "de": "136",
-      "es": "129"
+      "es": "129",
+      "fr": "127",
+      "en": "127"
      },
      "cover": {
       "it": "opuscula/img/x-it.jpg",
       "de": "opuscula/img/x-de.jpg",
-      "es": "opuscula/img/x-es.jpg"
+      "es": "opuscula/img/x-es.jpg",
+      "fr": "opuscula/img/x-fr.jpg",
+      "en": "opuscula/img/x-en.jpg"
      },
      "toc": {
       "it": [
@@ -4790,12 +4802,226 @@
         "Angelus",
         "Al finalizar el Sínodo de los Obispos dedicado a la vida consagrada"
        ]
+      ],
+      "fr": [
+       [
+        "Catéchèse 1",
+        "La vie consacrée dans l’Église"
+       ],
+       [
+        "Catéchèse 2",
+        "Les formes de vie consacrée : développement et tendances de la vie consacrée à l’époque récente"
+       ],
+       [
+        "Catéchèse 3",
+        "La volonté fondatrice du Christ"
+       ],
+       [
+        "Catéchèse 4",
+        "La promotion des vocations à la vie consacrée"
+       ],
+       [
+        "Catéchèse 5",
+        "Valeur essentielle de la vie consacrée : les vœux"
+       ],
+       [
+        "Catéchèse 6",
+        "Le chemin de perfection : la voie des conseils évangéliques, état de perfection ou perfection de la charité"
+       ],
+       [
+        "Catéchèse 7",
+        "La chasteté consacrée : le don de la virginité et du célibat"
+       ],
+       [
+        "Catéchèse 8",
+        "Le Christ Époux : la chasteté consacrée dans l’union nuptiale du Christ et de l’Église"
+       ],
+       [
+        "Catéchèse 9",
+        "Le vœu de pauvreté : la pauvreté évangélique, condition essentielle de la vie consacrée"
+       ],
+       [
+        "Catéchèse 10",
+        "L’obéissance évangélique dans la vie consacrée"
+       ],
+       [
+        "Catéchèse 11",
+        "La vie commune à la lumière de l’Évangile"
+       ],
+       [
+        "Catéchèse 12",
+        "Vie contemplative : l’engagement de la prière dans la vie consacrée"
+       ],
+       [
+        "Catéchèse 13",
+        "Vie apostolique : la vie consacrée au service de l’Église"
+       ],
+       [
+        "Catéchèse 14",
+        "La vie consacrée, signe et témoignage du règne du Christ"
+       ],
+       [
+        "Catéchèse 15",
+        "Les religieux prêtres"
+       ],
+       [
+        "Catéchèse 16",
+        "La vie consacrée des frères non prêtres"
+       ],
+       [
+        "Catéchèse 17",
+        "La vie consacrée féminine"
+       ],
+       [
+        "Catéchèse 18",
+        "L’influence de l’Esprit Saint dans la vie consacrée"
+       ],
+       [
+        "Catéchèse 19",
+        "La très sainte Vierge Marie et la vie consacrée"
+       ],
+       [
+        "Homélie",
+        "Ouverture solennelle de la IXᵉ Assemblée générale ordinaire du Synode des évêques"
+       ],
+       [
+        "Angélus",
+        "Après la sainte messe d’ouverture du Synode des évêques"
+       ],
+       [
+        "Homélie",
+        "Béatification de cinq religieux pendant le Synode des évêques"
+       ],
+       [
+        "Angélus",
+        "Après la sainte messe de béatification de cinq religieux, pendant le Synode des évêques"
+       ],
+       [
+        "Angélus",
+        "En la Journée missionnaire mondiale, pendant le Synode des évêques"
+       ],
+       [
+        "Homélie",
+        "Concélébration solennelle en conclusion de la IXᵉ Assemblée générale ordinaire du Synode des évêques"
+       ],
+       [
+        "Angélus",
+        "À la fin du Synode des évêques consacré à la vie consacrée"
+       ]
+      ],
+      "en": [
+       [
+        "Catechesis 1",
+        "Consecrated Life in the Church"
+       ],
+       [
+        "Catechesis 2",
+        "The Forms of Consecrated Life: Development and Recent Trends"
+       ],
+       [
+        "Catechesis 3",
+        "The Founding Will of Christ"
+       ],
+       [
+        "Catechesis 4",
+        "Promoting Vocations to the Consecrated Life"
+       ],
+       [
+        "Catechesis 5",
+        "The Essential Value of Consecrated Life: the Vows"
+       ],
+       [
+        "Catechesis 6",
+        "The Way of Perfection: the Way of the Evangelical Counsels, State of Perfection or Perfection of Charity"
+       ],
+       [
+        "Catechesis 7",
+        "Consecrated Chastity: the Gift of Virginity and Celibacy"
+       ],
+       [
+        "Catechesis 8",
+        "Christ the Bridegroom: Consecrated Chastity in the Nuptial Union of Christ and the Church"
+       ],
+       [
+        "Catechesis 9",
+        "The Vow of Poverty: Evangelical Poverty, an Essential Condition of Consecrated Life"
+       ],
+       [
+        "Catechesis 10",
+        "Evangelical Obedience in the Consecrated Life"
+       ],
+       [
+        "Catechesis 11",
+        "Common Life in the Light of the Gospel"
+       ],
+       [
+        "Catechesis 12",
+        "Contemplative Life: the Commitment to Prayer in the Consecrated Life"
+       ],
+       [
+        "Catechesis 13",
+        "Apostolic Life: the Consecrated Life in the Service of the Church"
+       ],
+       [
+        "Catechesis 14",
+        "The Consecrated Life, Sign and Witness of Christ’s Kingdom"
+       ],
+       [
+        "Catechesis 15",
+        "Religious Priests"
+       ],
+       [
+        "Catechesis 16",
+        "The Consecrated Life of Brothers Who Are Not Priests"
+       ],
+       [
+        "Catechesis 17",
+        "Female Consecrated Life"
+       ],
+       [
+        "Catechesis 18",
+        "The Influence of the Holy Spirit in the Consecrated Life"
+       ],
+       [
+        "Catechesis 19",
+        "The Blessed Virgin Mary and the Consecrated Life"
+       ],
+       [
+        "Homily",
+        "Solemn Opening of the Ninth Ordinary General Assembly of the Synod of Bishops"
+       ],
+       [
+        "Angelus",
+        "After the Holy Mass for the Opening of the Synod of Bishops"
+       ],
+       [
+        "Homily",
+        "Beatification of Five Religious during the Synod of Bishops"
+       ],
+       [
+        "Angelus",
+        "After the Holy Mass for the Beatification of Five Religious, during the Synod of Bishops"
+       ],
+       [
+        "Angelus",
+        "On World Mission Sunday, during the Synod of Bishops"
+       ],
+       [
+        "Homily",
+        "Solemn Concelebration at the Close of the Ninth Ordinary General Assembly of the Synod of Bishops"
+       ],
+       [
+        "Angelus",
+        "At the Close of the Synod of Bishops on the Consecrated Life"
+       ]
       ]
      },
      "excerpt": {
       "it": "L’Assemblea Generale Ordinaria del Sinodo dei Vescovi, riunita a Roma nel mese di ottobre 1994 e presieduta dal Santo Padre Giovanni Paolo II per riflettere sul tema «La vita consacrata e la sua missione nella Chiesa e nel mondo», ebbe come prezioso frutto l’Esortazione apostolica postsinodale Vita consecrata (VC). In occasione del 25° anniversario della pubblicazione di questo straordinario documento, presentiamo qui altri preziosi testi dottrinali sulla vita consacrata, che costituiscono una delle fonti principali dell’Esortazione: le sue Catechesi sulla vita consacrata.",
       "de": "Die Ordentliche Generalversammlung der Bischofssynode, die im Oktober 1994 in Rom unter dem Vorsitz des Heiligen Vaters Johannes Paul II. zusammentrat, um über das Thema „Das gottgeweihte Leben und seine Sendung in Kirche und Welt“ nachzudenken, brachte als kostbare Frucht das nachsynodale Apostolische Schreiben Vita consecrata (VC) hervor. Aus Anlass des 25. Jahrestages der Veröffentlichung dieses außerordentlichen Dokuments legen wir hier weitere wertvolle Lehrtexte über das gottgeweihte Leben vor, die eine der Hauptquellen des Schreibens bilden: seine Katechesen über das gottgeweihte Leben.",
-      "es": "La Asamblea General Ordinaria del Sínodo de los Obispos, reunida en Roma en el mes de octubre de 1994 y presidida por el Santo Padre Juan Pablo II para reflexionar sobre el tema “La vida consagrada y su misión en la Iglesia y en el mundo”, tuvo como precioso fruto la Exhortación apostólica post-sinodal Vita consecrata (VC). En ocasión del 25 aniversario de publicación de este extraordinario documento, presentamos aquí en español, otros valiosos textos en materia doctrinal sobre la vida consagrada, los cuales constituyen una de las fuentes principales de la Exhortación: sus Catequesis sobre la vida consagrada."
+      "es": "La Asamblea General Ordinaria del Sínodo de los Obispos, reunida en Roma en el mes de octubre de 1994 y presidida por el Santo Padre Juan Pablo II para reflexionar sobre el tema “La vida consagrada y su misión en la Iglesia y en el mundo”, tuvo como precioso fruto la Exhortación apostólica post-sinodal Vita consecrata (VC). En ocasión del 25 aniversario de publicación de este extraordinario documento, presentamos aquí en español, otros valiosos textos en materia doctrinal sobre la vida consagrada, los cuales constituyen una de las fuentes principales de la Exhortación: sus Catequesis sobre la vida consagrada.",
+      "fr": "L’Assemblée générale ordinaire du Synode des évêques, réunie à Rome au mois d’octobre 1994 et présidée par le Saint-Père Jean-Paul II pour réfléchir sur le thème « La vie consacrée et sa mission dans l’Église et dans le monde », eut pour fruit précieux l’exhortation apostolique post-synodale Vita consecrata (VC). À l’occasion du 25ᵉ anniversaire de la publication de ce document extraordinaire, nous présentons ici d’autres textes doctrinaux précieux sur la vie consacrée, qui constituent l’une des sources principales de l’Exhortation : ses Catéchèses sur la vie consacrée.",
+      "en": "The Ordinary General Assembly of the Synod of Bishops, which met in Rome in October 1994 under the presidency of the Holy Father John Paul II to reflect on the theme “The consecrated life and its mission in the Church and in the world”, bore precious fruit in the Post-Synodal Apostolic Exhortation Vita consecrata (VC). On the occasion of the 25th anniversary of the publication of this extraordinary document, we present here other valuable doctrinal texts on the consecrated life, which are one of the principal sources of the Exhortation: his Catecheses on the consecrated life."
      },
      "about": {},
      "motto": {},
@@ -4806,7 +5032,9 @@
      "firsted": {
       "it": "Prima edizione della raccolta (in spagnolo): 2021. Testi di Giovanni Paolo II © Libreria Editrice Vaticana; originali su www.vatican.va.",
       "de": "Erstausgabe der Sammlung (auf Spanisch): 2021. Texte von Johannes Paul II. © Libreria Editrice Vaticana; Originale auf www.vatican.va. Die Predigten und Angelusansprachen, für die es keine offizielle deutsche Fassung gibt, wurden für diese Ausgabe aus dem Italienischen übersetzt.",
-      "es": "Primera edición: 2021. Textos de Juan Pablo II © Libreria Editrice Vaticana; originales y traducciones oficiales en www.vatican.va. Las homilías del 2 y del 29 de octubre de 1994, sin versión española oficial, se tradujeron del italiano para esta edición."
+      "es": "Primera edición: 2021. Textos de Juan Pablo II © Libreria Editrice Vaticana; originales y traducciones oficiales en www.vatican.va. Las homilías del 2 y del 29 de octubre de 1994, sin versión española oficial, se tradujeron del italiano para esta edición.",
+      "fr": "Première édition du recueil (en espagnol) : 2021. Textes de Jean-Paul II © Libreria Editrice Vaticana ; originaux sur www.vatican.va. Les catéchèses, homélies et Angélus ont été traduits de l’italien pour cette édition, la présentation de l’espagnol.",
+      "en": "First edition of the collection (in Spanish): 2021. Texts of John Paul II © Libreria Editrice Vaticana; originals at www.vatican.va. The catecheses, homilies and Angelus addresses were translated from the Italian for this edition, the introduction from the Spanish."
      },
      "leaves": {
       "it": {
@@ -4820,6 +5048,14 @@
       "es": {
        "dir": "opuscula/hojas/catechesi-sulla-vita-consacrata/es",
        "n": 127
+      },
+      "fr": {
+       "dir": "opuscula/hojas/catecheses-sur-la-vie-consacree/fr",
+       "n": 125
+      },
+      "en": {
+       "dir": "opuscula/hojas/catecheses-sur-la-vie-consacree/en",
+       "n": 125
       }
      }
     }
