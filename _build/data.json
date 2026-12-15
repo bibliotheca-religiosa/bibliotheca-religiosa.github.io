@@ -9605,37 +9605,43 @@
       "es": "directorio-aspirantado",
       "it": "direttorio-aspirantato",
       "fr": "directoire-aspirantat",
-      "en": "directory-aspirancy"
+      "en": "directory-aspirancy",
+      "de": "direktorium-aspirantat"
      },
      "title": {
       "es": "Directorio de Aspirantado",
       "it": "Direttorio dell’Aspirantato",
       "fr": "Directoire de l’Aspirantat",
-      "en": "Directory of the Aspirancy"
+      "en": "Directory of the Aspirancy",
+      "de": "Direktorium des Aspirantats"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Aspirantado-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Aspirantato-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-l-Aspirantat-FR.pdf",
-      "en": "documenta/pdf/Directory-of-the-Aspirancy-EN.pdf"
+      "en": "documenta/pdf/Directory-of-the-Aspirancy-EN.pdf",
+      "de": "documenta/pdf/Direktorium-des-Aspirantats-DE.pdf"
      },
      "pages": {
       "es": 64,
       "it": 63,
       "fr": 66,
-      "en": 64
+      "en": 64,
+      "de": 69
      },
      "cover": {
       "es": "documenta/img/directorio-aspirantado-es.jpg",
       "it": "documenta/img/directorio-aspirantado-it.jpg",
       "fr": "documenta/img/directorio-aspirantado-fr.jpg",
-      "en": "documenta/img/directorio-aspirantado-en.jpg"
+      "en": "documenta/img/directorio-aspirantado-en.jpg",
+      "de": "documenta/img/directorio-aspirantado-de.jpg"
      },
      "toc": {
       "es": [
@@ -10045,13 +10051,116 @@
         "",
         "Preventive method useful for formators and collaborators"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Notwendigkeit und Wesen des Aspirantats"
+       ],
+       [
+        "",
+        "Die Ausbildung im Aspirantat"
+       ],
+       [
+        "",
+        "1. Geistliches und liturgisches leben"
+       ],
+       [
+        "",
+        "2. Die bildung zur tugend"
+       ],
+       [
+        "",
+        "Die mittel"
+       ],
+       [
+        "",
+        "Die schule"
+       ],
+       [
+        "",
+        "Weitere intellektuelle und kulturelle tätigkeiten"
+       ],
+       [
+        "",
+        "Die musik"
+       ],
+       [
+        "",
+        "Das theater"
+       ],
+       [
+        "",
+        "Folgen der vernachlässigung der bildung des"
+       ],
+       [
+        "",
+        "Willens"
+       ],
+       [
+        "",
+        "Die mittel"
+       ],
+       [
+        "",
+        "Einige besonders hervorzuhebende tugenden"
+       ],
+       [
+        "",
+        "3. Das gemeinschaftsleben"
+       ],
+       [
+        "",
+        "4. Das apostolat"
+       ],
+       [
+        "",
+        "Die Gemeinschaft des Aspirantats"
+       ],
+       [
+        "",
+        "1. Die ausbilderinnen"
+       ],
+       [
+        "",
+        "Aufgaben der oberin"
+       ],
+       [
+        "",
+        "2. Die assistentinnen"
+       ],
+       [
+        "",
+        "Einige aufgaben der assistentinnen"
+       ],
+       [
+        "",
+        "3. Der geistliche berater"
+       ],
+       [
+        "",
+        "4. Der geistliche begleiter"
+       ],
+       [
+        "",
+        "5. Die aspirantinnen"
+       ],
+       [
+        "",
+        "6. Einige grundsätze der"
+       ],
+       [
+        "",
+        "Präventivmethode, nützlich für ausbilderinnen und mitarbeiterinnen"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Iglesia siempre ha velado por las vocaciones. Ha rezado pidiéndolas, las ha fomentado y ayudado a discernir y a fortalecer.",
       "it": "La Chiesa ha sempre vegliato sulle vocazioni. Ha pregato per chiederle, le ha promosse e ha aiutato a discernerle e a fortificarle.",
       "fr": "L’Église a toujours veillé sur les vocations. Elle a prié pour les demander, elle les a favorisées et a aidé à les discerner et à les fortifier.",
-      "en": "The Church has always watched over vocations. She has prayed for them, fostered them, and helped to discern and strengthen them."
+      "en": "The Church has always watched over vocations. She has prayed for them, fostered them, and helped to discern and strengthen them.",
+      "de": "Die Kirche hat stets über die Berufungen gewacht. Sie hat um sie gebetet, sie gefördert und geholfen, sie zu unterscheiden und zu stärken."
      },
      "year": {
       "first": 2016,
