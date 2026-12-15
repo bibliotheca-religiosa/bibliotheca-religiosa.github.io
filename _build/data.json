@@ -11082,27 +11082,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-direccion-espiritual",
-      "it": "direttorio-direzione-spirituale"
+      "it": "direttorio-direzione-spirituale",
+      "fr": "directoire-direction-spirituelle"
      },
      "title": {
       "es": "Directorio de Dirección Espiritual",
-      "it": "Direttorio di Direzione Spirituale"
+      "it": "Direttorio di Direzione Spirituale",
+      "fr": "Directoire de Direction spirituelle"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Direccion-Espiritual-ES.pdf",
-      "it": "documenta/pdf/Direttorio-di-Direzione-Spirituale-IT.pdf"
+      "it": "documenta/pdf/Direttorio-di-Direzione-Spirituale-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-Direction-Spirituelle-FR.pdf"
      },
      "pages": {
       "es": 30,
-      "it": 30
+      "it": 30,
+      "fr": 31
      },
      "cover": {
       "es": "documenta/img/directorio-direccion-espiritual-es.jpg",
-      "it": "documenta/img/directorio-direccion-espiritual-it.jpg"
+      "it": "documenta/img/directorio-direccion-espiritual-it.jpg",
+      "fr": "documenta/img/directorio-direccion-espiritual-fr.jpg"
      },
      "toc": {
       "es": [
@@ -11148,11 +11154,34 @@
         "",
         "Conclusione"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Fondement et nature théologique de la direction spirituelle"
+       ],
+       [
+        "",
+        "2. Manière de faire la direction spirituelle"
+       ],
+       [
+        "",
+        "3. Objet de la direction spirituelle"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "Ha sido siempre costumbre en la Iglesia el crecer a la sombra de los Apóstoles, de los padres del desierto, de los santos, de los hombres espirituales. No menos en nuestro tiempo la Iglesia recomienda la práctica de la dirección espiritual.",
-      "it": "È sempre stata consuetudine nella Chiesa crescere all’ombra degli Apostoli, dei padri del deserto, dei santi, degli uomini spirituali. Non meno nel nostro tempo la Chiesa raccomanda la pratica della direzione spirituale."
+      "it": "È sempre stata consuetudine nella Chiesa crescere all’ombra degli Apostoli, dei padri del deserto, dei santi, degli uomini spirituali. Non meno nel nostro tempo la Chiesa raccomanda la pratica della direzione spirituale.",
+      "fr": "L’Église a toujours eu coutume de grandir à l’ombre des Apôtres, des pères du désert, des saints, des hommes spirituels. Notre temps ne fait pas exception : l’Église recommande la pratique de la direction spirituelle."
      },
      "year": {
       "first": 2016,
