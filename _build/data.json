@@ -8687,37 +8687,43 @@
       "es": "las-familias-espirituales-en-la-iglesia",
       "it": "le-famiglie-spirituali-nella-chiesa",
       "fr": "les-familles-spirituelles-dans-l-eglise",
-      "en": "spiritual-families-in-the-church"
+      "en": "spiritual-families-in-the-church",
+      "de": "die-geistlichen-familien-in-der-kirche"
      },
      "title": {
       "es": "Las familias espirituales en la Iglesia",
       "it": "Le famiglie spirituali nella Chiesa",
       "fr": "Les familles spirituelles dans l’Église",
-      "en": "Spiritual Families in the Church"
+      "en": "Spiritual Families in the Church",
+      "de": "Die geistlichen Familien in der Kirche"
      },
      "subtitle": {
       "es": "Fundamento teológico y canónico. Estudio comparativo de trece legislaciones particulares y de sus relaciones familiares",
       "it": "Fondamento teologico e canonico. Studio comparativo di tredici legislazioni particolari e delle loro relazioni familiari",
       "fr": "Fondement théologique et canonique. Étude comparative de treize législations particulières et de leurs relations familiales",
-      "en": "Theological and canonical foundation. A comparative study of thirteen particular legislations and of their family relations"
+      "en": "Theological and canonical foundation. A comparative study of thirteen particular legislations and of their family relations",
+      "de": "Theologische und kanonische Grundlegung. Vergleichende Studie von dreizehn Partikulargesetzgebungen und ihrer familiären Beziehungen"
      },
      "pdf": {
       "es": "iure/pdf/Las-familias-espirituales-en-la-Iglesia-ES.pdf",
       "it": "iure/pdf/Le-famiglie-spirituali-nella-Chiesa-IT.pdf",
       "fr": "iure/pdf/Les-familles-spirituelles-dans-l-Eglise-FR.pdf",
-      "en": "iure/pdf/Spiritual-Families-in-the-Church-EN.pdf"
+      "en": "iure/pdf/Spiritual-Families-in-the-Church-EN.pdf",
+      "de": "iure/pdf/Die-geistlichen-Familien-in-der-Kirche-DE.pdf"
      },
      "pages": {
       "es": 355,
       "it": 349,
       "fr": 355,
-      "en": 353
+      "en": 353,
+      "de": 377
      },
      "cover": {
       "es": "iure/img/vii-es.jpg",
       "it": "iure/img/vii-it.jpg",
       "fr": "iure/img/vii-fr.jpg",
-      "en": "iure/img/vii-en.jpg"
+      "en": "iure/img/vii-en.jpg",
+      "de": "iure/img/vii-de.jpg"
      },
      "toc": {
       "es": [
@@ -9063,13 +9069,100 @@
         "",
         "Annexes"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Vorwort"
+       ],
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "Teil I. Theologische Grundlegung: Einheit der geistlichen Familie"
+       ],
+       [
+        "",
+        "Teil II. Der Gründer und seine „Ordensfamilie“"
+       ],
+       [
+        "",
+        "Teil III. Die Ordensfamilien: vergleichende Studie. Rechtliche Beziehungen zwischen den verschiedenen Zweigen"
+       ],
+       [
+        "",
+        "1. Vinzentinische Familie"
+       ],
+       [
+        "",
+        "2. Montfortanische Familie"
+       ],
+       [
+        "",
+        "3. Familie Regnum Christi"
+       ],
+       [
+        "",
+        "4. Claretinische Familie"
+       ],
+       [
+        "",
+        "5. Passionistische Familie"
+       ],
+       [
+        "",
+        "6. Cottolenginische Familie"
+       ],
+       [
+        "",
+        "7. Salesianische Familie"
+       ],
+       [
+        "",
+        "8. Paulinische Familie"
+       ],
+       [
+        "",
+        "9. Augustinische Familie"
+       ],
+       [
+        "",
+        "10. Dominikanische Familie"
+       ],
+       [
+        "",
+        "11. Franziskanische Familie"
+       ],
+       [
+        "",
+        "12. Karmelitanische Familie"
+       ],
+       [
+        "",
+        "13. Familie des Inkarnierten Wortes"
+       ],
+       [
+        "",
+        "Schlussfolgerungen"
+       ],
+       [
+        "",
+        "1. Der Begriff der Familie"
+       ],
+       [
+        "",
+        "Anhänge"
+       ]
       ]
      },
      "excerpt": {
       "es": "La constitución de las denominadas familias espirituales representa una realidad consolidada, aunque insuficientemente desarrollada en la reflexión teológico-canónica contemporánea. Bajo esta denominación se agrupan diversas formas institucionales –institutos religiosos masculinos y femeninos, sociedades de vida apostólica, asociaciones públicas o privadas de fieles, terceras órdenes, entre otras– que participan de un mismo carisma fundacional, compartiendo elementos sustanciales de espiritualidad, misión y forma de vida, sin por ello perder su autonomía jurídica.",
       "it": "La costituzione delle cosiddette famiglie spirituali rappresenta una realtà consolidata, benché insufficientemente sviluppata nella riflessione teologico-canonica contemporanea. Sotto questa denominazione si raggruppano diverse forme istituzionali – istituti religiosi maschili e femminili, società di vita apostolica, associazioni pubbliche o private di fedeli, terz’ordini, tra le altre – che partecipano di uno stesso carisma di fondazione, condividendo elementi sostanziali di spiritualità, missione e forma di vita, senza per questo perdere la propria autonomia giuridica.",
       "fr": "La constitution de ce que l’on appelle les familles spirituelles représente une réalité bien établie, quoique insuffisamment développée dans la réflexion théologico-canonique contemporaine. Sous cette dénomination se regroupent diverses formes institutionnelles – instituts religieux masculins et féminins, sociétés de vie apostolique, associations publiques ou privées de fidèles, tiers ordres, entre autres – qui participent d’un même charisme de fondation et partagent des éléments substantiels de spiritualité, de mission et de forme de vie, sans perdre pour autant leur autonomie juridique.",
-      "en": "The constitution of the so-called spiritual families represents a well-established reality, though one insufficiently developed in contemporary theological-canonical reflection. Under this name are grouped various institutional forms – male and female religious institutes, societies of apostolic life, public or private associations of the faithful, third orders, among others – which share in one and the same founding charism, sharing substantial elements of spirituality, mission and form of life, without thereby losing their juridical autonomy."
+      "en": "The constitution of the so-called spiritual families represents a well-established reality, though one insufficiently developed in contemporary theological-canonical reflection. Under this name are grouped various institutional forms – male and female religious institutes, societies of apostolic life, public or private associations of the faithful, third orders, among others – which share in one and the same founding charism, sharing substantial elements of spirituality, mission and form of life, without thereby losing their juridical autonomy.",
+      "de": "Die Bildung der sogenannten geistlichen Familien stellt eine gefestigte Wirklichkeit dar, die jedoch in der zeitgenössischen theologisch-kanonistischen Reflexion unzureichend entfaltet ist. Unter dieser Bezeichnung werden verschiedene institutionelle Formen zusammengefasst – männliche und weibliche Ordensinstitute, Gesellschaften des apostolischen Lebens, öffentliche oder private Vereinigungen von Gläubigen, Dritte Orden und andere –, die an ein und demselben Gründungscharisma teilhaben und wesentliche Elemente der Spiritualität, der Sendung und der Lebensform teilen, ohne dadurch ihre rechtliche Selbständigkeit zu verlieren."
      },
      "about": {
       "es": [
@@ -9091,6 +9184,11 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
