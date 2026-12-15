@@ -2530,32 +2530,38 @@
      "slug": {
       "es": "cartas-sobre-la-vida-religiosa",
       "it": "lettere-sulla-vita-religiosa",
-      "fr": "lettres-sur-la-vie-religieuse"
+      "fr": "lettres-sur-la-vie-religieuse",
+      "en": "letters-on-the-religious-life"
      },
      "title": {
       "es": "Colección de cartas sobre la vida religiosa",
       "it": "Raccolta di lettere sulla vita religiosa",
-      "fr": "Recueil de lettres sur la vie religieuse"
+      "fr": "Recueil de lettres sur la vie religieuse",
+      "en": "Collection of Letters on the Religious Life"
      },
      "subtitle": {
       "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM",
       "it": "Selezione di María Vergine dei Tramonti Simmermacher, SSVM",
-      "fr": "Sélection de María Vergine dei Tramonti Simmermacher, SSVM"
+      "fr": "Sélection de María Vergine dei Tramonti Simmermacher, SSVM",
+      "en": "Selection by María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
       "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf",
       "it": "opuscula/pdf/Raccolta-di-lettere-sulla-vita-religiosa-IT.pdf",
-      "fr": "opuscula/pdf/Recueil-de-lettres-sur-la-vie-religieuse-FR.pdf"
+      "fr": "opuscula/pdf/Recueil-de-lettres-sur-la-vie-religieuse-FR.pdf",
+      "en": "opuscula/pdf/Collection-of-Letters-on-the-Religious-Life-EN.pdf"
      },
      "pages": {
       "es": "370",
       "it": "357",
-      "fr": "381"
+      "fr": "381",
+      "en": "370"
      },
      "cover": {
       "es": "opuscula/img/ix-es.jpg",
       "it": "opuscula/img/ix-it.jpg",
-      "fr": "opuscula/img/ix-fr.jpg"
+      "fr": "opuscula/img/ix-fr.jpg",
+      "en": "opuscula/img/ix-en.jpg"
      },
      "toc": {
       "es": [
@@ -3643,12 +3649,375 @@
         "Lettre 366",
         "Sur l’amour de Dieu et du prochain"
        ]
+      ],
+      "en": [
+       [
+        "Letter 4",
+        "The usefulness of suffering"
+       ],
+       [
+        "Letter 12",
+        "The care of souls"
+       ],
+       [
+        "Letter 15",
+        "On the virtue of perseverance"
+       ],
+       [
+        "Letter 16",
+        "To hunger for souls in the likeness of Christ"
+       ],
+       [
+        "Letter 17",
+        "Accepting God’s will in sufferings"
+       ],
+       [
+        "Letter 22",
+        "Tending the garden as a good gardener"
+       ],
+       [
+        "Letter 25",
+        "How to draw profit from sufferings"
+       ],
+       [
+        "Letter 26",
+        "Counsels for the religious life"
+       ],
+       [
+        "Letter 27",
+        "To be grafted onto Christ crucified"
+       ],
+       [
+        "Letter 30",
+        "Counsels for the spiritual life"
+       ],
+       [
+        "Letter 32",
+        "Trust in God amid sufferings"
+       ],
+       [
+        "Letter 33",
+        "On the virtue of charity"
+       ],
+       [
+        "Letter 34",
+        "As a good and manly shepherd of his sheep"
+       ],
+       [
+        "Letter 36",
+        "Spiritual instruction on the religious life"
+       ],
+       [
+        "Letter 37",
+        "To come to the knowledge of oneself and of God"
+       ],
+       [
+        "Letter 38",
+        "Conformity to the will of God"
+       ],
+       [
+        "Letter 39",
+        "We must bear with the faults of others"
+       ],
+       [
+        "Letter 47",
+        "Perseverance and trust in God"
+       ],
+       [
+        "Letter 50",
+        "From the love of God is born the love of neighbour"
+       ],
+       [
+        "Letter 52",
+        "How to reach perfection"
+       ],
+       [
+        "Letter 53",
+        "The relation between love of God and love of neighbour"
+       ],
+       [
+        "Letter 55",
+        "Counsels for the government of the Order"
+       ],
+       [
+        "Letter 56",
+        "Meditation on the blood of Christ"
+       ],
+       [
+        "Letter 58",
+        "Following Saint Agnes’s example of humility"
+       ],
+       [
+        "Letter 61",
+        "Saint Mary Magdalene, the enamoured disciple of our Lord"
+       ],
+       [
+        "Letter 67",
+        "The religious life and the three vows"
+       ],
+       [
+        "Letter 69",
+        "Faith and trust in God"
+       ],
+       [
+        "Letter 71",
+        "How union with God is attained"
+       ],
+       [
+        "Letter 72",
+        "On the virtue of obedience"
+       ],
+       [
+        "Letter 73",
+        "Meditation on the blood of Christ, a means of sanctification"
+       ],
+       [
+        "Letter 74",
+        "The importance of tribulations"
+       ],
+       [
+        "Letter 75",
+        "Obedience to the new abbess"
+       ],
+       [
+        "Letter 76",
+        "Perseverance in obedience"
+       ],
+       [
+        "Letter 79",
+        "Total self-giving to God"
+       ],
+       [
+        "Letter 84",
+        "She warmly commends obedience"
+       ],
+       [
+        "Letter 85",
+        "Total self-giving to God is commended"
+       ],
+       [
+        "Letter 86",
+        "Keeping the observances of the monastery"
+       ],
+       [
+        "Letter 87",
+        "Reverence for the blood of Christ: being steeped in it"
+       ],
+       [
+        "Letter 95",
+        "She encourages them in their vocation"
+       ],
+       [
+        "Letter 96",
+        "Exhortation to grow perfect in the love of God"
+       ],
+       [
+        "Letter 97",
+        "Exhortation to the love of God"
+       ],
+       [
+        "Letter 98",
+        "Exhortation to suffer for love of God"
+       ],
+       [
+        "Letter 99",
+        "Inestimable and beloved charity"
+       ],
+       [
+        "Letter 102",
+        "Exhortation to know oneself"
+       ],
+       [
+        "Letter 109",
+        "Life for Holy Church"
+       ],
+       [
+        "Letter 110",
+        "Patience and trust in God"
+       ],
+       [
+        "Letter 111",
+        "Stripping oneself of the world and trusting in God"
+       ],
+       [
+        "Letter 112",
+        "Exhortation to follow the religious vocation"
+       ],
+       [
+        "Letter 113",
+        "On the religious vocation"
+       ],
+       [
+        "Letter 114",
+        "Not to oppose the religious vocation"
+       ],
+       [
+        "Letter 125",
+        "The good of the sheep"
+       ],
+       [
+        "Letter 134",
+        "The perfection of the love of God"
+       ],
+       [
+        "Letter 154",
+        "Counsels on the religious life"
+       ],
+       [
+        "Letter 165",
+        "How to follow Jesus Christ"
+       ],
+       [
+        "Letter 169",
+        "The struggle against temptations"
+       ],
+       [
+        "Letter 173",
+        "Returning to the fold"
+       ],
+       [
+        "Letter 184",
+        "Prayers for the reform of the Church"
+       ],
+       [
+        "Letter 194",
+        "Invitation to continual prayer"
+       ],
+       [
+        "Letter 199",
+        "On perseverance"
+       ],
+       [
+        "Letter 203",
+        "Exhortation to gratitude, obedience and prayer"
+       ],
+       [
+        "Letter 213",
+        "Bodily penances are a means of acquiring perfection"
+       ],
+       [
+        "Letter 214",
+        "Prayers for Christendom"
+       ],
+       [
+        "Letter 215",
+        "On the reform of a monastery"
+       ],
+       [
+        "Letter 216",
+        "Prayer for the reform of the Church"
+       ],
+       [
+        "Letter 217",
+        "On religious perfection"
+       ],
+       [
+        "Letter 221",
+        "The usefulness of temptations"
+       ],
+       [
+        "Letter 225",
+        "The usefulness of sufferings"
+       ],
+       [
+        "Letter 244",
+        "Sin must be abhorred because of its gravity"
+       ],
+       [
+        "Letter 245",
+        "Withdrawing from the occasions of sin"
+       ],
+       [
+        "Letter 246",
+        "The usefulness of suffering contradictions"
+       ],
+       [
+        "Letter 248",
+        "Exhortation to the love of God"
+       ],
+       [
+        "Letter 250",
+        "The light of faith"
+       ],
+       [
+        "Letter 258",
+        "Spiritual counsels to a layman"
+       ],
+       [
+        "Letter 260",
+        "Exhortation to suffer thinking of Christ"
+       ],
+       [
+        "Letter 262",
+        "Bride of Christ crucified"
+       ],
+       [
+        "Letter 263",
+        "On divine love and Christian perfection"
+       ],
+       [
+        "Letter 266",
+        "On contrition before communion"
+       ],
+       [
+        "Letter 296",
+        "On the sins of the world"
+       ],
+       [
+        "Letter 314",
+        "Trust in the divine mercy"
+       ],
+       [
+        "Letter 316",
+        "Counsel on whether she should follow the call of God or the opinion of others"
+       ],
+       [
+        "Letter 318",
+        "The Crucified, book of perfection"
+       ],
+       [
+        "Letter 321",
+        "Labourer of two vineyards"
+       ],
+       [
+        "Letter 322",
+        "On divine charity"
+       ],
+       [
+        "Letter 323",
+        "In the service of the Church"
+       ],
+       [
+        "Letter 336",
+        "Religious profession"
+       ],
+       [
+        "Letter 340",
+        "Penance is only an instrument for attaining perfection"
+       ],
+       [
+        "Letter 342",
+        "Union with God by means of charity"
+       ],
+       [
+        "Letter 343",
+        "On scruples"
+       ],
+       [
+        "Letter 353",
+        "The angelic food"
+       ],
+       [
+        "Letter 366",
+        "On the love of God and of the neighbour"
+       ]
       ]
      },
      "excerpt": {
       "es": "A usted, el más querido y querido hermano en Cristo Jesús, yo Catalina, sierva y esclava de los siervos de Dios, os escribo y os consuelo en la preciosa sangre de su Hijo; con el deseo de ver vuestro corazón y alma unidos y transformados en el amor consumado del Hijo de Dios, porque sin este verdadero amor no podemos tener la vida de la gracia, ni llevar las cargas con una buena y perfecta paciencia. Y no veo cómo podamos tener esta verdadera caridad, querido hermano, si el alma no considera el inestimable amor que Dios ha tenido por usted; particularmente verlo desangrado sobre el leño de la santísima cruz, donde solo el amor lo ha mantenido clavado y traspasado.",
       "it": "A voi, carissimo e dilettissimo fratello in Cristo Gesù, io Caterina, serva e schiava dei servi di Dio, scrivo e vi conforto nel prezioso sangue del suo Figliuolo; con desiderio di vedere il vostro cuore e la vostra anima uniti e trasformati nell’amore consumato del Figliuolo di Dio, perché senza questo vero amore non possiamo avere la vita della grazia, né portare i pesi con buona e perfetta pazienza. E non vedo come possiamo avere questa vera carità, caro fratello, se l’anima non considera l’inestimabile amore che Dio ha avuto per voi; particolarmente vederlo dissanguato sul legno della santissima croce, dove solo l’amore lo ha tenuto inchiodato e trafitto.",
-      "fr": "À vous, très cher et bien-aimé frère dans le Christ Jésus, moi Catherine, servante et esclave des serviteurs de Dieu, je vous écris et vous réconforte dans le sang précieux de son Fils, avec le désir de voir votre cœur et votre âme unis et transformés dans l’amour consommé du Fils de Dieu ; car sans ce véritable amour nous ne pouvons avoir la vie de la grâce, ni porter les fardeaux avec une bonne et parfaite patience. Et je ne vois pas comment nous pourrions avoir cette vraie charité, cher frère, si l’âme ne considère pas l’amour inestimable que Dieu a eu pour vous ; particulièrement en le voyant vidé de son sang sur le bois de la très sainte croix, où seul l’amour l’a tenu cloué et transpercé."
+      "fr": "À vous, très cher et bien-aimé frère dans le Christ Jésus, moi Catherine, servante et esclave des serviteurs de Dieu, je vous écris et vous réconforte dans le sang précieux de son Fils, avec le désir de voir votre cœur et votre âme unis et transformés dans l’amour consommé du Fils de Dieu ; car sans ce véritable amour nous ne pouvons avoir la vie de la grâce, ni porter les fardeaux avec une bonne et parfaite patience. Et je ne vois pas comment nous pourrions avoir cette vraie charité, cher frère, si l’âme ne considère pas l’amour inestimable que Dieu a eu pour vous ; particulièrement en le voyant vidé de son sang sur le bois de la très sainte croix, où seul l’amour l’a tenu cloué et transpercé.",
+      "en": "To you, my dearest and most beloved brother in Christ Jesus, I, Catherine, servant and slave of the servants of God, write and give comfort in the precious blood of his Son, with the desire to see your heart and soul united and transformed in the consummate love of the Son of God, for without this true love we cannot have the life of grace, nor bear our burdens with good and perfect patience. And I do not see how we can have this true charity, dear brother, unless the soul considers the inestimable love that God has had for you, and in particular sees him drained of blood on the wood of the most holy cross, where love alone held him nailed and pierced."
      },
      "about": {},
      "motto": {},
@@ -3659,7 +4028,8 @@
      "firsted": {
       "es": "Primera edición: Casa Generalicia de las Servidoras del Señor y de la Virgen de Matará, Roma 2020 (colección «La Mística del Verbo Encarnado», 6).",
       "it": "Prima edizione (in spagnolo): Casa Generalizia delle Serve del Signore e della Vergine di Matará, Roma 2020 (collana «La Mística del Verbo Encarnado», 6).",
-      "fr": "Première édition (en espagnol) : Maison généralice des Servantes du Seigneur et de la Vierge de Matará, Rome 2020 (collection « La Mística del Verbo Encarnado », 6)."
+      "fr": "Première édition (en espagnol) : Maison généralice des Servantes du Seigneur et de la Vierge de Matará, Rome 2020 (collection « La Mística del Verbo Encarnado », 6).",
+      "en": "First edition (in Spanish): General House of the Servants of the Lord and of the Virgin of Matará, Rome 2020 (series “La Mística del Verbo Encarnado”, 6)."
      },
      "leaves": {
       "es": {
@@ -3673,6 +4043,10 @@
       "fr": {
        "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/fr",
        "n": 379
+      },
+      "en": {
+       "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/en",
+       "n": 368
       }
      }
     }
