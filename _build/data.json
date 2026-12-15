@@ -5066,32 +5066,38 @@
      "slug": {
       "fr": "la-continuite-de-la-vie-monastique",
       "es": "la-continuidad-de-la-vida-monastica",
-      "it": "la-continuita-della-vita-monastica"
+      "it": "la-continuita-della-vita-monastica",
+      "en": "the-continuity-of-monastic-life"
      },
      "title": {
       "fr": "La continuité de la vie monastique en Europe",
       "es": "La continuidad de la vida monástica en Europa",
-      "it": "La continuità della vita monastica in Europa"
+      "it": "La continuità della vita monastica in Europa",
+      "en": "The Continuity of Monastic Life in Europe"
      },
      "subtitle": {
       "fr": "Cohabitation de communautés de charismes différents en contexte de diminution des vocations",
       "es": "Cohabitación de comunidades de carismas diferentes en un contexto de disminución de las vocaciones",
-      "it": "Coabitazione di comunità di carismi diversi in un contesto di diminuzione delle vocazioni"
+      "it": "Coabitazione di comunità di carismi diversi in un contesto di diminuzione delle vocazioni",
+      "en": "Cohabitation of Communities with Different Charisms amid Declining Vocations"
      },
      "pdf": {
       "fr": "opuscula/pdf/La-continuite-de-la-vie-monastique-FR.pdf",
       "es": "opuscula/pdf/La-continuidad-de-la-vida-monastica-ES.pdf",
-      "it": "opuscula/pdf/La-continuita-della-vita-monastica-IT.pdf"
+      "it": "opuscula/pdf/La-continuita-della-vita-monastica-IT.pdf",
+      "en": "opuscula/pdf/The-Continuity-of-Monastic-Life-EN.pdf"
      },
      "pages": {
       "fr": 35,
       "es": 35,
-      "it": 35
+      "it": 35,
+      "en": 35
      },
      "cover": {
       "fr": "opuscula/img/xi-fr.jpg",
       "es": "opuscula/img/xi-es.jpg",
-      "it": "opuscula/img/xi-it.jpg"
+      "it": "opuscula/img/xi-it.jpg",
+      "en": "opuscula/img/xi-en.jpg"
      },
      "toc": {
       "fr": [
@@ -5267,12 +5273,71 @@
         "",
         "Fotografie"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. The Interviewees and the Methodology"
+       ],
+       [
+        "",
+        "2. Thematic Part 1: The Importance of the Monastery for Local Society"
+       ],
+       [
+        "",
+        "2.1. The Monastery as a Historical and Symbolic Landmark: the Case of Schwyz"
+       ],
+       [
+        "",
+        "2.2. A Spiritual Presence Recognised beyond Religious Practice"
+       ],
+       [
+        "",
+        "2.3. Social Recognition and the Challenges of Continuity"
+       ],
+       [
+        "",
+        "3. Thematic Part 2: The Continuity of Monastic Life and the Cohabitation of Communities"
+       ],
+       [
+        "",
+        "3.1. Continuity and the Limits of a Single Community: the Case of Schwyz"
+       ],
+       [
+        "",
+        "3.2. Intercongregational Cohabitation as a Concrete Response: the Case of Valkenburg"
+       ],
+       [
+        "",
+        "3.3. Continuity, Economy and Services to the Local Area"
+       ],
+       [
+        "",
+        "3.4. A Viable Solution, but Not without Tensions"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "A Complementary Theological Perspective: the Image of the Graft"
+       ],
+       [
+        "",
+        "Photographs"
+       ]
       ]
      },
      "excerpt": {
       "fr": "Au cours des dernières décennies, le monachisme européen est confronté à des transformations profondes. La diminution des vocations dans les congrégations anciennes, le vieillissement avancé de nombreuses communautés et la fermeture progressive de monastères ont modifié de manière visible le paysage religieux du continent. Pourtant, malgré cette fragilisation institutionnelle, la présence monastique ne disparaît pas purement et simplement : elle se transforme. Dans certains lieux, des formes nouvelles de continuité apparaissent, parmi lesquelles la cohabitation de communautés appartenant à des congrégations et à des charismes différents au sein d’un même monastère.",
       "es": "En las últimas décadas, el monacato europeo se enfrenta a transformaciones profundas. La disminución de las vocaciones en las congregaciones antiguas, el envejecimiento avanzado de numerosas comunidades y el cierre progresivo de monasterios han modificado de manera visible el paisaje religioso del continente. Sin embargo, a pesar de esta fragilización institucional, la presencia monástica no desaparece sin más: se transforma. En algunos lugares aparecen formas nuevas de continuidad, entre ellas la cohabitación, dentro de un mismo monasterio, de comunidades que pertenecen a congregaciones y carismas diferentes.",
-      "it": "Negli ultimi decenni il monachesimo europeo si trova di fronte a trasformazioni profonde. La diminuzione delle vocazioni nelle congregazioni antiche, l’invecchiamento avanzato di numerose comunità e la chiusura progressiva di monasteri hanno modificato in modo visibile il paesaggio religioso del continente. Eppure, nonostante questo indebolimento istituzionale, la presenza monastica non scompare puramente e semplicemente: si trasforma. In alcuni luoghi compaiono forme nuove di continuità, tra cui la coabitazione, all’interno di uno stesso monastero, di comunità appartenenti a congregazioni e a carismi diversi."
+      "it": "Negli ultimi decenni il monachesimo europeo si trova di fronte a trasformazioni profonde. La diminuzione delle vocazioni nelle congregazioni antiche, l’invecchiamento avanzato di numerose comunità e la chiusura progressiva di monasteri hanno modificato in modo visibile il paesaggio religioso del continente. Eppure, nonostante questo indebolimento istituzionale, la presenza monastica non scompare puramente e semplicemente: si trasforma. In alcuni luoghi compaiono forme nuove di continuità, tra cui la coabitazione, all’interno di uno stesso monastero, di comunità appartenenti a congregazioni e a carismi diversi.",
+      "en": "In recent decades, European monasticism has faced profound transformations. The decline in vocations in the older congregations, the advanced ageing of many communities and the gradual closure of monasteries have visibly changed the religious landscape of the continent. Yet, despite this institutional weakening, monastic presence does not simply disappear: it is transformed. In some places new forms of continuity are emerging, among them the cohabitation, within one and the same monastery, of communities belonging to different congregations and charisms."
      },
      "about": {
       "es": [
@@ -5312,7 +5377,8 @@
      "firsted": {
       "fr": "Travail de validation présenté pour le cours « Monachisme global » de la professeure Isabelle Jonveaux, Faculté de théologie de l’Université de Fribourg (Suisse), semestre d’automne 2025.",
       "es": "Trabajo de validación presentado para el curso «Monachisme global» de la profesora Isabelle Jonveaux, Facultad de Teología de la Universidad de Friburgo (Suiza), semestre de otoño de 2025.",
-      "it": "Lavoro di convalida presentato per il corso «Monachisme global» della professoressa Isabelle Jonveaux, Facoltà di teologia dell’Università di Friburgo (Svizzera), semestre autunnale 2025."
+      "it": "Lavoro di convalida presentato per il corso «Monachisme global» della professoressa Isabelle Jonveaux, Facoltà di teologia dell’Università di Friburgo (Svizzera), semestre autunnale 2025.",
+      "en": "Validation paper presented for the course “Monachisme global” taught by Professor Isabelle Jonveaux, Faculty of Theology, University of Fribourg (Switzerland), autumn semester 2025."
      },
      "leaves": {
       "fr": {
@@ -5325,6 +5391,10 @@
       },
       "it": {
        "dir": "opuscula/hojas/la-continuite-de-la-vie-monastique/it",
+       "n": 33
+      },
+      "en": {
+       "dir": "opuscula/hojas/la-continuite-de-la-vie-monastique/en",
        "n": 33
       }
      }
