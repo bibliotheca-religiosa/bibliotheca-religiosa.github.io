@@ -4920,50 +4920,38 @@
      }
     },
     {
-     "num": "V",
+     "num": "IV",
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
      "slug": {
-      "es": "el-capitulo-de-culpas",
-      "it": "il-capitolo-delle-colpe",
-      "fr": "le-chapitre-des-coulpes",
-      "en": "the-chapter-of-faults",
-      "de": "das-schuldkapitel"
+      "es": "la-readmision-al-instituto-religioso",
+      "it": "la-riammissione-nell-istituto-religioso",
+      "fr": "la-readmission-dans-l-institut-religieux",
+      "en": "readmission-to-the-religious-institute",
+      "de": "die-wiederaufnahme-in-das-ordensinstitut"
      },
      "title": {
-      "es": "El capítulo de culpas",
-      "it": "Il capitolo delle colpe",
-      "fr": "Le chapitre des coulpes",
-      "en": "The Chapter of Faults",
-      "de": "Das Schuldkapitel"
+      "es": "La readmisión al instituto religioso",
+      "it": "La riammissione nell’istituto religioso",
+      "fr": "La réadmission dans l’institut religieux",
+      "en": "Readmission to the Religious Institute",
+      "de": "Die Wiederaufnahme in das Ordensinstitut"
      },
      "subtitle": {
-      "es": "Un instrumento de comunión y de misericordia en la vida religiosa",
-      "it": "Uno strumento di comunione e di misericordia nella vita religiosa",
-      "fr": "Un instrument de communion et de miséricorde dans la vie religieuse",
-      "en": "An Instrument of Communion and Mercy in Religious Life",
-      "de": "Ein Werkzeug der Gemeinschaft und der Barmherzigkeit im Ordensleben"
+      "es": "Comentario al can. 690 del Código de Derecho Canónico",
+      "it": "Commento al can. 690 del Codice di Diritto Canonico",
+      "fr": "Commentaire du can. 690 du Code de droit canonique",
+      "en": "A Commentary on Canon 690 of the Code of Canon Law",
+      "de": "Kommentar zu can. 690 des Codex des kanonischen Rechtes"
      },
      "pdf": {
-      "es": "iure/pdf/El-capitulo-de-culpas-ES.pdf",
-      "it": "iure/pdf/Il-capitolo-delle-colpe-IT.pdf",
-      "fr": "iure/pdf/Le-chapitre-des-coulpes-FR.pdf",
-      "en": "iure/pdf/The-Chapter-of-Faults-EN.pdf",
-      "de": "iure/pdf/Das-Schuldkapitel-DE.pdf"
+      "es": "iure/pdf/La-readmision-al-instituto-religioso-ES.pdf"
      },
      "pages": {
-      "es": "35",
-      "it": "35",
-      "fr": "36",
-      "en": "35",
-      "de": "36"
+      "es": "26"
      },
      "cover": {
-      "es": "iure/img/v-es.jpg",
-      "it": "iure/img/v-it.jpg",
-      "fr": "iure/img/v-fr.jpg",
-      "en": "iure/img/v-en.jpg",
-      "de": "iure/img/v-de.jpg"
+      "es": "iure/img/iv-es.jpg"
      },
      "toc": {
       "es": [
@@ -4973,216 +4961,48 @@
        ],
        [
         "",
-        "1. Noción"
+        "1. El texto del can. 690"
        ],
        [
         "",
-        "2. Historia"
+        "2. Antecedentes y fuentes"
        ],
        [
         "",
-        "3. Fundamento bíblico y espiritual"
+        "3. Naturaleza jurídica: una facultad, no un derecho"
        ],
        [
         "",
-        "4. Naturaleza jurídica"
+        "4. Quiénes pueden ser readmitidos"
        ],
        [
         "",
-        "5. El capítulo de culpas en las Constituciones SSVM"
+        "5. La autoridad competente"
        ],
        [
         "",
-        "6. El capítulo de culpas y la renovación conciliar"
+        "6. El procedimiento"
        ],
        [
         "",
-        "7. Objeciones y causas del abandono"
+        "7. La prueba y la profesión temporal"
+       ],
+       [
+        "",
+        "8. La readmisión en el derecho propio de las SSVM"
+       ],
+       [
+        "",
+        "9. La disciplina oriental"
        ],
        [
         "",
         "Conclusión"
-       ],
-       [
-        "",
-        "Apéndices"
-       ]
-      ],
-      "it": [
-       [
-        "",
-        "Introduzione"
-       ],
-       [
-        "",
-        "1. Nozione"
-       ],
-       [
-        "",
-        "2. Storia"
-       ],
-       [
-        "",
-        "3. Fondamento biblico e spirituale"
-       ],
-       [
-        "",
-        "4. Natura giuridica"
-       ],
-       [
-        "",
-        "5. Il capitolo delle colpe nelle Costituzioni SSVM"
-       ],
-       [
-        "",
-        "6. Il capitolo delle colpe e il rinnovamento conciliare"
-       ],
-       [
-        "",
-        "7. Obiezioni e cause dell’abbandono"
-       ],
-       [
-        "",
-        "Conclusione"
-       ],
-       [
-        "",
-        "Appendici"
-       ]
-      ],
-      "fr": [
-       [
-        "",
-        "Introduction"
-       ],
-       [
-        "",
-        "1. Notion"
-       ],
-       [
-        "",
-        "2. Histoire"
-       ],
-       [
-        "",
-        "3. Fondement biblique et spirituel"
-       ],
-       [
-        "",
-        "4. Nature juridique"
-       ],
-       [
-        "",
-        "5. Le chapitre des coulpes dans les Constitutions SSVM"
-       ],
-       [
-        "",
-        "6. Le chapitre des coulpes et la rénovation conciliaire"
-       ],
-       [
-        "",
-        "7. Objections et causes de l’abandon"
-       ],
-       [
-        "",
-        "Conclusion"
-       ],
-       [
-        "",
-        "Annexes"
-       ]
-      ],
-      "en": [
-       [
-        "",
-        "Introduction"
-       ],
-       [
-        "",
-        "1. Notion"
-       ],
-       [
-        "",
-        "2. History"
-       ],
-       [
-        "",
-        "3. Biblical and spiritual foundation"
-       ],
-       [
-        "",
-        "4. Juridical nature"
-       ],
-       [
-        "",
-        "5. The chapter of faults in the SSVM Constitutions"
-       ],
-       [
-        "",
-        "6. The chapter of faults and conciliar renewal"
-       ],
-       [
-        "",
-        "7. Objections and reasons for its abandonment"
-       ],
-       [
-        "",
-        "Conclusion"
-       ],
-       [
-        "",
-        "Appendices"
-       ]
-      ],
-      "de": [
-       [
-        "",
-        "Einleitung"
-       ],
-       [
-        "",
-        "1. Begriff"
-       ],
-       [
-        "",
-        "2. Geschichte"
-       ],
-       [
-        "",
-        "3. Biblische und geistliche Grundlage"
-       ],
-       [
-        "",
-        "4. Rechtsnatur"
-       ],
-       [
-        "",
-        "5. Das Schuldkapitel in den Konstitutionen der SSVM"
-       ],
-       [
-        "",
-        "6. Das Schuldkapitel und die konziliare Erneuerung"
-       ],
-       [
-        "",
-        "7. Einwände und Gründe für die Aufgabe"
-       ],
-       [
-        "",
-        "Schluss"
-       ],
-       [
-        "",
-        "Anhang"
        ]
       ]
      },
      "excerpt": {
-      "es": "El capítulo de culpas es una de las prácticas comunitarias más antiguas de la vida religiosa. Consiste en que los miembros de una comunidad, reunidos bajo la presidencia de la superiora, reconocen públicamente las faltas exteriores cometidas contra la regla y la vida común y piden perdón por ellas. Durante siglos fue un elemento ordinario de la disciplina de monasterios, órdenes y congregaciones. Después del Concilio Vaticano II muchos institutos lo abandonaron o lo transformaron; otros, en cambio, lo conservan en su derecho propio, a veces con otro nombre.",
-      "it": "Il capitolo delle colpe è una delle pratiche comunitarie più antiche della vita religiosa. Consiste nel fatto che i membri di una comunità, riuniti sotto la presidenza della superiora, riconoscono pubblicamente le colpe esteriori commesse contro la regola e la vita comune e ne chiedono perdono. Per secoli fu un elemento ordinario della disciplina di monasteri, ordini e congregazioni. Dopo il Concilio Vaticano II molti istituti lo abbandonarono o lo trasformarono; altri, invece, lo conservano nel loro diritto proprio, talvolta con un altro nome.",
-      "fr": "Le chapitre des coulpes est l’une des plus anciennes pratiques communautaires de la vie religieuse. Les membres d’une communauté, réunis sous la présidence de la supérieure, y reconnaissent publiquement les fautes extérieures commises contre la règle et la vie commune et en demandent pardon. Pendant des siècles, il fut un élément ordinaire de la discipline des monastères, des ordres et des congrégations. Après le concile Vatican II, beaucoup d’instituts l’ont abandonné ou transformé ; d’autres le conservent dans leur droit propre, parfois sous un autre nom.",
-      "en": "The chapter of faults is one of the oldest community practices of religious life. The members of a community, gathered under the presidency of the superior, publicly acknowledge the external faults they have committed against the rule and the common life and ask forgiveness for them. For centuries it was an ordinary element of the discipline of monasteries, orders and congregations. After the Second Vatican Council many institutes abandoned or transformed it; others, on the contrary, keep it in their proper law, sometimes under another name.",
-      "de": "Das Schuldkapitel gehört zu den ältesten gemeinschaftlichen Übungen des Ordenslebens. Die Mitglieder einer Gemeinschaft, unter dem Vorsitz der Oberin versammelt, bekennen öffentlich die äußeren Verfehlungen, die sie gegen die Regel und das gemeinsame Leben begangen haben, und bitten dafür um Verzeihung. Jahrhundertelang war es ein gewöhnlicher Bestandteil der Disziplin der Klöster, Orden und Kongregationen. Nach dem Zweiten Vatikanischen Konzil haben viele Institute es aufgegeben oder umgestaltet; andere bewahren es dagegen in ihrem Eigenrecht, bisweilen unter einem anderen Namen."
+      "es": "Quien ha dejado legítimamente un instituto religioso puede, con el tiempo, desear volver a él. El Código de 1983 regula esta situación en el can. 690, que permite al Superior general, con el consentimiento de su consejo, readmitir a un antiguo miembro sin obligarle a repetir el noviciado. La norma es breve, pero plantea varias cuestiones: quién puede beneficiarse de ella, qué naturaleza tiene la decisión del superior, cómo se determina el tiempo de prueba y si los años de profesión anteriores a la salida pueden tenerse en cuenta.\n\nEste estudio expone el texto del canon (§ 1) y sus antecedentes (§ 2), la naturaleza jurídica de la readmisión (§ 3), los sujetos que pueden pedirla (§ 4), la autoridad competente (§ 5), el procedimiento (§ 6) y el régimen de la prueba y de la profesión temporal (§ 7). Después se examina cómo recoge la norma el derecho propio de las Servidoras del Señor y de la Virgen de Matará (§ 8) y se compara con la disciplina del Código de los Cánones de las Iglesias Orientales (§ 9)."
      },
      "about": {
       "es": [
@@ -5212,29 +5032,13 @@
       ]
      },
      "year": {
-      "first": "2026",
+      "first": "2019",
       "this": "2026"
      },
      "leaves": {
       "es": {
-       "dir": "iure/hojas/le-chapitre-des-coulpes/es",
-       "n": 33
-      },
-      "it": {
-       "dir": "iure/hojas/le-chapitre-des-coulpes/it",
-       "n": 33
-      },
-      "fr": {
-       "dir": "iure/hojas/le-chapitre-des-coulpes/fr",
-       "n": 34
-      },
-      "en": {
-       "dir": "iure/hojas/le-chapitre-des-coulpes/en",
-       "n": 33
-      },
-      "de": {
-       "dir": "iure/hojas/le-chapitre-des-coulpes/de",
-       "n": 34
+       "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/es",
+       "n": 24
       }
      }
     },
