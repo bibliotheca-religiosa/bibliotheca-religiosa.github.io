@@ -10391,32 +10391,38 @@
      "slug": {
       "es": "directorio-casas-acogida",
       "it": "direttorio-case-accoglienza",
-      "fr": "directoire-maisons-accueil"
+      "fr": "directoire-maisons-accueil",
+      "en": "directory-houses-welcome"
      },
      "title": {
       "es": "Directorio de Casas de Acogida para jóvenes",
       "it": "Direttorio delle Case di Accoglienza per giovani",
-      "fr": "Directoire des Maisons d’accueil pour jeunes filles"
+      "fr": "Directoire des Maisons d’accueil pour jeunes filles",
+      "en": "Directory of the Houses of Welcome for Young Women"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Casas-de-Acogida-para-jovenes-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Case-di-Accoglienza-per-giovani-IT.pdf",
-      "fr": "documenta/pdf/Directoire-des-Maisons-d-Accueil-pour-jeunes-filles-FR.pdf"
+      "fr": "documenta/pdf/Directoire-des-Maisons-d-Accueil-pour-jeunes-filles-FR.pdf",
+      "en": "documenta/pdf/Directory-of-the-Houses-of-Welcome-for-Young-Women-EN.pdf"
      },
      "pages": {
       "es": 48,
       "it": 47,
-      "fr": 48
+      "fr": 48,
+      "en": 48
      },
      "cover": {
       "es": "documenta/img/directorio-casas-acogida-es.jpg",
       "it": "documenta/img/directorio-casas-acogida-it.jpg",
-      "fr": "documenta/img/directorio-casas-acogida-fr.jpg"
+      "fr": "documenta/img/directorio-casas-acogida-fr.jpg",
+      "en": "documenta/img/directorio-casas-acogida-en.jpg"
      },
      "toc": {
       "es": [
@@ -10532,12 +10538,51 @@
         "",
         "Procès-verbal modèle de demande de départ volontaire (majeures)"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Nature and purpose of the houses of welcome"
+       ],
+       [
+        "",
+        "2. Fundamental principles in the formation"
+       ],
+       [
+        "",
+        "3. Areas of formation"
+       ],
+       [
+        "",
+        "4. The community of the houses of welcome for"
+       ],
+       [
+        "",
+        "5. Follow-up of the young women after their"
+       ],
+       [
+        "",
+        "6. Internal discipline"
+       ],
+       [
+        "",
+        "Appendices"
+       ],
+       [
+        "",
+        "Model of residence agreement for young women (of legal age)"
+       ],
+       [
+        "",
+        "Model record of request for voluntary departure (of legal age)"
+       ]
       ]
      },
      "excerpt": {
       "es": "Estamos convencidas de la importancia que tiene la guía y la conducción de la juventud, en especial de las jóvenes abandonadas. Es al mismo Jesús a quien queremos servir en cada una de las jóvenes que se nos confían: Aquello que hicisteis por estos mis humildes pequeños, por Mí lo hicisteis (Mt 25,40). Por esto buscamos darles los medios necesarios para un sano desarrollo humano en orden a la salvación de sus almas.",
       "it": "Siamo convinte dell’importanza della guida e dell’accompagnamento della gioventù, specialmente delle giovani abbandonate. È Gesù stesso che vogliamo servire in ciascuna delle giovani che ci vengono affidate: Ogni volta che avete fatto queste cose a uno solo di questi miei fratelli più piccoli, l’avete fatto a me (Mt 25,40). Per questo cerchiamo di dare loro i mezzi necessari per un sano sviluppo umano in ordine alla salvezza delle loro anime.",
-      "fr": "Nous sommes convaincues de l’importance de guider et de conduire la jeunesse, en particulier les jeunes filles abandonnées. C’est Jésus lui-même que nous voulons servir en chacune des jeunes filles qui nous sont confiées : Chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait (Mt 25, 40). C’est pourquoi nous cherchons à leur donner les moyens nécessaires à un sain développement humain en vue du salut de leur âme."
+      "fr": "Nous sommes convaincues de l’importance de guider et de conduire la jeunesse, en particulier les jeunes filles abandonnées. C’est Jésus lui-même que nous voulons servir en chacune des jeunes filles qui nous sont confiées : Chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait (Mt 25, 40). C’est pourquoi nous cherchons à leur donner les moyens nécessaires à un sain développement humain en vue du salut de leur âme.",
+      "en": "We are convinced of the importance of guiding and leading the youth, especially abandoned young women. It is Jesus himself whom we wish to serve in each of the young women entrusted to us: Whatever you did for one of these least brothers of mine, you did for me (Mt 25:40). For this reason we seek to give them the means necessary for a healthy human development ordered to the salvation of their souls."
      },
      "year": {
       "first": 2016,
