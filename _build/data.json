@@ -1235,10 +1235,6 @@
        "dir": "opuscula/hojas/la-liberte-du-fidele/es",
        "n": 58
       },
-      "fr": {
-       "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
-       "n": 56
-      },
       "en": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/en",
        "n": 56
@@ -1246,6 +1242,10 @@
       "de": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/de",
        "n": 59
+      },
+      "fr": {
+       "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
+       "n": 56
       }
      },
      "toclabel": "part"
