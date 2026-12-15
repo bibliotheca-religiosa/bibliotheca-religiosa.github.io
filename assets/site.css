@@ -246,3 +246,12 @@ body.home .top { max-width: none; padding-left: max(1.5rem, calc((100% - 65rem) 
 .band-white > .small-name a { text-decoration: none; }
 .band-white > .cdesc.center-block { margin-bottom: 1rem; }
 .band-white .coll + .coll { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 3.5rem; }
+
+/* series a todo lo ancho, cada una con un fondo de su color */
+.coll.band { margin: 0; padding-top: 4.5rem; padding-bottom: 4.5rem; text-align: center; }
+.band-tint { background: color-mix(in srgb, var(--red) 13%, #fff); }
+.band-tint + .band-tint { border-top: 0; }
+.band-tint .button.ghost { background: #fff; }
+.band-tint .button.ghost:hover { background: var(--red); }
+.opus-head { padding-bottom: 3rem; }
+.opus-head .cdesc { margin-bottom: 0; }

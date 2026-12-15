@@ -237,14 +237,14 @@ def build_root():
 ''')
 
 # ---------- portada de la biblioteca ----------
-def coll_cards(lang, up=''):
+def coll_cards(lang, up='', band=False):
     # tarjetas de las series; up='../' desde /{lang}/series/
     cards = []
     for c in DATA['collections']:
         books = ''.join(f'''<a class="book-card" href="{up}{('' if has(it, lang) else '../' + fb(it, lang) + '/') + c['id'] + '/' + it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1 + (1 if up else 0), "thumb")}
 <span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span>
 <span class="bc-sub">{ti(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
-        cards.append(f'''<section class="coll"{accent_style(c.get('color'))}>
+        cards.append(f'''<section class="coll{' band band-tint' if band else ''}"{accent_style(c.get('color'))}>
 <a class="clogo-link" href="{up}{c['id']}/">{logo_img(c, 1 + (1 if up else 0))}</a>
 <p class="cdesc">{c['desc'][lang]}</p>
 <div class="books">{books}</div>
@@ -262,11 +262,11 @@ def build_home(lang):
 <section class="band band-red">
 <blockquote class="motto"><p>Instaurare omnia in Christo</p><cite>{T['motto_ref'][lang]}</cite></blockquote>
 </section>
-<section class="band band-white">
+<section class="band band-white opus-head">
 <h2 class="libname small-name"><a href="series/">Opuscula</a></h2>
 <p class="cdesc center-block">{T['opuscula_intro'][lang]}</p>
-{coll_cards(lang)}
 </section>
+{coll_cards(lang, band=True)}
 <section class="band band-black">
 <p class="biglangs">{langs}</p>
 </section>'''
@@ -275,16 +275,14 @@ def build_home(lang):
 
 # ---------- página «Opuscula»: todas las series ----------
 def build_series(lang):
-    body = f'''<div class="chead">
+    body = f'''<section class="band band-cream opus-head">
 <h1 class="libname small-name">Opuscula</h1>
-<p class="cdesc">{T['opuscula_intro'][lang]}</p>
-</div>
-<div class="series-list">
-{coll_cards(lang, '../')}
-</div>'''
+<p class="cdesc center-block">{T['opuscula_intro'][lang]}</p>
+</section>
+{coll_cards(lang, '../', band=True)}'''
     write(f'{lang}/series/index.html',
           page(lang, 2, 'Opuscula · Bibliotheca Religiosa', T['opuscula_intro'][lang].replace('<i>', '').replace('</i>', ''), body,
-               {l: f'{l}/series/' for l in LANGS}, canon=f'{lang}/series/'))
+               {l: f'{l}/series/' for l in LANGS}, canon=f'{lang}/series/', cls='home'))
 
 # ---------- página de colección ----------
 def build_collection(lang, c):
