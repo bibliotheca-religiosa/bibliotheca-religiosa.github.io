@@ -6737,11 +6737,11 @@
       "de": "sanctis/pdf/Das-vornehmste-Amt-DE.pdf"
      },
      "pages": {
-      "es": 23,
-      "it": 23,
-      "fr": 23,
-      "en": 23,
-      "de": 25
+      "es": 46,
+      "it": 46,
+      "fr": 46,
+      "en": 46,
+      "de": 48
      },
      "cover": {
       "es": "sanctis/img/vi-es.jpg",
@@ -6775,6 +6775,10 @@
        [
         "",
         "Escena 5"
+       ],
+       [
+        "",
+        "Apéndice. Manuscrito autógrafo (facsímil)"
        ]
       ],
       "it": [
@@ -6801,6 +6805,10 @@
        [
         "",
         "Scena 5"
+       ],
+       [
+        "",
+        "Appendice. Manoscritto autografo (facsimile)"
        ]
       ],
       "fr": [
@@ -6827,6 +6835,10 @@
        [
         "",
         "Scène 5"
+       ],
+       [
+        "",
+        "Annexe. Manuscrit autographe (fac-similé)"
        ]
       ],
       "en": [
@@ -6853,6 +6865,10 @@
        [
         "",
         "Scene 5"
+       ],
+       [
+        "",
+        "Appendix. Autograph manuscript (facsimile)"
        ]
       ],
       "de": [
@@ -6879,6 +6895,10 @@
        [
         "",
         "Szene 5"
+       ],
+       [
+        "",
+        "Anhang. Eigenhändige Handschrift (Faksimile)"
        ]
       ]
      },
@@ -6918,29 +6938,11 @@
      },
      "year": {},
      "firsted": {
-      "es": "Recreación piadosa para novicias, con arreglos de María de las Virtudes Maggi, SSVM (versión mecanografiada, 2020). Se ofrece también el facsímil del manuscrito autógrafo, primera redacción del texto.",
-      "it": "Ricreazione pia per novizie, con adattamenti di María de las Virtudes Maggi, SSVM (versione dattiloscritta, 2020). Si offre anche il facsimile del manoscritto autografo (in spagnolo), prima stesura del testo. Traduzione dallo spagnolo.",
-      "fr": "Récréation pieuse pour novices, avec des adaptations de María de las Virtudes Maggi, SSVM (version dactylographiée, 2020). On propose aussi le fac-similé du manuscrit autographe (en espagnol), première rédaction du texte. Traduit de l’espagnol.",
-      "en": "A pious recreation for novices, with adaptations by María de las Virtudes Maggi, SSVM (typed version, 2020). The facsimile of the autograph manuscript (in Spanish), the first draft of the text, is also offered. Translated from the Spanish.",
-      "de": "Eine fromme Rekreation für Novizinnen, mit Bearbeitungen von María de las Virtudes Maggi, SSVM (maschinenschriftliche Fassung, 2020). Angeboten wird auch das Faksimile der eigenhändigen Handschrift (spanisch), der ersten Fassung des Textes. Aus dem Spanischen übersetzt."
-     },
-     "extra": {
-      "pdf": "sanctis/pdf/El-oficio-principal-manuscrito-facsimil.pdf",
-      "pages": 24,
-      "label": {
-       "es": "Manuscrito autógrafo (facsímil)",
-       "it": "Manoscritto autografo (facsimile)",
-       "fr": "Manuscrit autographe (fac-similé)",
-       "en": "Autograph manuscript (facsimile)",
-       "de": "Autographes Manuskript (Faksimile)"
-      },
-      "note": {
-       "es": "imágenes de las hojas originales",
-       "it": "immagini dei fogli originali",
-       "fr": "images des feuillets originaux",
-       "en": "images of the original pages",
-       "de": "Bilder der Originalblätter"
-      }
+      "es": "Recreación piadosa para novicias, con arreglos de María de las Virtudes Maggi, SSVM (versión mecanografiada, 2020). En apéndice, el facsímil del manuscrito autógrafo, primera redacción del texto.",
+      "it": "Ricreazione pia per novizie, con adattamenti di María de las Virtudes Maggi, SSVM (versione dattiloscritta, 2020). In appendice, il facsimile del manoscritto autografo (in spagnolo), prima stesura del testo. Traduzione dallo spagnolo.",
+      "fr": "Récréation pieuse pour novices, avec des adaptations de María de las Virtudes Maggi, SSVM (version dactylographiée, 2020). En annexe, le fac-similé du manuscrit autographe (en espagnol), première rédaction du texte. Traduit de l’espagnol.",
+      "en": "A pious recreation for novices, with adaptations by María de las Virtudes Maggi, SSVM (typed version, 2020). An appendix reproduces the autograph manuscript (in Spanish), the first draft of the text, in facsimile. Translated from the Spanish.",
+      "de": "Eine fromme Rekreation für Novizinnen, mit Bearbeitungen von María de las Virtudes Maggi, SSVM (maschinenschriftliche Fassung, 2020). Im Anhang das Faksimile der eigenhändigen Handschrift (spanisch), der ersten Fassung des Textes. Aus dem Spanischen übersetzt."
      },
      "leaves": {}
     }
