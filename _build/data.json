@@ -7382,22 +7382,28 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "las-familias-espirituales-en-la-iglesia"
+      "es": "las-familias-espirituales-en-la-iglesia",
+      "it": "le-famiglie-spirituali-nella-chiesa"
      },
      "title": {
-      "es": "Las familias espirituales en la Iglesia"
+      "es": "Las familias espirituales en la Iglesia",
+      "it": "Le famiglie spirituali nella Chiesa"
      },
      "subtitle": {
-      "es": "Fundamento teológico y canónico. Estudio comparativo de trece legislaciones particulares y de sus relaciones familiares"
+      "es": "Fundamento teológico y canónico. Estudio comparativo de trece legislaciones particulares y de sus relaciones familiares",
+      "it": "Fondamento teologico e canonico. Studio comparativo di tredici legislazioni particolari e delle loro relazioni familiari"
      },
      "pdf": {
-      "es": "iure/pdf/Las-familias-espirituales-en-la-Iglesia-ES.pdf"
+      "es": "iure/pdf/Las-familias-espirituales-en-la-Iglesia-ES.pdf",
+      "it": "iure/pdf/Le-famiglie-spirituali-nella-Chiesa-IT.pdf"
      },
      "pages": {
-      "es": 355
+      "es": 355,
+      "it": 349
      },
      "cover": {
-      "es": "iure/img/vii-es.jpg"
+      "es": "iure/img/vii-es.jpg",
+      "it": "iure/img/vii-it.jpg"
      },
      "toc": {
       "es": [
@@ -7485,16 +7491,108 @@
         "",
         "Anexos"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Prefazione"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "Parte I. Fondamento teologico: unità della famiglia spirituale"
+       ],
+       [
+        "",
+        "Parte II. Il fondatore e la sua “famiglia religiosa”"
+       ],
+       [
+        "",
+        "Parte III. Le famiglie religiose: studio comparativo. Relazioni giuridiche tra i diversi rami"
+       ],
+       [
+        "",
+        "1. Famiglia Vincenziana"
+       ],
+       [
+        "",
+        "2. Famiglia Monfortana"
+       ],
+       [
+        "",
+        "3. Famiglia Regnum Christi"
+       ],
+       [
+        "",
+        "4. Famiglia Clarettiana"
+       ],
+       [
+        "",
+        "5. Famiglia Passionista"
+       ],
+       [
+        "",
+        "6. Famiglia Cottolenghina"
+       ],
+       [
+        "",
+        "7. Famiglia Salesiana"
+       ],
+       [
+        "",
+        "8. Famiglia Paolina"
+       ],
+       [
+        "",
+        "9. Famiglia Agostiniana"
+       ],
+       [
+        "",
+        "10. Famiglia Domenicana"
+       ],
+       [
+        "",
+        "11. Famiglia Francescana"
+       ],
+       [
+        "",
+        "12. Famiglia Carmelitana"
+       ],
+       [
+        "",
+        "13. Famiglia del Verbo Incarnato"
+       ],
+       [
+        "",
+        "Conclusioni"
+       ],
+       [
+        "",
+        "1. Il concetto di Famiglia"
+       ],
+       [
+        "",
+        "Allegati"
+       ]
       ]
      },
      "excerpt": {
-      "es": "La constitución de las denominadas familias espirituales representa una realidad consolidada, aunque insuficientemente desarrollada en la reflexión teológico-canónica contemporánea. Bajo esta denominación se agrupan diversas formas institucionales –institutos religiosos masculinos y femeninos, sociedades de vida apostólica, asociaciones públicas o privadas de fieles, terceras órdenes, entre otras– que participan de un mismo carisma fundacional, compartiendo elementos sustanciales de espiritualidad, misión y forma de vida, sin por ello perder su autonomía jurídica."
+      "es": "La constitución de las denominadas familias espirituales representa una realidad consolidada, aunque insuficientemente desarrollada en la reflexión teológico-canónica contemporánea. Bajo esta denominación se agrupan diversas formas institucionales –institutos religiosos masculinos y femeninos, sociedades de vida apostólica, asociaciones públicas o privadas de fieles, terceras órdenes, entre otras– que participan de un mismo carisma fundacional, compartiendo elementos sustanciales de espiritualidad, misión y forma de vida, sin por ello perder su autonomía jurídica.",
+      "it": "La costituzione delle cosiddette famiglie spirituali rappresenta una realtà consolidata, benché insufficientemente sviluppata nella riflessione teologico-canonica contemporanea. Sotto questa denominazione si raggruppano diverse forme istituzionali – istituti religiosi maschili e femminili, società di vita apostolica, associazioni pubbliche o private di fedeli, terz’ordini, tra le altre – che partecipano di uno stesso carisma di fondazione, condividendo elementi sostanziali di spiritualità, missione e forma di vita, senza per questo perdere la propria autonomia giuridica."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
