@@ -1528,8 +1528,12 @@
        "dir": "opuscula/hojas/la-natura-della-vita-consacrata/it",
        "n": 868
       },
+      "de": {
+       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/de",
+       "n": 938
+      },
       "es": {
-       "dir": "opuscula/hojas/la-natura-della-vita-consacrata/es",
+       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/es",
        "n": 878
       },
       "fr": {
@@ -1539,10 +1543,6 @@
       "en": {
        "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/en",
        "n": 868
-      },
-      "de": {
-       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/de",
-       "n": 938
       }
      },
      "year": {
