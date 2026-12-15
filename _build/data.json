@@ -2528,22 +2528,28 @@
      },
      "orig": "es",
      "slug": {
-      "es": "cartas-sobre-la-vida-religiosa"
+      "es": "cartas-sobre-la-vida-religiosa",
+      "it": "lettere-sulla-vita-religiosa"
      },
      "title": {
-      "es": "Colección de cartas sobre la vida religiosa"
+      "es": "Colección de cartas sobre la vida religiosa",
+      "it": "Raccolta di lettere sulla vita religiosa"
      },
      "subtitle": {
-      "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM"
+      "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM",
+      "it": "Selezione di María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
-      "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf"
+      "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf",
+      "it": "opuscula/pdf/Raccolta-di-lettere-sulla-vita-religiosa-IT.pdf"
      },
      "pages": {
-      "es": "370"
+      "es": "370",
+      "it": "357"
      },
      "cover": {
-      "es": "opuscula/img/ix-es.jpg"
+      "es": "opuscula/img/ix-es.jpg",
+      "it": "opuscula/img/ix-it.jpg"
      },
      "toc": {
       "es": [
@@ -2907,10 +2913,373 @@
         "Carta 366",
         "Sobre el amor a Dios y al prójimo"
        ]
+      ],
+      "it": [
+       [
+        "Lettera 4",
+        "L’utilità del dolore"
+       ],
+       [
+        "Lettera 12",
+        "La cura delle anime"
+       ],
+       [
+        "Lettera 15",
+        "La virtù della perseveranza"
+       ],
+       [
+        "Lettera 16",
+        "Avere fame delle anime a somiglianza di Cristo"
+       ],
+       [
+        "Lettera 17",
+        "Accettare la volontà di Dio nelle sofferenze"
+       ],
+       [
+        "Lettera 22",
+        "Coltivare il giardino come buon ortolano"
+       ],
+       [
+        "Lettera 25",
+        "Come trarre profitto dalle sofferenze"
+       ],
+       [
+        "Lettera 26",
+        "Consigli per la vita religiosa"
+       ],
+       [
+        "Lettera 27",
+        "Innestarsi in Cristo crocifisso"
+       ],
+       [
+        "Lettera 30",
+        "Consigli per la vita spirituale"
+       ],
+       [
+        "Lettera 32",
+        "Fiducia in Dio nelle sofferenze"
+       ],
+       [
+        "Lettera 33",
+        "La virtù della carità"
+       ],
+       [
+        "Lettera 34",
+        "Come buono e virile pastore delle sue pecorelle"
+       ],
+       [
+        "Lettera 36",
+        "Istruzione spirituale sulla vita religiosa"
+       ],
+       [
+        "Lettera 37",
+        "Giungere alla conoscenza di sé e di Dio"
+       ],
+       [
+        "Lettera 38",
+        "Conformità alla volontà di Dio"
+       ],
+       [
+        "Lettera 39",
+        "Bisogna sopportare i difetti degli altri"
+       ],
+       [
+        "Lettera 47",
+        "La perseveranza e la fiducia in Dio"
+       ],
+       [
+        "Lettera 50",
+        "Dall’amore di Dio nasce l’amore del prossimo"
+       ],
+       [
+        "Lettera 52",
+        "Il modo di giungere alla perfezione"
+       ],
+       [
+        "Lettera 53",
+        "L’amore di Dio e l’amore del prossimo"
+       ],
+       [
+        "Lettera 55",
+        "Consigli per il governo dell’Ordine"
+       ],
+       [
+        "Lettera 56",
+        "La meditazione del sangue di Cristo"
+       ],
+       [
+        "Lettera 58",
+        "Seguire l’esempio di umiltà di sant’Agnese"
+       ],
+       [
+        "Lettera 61",
+        "Santa Maddalena, discepola innamorata di nostro Signore"
+       ],
+       [
+        "Lettera 67",
+        "La vita religiosa e i tre voti"
+       ],
+       [
+        "Lettera 69",
+        "Fede e fiducia in Dio"
+       ],
+       [
+        "Lettera 71",
+        "Come si giunge all’unione con Dio"
+       ],
+       [
+        "Lettera 72",
+        "Sulla virtù dell’obbedienza"
+       ],
+       [
+        "Lettera 73",
+        "La meditazione del sangue di Cristo, mezzo di santificazione"
+       ],
+       [
+        "Lettera 74",
+        "Importanza delle tribolazioni"
+       ],
+       [
+        "Lettera 75",
+        "Obbedienza alla nuova badessa"
+       ],
+       [
+        "Lettera 76",
+        "Perseveranza nell’obbedienza"
+       ],
+       [
+        "Lettera 79",
+        "Donazione totale a Dio"
+       ],
+       [
+        "Lettera 84",
+        "Raccomanda caldamente l’obbedienza"
+       ],
+       [
+        "Lettera 85",
+        "Raccomanda la donazione totale a Dio"
+       ],
+       [
+        "Lettera 86",
+        "Osservare le osservanze del monastero"
+       ],
+       [
+        "Lettera 87",
+        "Riverenza e lasciarsi impregnare dal sangue di Cristo"
+       ],
+       [
+        "Lettera 95",
+        "Li incoraggia nella vocazione"
+       ],
+       [
+        "Lettera 96",
+        "Esortazione a perfezionarsi nell’amore di Dio"
+       ],
+       [
+        "Lettera 97",
+        "Esortazione all’amore di Dio"
+       ],
+       [
+        "Lettera 98",
+        "Esortazione a patire per amore di Dio"
+       ],
+       [
+        "Lettera 99",
+        "Inestimabile e amata carità"
+       ],
+       [
+        "Lettera 102",
+        "Esortazione a conoscere se stesso"
+       ],
+       [
+        "Lettera 109",
+        "La vita per la Santa Chiesa"
+       ],
+       [
+        "Lettera 110",
+        "Pazienza e fiducia in Dio"
+       ],
+       [
+        "Lettera 111",
+        "Spogliarsi del mondo e confidare in Dio"
+       ],
+       [
+        "Lettera 112",
+        "Esortazione a seguire la vocazione religiosa"
+       ],
+       [
+        "Lettera 113",
+        "Sulla vocazione religiosa"
+       ],
+       [
+        "Lettera 114",
+        "Non opporsi alla vocazione religiosa"
+       ],
+       [
+        "Lettera 125",
+        "Il bene delle pecorelle"
+       ],
+       [
+        "Lettera 134",
+        "La perfezione dell’amore di Dio"
+       ],
+       [
+        "Lettera 154",
+        "Consigli sulla vita religiosa"
+       ],
+       [
+        "Lettera 165",
+        "Come seguire Gesù Cristo"
+       ],
+       [
+        "Lettera 169",
+        "La lotta contro le tentazioni"
+       ],
+       [
+        "Lettera 173",
+        "Tornare all’ovile"
+       ],
+       [
+        "Lettera 184",
+        "Orazioni per la riforma della Chiesa"
+       ],
+       [
+        "Lettera 194",
+        "Invito all’orazione continua"
+       ],
+       [
+        "Lettera 199",
+        "Sulla perseveranza"
+       ],
+       [
+        "Lettera 203",
+        "Esortazione alla gratitudine, all’obbedienza e all’orazione"
+       ],
+       [
+        "Lettera 213",
+        "Le penitenze corporali sono un mezzo per acquistare la perfezione"
+       ],
+       [
+        "Lettera 214",
+        "Orazioni per la cristianità"
+       ],
+       [
+        "Lettera 215",
+        "Sulla riforma di un monastero"
+       ],
+       [
+        "Lettera 216",
+        "Orazione per la riforma della Chiesa"
+       ],
+       [
+        "Lettera 217",
+        "Sulla perfezione religiosa"
+       ],
+       [
+        "Lettera 221",
+        "Utilità delle tentazioni"
+       ],
+       [
+        "Lettera 225",
+        "Utilità delle pene"
+       ],
+       [
+        "Lettera 244",
+        "Il peccato va odiato per la sua gravità"
+       ],
+       [
+        "Lettera 245",
+        "Allontanarsi dalle occasioni di peccato"
+       ],
+       [
+        "Lettera 246",
+        "Utilità del sopportare le contrarietà"
+       ],
+       [
+        "Lettera 248",
+        "Esortazione all’amore di Dio"
+       ],
+       [
+        "Lettera 250",
+        "La luce della fede"
+       ],
+       [
+        "Lettera 258",
+        "Consigli spirituali a un secolare"
+       ],
+       [
+        "Lettera 260",
+        "Esortazione a soffrire pensando a Cristo"
+       ],
+       [
+        "Lettera 262",
+        "Sposa di Cristo crocifisso"
+       ],
+       [
+        "Lettera 263",
+        "Sull’amore divino e la perfezione cristiana"
+       ],
+       [
+        "Lettera 266",
+        "Sulla contrizione che precede la comunione"
+       ],
+       [
+        "Lettera 296",
+        "Sui peccati del mondo"
+       ],
+       [
+        "Lettera 314",
+        "Fiducia nella misericordia divina"
+       ],
+       [
+        "Lettera 316",
+        "Consulta se dovesse seguire la chiamata di Dio o il parere degli altri"
+       ],
+       [
+        "Lettera 318",
+        "Il Crocifisso, libro di perfezione"
+       ],
+       [
+        "Lettera 321",
+        "Lavoratore di due vigne"
+       ],
+       [
+        "Lettera 322",
+        "Sulla divina carità"
+       ],
+       [
+        "Lettera 323",
+        "Al servizio della Chiesa"
+       ],
+       [
+        "Lettera 336",
+        "La professione religiosa"
+       ],
+       [
+        "Lettera 340",
+        "La penitenza è solo uno strumento per giungere alla perfezione"
+       ],
+       [
+        "Lettera 342",
+        "L’unione con Dio per mezzo della carità"
+       ],
+       [
+        "Lettera 343",
+        "Sugli scrupoli"
+       ],
+       [
+        "Lettera 353",
+        "Il cibo angelico"
+       ],
+       [
+        "Lettera 366",
+        "Sull’amore di Dio e del prossimo"
+       ]
       ]
      },
      "excerpt": {
-      "es": "A usted, el más querido y querido hermano en Cristo Jesús, yo Catalina, sierva y esclava de los siervos de Dios, os escribo y os consuelo en la preciosa sangre de su Hijo; con el deseo de ver vuestro corazón y alma unidos y transformados en el amor consumado del Hijo de Dios, porque sin este verdadero amor no podemos tener la vida de la gracia, ni llevar las cargas con una buena y perfecta paciencia. Y no veo cómo podamos tener esta verdadera caridad, querido hermano, si el alma no considera el inestimable amor que Dios ha tenido por usted; particularmente verlo desangrado sobre el leño de la santísima cruz, donde solo el amor lo ha mantenido clavado y traspasado."
+      "es": "A usted, el más querido y querido hermano en Cristo Jesús, yo Catalina, sierva y esclava de los siervos de Dios, os escribo y os consuelo en la preciosa sangre de su Hijo; con el deseo de ver vuestro corazón y alma unidos y transformados en el amor consumado del Hijo de Dios, porque sin este verdadero amor no podemos tener la vida de la gracia, ni llevar las cargas con una buena y perfecta paciencia. Y no veo cómo podamos tener esta verdadera caridad, querido hermano, si el alma no considera el inestimable amor que Dios ha tenido por usted; particularmente verlo desangrado sobre el leño de la santísima cruz, donde solo el amor lo ha mantenido clavado y traspasado.",
+      "it": "A voi, carissimo e dilettissimo fratello in Cristo Gesù, io Caterina, serva e schiava dei servi di Dio, scrivo e vi conforto nel prezioso sangue del suo Figliuolo; con desiderio di vedere il vostro cuore e la vostra anima uniti e trasformati nell’amore consumato del Figliuolo di Dio, perché senza questo vero amore non possiamo avere la vita della grazia, né portare i pesi con buona e perfetta pazienza. E non vedo come possiamo avere questa vera carità, caro fratello, se l’anima non considera l’inestimabile amore che Dio ha avuto per voi; particolarmente vederlo dissanguato sul legno della santissima croce, dove solo l’amore lo ha tenuto inchiodato e trafitto."
      },
      "about": {},
      "motto": {},
@@ -2919,12 +3288,17 @@
       "this": 2026
      },
      "firsted": {
-      "es": "Primera edición: Casa Generalicia de las Servidoras del Señor y de la Virgen de Matará, Roma 2020 (colección «La Mística del Verbo Encarnado», 6)."
+      "es": "Primera edición: Casa Generalicia de las Servidoras del Señor y de la Virgen de Matará, Roma 2020 (colección «La Mística del Verbo Encarnado», 6).",
+      "it": "Prima edizione (in spagnolo): Casa Generalizia delle Serve del Signore e della Vergine di Matará, Roma 2020 (collana «La Mística del Verbo Encarnado», 6)."
      },
      "leaves": {
       "es": {
        "dir": "opuscula/hojas/cartas-sobre-la-vida-religiosa/es",
        "n": 368
+      },
+      "it": {
+       "dir": "opuscula/hojas/cartas-sobre-la-vida-religiosa/it",
+       "n": 355
       }
      }
     }
