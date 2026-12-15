@@ -62,6 +62,9 @@ T = {
    'en': {'fr': 'Translated from the French', 'it': 'Translated from the Italian', 'es': 'Translated from the Spanish'},
    'de': {'fr': 'Aus dem Französischen übersetzt', 'it': 'Aus dem Italienischen übersetzt', 'es': 'Aus dem Spanischen übersetzt'}},
  'browse': {'de': 'Im Buch blättern', 'es': 'Hojear el libro', 'it': 'Sfoglia il libro', 'fr': 'Feuilleter le livre', 'en': 'Browse the book'},
+ 'browse_doc': {'de': 'Im Dokument blättern', 'es': 'Hojear el documento', 'it': 'Sfoglia il documento', 'fr': 'Feuilleter le document', 'en': 'Browse the document'},
+ 'zin': {'de': 'Vergrößern', 'es': 'Ampliar', 'it': 'Ingrandisci', 'fr': 'Agrandir', 'en': 'Zoom in'},
+ 'zout': {'de': 'Verkleinern', 'es': 'Reducir', 'it': 'Riduci', 'fr': 'Réduire', 'en': 'Zoom out'},
  'prev': {'de': 'Zurück', 'es': 'Anterior', 'it': 'Precedente', 'fr': 'Précédente', 'en': 'Previous'},
  'next': {'de': 'Weiter', 'es': 'Siguiente', 'it': 'Successiva', 'fr': 'Suivante', 'en': 'Next'},
  'back': {'de': 'Zurück zur Beschreibung', 'es': 'Volver a la ficha', 'it': 'Torna alla scheda', 'fr': 'Retour à la fiche', 'en': 'Back to details'},
@@ -268,8 +271,8 @@ def coll_cards(lang, up='', band=False):
 <span class="bc-sub">{ti(it['subtitle'][fb(it, lang)]) if has(it, lang) else T['pending'][lang]}</span></a>''' for it in c['items'])
         if c.get('kind') == 'documenta':
             books = ''.join(f'''<a class="book-card" href="{up}{c['id']}/{it['slug'][fb(it, lang)]}/">{cover(it, fb(it, lang), 1 + (1 if up else 0), "thumb")}
-<span class="bc-num">{it['num']}</span><span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span></a>''' for it in c['items'][:6] if has(it, fb(it, lang)) and has(it, lang)) if any(has(it, lang) for it in c['items']) else ''.join(f'''<a class="book-card" href="{up}{c['id']}/">{cover(it, it['orig'], 1 + (1 if up else 0), "thumb")}
-<span class="bc-num">{it['num']}</span><span class="bc-title" lang="{it['orig']}">{ti(it['title'][it['orig']])}</span></a>''' for it in c['items'][:6])
+<span class="bc-title" lang="{fb(it, lang)}">{ti(it['title'][fb(it, lang)])}</span></a>''' for it in c['items'][:6] if has(it, fb(it, lang)) and has(it, lang)) if any(has(it, lang) for it in c['items']) else ''.join(f'''<a class="book-card" href="{up}{c['id']}/">{cover(it, it['orig'], 1 + (1 if up else 0), "thumb")}
+<span class="bc-title" lang="{it['orig']}">{ti(it['title'][it['orig']])}</span></a>''' for it in c['items'][:6])
         cards.append(f'''<section class="coll{' band band-tint' if band else ''}"{accent_style(c.get('color'))}>
 <a class="clogo-link" href="{up}{c['id']}/">{logo_img(c, 1 + (1 if up else 0))}</a>
 <p class="cdesc">{c['desc'][lang]}</p>
@@ -328,7 +331,7 @@ def build_collection(lang, c):
         rows.append(f'''<li class="entry">
 <a href="{href}">{cover(it, fl, 2, 'thumb')}</a>
 <div>
-<p class="num">{T['doc' if c.get('kind') == 'documenta' else 'opus'][lang]} {it['num']}</p>
+{'' if c.get('kind') == 'documenta' else '<p class="num">' + T['opus'][lang] + ' ' + it['num'] + '</p>'}
 <h2 class="ititle" lang="{fl}"><a href="{href}">{ti(it['title'][fl])}</a></h2>
 <p class="isub" lang="{fl}">{sub}</p>
 <p class="iauth">{e(it['author'][fl] if isinstance(it['author'],dict) else it['author'])}</p>
@@ -392,11 +395,11 @@ def build_item(lang, c, it):
 <article class="book">
 <div class="bcover">{cover(it, lang, d)}</div>
 <div class="binfo">
-<p class="num">{T['doc' if c.get('kind') == 'documenta' else 'opus'][lang]} {it['num']}</p>
+{'' if c.get('kind') == 'documenta' else '<p class="num">' + T['opus'][lang] + ' ' + it['num'] + '</p>'}
 <h1 class="btitle">{ti(it['title'][lang])}</h1>
 <p class="bsub">{ti(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'].get(lang,it['author'][it['orig']]) if isinstance(it['author'],dict) else it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
-<p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse'][lang] + '</a>') if lang in it.get('leaves', {}) else ''}
+<p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse_doc' if c.get('kind') == 'documenta' else 'browse'][lang] + '</a>') if can_view(c, it, lang) else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>{('<p class="firsted">' + (it['firsted'].get(lang, '') if isinstance(it['firsted'], dict) else it['firsted']) + '</p>') if it.get('firsted') and (not isinstance(it['firsted'], dict) or lang in it['firsted']) else ''}
 <h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
@@ -418,25 +421,35 @@ def build_item(lang, c, it):
           page(lang, d, title, plain(it['subtitle'][lang]), body,
                item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color')))
 
+def can_view(c, it, lang):
+    return lang in it.get('leaves', {}) or (c.get('kind') == 'documenta' and lang in it.get('pdf', {}))
+
 def build_viewer(lang, c, it):
-    if not it.get('leaves') or lang not in it['leaves']:
+    if not can_view(c, it, lang):
         return
     d = 4
-    lv = it['leaves'][lang]
-    body = f'''<div class="viewer" data-dir="{rel(d, lv['dir'])}/" data-n="{lv['n']}">
+    if lang in it.get('leaves', {}):
+        lv = it['leaves'][lang]
+        src = f'data-dir="{rel(d, lv['dir'])}/" data-n="{lv['n']}"'
+        n = lv['n']
+    else:  # documenta: el visor dibuja las páginas desde el PDF (pdf.js), sin la tapa ni la blanca
+        n = max(1, it['pages'][lang] - 2) if isinstance(it.get('pages', {}).get(lang), int) else 1
+        src = f'data-pdf="{rel(d, it['pdf'][lang])}" data-skip="2" data-n="{n}" data-lib="{rel(d, 'assets/pdfjs/')}"'
+    body = f'''<div class="viewer" {src}>
 <div class="vbar">
 <a class="vback" href="../">← {T['back'][lang]}</a>
 <span class="vtitle"><i>{e(plain(it['title'][lang]))}</i></span>
+<span class="vzoom"><button class="vzout" aria-label="{T['zout'][lang]}" title="{T['zout'][lang]}">−</button><button class="vzin" aria-label="{T['zin'][lang]}" title="{T['zin'][lang]}">+</button></span>
 <span class="vcount" aria-live="polite"></span>
 </div>
 <div class="stage" oncontextmenu="return false">
 <button class="vnav vprev" aria-label="{T['prev'][lang]}">‹</button>
-<div class="spread"><img class="leaf l" alt=""><img class="leaf r" alt=""></div>
+<div class="scroll"><div class="spread"><img class="leaf l" alt=""><img class="leaf r" alt=""></div></div>
 <button class="vnav vnext" aria-label="{T['next'][lang]}">›</button>
 </div>
-<input class="vrange" type="range" min="1" max="{lv['n']}" value="1" aria-label="Página">
+<input class="vrange" type="range" min="1" max="{n}" value="1" aria-label="Página">
 </div>
-<script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
+<script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
     write(item_path(c, it, lang) + 'hojear/index.html',
           page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', plain(it['subtitle'][lang]), body,
                item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/', accent=c.get('color')))

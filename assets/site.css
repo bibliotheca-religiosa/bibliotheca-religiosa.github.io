@@ -190,12 +190,23 @@ i .r { font-style: normal; }
   font: inherit; font-size: 2.6rem; color: var(--grey); }
 .vnav:hover { color: var(--red); }
 .vprev { left: 0; } .vnext { right: 0; }
+.scroll { display: flex; justify-content: center; width: 100%; }
+.vzoom { display: inline-flex; gap: .3rem; }
+.vzoom button { width: 2rem; height: 2rem; border: 1px solid #D8CFC2; background: #fff; color: var(--red); cursor: pointer;
+  font: inherit; font-size: 1.2rem; line-height: 1; border-radius: 2px; }
+.vzoom button:hover { border-color: var(--red); }
+.viewer.zoomed .scroll { display: block; overflow: auto; height: min(78vh, 62rem); cursor: grab; }
+.viewer.zoomed .scroll:active { cursor: grabbing; }
+.viewer.zoomed .spread { width: max-content; margin: 0 auto; }
+.viewer.zoomed .leaf { max-width: none; }
 .vrange { width: 100%; margin: 1.2rem 0 0; accent-color: var(--red); }
 @media (max-width: 720px) {
   .dl .button.ghost { margin: .6rem 0 0; }
   .stage { padding: .8rem 2.2rem; }
   .spread { height: auto; }
   .leaf { height: auto; width: 100%; }
+  .viewer.zoomed .scroll { height: 75vh; }
+  .viewer.zoomed .leaf { height: 100%; width: auto; }
   .vnav { width: 2.2rem; font-size: 2rem; }
   .vtitle { display: none; }
 }
