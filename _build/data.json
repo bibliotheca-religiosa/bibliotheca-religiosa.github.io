@@ -7856,22 +7856,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-anuncio-palabra"
+      "es": "directorio-anuncio-palabra",
+      "it": "direttorio-annuncio-parola"
      },
      "title": {
-      "es": "Directorio de Anuncio de la Palabra de Dios"
+      "es": "Directorio de Anuncio de la Palabra de Dios",
+      "it": "Direttorio dell’Annuncio della Parola di Dio"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
+      "it": "documenta/pdf/Direttorio-dell-Annuncio-della-Parola-di-Dio-IT.pdf"
      },
      "pages": {
-      "es": 47
+      "es": 47,
+      "it": 47
      },
      "cover": {
-      "es": "documenta/img/directorio-anuncio-palabra-es.jpg"
+      "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
+      "it": "documenta/img/directorio-anuncio-palabra-it.jpg"
      },
      "toc": {
       "es": [
@@ -7951,10 +7957,89 @@
         "",
         "9. Tiempos y medios"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. La predicazione cristiana"
+       ],
+       [
+        "",
+        "2. La parola di dio"
+       ],
+       [
+        "",
+        "La verità della sacra scrittura"
+       ],
+       [
+        "",
+        "L’autorità della sacra scrittura"
+       ],
+       [
+        "",
+        "L’utilità della sacra scrittura"
+       ],
+       [
+        "",
+        "Illumina L’intelletto"
+       ],
+       [
+        "",
+        "Infiamma IL cuore"
+       ],
+       [
+        "",
+        "Dà vigore all’anima"
+       ],
+       [
+        "",
+        "3. I fini dell’annuncio"
+       ],
+       [
+        "",
+        "4. Valore dell’annuncio"
+       ],
+       [
+        "",
+        "5. Materia dell’annuncio"
+       ],
+       [
+        "",
+        "6. L’annunciatore"
+       ],
+       [
+        "",
+        "San gregorio magno"
+       ],
+       [
+        "",
+        "San luigi maria grignion de montfort"
+       ],
+       [
+        "",
+        "Sant’antonio maria claret"
+       ],
+       [
+        "",
+        "San pio x"
+       ],
+       [
+        "",
+        "7. Caratteristiche dell’annuncio"
+       ],
+       [
+        "",
+        "8. Ostacoli all’annuncio"
+       ],
+       [
+        "",
+        "9. Tempi e mezzi"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Benedicto XV en la encíclica Humani Generis Redemptionem expone cuatro ideas fundamentales, sobre las que descansa el concepto genuino de la predicación sagrada:"
+      "es": "Benedicto XV en la encíclica Humani Generis Redemptionem expone cuatro ideas fundamentales, sobre las que descansa el concepto genuino de la predicación sagrada:",
+      "it": "Benedetto XV nell’enciclica Humani Generis Redemptionem espone quattro idee fondamentali, sulle quali poggia il concetto genuino della sacra predicazione:"
      },
      "year": {
       "first": 2015,
