@@ -9198,6 +9198,65 @@
       "this": "2026"
      },
      "leaves": {}
+    },
+    {
+     "num": "VIII",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
+      "es": "admisiones-y-duracion-del-noviciado"
+     },
+     "title": {
+      "es": "Admisiones y duración del noviciado"
+     },
+     "subtitle": {
+      "es": "La competencia para admitir, la intimidad de las candidatas y el tiempo de prueba"
+     },
+     "pdf": {
+      "es": "iure/pdf/Admisiones-y-duracion-del-noviciado-ES.pdf"
+     },
+     "pages": {
+      "es": 26
+     },
+     "cover": {
+      "es": "iure/img/viii-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. La competencia para admitir al noviciado y a la profesión"
+       ],
+       [
+        "",
+        "2. La intimidad de las candidatas: informes personales y recurso a peritos"
+       ],
+       [
+        "",
+        "3. La duración del noviciado"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Este estudio reúne tres cuestiones canónicas que se plantean en la vida de un instituto religioso cuando se revisa el modo de recibir y formar a las candidatas. La primera es a quién compete admitir al noviciado, a la profesión temporal y a la profesión perpetua, y qué ventajas y desventajas tendría reservar esas admisiones a la superiora general y su consejo (§ 1). La segunda es el respeto de la intimidad de las candidatas en la elaboración y el uso de los informes personales y en el recurso a peritos (§ 2). La tercera es la duración del noviciado: si conviene exigir dos años en lugar del mínimo de uno (§ 3).\n\nComo ejemplo de derecho propio se citan las Constituciones de las Servidoras del Señor y de la Virgen de Matará (SSVM). Junto a los cánones del Código de 1983 se recogen los cánones correspondientes del Código de los Cánones de las Iglesias Orientales (CCEO, 1990), que permiten ver cómo resuelve las mismas cuestiones la otra codificación de la Iglesia."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2025",
+      "this": "2026"
+     },
+     "leaves": {}
     }
    ]
   },
