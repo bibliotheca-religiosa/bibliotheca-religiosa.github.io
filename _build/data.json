@@ -13260,32 +13260,38 @@
      "slug": {
       "es": "directorio-mision-ad-gentes",
       "it": "direttorio-missioni-ad-gentes",
-      "fr": "directoire-missions-ad-gentes"
+      "fr": "directoire-missions-ad-gentes",
+      "en": "directory-missions-ad-gentes"
      },
      "title": {
       "es": "Directorio de Misiones Ad Gentes",
       "it": "Direttorio delle Missioni Ad Gentes",
-      "fr": "Directoire des Missions Ad Gentes"
+      "fr": "Directoire des Missions Ad Gentes",
+      "en": "Directory of Missions Ad Gentes"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Misiones-Ad-Gentes-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Missioni-Ad-Gentes-IT.pdf",
-      "fr": "documenta/pdf/Directoire-des-Missions-Ad-Gentes-FR.pdf"
+      "fr": "documenta/pdf/Directoire-des-Missions-Ad-Gentes-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Missions-Ad-Gentes-EN.pdf"
      },
      "pages": {
       "es": 59,
       "it": 57,
-      "fr": 59
+      "fr": 59,
+      "en": 57
      },
      "cover": {
       "es": "documenta/img/directorio-mision-ad-gentes-es.jpg",
       "it": "documenta/img/directorio-mision-ad-gentes-it.jpg",
-      "fr": "documenta/img/directorio-mision-ad-gentes-fr.jpg"
+      "fr": "documenta/img/directorio-mision-ad-gentes-fr.jpg",
+      "en": "documenta/img/directorio-mision-ad-gentes-en.jpg"
      },
      "toc": {
       "es": [
@@ -13413,12 +13419,43 @@
         "",
         "Conclusion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Nature, origin and end of the mission ad gentes"
+       ],
+       [
+        "",
+        "2. The holy spirit, soul of the mission"
+       ],
+       [
+        "",
+        "3. Those to whom evangelization is addressed"
+       ],
+       [
+        "",
+        "4. Primary objectives"
+       ],
+       [
+        "",
+        "5. The missionaries"
+       ],
+       [
+        "",
+        "6. Mary, model of the missionary"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "“Cristo resucitado, como indican los cuatro evangelistas, nos da el mandato de la misión: Como el Padre me envió, así os envío yo (Jn 20,21)… Para no ser esquivos a la aventura misionera, y mover a otros muchos a ella, hay que tener algo de poeta, ya que a los pueblos no los han movido más que los poetas, ¡y qué poeta más grande que Jesucristo!, ¡y qué poesía más grande que gritarnos: Navega mar adentro ¡Duc in altum! (Lc 5,4)… Es una invitación a realizar grandes obras, empresas extraordinarias donde hay mucho de aventura, de vértigo, de peligro, donde las olas sacuden la barca, el agua salada salpica el rostro, la proa va abriéndose paso por vez primera, donde no hay huellas y las referencias sólo son las estrellas, donde la quilla es sacudida por remolinos encontrados, las velas desplegadas reciben el furor del viento, los mástiles crujen… y el alma se estremece… ¡Mar adentro!, lejos […]",
       "it": "“Cristo risorto, come indicano i quattro evangelisti, ci dà il mandato della missione: Come il Padre ha mandato me, anch’io mando voi (Gv 20,21)… Per non sottrarsi all’avventura missionaria, e spingere molti altri verso di essa, bisogna avere qualcosa del poeta, perché i popoli sono stati mossi soltanto dai poeti, e quale poeta più grande di Gesù Cristo!, e quale poesia più grande del suo grido: Prendi il largo, Duc in altum! (Lc 5,4)… È un invito a compiere grandi opere, imprese straordinarie in cui c’è molto di avventura, di vertigine, di pericolo, dove le onde scuotono la barca, l’acqua salata spruzza il volto, la prua si apre il passaggio per la prima volta, dove non ci sono tracce e gli unici riferimenti sono le stelle, dove la chiglia è scossa da vortici contrari, le vele spiegate ricevono il furore del vento, gli alberi scricchiolano… e l’anima trema… Al largo!, lontano dalla […]",
-      "fr": "« Le Christ ressuscité, comme l’indiquent les quatre évangélistes, nous donne le mandat de la mission : Comme le Père m’a envoyé, moi aussi je vous envoie (Jn 20, 21)… Pour ne pas se dérober à l’aventure missionnaire, et y entraîner beaucoup d’autres, il faut avoir quelque chose du poète, car les peuples n’ont été mus que par les poètes ; et quel poète plus grand que Jésus-Christ ! et quelle poésie plus grande que son cri : Avance au large, Duc in altum ! (Lc 5, 4)… C’est une invitation à accomplir de grandes œuvres, des entreprises extraordinaires où il y a beaucoup d’aventure, de vertige, de danger, où les vagues secouent la barque, où l’eau salée éclabousse le visage, où la proue s’ouvre un passage pour la première fois, où il n’y a pas de traces et où les seuls repères sont les étoiles, où la quille est secouée par des tourbillons contraires, où les voiles déployées reçoivent la […]"
+      "fr": "« Le Christ ressuscité, comme l’indiquent les quatre évangélistes, nous donne le mandat de la mission : Comme le Père m’a envoyé, moi aussi je vous envoie (Jn 20, 21)… Pour ne pas se dérober à l’aventure missionnaire, et y entraîner beaucoup d’autres, il faut avoir quelque chose du poète, car les peuples n’ont été mus que par les poètes ; et quel poète plus grand que Jésus-Christ ! et quelle poésie plus grande que son cri : Avance au large, Duc in altum ! (Lc 5, 4)… C’est une invitation à accomplir de grandes œuvres, des entreprises extraordinaires où il y a beaucoup d’aventure, de vertige, de danger, où les vagues secouent la barque, où l’eau salée éclabousse le visage, où la proue s’ouvre un passage pour la première fois, où il n’y a pas de traces et où les seuls repères sont les étoiles, où la quille est secouée par des tourbillons contraires, où les voiles déployées reçoivent la […]",
+      "en": "“The risen Christ, as the four evangelists tell us, gives us the mandate of the mission: As the Father has sent me, so I send you (Jn 20:21)… In order not to shy away from the missionary adventure, and to urge many others towards it, one must have something of the poet, because peoples have been moved only by poets, and what greater poet than Jesus Christ! and what greater poem than His cry: Put out into the deep, Duc in altum! (Lk 5:4)… It is an invitation to accomplish great works, extraordinary enterprises in which there is much of adventure, of vertigo, of danger, where the waves toss the boat, the salt water sprays the face, the prow opens a passage for the first time, where there are no tracks and the only points of reference are the stars, where the keel is shaken by contrary whirlpools, the unfurled sails receive the fury of the wind, the masts creak… and the soul trembles… Into […]"
      },
      "year": {
       "first": 2015,
