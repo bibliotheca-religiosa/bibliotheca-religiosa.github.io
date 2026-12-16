@@ -5474,22 +5474,28 @@
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
      "orig": "es",
      "slug": {
-      "es": "libertad-y-consagracion"
+      "es": "libertad-y-consagracion",
+      "it": "liberta-e-consacrazione"
      },
      "title": {
-      "es": "Libertad y consagración"
+      "es": "Libertad y consagración",
+      "it": "Libertà e consacrazione"
      },
      "subtitle": {
-      "es": "Raíces protestantes de la crisis de la vida religiosa"
+      "es": "Raíces protestantes de la crisis de la vida religiosa",
+      "it": "Radici protestanti della crisi della vita religiosa"
      },
      "pdf": {
-      "es": "opuscula/pdf/Libertad-y-consagracion-ES.pdf"
+      "es": "opuscula/pdf/Libertad-y-consagracion-ES.pdf",
+      "it": "opuscula/pdf/Liberta-e-consacrazione-IT.pdf"
      },
      "pages": {
-      "es": 106
+      "es": 106,
+      "it": 106
      },
      "cover": {
-      "es": "opuscula/img/xii-es.jpg"
+      "es": "opuscula/img/xii-es.jpg",
+      "it": "opuscula/img/xii-it.jpg"
      },
      "toc": {
       "es": [
@@ -5502,19 +5508,19 @@
         "Introducción"
        ],
        [
-        "",
+        "sub",
         "Por qué volver a Lutero"
        ],
        [
-        "",
+        "sub",
         "La tesis"
        ],
        [
-        "",
+        "sub",
         "Método y fuentes"
        ],
        [
-        "",
+        "sub",
         "Plan del opúsculo"
        ],
        [
@@ -5522,27 +5528,27 @@
         "Capítulo 1. El fraile que se volvió contra su estado"
        ],
        [
-        "",
+        "sub",
         "1.1. La vida religiosa a fines del siglo XV"
        ],
        [
-        "",
+        "sub",
         "1.2. Fray Martín: vocación y crisis"
        ],
        [
-        "",
+        "sub",
         "1.3. Contra la Observancia"
        ],
        [
-        "",
+        "sub",
         "1.4. Worms y Wartburg: el <i>Juicio sobre los votos</i>"
        ],
        [
-        "",
+        "sub",
         "1.5. El éxodo de 1522 y el matrimonio"
        ],
        [
-        "",
+        "sub",
         "1.6. Balance: suprimir, no reformar"
        ],
        [
@@ -5550,27 +5556,27 @@
         "Capítulo 2. Las raíces: sola fe, sola Escritura e Iglesia invisible"
        ],
        [
-        "",
+        "sub",
         "2.1. Ockham: la libertad de indiferencia y el voluntarismo"
        ],
        [
-        "",
+        "sub",
         "2.2. Sola fe: justicia imputada y justicia infundida"
        ],
        [
-        "",
+        "sub",
         "2.3. La cruz: satisfacción de Cristo y lectura penal"
        ],
        [
-        "",
+        "sub",
         "2.4. Sola Escritura: la autoridad pasa al intérprete"
        ],
        [
-        "",
+        "sub",
         "2.5. Una Iglesia sin mediación"
        ],
        [
-        "",
+        "sub",
         "2.6. Lo que queda para la vida religiosa"
        ],
        [
@@ -5578,31 +5584,31 @@
         "Capítulo 3. Los argumentos del <i>Juicio sobre los votos monásticos</i>"
        ],
        [
-        "",
+        "sub",
         "3.1. Ocasión del escrito y carta al padre"
        ],
        [
-        "",
+        "sub",
         "3.2. Primera parte: los votos contra la Palabra de Dios"
        ],
        [
-        "",
+        "sub",
         "3.3. Segunda parte: los votos contra la fe"
        ],
        [
-        "",
+        "sub",
         "3.4. Tercera parte: los votos contra la libertad evangélica"
        ],
        [
-        "",
+        "sub",
         "3.5. Cuarta parte: los votos contra los mandamientos de Dios"
        ],
        [
-        "",
+        "sub",
         "3.6. Quinta parte: la vida monástica contra la razón, y conclusión del escrito"
        ],
        [
-        "",
+        "sub",
         "3.7. Observaciones: lo que Lutero concede y lo que rechaza"
        ],
        [
@@ -5610,31 +5616,31 @@
         "Capítulo 4. Los votos ante la doctrina católica"
        ],
        [
-        "",
+        "sub",
         "4.1. El planteamiento de Lutero: el blanco es el voto"
        ],
        [
-        "",
+        "sub",
         "4.2. Primer argumento: los votos contra la Palabra de Dios"
        ],
        [
-        "",
+        "sub",
         "4.3. Segundo argumento: los votos contra la fe"
        ],
        [
-        "",
+        "sub",
         "4.4. Tercer argumento: los votos contra la libertad evangélica"
        ],
        [
-        "",
+        "sub",
         "4.5. Cuarto argumento: los votos contra los mandamientos y la caridad"
        ],
        [
-        "",
+        "sub",
         "4.6. Quinto argumento: la vida monástica contra la razón"
        ],
        [
-        "",
+        "sub",
         "4.7. El fondo eclesiológico y balance del capítulo"
        ],
        [
@@ -5642,31 +5648,31 @@
         "Capítulo 5. La vida religiosa pertenece a la Iglesia"
        ],
        [
-        "",
+        "sub",
         "5.1. La eclesiología de Lutero y el lugar del voto"
        ],
        [
-        "",
+        "sub",
         "5.2. El estado religioso es estado en la Iglesia: santo Tomás"
        ],
        [
-        "",
+        "sub",
         "5.3. La Iglesia recibe los votos"
        ],
        [
-        "",
+        "sub",
         "5.4. La Iglesia defiende el estado religioso: de Guillermo de Saint-Amour a Pistoya"
        ],
        [
-        "",
+        "sub",
         "5.5. Un estado que no puede faltar en la Iglesia"
        ],
        [
-        "",
+        "sub",
         "5.6. Comunión y mediación"
        ],
        [
-        "",
+        "sub",
         "5.7. Balance del capítulo"
        ],
        [
@@ -5674,35 +5680,35 @@
         "Capítulo 6. De Lutero a la crisis posconciliar"
        ],
        [
-        "",
+        "sub",
         "6.1. La pregunta y el método"
        ],
        [
-        "",
+        "sub",
         "6.2. La repugnancia a los intermediarios: del protestantismo al americanismo"
        ],
        [
-        "",
+        "sub",
         "6.3. La libertad sin fundamento"
        ],
        [
-        "",
+        "sub",
         "6.4. El Concilio y su recepción"
        ],
        [
-        "",
+        "sub",
         "6.5. El Código de 1983 y el «appiattimento»"
        ],
        [
-        "",
+        "sub",
         "6.6. La recepción expresa de Lutero: <i>CONFER</i> 2017"
        ],
        [
-        "",
+        "sub",
         "6.7. La respuesta del Magisterio: obediencia y libertad"
        ],
        [
-        "",
+        "sub",
         "6.8. Balance: lo que se puede afirmar y lo que no"
        ],
        [
@@ -5710,19 +5716,19 @@
         "Conclusión"
        ],
        [
-        "",
+        "sub",
         "Lo que se ha mostrado"
        ],
        [
-        "",
+        "sub",
         "Recuperar el estado religioso y su eclesialidad"
        ],
        [
-        "",
+        "sub",
         "Leer el Concilio en continuidad"
        ],
        [
-        "",
+        "sub",
         "Para la formación"
        ],
        [
@@ -5733,10 +5739,253 @@
         "",
         "Índice de materias"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Sigle e abbreviazioni"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "sub",
+        "Perché tornare a Lutero"
+       ],
+       [
+        "sub",
+        "La tesi"
+       ],
+       [
+        "sub",
+        "Metodo e fonti"
+       ],
+       [
+        "sub",
+        "Piano dell’opuscolo"
+       ],
+       [
+        "",
+        "Capitolo 1. Il frate che si rivoltò contro il proprio stato"
+       ],
+       [
+        "sub",
+        "1.1. La vita religiosa alla fine del XV secolo"
+       ],
+       [
+        "sub",
+        "1.2. Fra Martino: vocazione e crisi"
+       ],
+       [
+        "sub",
+        "1.3. Contro l’Osservanza"
+       ],
+       [
+        "sub",
+        "1.4. Worms e la Wartburg: il <i>Giudizio sui voti</i>"
+       ],
+       [
+        "sub",
+        "1.5. L’esodo del 1522 e il matrimonio"
+       ],
+       [
+        "sub",
+        "1.6. Bilancio: sopprimere, non riformare"
+       ],
+       [
+        "",
+        "Capitolo 2. Le radici: sola fede, sola Scrittura e Chiesa invisibile"
+       ],
+       [
+        "sub",
+        "2.1. Ockham: la libertà d’indifferenza e il volontarismo"
+       ],
+       [
+        "sub",
+        "2.2. Sola fede: giustizia imputata e giustizia infusa"
+       ],
+       [
+        "sub",
+        "2.3. La croce: soddisfazione di Cristo e lettura penale"
+       ],
+       [
+        "sub",
+        "2.4. Sola Scrittura: l’autorità passa all’interprete"
+       ],
+       [
+        "sub",
+        "2.5. Una Chiesa senza mediazione"
+       ],
+       [
+        "sub",
+        "2.6. Ciò che resta per la vita religiosa"
+       ],
+       [
+        "",
+        "Capitolo 3. Gli argomenti del <i>Giudizio sui voti monastici</i>"
+       ],
+       [
+        "sub",
+        "3.1. Occasione dello scritto e lettera al padre"
+       ],
+       [
+        "sub",
+        "3.2. Prima parte: i voti contro la Parola di Dio"
+       ],
+       [
+        "sub",
+        "3.3. Seconda parte: i voti contro la fede"
+       ],
+       [
+        "sub",
+        "3.4. Terza parte: i voti contro la libertà evangelica"
+       ],
+       [
+        "sub",
+        "3.5. Quarta parte: i voti contro i comandamenti di Dio"
+       ],
+       [
+        "sub",
+        "3.6. Quinta parte: la vita monastica contro la ragione, e conclusione dello scritto"
+       ],
+       [
+        "sub",
+        "3.7. Osservazioni: ciò che Lutero concede e ciò che rifiuta"
+       ],
+       [
+        "",
+        "Capitolo 4. I voti davanti alla dottrina cattolica"
+       ],
+       [
+        "sub",
+        "4.1. L’impostazione di Lutero: il bersaglio è il voto"
+       ],
+       [
+        "sub",
+        "4.2. Primo argomento: i voti contro la Parola di Dio"
+       ],
+       [
+        "sub",
+        "4.3. Secondo argomento: i voti contro la fede"
+       ],
+       [
+        "sub",
+        "4.4. Terzo argomento: i voti contro la libertà evangelica"
+       ],
+       [
+        "sub",
+        "4.5. Quarto argomento: i voti contro i comandamenti e la carità"
+       ],
+       [
+        "sub",
+        "4.6. Quinto argomento: la vita monastica contro la ragione"
+       ],
+       [
+        "sub",
+        "4.7. Il fondo ecclesiologico e bilancio del capitolo"
+       ],
+       [
+        "",
+        "Capitolo 5. La vita religiosa appartiene alla Chiesa"
+       ],
+       [
+        "sub",
+        "5.1. L’ecclesiologia di Lutero e il posto del voto"
+       ],
+       [
+        "sub",
+        "5.2. Lo stato religioso è uno stato nella Chiesa: san Tommaso"
+       ],
+       [
+        "sub",
+        "5.3. La Chiesa riceve i voti"
+       ],
+       [
+        "sub",
+        "5.4. La Chiesa difende lo stato religioso: da Guglielmo di Saint-Amour a Pistoia"
+       ],
+       [
+        "sub",
+        "5.5. Uno stato che non può mancare nella Chiesa"
+       ],
+       [
+        "sub",
+        "5.6. Comunione e mediazione"
+       ],
+       [
+        "sub",
+        "5.7. Bilancio del capitolo"
+       ],
+       [
+        "",
+        "Capitolo 6. Da Lutero alla crisi postconciliare"
+       ],
+       [
+        "sub",
+        "6.1. La domanda e il metodo"
+       ],
+       [
+        "sub",
+        "6.2. La ripugnanza per gli intermediari: dal protestantesimo all’americanismo"
+       ],
+       [
+        "sub",
+        "6.3. La libertà senza fondamento"
+       ],
+       [
+        "sub",
+        "6.4. Il Concilio e la sua recezione"
+       ],
+       [
+        "sub",
+        "6.5. Il Codice del 1983 e l’«appiattimento»"
+       ],
+       [
+        "sub",
+        "6.6. La recezione esplicita di Lutero: <i>CONFER</i> 2017"
+       ],
+       [
+        "sub",
+        "6.7. La risposta del Magistero: obbedienza e libertà"
+       ],
+       [
+        "sub",
+        "6.8. Bilancio: ciò che si può affermare e ciò che non si può"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "sub",
+        "Ciò che si è mostrato"
+       ],
+       [
+        "sub",
+        "Recuperare lo stato religioso e la sua ecclesialità"
+       ],
+       [
+        "sub",
+        "Leggere il Concilio nella continuità"
+       ],
+       [
+        "sub",
+        "Per la formazione"
+       ],
+       [
+        "",
+        "Indice degli autori"
+       ],
+       [
+        "",
+        "Indice analitico"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En noviembre de 1521, desde el castillo de Wartburg, Martín Lutero dedicó a su padre un libro titulado Juicio sobre los votos monásticos. En la carta que lo encabeza se describía a sí mismo con una fórmula que resume el libro: «ahora soy monje y al mismo tiempo no lo soy; soy una nueva criatura, no del papa, sino de Cristo». El libro sostenía que los votos monásticos eran contrarios a la palabra de Dios, a la fe, a la libertad cristiana, a los mandamientos y a la razón, y concluía que debían «evitarse y suprimirse por completo». En 1522 los agustinos de Wittenberg dejaron a la conciencia de cada uno salir del convento, y salieron en gran número; en el norte de Alemania, escribe Sáenz, apenas quedó algún monasterio benedictino (cap. 1.5)."
+      "es": "En noviembre de 1521, desde el castillo de Wartburg, Martín Lutero dedicó a su padre un libro titulado Juicio sobre los votos monásticos. En la carta que lo encabeza se describía a sí mismo con una fórmula que resume el libro: «ahora soy monje y al mismo tiempo no lo soy; soy una nueva criatura, no del papa, sino de Cristo». El libro sostenía que los votos monásticos eran contrarios a la palabra de Dios, a la fe, a la libertad cristiana, a los mandamientos y a la razón, y concluía que debían «evitarse y suprimirse por completo». En 1522 los agustinos de Wittenberg dejaron a la conciencia de cada uno salir del convento, y salieron en gran número; en el norte de Alemania, escribe Sáenz, apenas quedó algún monasterio benedictino (cap. 1.5).",
+      "it": "Nel novembre del 1521, dal castello della Wartburg, Martin Lutero dedicò a suo padre un libro intitolato Giudizio sui voti monastici. Nella lettera che lo apre descriveva se stesso con una formula che riassume il libro: «ora sono monaco e al tempo stesso non lo sono; sono una nuova creatura, non del papa, ma di Cristo». Il libro sosteneva che i voti monastici erano contrari alla parola di Dio, alla fede, alla libertà cristiana, ai comandamenti e alla ragione, e concludeva che dovevano «essere evitati e soppressi del tutto». Nel 1522 gli agostiniani di Wittenberg lasciarono alla coscienza di ciascuno l’uscita dal convento, e uscirono in gran numero; nel nord della Germania, scrive Sáenz, rimase appena qualche monastero benedettino (cap. 1.5)."
      },
      "about": {
       "es": [
