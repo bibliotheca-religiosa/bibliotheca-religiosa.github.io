@@ -12013,22 +12013,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-formacion-intelectual"
+      "es": "directorio-formacion-intelectual",
+      "it": "direttorio-formazione-intellettuale"
      },
      "title": {
-      "es": "Directorio de Formación intelectual"
+      "es": "Directorio de Formación intelectual",
+      "it": "Direttorio di Formazione intellettuale"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Formacion-intelectual-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Formacion-intelectual-ES.pdf",
+      "it": "documenta/pdf/Direttorio-di-Formazione-intellettuale-IT.pdf"
      },
      "pages": {
-      "es": 45
+      "es": 45,
+      "it": 44
      },
      "cover": {
-      "es": "documenta/img/directorio-formacion-intelectual-es.jpg"
+      "es": "documenta/img/directorio-formacion-intelectual-es.jpg",
+      "it": "documenta/img/directorio-formacion-intelectual-it.jpg"
      },
      "toc": {
       "es": [
@@ -12120,10 +12126,37 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Lo studio"
+       ],
+       [
+        "",
+        "2. Le virtù per l’acquisizione della verità"
+       ],
+       [
+        "",
+        "3. Il compito intellettuale"
+       ],
+       [
+        "",
+        "4. Il piano di formazione"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Tanto el período de formación inicial de la religiosa (noviciado y estudiantado) como la formación permanente (licenciatura, doctorado y posteriores estudios personales), implican un amplio y profundo trabajo de desarrollo intelectual, que debe estar en perfecto equilibrio con el desarrollo moral y afectivo (virtudes morales y educación de la afectividad) y con el espiritual (vida teologal)."
+      "es": "Tanto el período de formación inicial de la religiosa (noviciado y estudiantado) como la formación permanente (licenciatura, doctorado y posteriores estudios personales), implican un amplio y profundo trabajo de desarrollo intelectual, que debe estar en perfecto equilibrio con el desarrollo moral y afectivo (virtudes morales y educación de la afectividad) y con el espiritual (vida teologal).",
+      "it": "Sia il periodo della formazione iniziale della religiosa (noviziato e studentato) sia la formazione permanente (licenza, dottorato e successivi studi personali) comportano un ampio e profondo lavoro di sviluppo intellettuale, che deve stare in perfetto equilibrio con lo sviluppo morale e affettivo (virtù morali ed educazione dell’affettività) e con quello spirituale (vita teologale)."
      },
      "year": {
       "first": 2015,
