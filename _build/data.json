@@ -12015,32 +12015,38 @@
      "slug": {
       "es": "directorio-formacion-intelectual",
       "it": "direttorio-formazione-intellettuale",
-      "fr": "directoire-formation-intellectuelle"
+      "fr": "directoire-formation-intellectuelle",
+      "en": "directory-intellectual-formation"
      },
      "title": {
       "es": "Directorio de Formación intelectual",
       "it": "Direttorio di Formazione intellettuale",
-      "fr": "Directoire de Formation intellectuelle"
+      "fr": "Directoire de Formation intellectuelle",
+      "en": "Directory of Intellectual Formation"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-intelectual-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Formazione-intellettuale-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-Formation-intellectuelle-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-Formation-intellectuelle-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Intellectual-Formation-EN.pdf"
      },
      "pages": {
       "es": 45,
       "it": 44,
-      "fr": 45
+      "fr": 45,
+      "en": 44
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-intelectual-es.jpg",
       "it": "documenta/img/directorio-formacion-intelectual-it.jpg",
-      "fr": "documenta/img/directorio-formacion-intelectual-fr.jpg"
+      "fr": "documenta/img/directorio-formacion-intelectual-fr.jpg",
+      "en": "documenta/img/directorio-formacion-intelectual-en.jpg"
      },
      "toc": {
       "es": [
@@ -12184,12 +12190,39 @@
         "",
         "Conclusion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Study"
+       ],
+       [
+        "",
+        "2. The virtues for the acquisition of truth"
+       ],
+       [
+        "",
+        "3. The intellectual task"
+       ],
+       [
+        "",
+        "4. The plan of formation"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "Tanto el período de formación inicial de la religiosa (noviciado y estudiantado) como la formación permanente (licenciatura, doctorado y posteriores estudios personales), implican un amplio y profundo trabajo de desarrollo intelectual, que debe estar en perfecto equilibrio con el desarrollo moral y afectivo (virtudes morales y educación de la afectividad) y con el espiritual (vida teologal).",
       "it": "Sia il periodo della formazione iniziale della religiosa (noviziato e studentato) sia la formazione permanente (licenza, dottorato e successivi studi personali) comportano un ampio e profondo lavoro di sviluppo intellettuale, che deve stare in perfetto equilibrio con lo sviluppo morale e affettivo (virtù morali ed educazione dell’affettività) e con quello spirituale (vita teologale).",
-      "fr": "Aussi bien la période de formation initiale de la religieuse (noviciat et studentat) que la formation permanente (licence, doctorat et études personnelles ultérieures) impliquent un vaste et profond travail de développement intellectuel, qui doit être en parfait équilibre avec le développement moral et affectif (vertus morales et éducation de l’affectivité) et avec le développement spirituel (vie théologale)."
+      "fr": "Aussi bien la période de formation initiale de la religieuse (noviciat et studentat) que la formation permanente (licence, doctorat et études personnelles ultérieures) impliquent un vaste et profond travail de développement intellectuel, qui doit être en parfait équilibre avec le développement moral et affectif (vertus morales et éducation de l’affectivité) et avec le développement spirituel (vie théologale).",
+      "en": "Both the period of initial formation of the religious (novitiate and studentate) and ongoing formation (licentiate, doctorate and later personal studies) involve a broad and deep work of intellectual development, which must be in perfect balance with moral and affective development (the moral virtues and the education of affectivity) and with spiritual development (the theological life)."
      },
      "year": {
       "first": 2015,
