@@ -12515,22 +12515,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-gobierno"
+      "es": "directorio-gobierno",
+      "it": "direttorio-governo"
      },
      "title": {
-      "es": "Directorio de Gobierno"
+      "es": "Directorio de Gobierno",
+      "it": "Direttorio di Governo"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Gobierno-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Gobierno-ES.pdf",
+      "it": "documenta/pdf/Direttorio-di-Governo-IT.pdf"
      },
      "pages": {
-      "es": 51
+      "es": 51,
+      "it": 49
      },
      "cover": {
-      "es": "documenta/img/directorio-gobierno-es.jpg"
+      "es": "documenta/img/directorio-gobierno-es.jpg",
+      "it": "documenta/img/directorio-gobierno-it.jpg"
      },
      "toc": {
       "es": [
@@ -12590,10 +12596,53 @@
         "",
         "10. Junta coordinadora general"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. I capitoli generali"
+       ],
+       [
+        "",
+        "2. Le conferenze generali"
+       ],
+       [
+        "",
+        "3. Il governo generale"
+       ],
+       [
+        "",
+        "4. Il governo provinciale"
+       ],
+       [
+        "",
+        "5. Le visite canoniche"
+       ],
+       [
+        "",
+        "6. Le comunità locali"
+       ],
+       [
+        "",
+        "7. Ramo contemplativo"
+       ],
+       [
+        "",
+        "8. Ramo maschile"
+       ],
+       [
+        "",
+        "9. Terz’ordine"
+       ],
+       [
+        "",
+        "10. Giunta coordinatrice generale"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del Instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad."
+      "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del Instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad.",
+      "it": "L’esercizio del governo nella vita religiosa è un ufficio sacro, poiché è rivolto principalmente ed eminentemente alla santificazione dei religiosi che compongono una comunità. Spetta in modo particolare al Superiore religioso, mediante l’esercizio del suo governo –con la collaborazione dei sudditi–, garantire che si viva la vita religiosa secondo il carisma e la modalità propria dell’Istituto nel quale i religiosi hanno consegnato la loro vita con il fine sublime di raggiungere la perfezione della carità."
      },
      "year": {
       "first": 2015,
