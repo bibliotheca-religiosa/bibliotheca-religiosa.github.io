@@ -163,10 +163,30 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
 </div>
 <nav class="fmenu">{menu(lang, depth)}</nav>
 <nav class="flangs">{switch}</nav>
+<p class="fcopy">{copyright_line(lang, COPY_SITE_YEAR)}</p>
 </footer>
 </body>
 </html>
 '''
+
+# Pie de derechos (Maria, 16-12-2026): pie del sitio con © 2027; en la ficha
+# de cada opúsculo del que ella es autora, © 2026. No en Documenta, catequesis ni cartas.
+AUTHOR = 'María Vergine dei Tramonti Simmermacher, SSVM'
+COPY_SITE_YEAR = '2027'
+COPY_ITEM_YEAR = '2026'
+RIGHTS = {'es': 'Todos los derechos reservados.', 'it': 'Tutti i diritti riservati.',
+          'fr': 'Tous droits réservés.', 'en': 'All rights reserved.', 'de': 'Alle Rechte vorbehalten.'}
+
+def copyright_line(lang, year, who=AUTHOR):
+    return f'© {year} {e(who)}. {RIGHTS[lang]}'
+
+def item_copyright(c, it, lang):
+    if c.get('kind') == 'documenta':
+        return ''
+    a = it['author'].get(lang, it['author'][it['orig']]) if isinstance(it['author'], dict) else it['author']
+    if AUTHOR not in a:
+        return ''
+    return '<p class="bcopy">' + copyright_line(lang, COPY_ITEM_YEAR, a) + '</p>'
 
 def accent_style(color):
     # cada colección puede tener su color (p. ej. azul para Opuscula de Sanctis)
@@ -456,7 +476,7 @@ def build_item(lang, c, it):
 <p class="bauth">{e(it['author'].get(lang,it['author'][it['orig']]) if isinstance(it['author'],dict) else it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse_doc' if c.get('kind') == 'documenta' else 'browse'][lang] + '</a>') if can_view(c, it, lang) else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>{('<p class="firsted">' + (it['firsted'].get(lang, '') if isinstance(it['firsted'], dict) else it['firsted']) + '</p>') if it.get('firsted') and (not isinstance(it['firsted'], dict) or lang in it['firsted']) else ''}
-{extra_dl(it, lang, d)}<h2 class="label">{T['other'][lang]}</h2>
+{extra_dl(it, lang, d)}{item_copyright(c, it, lang)}<h2 class="label">{T['other'][lang]}</h2>
 <ul class="others">
 {others}
 </ul>
