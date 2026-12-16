@@ -9205,22 +9205,28 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "admisiones-y-duracion-del-noviciado"
+      "es": "admisiones-y-duracion-del-noviciado",
+      "it": "ammissioni-e-durata-del-noviziato"
      },
      "title": {
-      "es": "Admisiones y duración del noviciado"
+      "es": "Admisiones y duración del noviciado",
+      "it": "Ammissioni e durata del noviziato"
      },
      "subtitle": {
-      "es": "La competencia para admitir, la intimidad de las candidatas y el tiempo de prueba"
+      "es": "La competencia para admitir, la intimidad de las candidatas y el tiempo de prueba",
+      "it": "La competenza ad ammettere, la riservatezza delle candidate e il tempo di prova"
      },
      "pdf": {
-      "es": "iure/pdf/Admisiones-y-duracion-del-noviciado-ES.pdf"
+      "es": "iure/pdf/Admisiones-y-duracion-del-noviciado-ES.pdf",
+      "it": "iure/pdf/Ammissioni-e-durata-del-noviziato-IT.pdf"
      },
      "pages": {
-      "es": 26
+      "es": 26,
+      "it": 25
      },
      "cover": {
-      "es": "iure/img/viii-es.jpg"
+      "es": "iure/img/viii-es.jpg",
+      "it": "iure/img/viii-it.jpg"
      },
      "toc": {
       "es": [
@@ -9240,16 +9246,40 @@
         "",
         "3. La duración del noviciado"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. La competenza ad ammettere al noviziato e alla professione"
+       ],
+       [
+        "",
+        "2. La riservatezza delle candidate: relazioni personali e ricorso a esperti"
+       ],
+       [
+        "",
+        "3. La durata del noviziato"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Este estudio reúne tres cuestiones canónicas que se plantean en la vida de un instituto religioso cuando se revisa el modo de recibir y formar a las candidatas. La primera es a quién compete admitir al noviciado, a la profesión temporal y a la profesión perpetua, y qué ventajas y desventajas tendría reservar esas admisiones a la superiora general y su consejo (§ 1). La segunda es el respeto de la intimidad de las candidatas en la elaboración y el uso de los informes personales y en el recurso a peritos (§ 2). La tercera es la duración del noviciado: si conviene exigir dos años en lugar del mínimo de uno (§ 3).\n\nComo ejemplo de derecho propio se citan las Constituciones de las Servidoras del Señor y de la Virgen de Matará (SSVM). Junto a los cánones del Código de 1983 se recogen los cánones correspondientes del Código de los Cánones de las Iglesias Orientales (CCEO, 1990), que permiten ver cómo resuelve las mismas cuestiones la otra codificación de la Iglesia."
+      "es": "Este estudio reúne tres cuestiones canónicas que se plantean en la vida de un instituto religioso cuando se revisa el modo de recibir y formar a las candidatas. La primera es a quién compete admitir al noviciado, a la profesión temporal y a la profesión perpetua, y qué ventajas y desventajas tendría reservar esas admisiones a la superiora general y su consejo (§ 1). La segunda es el respeto de la intimidad de las candidatas en la elaboración y el uso de los informes personales y en el recurso a peritos (§ 2). La tercera es la duración del noviciado: si conviene exigir dos años en lugar del mínimo de uno (§ 3).\n\nComo ejemplo de derecho propio se citan las Constituciones de las Servidoras del Señor y de la Virgen de Matará (SSVM). Junto a los cánones del Código de 1983 se recogen los cánones correspondientes del Código de los Cánones de las Iglesias Orientales (CCEO, 1990), que permiten ver cómo resuelve las mismas cuestiones la otra codificación de la Iglesia.",
+      "it": "Questo studio raccoglie tre questioni canoniche che si pongono nella vita di un istituto religioso quando si rivede il modo di ricevere e formare le candidate. La prima è a chi spetti ammettere al noviziato, alla professione temporanea e alla professione perpetua, e quali vantaggi e svantaggi avrebbe riservare tali ammissioni alla superiora generale e al suo consiglio (§ 1). La seconda è il rispetto della riservatezza delle candidate nella redazione e nell’uso delle relazioni personali e nel ricorso a esperti (§ 2). La terza è la durata del noviziato: se convenga esigere due anni invece del minimo di uno (§ 3).\n\nCome esempio di diritto proprio si citano le Costituzioni delle Serve del Signore e della Vergine di Matará (SSVM). Accanto ai canoni del Codice del 1983 si riportano i canoni corrispondenti del Codice dei Canoni delle Chiese Orientali (CCEO, 1990), che permettono di vedere come l’altra codificazione della Chiesa risolve le stesse questioni."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
