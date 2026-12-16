@@ -12517,32 +12517,38 @@
      "slug": {
       "es": "directorio-gobierno",
       "it": "direttorio-governo",
-      "fr": "directoire-gouvernement"
+      "fr": "directoire-gouvernement",
+      "en": "directory-government"
      },
      "title": {
       "es": "Directorio de Gobierno",
       "it": "Direttorio di Governo",
-      "fr": "Directoire de Gouvernement"
+      "fr": "Directoire de Gouvernement",
+      "en": "Directory of Government"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Gobierno-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Governo-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-Gouvernement-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-Gouvernement-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Government-EN.pdf"
      },
      "pages": {
       "es": 51,
       "it": 49,
-      "fr": 51
+      "fr": 51,
+      "en": 50
      },
      "cover": {
       "es": "documenta/img/directorio-gobierno-es.jpg",
       "it": "documenta/img/directorio-gobierno-it.jpg",
-      "fr": "documenta/img/directorio-gobierno-fr.jpg"
+      "fr": "documenta/img/directorio-gobierno-fr.jpg",
+      "en": "documenta/img/directorio-gobierno-en.jpg"
      },
      "toc": {
       "es": [
@@ -12686,12 +12692,55 @@
         "",
         "10. Comité général de coordination"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. General chapters"
+       ],
+       [
+        "",
+        "2. General conferences"
+       ],
+       [
+        "",
+        "3. General government"
+       ],
+       [
+        "",
+        "4. Provincial government"
+       ],
+       [
+        "",
+        "5. Canonical visitations"
+       ],
+       [
+        "",
+        "6. Local communities"
+       ],
+       [
+        "",
+        "7. Contemplative branch"
+       ],
+       [
+        "",
+        "8. Male branch"
+       ],
+       [
+        "",
+        "9. Third order"
+       ],
+       [
+        "",
+        "10. General coordinating board"
+       ]
       ]
      },
      "excerpt": {
       "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del Instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad.",
       "it": "L’esercizio del governo nella vita religiosa è un ufficio sacro, poiché è rivolto principalmente ed eminentemente alla santificazione dei religiosi che compongono una comunità. Spetta in modo particolare al Superiore religioso, mediante l’esercizio del suo governo –con la collaborazione dei sudditi–, garantire che si viva la vita religiosa secondo il carisma e la modalità propria dell’Istituto nel quale i religiosi hanno consegnato la loro vita con il fine sublime di raggiungere la perfezione della carità.",
-      "fr": "L’exercice du gouvernement dans la vie religieuse est un office sacré, puisqu’il est ordonné principalement et éminemment à la sanctification des religieux qui composent une communauté. C’est au Supérieur religieux qu’il revient de manière particulière, par l’exercice de son gouvernement –avec la collaboration de ses sujets–, de garantir que la vie religieuse soit vécue selon le charisme et la modalité propre de l’Institut dans lequel les religieux ont donné leur vie dans le but sublime d’atteindre la perfection de la charité."
+      "fr": "L’exercice du gouvernement dans la vie religieuse est un office sacré, puisqu’il est ordonné principalement et éminemment à la sanctification des religieux qui composent une communauté. C’est au Supérieur religieux qu’il revient de manière particulière, par l’exercice de son gouvernement –avec la collaboration de ses sujets–, de garantir que la vie religieuse soit vécue selon le charisme et la modalité propre de l’Institut dans lequel les religieux ont donné leur vie dans le but sublime d’atteindre la perfection de la charité.",
+      "en": "The exercise of government in religious life is a sacred office, since it is directed principally and eminently to the sanctification of the religious who make up a community. It belongs in a particular way to the religious Superior, through the exercise of his government –with the collaboration of his subjects–, to ensure that religious life is lived according to the charism and the proper character of the Institute in which the religious have given their lives with the sublime aim of reaching the perfection of charity."
      },
      "year": {
       "first": 2015,
