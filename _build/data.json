@@ -12275,27 +12275,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-formacion-permanente",
-      "it": "direttorio-formazione-permanente"
+      "it": "direttorio-formazione-permanente",
+      "fr": "directoire-formation-permanente"
      },
      "title": {
       "es": "Directorio de Formación permanente",
-      "it": "Direttorio di Formazione permanente"
+      "it": "Direttorio di Formazione permanente",
+      "fr": "Directoire de Formation permanente"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf",
-      "it": "documenta/pdf/Direttorio-di-Formazione-permanente-IT.pdf"
+      "it": "documenta/pdf/Direttorio-di-Formazione-permanente-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-Formation-permanente-FR.pdf"
      },
      "pages": {
       "es": 40,
-      "it": 40
+      "it": 40,
+      "fr": 40
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-permanente-es.jpg",
-      "it": "documenta/img/directorio-formacion-permanente-it.jpg"
+      "it": "documenta/img/directorio-formacion-permanente-it.jpg",
+      "fr": "documenta/img/directorio-formacion-permanente-fr.jpg"
      },
      "toc": {
       "es": [
@@ -12405,11 +12411,34 @@
         "",
         "5. Responsabili della formazione permanente"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. Nature de la formation permanente"
+       ],
+       [
+        "",
+        "2. Raisons de la formation permanente"
+       ],
+       [
+        "",
+        "3. Dimensions et contenu de la formation permanente"
+       ],
+       [
+        "",
+        "4. Temps de la formation permanente"
+       ],
+       [
+        "",
+        "5. Responsables de la formation permanente"
+       ]
       ]
      },
      "excerpt": {
       "es": "“Aspiramos a formar para la Iglesia Católica religiosas (…) deseosas de la formación permanente”. El “ansia de crecer”, debe caracterizar nuestras religiosas, a imitación de Cristo, que crecía en sabiduría, edad y gracia (Lc 2,52), convencidas de que es posible donarse en mayor plenitud e intensidad, bajo la acción del Espíritu Santo: “¡Vosotros no solamente tenéis una historia gloriosa que recordar y contar, sino una gran historia que construir! Poned los ojos en el futuro, hacia el que el Espíritu os impulsa para seguir haciendo con vosotros grandes cosas”.",
-      "it": "“Aspiriamo a formare per la Chiesa Cattolica religiose (…) desiderose della formazione permanente”. Il “desiderio di crescere” deve caratterizzare le nostre religiose, a imitazione di Cristo, che cresceva in sapienza, età e grazia (Lc 2,52), convinte che è possibile donarsi con maggiore pienezza e intensità, sotto l’azione dello Spirito Santo: “Voi non avete solo una storia gloriosa da ricordare e da raccontare, ma una grande storia da costruire! Guardate al futuro, nel quale lo Spirito vi proietta per fare con voi ancora cose grandi”."
+      "it": "“Aspiriamo a formare per la Chiesa Cattolica religiose (…) desiderose della formazione permanente”. Il “desiderio di crescere” deve caratterizzare le nostre religiose, a imitazione di Cristo, che cresceva in sapienza, età e grazia (Lc 2,52), convinte che è possibile donarsi con maggiore pienezza e intensità, sotto l’azione dello Spirito Santo: “Voi non avete solo una storia gloriosa da ricordare e da raccontare, ma una grande storia da costruire! Guardate al futuro, nel quale lo Spirito vi proietta per fare con voi ancora cose grandi”.",
+      "fr": "« Nous aspirons à former pour l’Église catholique des religieuses (…) désireuses de la formation permanente ». Le « désir de grandir » doit caractériser nos religieuses, à l’imitation du Christ, qui grandissait en sagesse, en taille et en grâce (Lc 2, 52), convaincues qu’il est possible de se donner avec plus de plénitude et d’intensité, sous l’action de l’Esprit Saint : « Vous n’avez pas seulement une histoire glorieuse à rappeler et à raconter, mais une grande histoire à construire ! Regardez vers l’avenir, vers lequel l’Esprit vous pousse pour faire encore avec vous de grandes choses »."
      },
      "year": {
       "first": 2017,
