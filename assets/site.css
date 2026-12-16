@@ -49,6 +49,8 @@ footer .brand { color: var(--ink); }
 .fmenu, .flangs { display: flex; flex-direction: column; gap: .3rem; font-size: .95rem; }
 .flangs a { text-decoration: none; letter-spacing: .1em; font-size: .85rem; }
 .flangs a[aria-current] { color: var(--red); }
+.fcopy { grid-column: 1 / -1; margin: 0; padding-top: 1.2rem; border-top: 1px solid rgba(0,0,0,.1); font-size: .78rem; letter-spacing: .02em; }
+.bcopy { font-size: .8rem; color: var(--grey); margin: .8rem 0 0; }
 
 /* elementos comunes */
 .label {
