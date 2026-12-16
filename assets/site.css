@@ -126,6 +126,7 @@ body.root main { min-height: 100vh; display: flex; flex-direction: column; justi
 .toc { list-style: none; padding: 0; margin: 0; }
 .toc li { padding: .55rem 0; border-bottom: 1px solid var(--line); line-height: 1.35; }
 .toc li:last-child { border-bottom: 0; }
+.toc li.sub { padding: .35rem 0 .35rem 1.8rem; font-size: .94em; }
 .tn { display: block; font-variant: small-caps; text-transform: lowercase; letter-spacing: .08em; color: var(--red); font-size: .9rem; }
 .tn::first-letter { text-transform: uppercase; }
 .excerpt { margin: 0; }
