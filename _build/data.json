@@ -12016,37 +12016,43 @@
       "es": "directorio-formacion-intelectual",
       "it": "direttorio-formazione-intellettuale",
       "fr": "directoire-formation-intellectuelle",
-      "en": "directory-intellectual-formation"
+      "en": "directory-intellectual-formation",
+      "de": "direktorium-intellektuelle-ausbildung"
      },
      "title": {
       "es": "Directorio de Formación intelectual",
       "it": "Direttorio di Formazione intellettuale",
       "fr": "Directoire de Formation intellectuelle",
-      "en": "Directory of Intellectual Formation"
+      "en": "Directory of Intellectual Formation",
+      "de": "Direktorium der intellektuellen Ausbildung"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-intelectual-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Formazione-intellettuale-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-Formation-intellectuelle-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Intellectual-Formation-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Intellectual-Formation-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-intellektuellen-Ausbildung-DE.pdf"
      },
      "pages": {
       "es": 45,
       "it": 44,
       "fr": 45,
-      "en": 44
+      "en": 44,
+      "de": 48
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-intelectual-es.jpg",
       "it": "documenta/img/directorio-formacion-intelectual-it.jpg",
       "fr": "documenta/img/directorio-formacion-intelectual-fr.jpg",
-      "en": "documenta/img/directorio-formacion-intelectual-en.jpg"
+      "en": "documenta/img/directorio-formacion-intelectual-en.jpg",
+      "de": "documenta/img/directorio-formacion-intelectual-de.jpg"
      },
      "toc": {
       "es": [
@@ -12216,13 +12222,40 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einführung"
+       ],
+       [
+        "",
+        "1. Das studium"
+       ],
+       [
+        "",
+        "2. Die tugenden zum erwerb der wahrheit"
+       ],
+       [
+        "",
+        "3. Die intellektuelle aufgabe"
+       ],
+       [
+        "",
+        "4. Der ausbildungsplan"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "Tanto el período de formación inicial de la religiosa (noviciado y estudiantado) como la formación permanente (licenciatura, doctorado y posteriores estudios personales), implican un amplio y profundo trabajo de desarrollo intelectual, que debe estar en perfecto equilibrio con el desarrollo moral y afectivo (virtudes morales y educación de la afectividad) y con el espiritual (vida teologal).",
       "it": "Sia il periodo della formazione iniziale della religiosa (noviziato e studentato) sia la formazione permanente (licenza, dottorato e successivi studi personali) comportano un ampio e profondo lavoro di sviluppo intellettuale, che deve stare in perfetto equilibrio con lo sviluppo morale e affettivo (virtù morali ed educazione dell’affettività) e con quello spirituale (vita teologale).",
       "fr": "Aussi bien la période de formation initiale de la religieuse (noviciat et studentat) que la formation permanente (licence, doctorat et études personnelles ultérieures) impliquent un vaste et profond travail de développement intellectuel, qui doit être en parfait équilibre avec le développement moral et affectif (vertus morales et éducation de l’affectivité) et avec le développement spirituel (vie théologale).",
-      "en": "Both the period of initial formation of the religious (novitiate and studentate) and ongoing formation (licentiate, doctorate and later personal studies) involve a broad and deep work of intellectual development, which must be in perfect balance with moral and affective development (the moral virtues and the education of affectivity) and with spiritual development (the theological life)."
+      "en": "Both the period of initial formation of the religious (novitiate and studentate) and ongoing formation (licentiate, doctorate and later personal studies) involve a broad and deep work of intellectual development, which must be in perfect balance with moral and affective development (the moral virtues and the education of affectivity) and with spiritual development (the theological life).",
+      "de": "Sowohl die Zeit der Grundausbildung der Ordensfrau (Noviziat und Studentat) als auch die ständige Weiterbildung (Lizentiat, Doktorat und spätere persönliche Studien) verlangen eine breite und tiefe Arbeit der intellektuellen Entfaltung, die in vollkommenem Gleichgewicht mit der sittlichen und affektiven Entfaltung (sittliche Tugenden und Erziehung der Affektivität) und mit der geistlichen Entfaltung (theologales Leben) stehen muss."
      },
      "year": {
       "first": 2015,
