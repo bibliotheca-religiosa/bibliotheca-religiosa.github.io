@@ -11539,32 +11539,38 @@
      "slug": {
       "es": "directorio-ecumenismo",
       "it": "direttorio-ecumenismo",
-      "fr": "directoire-oecumenisme"
+      "fr": "directoire-oecumenisme",
+      "en": "directory-ecumenism"
      },
      "title": {
       "es": "Directorio de Ecumenismo",
       "it": "Direttorio di Ecumenismo",
-      "fr": "Directoire d’Œcuménisme"
+      "fr": "Directoire d’Œcuménisme",
+      "en": "Directory of Ecumenism"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Ecumenismo-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Ecumenismo-IT.pdf",
-      "fr": "documenta/pdf/Directoire-d-Oecumenisme-FR.pdf"
+      "fr": "documenta/pdf/Directoire-d-Oecumenisme-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Ecumenism-EN.pdf"
      },
      "pages": {
       "es": 48,
       "it": 48,
-      "fr": 49
+      "fr": 49,
+      "en": 47
      },
      "cover": {
       "es": "documenta/img/directorio-ecumenismo-es.jpg",
       "it": "documenta/img/directorio-ecumenismo-it.jpg",
-      "fr": "documenta/img/directorio-ecumenismo-fr.jpg"
+      "fr": "documenta/img/directorio-ecumenismo-fr.jpg",
+      "en": "documenta/img/directorio-ecumenismo-en.jpg"
      },
      "toc": {
       "es": [
@@ -11632,12 +11638,31 @@
         "",
         "3. Fausses conceptions de l’œcuménisme"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. The catholic notion of ecumenism"
+       ],
+       [
+        "",
+        "2. The practice of ecumenism"
+       ],
+       [
+        "",
+        "3. False conceptions of ecumenism"
+       ]
       ]
      },
      "excerpt": {
       "es": "El misterio de la Iglesia se sitúa en el misterio de sabiduría y de la bondad de Dios, que atrae a toda la familia humana e incluso a la creación entera a la unidad hacia Él.",
       "it": "Il mistero della Chiesa si colloca nel mistero della sapienza e della bontà di Dio, che attira tutta la famiglia umana e perfino la creazione intera all’unità verso di Lui.",
-      "fr": "Le mystère de l’Église se situe dans le mystère de la sagesse et de la bonté de Dieu, qui attire toute la famille humaine, et même la création tout entière, à l’unité vers Lui."
+      "fr": "Le mystère de l’Église se situe dans le mystère de la sagesse et de la bonté de Dieu, qui attire toute la famille humaine, et même la création tout entière, à l’unité vers Lui.",
+      "en": "The mystery of the Church is set within the mystery of the wisdom and goodness of God, who draws the whole human family, and indeed all of creation, to unity with Himself."
      },
      "year": {
       "first": 2015,
