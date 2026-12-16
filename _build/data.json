@@ -12276,32 +12276,38 @@
      "slug": {
       "es": "directorio-formacion-permanente",
       "it": "direttorio-formazione-permanente",
-      "fr": "directoire-formation-permanente"
+      "fr": "directoire-formation-permanente",
+      "en": "directory-ongoing-formation"
      },
      "title": {
       "es": "Directorio de Formación permanente",
       "it": "Direttorio di Formazione permanente",
-      "fr": "Directoire de Formation permanente"
+      "fr": "Directoire de Formation permanente",
+      "en": "Directory of Ongoing Formation"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Formazione-permanente-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-Formation-permanente-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-Formation-permanente-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Ongoing-Formation-EN.pdf"
      },
      "pages": {
       "es": 40,
       "it": 40,
-      "fr": 40
+      "fr": 40,
+      "en": 39
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-permanente-es.jpg",
       "it": "documenta/img/directorio-formacion-permanente-it.jpg",
-      "fr": "documenta/img/directorio-formacion-permanente-fr.jpg"
+      "fr": "documenta/img/directorio-formacion-permanente-fr.jpg",
+      "en": "documenta/img/directorio-formacion-permanente-en.jpg"
      },
      "toc": {
       "es": [
@@ -12433,12 +12439,35 @@
         "",
         "5. Responsables de la formation permanente"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Nature of ongoing formation"
+       ],
+       [
+        "",
+        "2. Reasons for ongoing formation"
+       ],
+       [
+        "",
+        "3. Dimensions and content of ongoing formation"
+       ],
+       [
+        "",
+        "4. Times of ongoing formation"
+       ],
+       [
+        "",
+        "5. Those responsible for ongoing formation"
+       ]
       ]
      },
      "excerpt": {
       "es": "“Aspiramos a formar para la Iglesia Católica religiosas (…) deseosas de la formación permanente”. El “ansia de crecer”, debe caracterizar nuestras religiosas, a imitación de Cristo, que crecía en sabiduría, edad y gracia (Lc 2,52), convencidas de que es posible donarse en mayor plenitud e intensidad, bajo la acción del Espíritu Santo: “¡Vosotros no solamente tenéis una historia gloriosa que recordar y contar, sino una gran historia que construir! Poned los ojos en el futuro, hacia el que el Espíritu os impulsa para seguir haciendo con vosotros grandes cosas”.",
       "it": "“Aspiriamo a formare per la Chiesa Cattolica religiose (…) desiderose della formazione permanente”. Il “desiderio di crescere” deve caratterizzare le nostre religiose, a imitazione di Cristo, che cresceva in sapienza, età e grazia (Lc 2,52), convinte che è possibile donarsi con maggiore pienezza e intensità, sotto l’azione dello Spirito Santo: “Voi non avete solo una storia gloriosa da ricordare e da raccontare, ma una grande storia da costruire! Guardate al futuro, nel quale lo Spirito vi proietta per fare con voi ancora cose grandi”.",
-      "fr": "« Nous aspirons à former pour l’Église catholique des religieuses (…) désireuses de la formation permanente ». Le « désir de grandir » doit caractériser nos religieuses, à l’imitation du Christ, qui grandissait en sagesse, en taille et en grâce (Lc 2, 52), convaincues qu’il est possible de se donner avec plus de plénitude et d’intensité, sous l’action de l’Esprit Saint : « Vous n’avez pas seulement une histoire glorieuse à rappeler et à raconter, mais une grande histoire à construire ! Regardez vers l’avenir, vers lequel l’Esprit vous pousse pour faire encore avec vous de grandes choses »."
+      "fr": "« Nous aspirons à former pour l’Église catholique des religieuses (…) désireuses de la formation permanente ». Le « désir de grandir » doit caractériser nos religieuses, à l’imitation du Christ, qui grandissait en sagesse, en taille et en grâce (Lc 2, 52), convaincues qu’il est possible de se donner avec plus de plénitude et d’intensité, sous l’action de l’Esprit Saint : « Vous n’avez pas seulement une histoire glorieuse à rappeler et à raconter, mais une grande histoire à construire ! Regardez vers l’avenir, vers lequel l’Esprit vous pousse pour faire encore avec vous de grandes choses ».",
+      "en": "“We aspire to form for the Catholic Church religious (…) eager for ongoing formation.” The “desire to grow” must characterize our religious, in imitation of Christ, who grew in wisdom, age and grace (Lk 2:52), convinced that it is possible to give oneself with greater fullness and intensity, under the action of the Holy Spirit: “You have not only a glorious history to remember and to recount, but also a great history still to be accomplished! Look to the future, where the Spirit is sending you in order to do even greater things.”"
      },
      "year": {
       "first": 2017,
