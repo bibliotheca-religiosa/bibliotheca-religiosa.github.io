@@ -13059,32 +13059,38 @@
      "slug": {
       "es": "directorio-liturgia",
       "it": "direttorio-liturgia",
-      "fr": "directoire-liturgie"
+      "fr": "directoire-liturgie",
+      "en": "directory-liturgy"
      },
      "title": {
       "es": "Directorio de Liturgia",
       "it": "Direttorio di Liturgia",
-      "fr": "Directoire de Liturgie"
+      "fr": "Directoire de Liturgie",
+      "en": "Directory of Liturgy"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Liturgia-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Liturgia-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-Liturgie-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-Liturgie-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Liturgy-EN.pdf"
      },
      "pages": {
       "es": 45,
       "it": 44,
-      "fr": 45
+      "fr": 45,
+      "en": 44
      },
      "cover": {
       "es": "documenta/img/directorio-liturgia-es.jpg",
       "it": "documenta/img/directorio-liturgia-it.jpg",
-      "fr": "documenta/img/directorio-liturgia-fr.jpg"
+      "fr": "documenta/img/directorio-liturgia-fr.jpg",
+      "en": "documenta/img/directorio-liturgia-en.jpg"
      },
      "toc": {
       "es": [
@@ -13168,12 +13174,39 @@
         "",
         "Conclusion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Liturgical participation"
+       ],
+       [
+        "",
+        "2. Words and gestures"
+       ],
+       [
+        "",
+        "3. Other liturgical celebrations"
+       ],
+       [
+        "",
+        "4. Various rites and cultures"
+       ],
+       [
+        "",
+        "5. Ongoing formation"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "La finalidad de este Directorio no es la de hacer teología litúrgica, ni sustituir ninguna rúbrica aprobada; sino, en la medida de lo posible, marcar un “estilo” de celebraciones sacrales dignas, sobrias, solemnes, con ritmo litúrgico, fáusticas, vivas, fieles y creativas… No triviales ni superficialmente bullangueras, no secularizadas ni desacralizadas, no chabacanas ni pueriles, no aparatosas ni acartonadas. Y, además, por este Directorio queremos remarcar la importancia, no sólo cultual sino también educativa, que debe tener la Sagrada Liturgia en nuestra Familia Religiosa.",
       "it": "La finalità di questo Direttorio non è fare teologia liturgica, né sostituire alcuna rubrica approvata, ma, per quanto possibile, segnare uno “stile” di celebrazioni sacre degne, sobrie, solenni, con ritmo liturgico, festose, vive, fedeli e creative… Non banali né superficialmente chiassose, non secolarizzate né dissacrate, non volgari né puerili, non pompose né rigide. Inoltre, con questo Direttorio vogliamo sottolineare l’importanza non solo cultuale ma anche educativa che deve avere la Sacra Liturgia nella nostra Famiglia Religiosa.",
-      "fr": "La finalité de ce Directoire n’est pas de faire de la théologie liturgique, ni de remplacer aucune rubrique approuvée, mais, dans la mesure du possible, de marquer un « style » de célébrations sacrées dignes, sobres, solennelles, avec un rythme liturgique, festives, vivantes, fidèles et créatives… Ni banales ni superficiellement bruyantes, ni sécularisées ni désacralisées, ni vulgaires ni puériles, ni pompeuses ni guindées. En outre, par ce Directoire nous voulons souligner l’importance, non seulement cultuelle mais aussi éducative, que doit avoir la Sainte Liturgie dans notre Famille Religieuse."
+      "fr": "La finalité de ce Directoire n’est pas de faire de la théologie liturgique, ni de remplacer aucune rubrique approuvée, mais, dans la mesure du possible, de marquer un « style » de célébrations sacrées dignes, sobres, solennelles, avec un rythme liturgique, festives, vivantes, fidèles et créatives… Ni banales ni superficiellement bruyantes, ni sécularisées ni désacralisées, ni vulgaires ni puériles, ni pompeuses ni guindées. En outre, par ce Directoire nous voulons souligner l’importance, non seulement cultuelle mais aussi éducative, que doit avoir la Sainte Liturgie dans notre Famille Religieuse.",
+      "en": "The purpose of this Directory is not to do liturgical theology, nor to replace any approved rubric, but, as far as possible, to set forth a “style” of sacred celebrations that are worthy, sober, solemn, with liturgical rhythm, festive, living, faithful and creative… Not trivial nor superficially noisy, not secularized nor desacralized, not vulgar nor childish, not ostentatious nor stiff. Furthermore, by this Directory we wish to emphasize the importance, not only cultic but also educational, that the Sacred Liturgy must have in our Religious Family."
      },
      "year": {
       "first": 2016,
