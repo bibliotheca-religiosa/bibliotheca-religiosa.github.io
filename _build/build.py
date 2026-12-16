@@ -534,4 +534,12 @@ for lang in LANGS:
         for it in c['items']:
             build_item(lang, c, it)
             build_viewer(lang, c, it)
+# Marca de agua en los PDF de descarga (Maria, 16-12-2026): idempotente,
+# solo marca los PDF nuevos o recompuestos.
+try:
+    _spec = _ilu.spec_from_file_location('watermark', os.path.join(ROOT, '_build', 'watermark.py'))
+    _wm = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_wm)
+    _wm.main([])
+except ImportError as e:
+    print('AVISO: PDF sin marca de agua; instale pikepdf reportlab fonttools brotli:', e)
 print('ok')
