@@ -6,7 +6,7 @@ Para añadir un opúsculo: copiar PDF a opuscula/pdf/, tapa a opuscula/img/,
 añadir la entrada en data.json y volver a ejecutar este script.
 Para añadir una colección: nueva entrada en "collections" (id = carpeta).
 """
-import json, os, html, hashlib
+import json, os, html, hashlib, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
@@ -442,14 +442,34 @@ def build_collection(lang, c):
                {l: f'{l}/{c["id"]}/' for l in LANGS}, canon=f'{lang}/{c["id"]}/', accent=c.get('color')))
 
 # ---------- ficha de un opúsculo ----------
+
+# Nivel de cada entrada del índice de la ficha (1 = subtítulo, con sangría). Maria, 17-12-2026.
+TOPW=re.compile(r'^(introducci|introduzion|introduction|einleitung|einführung|conclusi|conclusion|schluss|epílogo|epilogo|épilogue|epilogue|epilog|anexo|annex|anhang|nota$|note$|anmerkung|prólogo|prologo|prologue|prolog|prefacio|prefazione|préface|preface|vorwort|índice|indice|index|siglas|sigle|abbrev|abkürz|conclusiones|apéndice|appendice|appendix|bibliograf)',re.I)
+def _plain(s): return re.sub(r'<[^>]+>','',s).strip()
+def levels(toc):
+    ts=[_plain(t) for n,t in toc]
+    nums=[re.match(r'^(\d+)\.\s',t).group(1) for t in ts if re.match(r'^\d+\.\s',t)]
+    restart=len(nums)!=len(set(nums))
+    out=[];seen=False
+    for (n,t),p in zip(toc,ts):
+        if n=='sub': out.append(1);continue
+        if n: out.append(0);seen=False;continue
+        if re.match(r'^([a-z]|[A-Z])[\).]\s',p) and not re.match(r'^[IVX]+\.',p): out.append(1);continue
+        if re.match(r'^\d+\.?\s',p): out.append(0);seen=True;continue
+        if re.match(r'^(conclu|epílog|epilog|épilog|schluss|nota de actual|exclama|perspectiva|prospettiva|apéndice|appendice|appendix|anhang)',p,re.I): out.append(0);seen=False;continue
+        if re.match(r'^(anexo|annex|allegat)',p,re.I): out.append(0);seen=True;continue
+        if seen and not restart and not TOPW.match(p): out.append(1);continue
+        out.append(0)
+    return out
+
 def build_item(lang, c, it):
     if not has(it, lang):
         return
     d = 3
     lab = T.get(it.get('toclabel', 'chapter'), T['chapter'])[lang]
     toc = '\n'.join(
-        (f'<li class="sub">{t}</li>' if n == 'sub' else f'<li><span class="tn">{n if " " in n else lab + " " + n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
-        for n, t in it['toc'][lang])
+        (f'<li class="sub">{t}</li>' if lv else f'<li><span class="tn">{n if " " in n else lab + " " + n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
+        for (n, t), lv in zip(it['toc'][lang], levels(it['toc'][lang])))
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '
         f'<a href="{rel(d, item_path(c, it, l))}" lang="{l}"><i>{e(plain(it["title"][l]))}</i></a></li>'
