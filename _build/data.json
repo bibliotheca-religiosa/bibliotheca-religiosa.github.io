@@ -13258,22 +13258,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-mision-ad-gentes"
+      "es": "directorio-mision-ad-gentes",
+      "it": "direttorio-missioni-ad-gentes"
      },
      "title": {
-      "es": "Directorio de Misiones Ad Gentes"
+      "es": "Directorio de Misiones Ad Gentes",
+      "it": "Direttorio delle Missioni Ad Gentes"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Misiones-Ad-Gentes-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Misiones-Ad-Gentes-ES.pdf",
+      "it": "documenta/pdf/Direttorio-delle-Missioni-Ad-Gentes-IT.pdf"
      },
      "pages": {
-      "es": 59
+      "es": 59,
+      "it": 57
      },
      "cover": {
-      "es": "documenta/img/directorio-mision-ad-gentes-es.jpg"
+      "es": "documenta/img/directorio-mision-ad-gentes-es.jpg",
+      "it": "documenta/img/directorio-mision-ad-gentes-it.jpg"
      },
      "toc": {
       "es": [
@@ -13341,10 +13347,41 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. Natura, origine e fine della missione ad gentes"
+       ],
+       [
+        "",
+        "2. Lo spirito santo, anima della missione"
+       ],
+       [
+        "",
+        "3. I destinatari dell’evangelizzazione"
+       ],
+       [
+        "",
+        "4. Obiettivi primari"
+       ],
+       [
+        "",
+        "5. I missionari"
+       ],
+       [
+        "",
+        "6. Maria, modello del missionario"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "“Cristo resucitado, como indican los cuatro evangelistas, nos da el mandato de la misión: Como el Padre me envió, así os envío yo (Jn 20,21)… Para no ser esquivos a la aventura misionera, y mover a otros muchos a ella, hay que tener algo de poeta, ya que a los pueblos no los han movido más que los poetas, ¡y qué poeta más grande que Jesucristo!, ¡y qué poesía más grande que gritarnos: Navega mar adentro ¡Duc in altum! (Lc 5,4)… Es una invitación a realizar grandes obras, empresas extraordinarias donde hay mucho de aventura, de vértigo, de peligro, donde las olas sacuden la barca, el agua salada salpica el rostro, la proa va abriéndose paso por vez primera, donde no hay huellas y las referencias sólo son las estrellas, donde la quilla es sacudida por remolinos encontrados, las velas desplegadas reciben el furor del viento, los mástiles crujen… y el alma se estremece… ¡Mar adentro!, lejos […]"
+      "es": "“Cristo resucitado, como indican los cuatro evangelistas, nos da el mandato de la misión: Como el Padre me envió, así os envío yo (Jn 20,21)… Para no ser esquivos a la aventura misionera, y mover a otros muchos a ella, hay que tener algo de poeta, ya que a los pueblos no los han movido más que los poetas, ¡y qué poeta más grande que Jesucristo!, ¡y qué poesía más grande que gritarnos: Navega mar adentro ¡Duc in altum! (Lc 5,4)… Es una invitación a realizar grandes obras, empresas extraordinarias donde hay mucho de aventura, de vértigo, de peligro, donde las olas sacuden la barca, el agua salada salpica el rostro, la proa va abriéndose paso por vez primera, donde no hay huellas y las referencias sólo son las estrellas, donde la quilla es sacudida por remolinos encontrados, las velas desplegadas reciben el furor del viento, los mástiles crujen… y el alma se estremece… ¡Mar adentro!, lejos […]",
+      "it": "“Cristo risorto, come indicano i quattro evangelisti, ci dà il mandato della missione: Come il Padre ha mandato me, anch’io mando voi (Gv 20,21)… Per non sottrarsi all’avventura missionaria, e spingere molti altri verso di essa, bisogna avere qualcosa del poeta, perché i popoli sono stati mossi soltanto dai poeti, e quale poeta più grande di Gesù Cristo!, e quale poesia più grande del suo grido: Prendi il largo, Duc in altum! (Lc 5,4)… È un invito a compiere grandi opere, imprese straordinarie in cui c’è molto di avventura, di vertigine, di pericolo, dove le onde scuotono la barca, l’acqua salata spruzza il volto, la prua si apre il passaggio per la prima volta, dove non ci sono tracce e gli unici riferimenti sono le stelle, dove la chiglia è scossa da vortici contrari, le vele spiegate ricevono il furore del vento, gli alberi scricchiolano… e l’anima trema… Al largo!, lontano dalla […]"
      },
      "year": {
       "first": 2015,
