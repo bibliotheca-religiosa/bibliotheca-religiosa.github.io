@@ -12274,22 +12274,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-formacion-permanente"
+      "es": "directorio-formacion-permanente",
+      "it": "direttorio-formazione-permanente"
      },
      "title": {
-      "es": "Directorio de Formación permanente"
+      "es": "Directorio de Formación permanente",
+      "it": "Direttorio di Formazione permanente"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf",
+      "it": "documenta/pdf/Direttorio-di-Formazione-permanente-IT.pdf"
      },
      "pages": {
-      "es": 40
+      "es": 40,
+      "it": 40
      },
      "cover": {
-      "es": "documenta/img/directorio-formacion-permanente-es.jpg"
+      "es": "documenta/img/directorio-formacion-permanente-es.jpg",
+      "it": "documenta/img/directorio-formacion-permanente-it.jpg"
      },
      "toc": {
       "es": [
@@ -12377,10 +12383,33 @@
         "",
         "Las religiosas"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. Natura della formazione permanente"
+       ],
+       [
+        "",
+        "2. Ragioni della formazione permanente"
+       ],
+       [
+        "",
+        "3. Dimensioni e contenuto della formazione permanente"
+       ],
+       [
+        "",
+        "4. Tempi della formazione permanente"
+       ],
+       [
+        "",
+        "5. Responsabili della formazione permanente"
+       ]
       ]
      },
      "excerpt": {
-      "es": "“Aspiramos a formar para la Iglesia Católica religiosas (…) deseosas de la formación permanente”. El “ansia de crecer”, debe caracterizar nuestras religiosas, a imitación de Cristo, que crecía en sabiduría, edad y gracia (Lc 2,52), convencidas de que es posible donarse en mayor plenitud e intensidad, bajo la acción del Espíritu Santo: “¡Vosotros no solamente tenéis una historia gloriosa que recordar y contar, sino una gran historia que construir! Poned los ojos en el futuro, hacia el que el Espíritu os impulsa para seguir haciendo con vosotros grandes cosas”."
+      "es": "“Aspiramos a formar para la Iglesia Católica religiosas (…) deseosas de la formación permanente”. El “ansia de crecer”, debe caracterizar nuestras religiosas, a imitación de Cristo, que crecía en sabiduría, edad y gracia (Lc 2,52), convencidas de que es posible donarse en mayor plenitud e intensidad, bajo la acción del Espíritu Santo: “¡Vosotros no solamente tenéis una historia gloriosa que recordar y contar, sino una gran historia que construir! Poned los ojos en el futuro, hacia el que el Espíritu os impulsa para seguir haciendo con vosotros grandes cosas”.",
+      "it": "“Aspiriamo a formare per la Chiesa Cattolica religiose (…) desiderose della formazione permanente”. Il “desiderio di crescere” deve caratterizzare le nostre religiose, a imitazione di Cristo, che cresceva in sapienza, età e grazia (Lc 2,52), convinte che è possibile donarsi con maggiore pienezza e intensità, sotto l’azione dello Spirito Santo: “Voi non avete solo una storia gloriosa da ricordare e da raccontare, ma una grande storia da costruire! Guardate al futuro, nel quale lo Spirito vi proietta per fare con voi ancora cose grandi”."
      },
      "year": {
       "first": 2017,
