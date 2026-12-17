@@ -19393,32 +19393,38 @@
      "slug": {
       "es": "praxis-administrativa",
       "it": "prassi-amministrativa",
-      "fr": "praxis-administrative"
+      "fr": "praxis-administrative",
+      "en": "administrative-praxis"
      },
      "title": {
       "es": "Praxis administrativa en el gobierno de la Provincia religiosa",
       "it": "Prassi amministrativa nel governo della Provincia religiosa",
-      "fr": "Praxis administrative dans le gouvernement de la Province religieuse"
+      "fr": "Praxis administrative dans le gouvernement de la Province religieuse",
+      "en": "Administrative Praxis in the Government of the Religious Province"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Praxis-administrativa-en-el-gobierno-de-la-Provincia-religiosa-ES.pdf",
       "it": "documenta/pdf/Prassi-amministrativa-nel-governo-della-Provincia-religiosa-IT.pdf",
-      "fr": "documenta/pdf/Praxis-administrative-dans-le-gouvernement-de-la-Province-religieuse-FR.pdf"
+      "fr": "documenta/pdf/Praxis-administrative-dans-le-gouvernement-de-la-Province-religieuse-FR.pdf",
+      "en": "documenta/pdf/Administrative-Praxis-in-the-Government-of-the-Religious-Province-EN.pdf"
      },
      "pages": {
       "es": 69,
       "it": 63,
-      "fr": 65
+      "fr": 65,
+      "en": 63
      },
      "cover": {
       "es": "documenta/img/praxis-administrativa-es.jpg",
       "it": "documenta/img/praxis-administrativa-it.jpg",
-      "fr": "documenta/img/praxis-administrativa-fr.jpg"
+      "fr": "documenta/img/praxis-administrativa-fr.jpg",
+      "en": "documenta/img/praxis-administrativa-en.jpg"
      },
      "toc": {
       "es": [
@@ -19498,12 +19504,39 @@
         "",
         "Appendice. formulaires"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. The provincial superior and her council"
+       ],
+       [
+        "",
+        "2. Admission to the institute"
+       ],
+       [
+        "",
+        "Annex 1. guidelines for preparing personal reports"
+       ],
+       [
+        "",
+        "Annex 2. delegation by the provincial superior"
+       ],
+       [
+        "",
+        "3. Separation from the institute"
+       ],
+       [
+        "",
+        "Appendix. model forms"
+       ]
       ]
      },
      "excerpt": {
       "es": "En nuestras Constituciones se establece que “con el fin de hacer más fácil y eficaz el régimen del Instituto Servidoras del Señor y de la Virgen de Matará, se establece en el mismo de modo permanente, según las diversas condiciones de personas, lugares y tiempo, divisiones territoriales que se llaman Provincias” (Constituciones, 339).",
       "it": "Nelle nostre Costituzioni si stabilisce che “al fine di rendere più facile ed efficace il regime dell’Istituto Serve del Signore e della Vergine di Matará, si stabiliscono in esso in modo permanente, secondo le diverse condizioni di persone, luoghi e tempi, divisioni territoriali che si chiamano Province” (Costituzioni, 339).",
-      "fr": "Nos Constitutions établissent que « afin de rendre plus facile et plus efficace le régime de l’Institut des Servantes du Seigneur et de la Vierge de Matará, on y établit de manière permanente, selon les diverses conditions des personnes, des lieux et des temps, des divisions territoriales appelées Provinces » (Constitutions, 339)."
+      "fr": "Nos Constitutions établissent que « afin de rendre plus facile et plus efficace le régime de l’Institut des Servantes du Seigneur et de la Vierge de Matará, on y établit de manière permanente, selon les diverses conditions des personnes, des lieux et des temps, des divisions territoriales appelées Provinces » (Constitutions, 339).",
+      "en": "Our Constitutions establish that “to make the government of the Institute of the Servants of the Lord and of the Virgin of Matará easier and more effective, territorial divisions called Provinces are permanently established in it, according to the various conditions of persons, places and time” (Constitutions, 339)."
      },
      "year": {
       "first": 2016,
