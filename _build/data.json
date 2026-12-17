@@ -17943,22 +17943,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-vocaciones"
+      "es": "directorio-vocaciones",
+      "it": "direttorio-vocazioni"
      },
      "title": {
-      "es": "Directorio de Vocaciones"
+      "es": "Directorio de Vocaciones",
+      "it": "Direttorio delle Vocazioni"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf",
+      "it": "documenta/pdf/Direttorio-delle-Vocazioni-IT.pdf"
      },
      "pages": {
-      "es": 48
+      "es": 48,
+      "it": 48
      },
      "cover": {
-      "es": "documenta/img/directorio-vocaciones-es.jpg"
+      "es": "documenta/img/directorio-vocaciones-es.jpg",
+      "it": "documenta/img/directorio-vocaciones-it.jpg"
      },
      "toc": {
       "es": [
@@ -18002,10 +18008,53 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. I chiamati"
+       ],
+       [
+        "",
+        "2. La chiamata in sé"
+       ],
+       [
+        "",
+        "3. Come chiama dio?"
+       ],
+       [
+        "",
+        "4. Astute obiezioni"
+       ],
+       [
+        "",
+        "Inganni che riguardano l’intelligenza"
+       ],
+       [
+        "",
+        "Inganni che riguardano più la volontà"
+       ],
+       [
+        "",
+        "Inganni che riguardano più la sensibilità"
+       ],
+       [
+        "",
+        "5. La perseveranza nella vocazione"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "La abundancia de vocaciones es algo que ha caracterizado a nuestra Familia Religiosa en los primeros años de vida. Hemos de ser conscientes de que es un don gratuito de Dios para nuestros Institutos, y en lo que nos es dado, tenemos que preguntarnos las razones del beneplácito divino, para responder con fidelidad. Pensamos que son:"
+      "es": "La abundancia de vocaciones es algo que ha caracterizado a nuestra Familia Religiosa en los primeros años de vida. Hemos de ser conscientes de que es un don gratuito de Dios para nuestros Institutos, y en lo que nos es dado, tenemos que preguntarnos las razones del beneplácito divino, para responder con fidelidad. Pensamos que son:",
+      "it": "L’abbondanza di vocazioni è qualcosa che ha caratterizzato la nostra Famiglia Religiosa nei primi anni di vita. Dobbiamo essere consapevoli che è un dono gratuito di Dio per i nostri Istituti e, per quanto ci è dato, dobbiamo chiederci le ragioni del beneplacito divino, per rispondere con fedeltà. Pensiamo che siano:"
      },
      "year": {
       "first": 2016,
