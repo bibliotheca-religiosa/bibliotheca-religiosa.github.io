@@ -19099,32 +19099,38 @@
      "slug": {
       "es": "lineamientos-menores",
       "it": "linee-guida-minori",
-      "fr": "lignes-directrices-mineurs"
+      "fr": "lignes-directrices-mineurs",
+      "en": "guidelines-minors"
      },
      "title": {
       "es": "Lineamientos para el trabajo con menores y ante acusaciones",
       "it": "Linee guida per il lavoro con i minori e di fronte alle accuse",
-      "fr": "Lignes directrices pour le travail avec les mineurs et face aux accusations"
+      "fr": "Lignes directrices pour le travail avec les mineurs et face aux accusations",
+      "en": "Guidelines for Work with Minors and in the Face of Accusations"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf",
       "it": "documenta/pdf/Linee-guida-per-il-lavoro-con-i-minori-IT.pdf",
-      "fr": "documenta/pdf/Lignes-directrices-pour-le-travail-avec-les-mineurs-FR.pdf"
+      "fr": "documenta/pdf/Lignes-directrices-pour-le-travail-avec-les-mineurs-FR.pdf",
+      "en": "documenta/pdf/Guidelines-for-Work-with-Minors-EN.pdf"
      },
      "pages": {
       "es": 24,
       "it": 24,
-      "fr": 25
+      "fr": 25,
+      "en": 24
      },
      "cover": {
       "es": "documenta/img/lineamientos-menores-es.jpg",
       "it": "documenta/img/lineamientos-menores-it.jpg",
-      "fr": "documenta/img/lineamientos-menores-fr.jpg"
+      "fr": "documenta/img/lineamientos-menores-fr.jpg",
+      "en": "documenta/img/lineamientos-menores-en.jpg"
      },
      "toc": {
       "es": [
@@ -19180,12 +19186,31 @@
         "",
         "3. Procédure publique"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Preventive guidelines"
+       ],
+       [
+        "",
+        "2. Internal procedure"
+       ],
+       [
+        "",
+        "3. Public procedure"
+       ]
       ]
      },
      "excerpt": {
       "es": "“La Religiosa sobre todo debe ser madre, ya que engendra hijos por la cruz, por la oración, por el celo apostólico, por el ejemplo, por el anuncio”.",
       "it": "“La religiosa soprattutto deve essere madre, poiché genera figli per la croce, per la preghiera, per lo zelo apostolico, per l’esempio, per l’annuncio”.",
-      "fr": "« La religieuse doit être avant tout mère, puisqu’elle engendre des enfants par la croix, par la prière, par le zèle apostolique, par l’exemple, par l’annonce »."
+      "fr": "« La religieuse doit être avant tout mère, puisqu’elle engendre des enfants par la croix, par la prière, par le zèle apostolique, par l’exemple, par l’annonce ».",
+      "en": "“The religious woman must above all be a mother, since she begets children through the cross, through prayer, through apostolic zeal, through example, through proclamation”."
      },
      "year": {
       "first": 2016,
