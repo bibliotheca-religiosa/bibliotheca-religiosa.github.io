@@ -14327,32 +14327,38 @@
      "slug": {
       "es": "directorio-oratorio",
       "it": "direttorio-oratorio",
-      "fr": "directoire-oratoire"
+      "fr": "directoire-oratoire",
+      "en": "directory-oratory"
      },
      "title": {
       "es": "Directorio de Oratorio",
       "it": "Direttorio dell’Oratorio",
-      "fr": "Directoire de l’Oratoire"
+      "fr": "Directoire de l’Oratoire",
+      "en": "Directory of the Oratory"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Oratorio-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Oratorio-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-l-Oratoire-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-l-Oratoire-FR.pdf",
+      "en": "documenta/pdf/Directory-of-the-Oratory-EN.pdf"
      },
      "pages": {
       "es": 61,
       "it": 59,
-      "fr": 61
+      "fr": 61,
+      "en": 60
      },
      "cover": {
       "es": "documenta/img/directorio-oratorio-es.jpg",
       "it": "documenta/img/directorio-oratorio-it.jpg",
-      "fr": "documenta/img/directorio-oratorio-fr.jpg"
+      "fr": "documenta/img/directorio-oratorio-fr.jpg",
+      "en": "documenta/img/directorio-oratorio-en.jpg"
      },
      "toc": {
       "es": [
@@ -14528,12 +14534,71 @@
         "",
         "Bibliographie recommandée pour ceux qui exercent l’apostolat des oratoires"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "The Oratory"
+       ],
+       [
+        "",
+        "1. Nature"
+       ],
+       [
+        "",
+        "2. Importance"
+       ],
+       [
+        "",
+        "3. Purposes of the oratory"
+       ],
+       [
+        "",
+        "4. The environment of the oratory"
+       ],
+       [
+        "",
+        "The foundation: eternal values"
+       ],
+       [
+        "",
+        "The pedagogy of the last things"
+       ],
+       [
+        "",
+        "5. Play in don bosco’s system"
+       ],
+       [
+        "",
+        "6. Qualities of those who work in the oratory"
+       ],
+       [
+        "",
+        "The oratorian spirit"
+       ],
+       [
+        "",
+        "1. Places and times"
+       ],
+       [
+        "",
+        "2. Applications of the oratorian spirit"
+       ],
+       [
+        "",
+        "Recommended bibliography for those who exercise the apostolate of the oratories"
+       ]
       ]
      },
      "excerpt": {
       "es": "Afirman nuestras Constituciones que “sigue siendo muy actual el Oratorio”; se entiende, por lo dicho inmediatamente antes, que se trata del Oratorio “según el espíritu de San Felipe Neri y de San Juan Bosco”. Fue la primera institución educativa de este último y la de mayor importancia apostólica.",
       "it": "Affermano le nostre Costituzioni che “l’Oratorio resta molto attuale”; si intende, da quanto detto immediatamente prima, che si tratta dell’Oratorio “secondo lo spirito di san Filippo Neri e di san Giovanni Bosco”. Fu la prima istituzione educativa di quest’ultimo e quella di maggiore importanza apostolica.",
-      "fr": "Nos Constitutions affirment que « l’Oratoire demeure très actuel » ; on comprend, d’après ce qui est dit immédiatement avant, qu’il s’agit de l’Oratoire « selon l’esprit de saint Philippe Néri et de saint Jean Bosco ». Ce fut la première institution éducative de ce dernier et celle de plus grande importance apostolique."
+      "fr": "Nos Constitutions affirment que « l’Oratoire demeure très actuel » ; on comprend, d’après ce qui est dit immédiatement avant, qu’il s’agit de l’Oratoire « selon l’esprit de saint Philippe Néri et de saint Jean Bosco ». Ce fut la première institution éducative de ce dernier et celle de plus grande importance apostolique.",
+      "en": "Our Constitutions state that “the Oratory remains very timely”; from what is said immediately before, it is understood that this refers to the Oratory “according to the spirit of St. Philip Neri and St. John Bosco”. It was the latter’s first educational institution and the one of greatest apostolic importance."
      },
      "year": {
       "first": 2016,
