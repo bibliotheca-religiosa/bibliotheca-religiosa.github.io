@@ -13880,22 +13880,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-obras-misericordia"
+      "es": "directorio-obras-misericordia",
+      "it": "direttorio-opere-misericordia"
      },
      "title": {
-      "es": "Directorio de Obras de misericordia"
+      "es": "Directorio de Obras de misericordia",
+      "it": "Direttorio delle Opere di misericordia"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf",
+      "it": "documenta/pdf/Direttorio-delle-Opere-di-misericordia-IT.pdf"
      },
      "pages": {
-      "es": 144
+      "es": 144,
+      "it": 141
      },
      "cover": {
-      "es": "documenta/img/directorio-obras-misericordia-es.jpg"
+      "es": "documenta/img/directorio-obras-misericordia-es.jpg",
+      "it": "documenta/img/directorio-obras-misericordia-it.jpg"
      },
      "toc": {
       "es": [
@@ -13979,10 +13985,85 @@
         "",
         "5. Administración y economía"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Dottrina sulla misericordia"
+       ],
+       [
+        "",
+        "2. Le opere di misericordia nelle serve del signore e della vergine di matará"
+       ],
+       [
+        "",
+        "3. Elementi sulla “città della carità”"
+       ],
+       [
+        "",
+        "Appendice 1 altri elementi che possono aiutare"
+       ],
+       [
+        "",
+        "Appendice 2 la chiesa non tributaria è quella che serve cristo"
+       ],
+       [
+        "",
+        "Allegato modello di regolamento per il coordinamento delle opere nella città della carità"
+       ],
+       [
+        "",
+        "Lavoro con gli anziani: sviluppo"
+       ],
+       [
+        "",
+        "Lavoro negli ospedali"
+       ],
+       [
+        "",
+        "Lavoro nelle case per bambini abbandonati"
+       ],
+       [
+        "",
+        "Lavoro nelle case per bambini e giovani disabili"
+       ],
+       [
+        "",
+        "Lavoro negli asili nido"
+       ],
+       [
+        "",
+        "Elementi comuni alle opere di misericordia"
+       ],
+       [
+        "",
+        "1. La comunità delle religiose"
+       ],
+       [
+        "",
+        "2. Il volontariato sociale"
+       ],
+       [
+        "",
+        "3. Il lavoro con il personale laico"
+       ],
+       [
+        "",
+        "4. Aspetto legale"
+       ],
+       [
+        "",
+        "5. Amministrazione ed economia"
+       ]
       ]
      },
      "excerpt": {
-      "es": "**1.* Dios es amor* (1Jn 4,16) y ama todo lo existente, ya que Dios crea todas las cosas por su voluntad, es decir, todo lo que tiene ser es querido por Dios y como amar no es otra cosa que desear el bien a alguien resulta evidente que todas las cosas existen porque Dios las ama."
+      "es": "**1.* Dios es amor* (1Jn 4,16) y ama todo lo existente, ya que Dios crea todas las cosas por su voluntad, es decir, todo lo que tiene ser es querido por Dios y como amar no es otra cosa que desear el bien a alguien resulta evidente que todas las cosas existen porque Dios las ama.",
+      "it": "Dio è amore (1Gv 4,16) e ama tutto ciò che esiste, poiché Dio crea tutte le cose per sua volontà, cioè tutto ciò che ha l’essere è voluto da Dio; e siccome amare non è altro che volere il bene a qualcuno, è evidente che tutte le cose esistono perché Dio le ama."
      },
      "year": {
       "first": 2016,
