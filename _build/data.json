@@ -13883,37 +13883,43 @@
       "es": "directorio-obras-misericordia",
       "it": "direttorio-opere-misericordia",
       "fr": "directoire-oeuvres-misericorde",
-      "en": "directory-works-mercy"
+      "en": "directory-works-mercy",
+      "de": "direktorium-werke-barmherzigkeit"
      },
      "title": {
       "es": "Directorio de Obras de misericordia",
       "it": "Direttorio delle Opere di misericordia",
       "fr": "Directoire des Œuvres de miséricorde",
-      "en": "Directory of Works of Mercy"
+      "en": "Directory of Works of Mercy",
+      "de": "Direktorium der Werke der Barmherzigkeit"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Opere-di-misericordia-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Oeuvres-de-misericorde-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Works-of-Mercy-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Works-of-Mercy-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-Werke-der-Barmherzigkeit-DE.pdf"
      },
      "pages": {
       "es": 144,
       "it": 141,
       "fr": 147,
-      "en": 140
+      "en": 140,
+      "de": 152
      },
      "cover": {
       "es": "documenta/img/directorio-obras-misericordia-es.jpg",
       "it": "documenta/img/directorio-obras-misericordia-it.jpg",
       "fr": "documenta/img/directorio-obras-misericordia-fr.jpg",
-      "en": "documenta/img/directorio-obras-misericordia-en.jpg"
+      "en": "documenta/img/directorio-obras-misericordia-en.jpg",
+      "de": "documenta/img/directorio-obras-misericordia-de.jpg"
      },
      "toc": {
       "es": [
@@ -14219,13 +14225,88 @@
         "",
         "5. Administration and finances"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Lehre über die barmherzigkeit"
+       ],
+       [
+        "",
+        "2. Die werke der barmherzigkeit bei den dienerinnen des herrn und der jungfrau von matará"
+       ],
+       [
+        "",
+        "3. Elemente zur „stadt der liebe“"
+       ],
+       [
+        "",
+        "Anhang 1 weitere elemente, die helfen können"
+       ],
+       [
+        "",
+        "Anhang 2 die kirche, die nicht tributpflichtig ist, ist die, die christus dient"
+       ],
+       [
+        "",
+        "Anhang musterordnung für die koordinierung der werke in der stadt der liebe"
+       ],
+       [
+        "",
+        "Arbeit mit alten menschen: durchführung"
+       ],
+       [
+        "",
+        "Arbeit in krankenhäusern"
+       ],
+       [
+        "",
+        "Arbeit in heimen für verlassene kinder"
+       ],
+       [
+        "",
+        "Arbeit in heimen für kinder und jugendliche mit behinderung"
+       ],
+       [
+        "",
+        "Arbeit in kindertagesstätten"
+       ],
+       [
+        "",
+        "Den werken der barmherzigkeit gemeinsame elemente"
+       ],
+       [
+        "",
+        "1. Die gemeinschaft der ordensfrauen"
+       ],
+       [
+        "",
+        "2. Soziales ehrenamt"
+       ],
+       [
+        "",
+        "3. Arbeit mit dem laienpersonal"
+       ],
+       [
+        "",
+        "4. Rechtlicher aspekt"
+       ],
+       [
+        "",
+        "5. Verwaltung und finanzen"
+       ]
       ]
      },
      "excerpt": {
       "es": "**1.* Dios es amor* (1Jn 4,16) y ama todo lo existente, ya que Dios crea todas las cosas por su voluntad, es decir, todo lo que tiene ser es querido por Dios y como amar no es otra cosa que desear el bien a alguien resulta evidente que todas las cosas existen porque Dios las ama.",
       "it": "Dio è amore (1Gv 4,16) e ama tutto ciò che esiste, poiché Dio crea tutte le cose per sua volontà, cioè tutto ciò che ha l’essere è voluto da Dio; e siccome amare non è altro che volere il bene a qualcuno, è evidente che tutte le cose esistono perché Dio le ama.",
       "fr": "Dieu est amour (1 Jn 4, 16) et il aime tout ce qui existe, car Dieu crée toutes choses par sa volonté, c’est-à-dire que tout ce qui a l’être est voulu par Dieu ; et comme aimer n’est rien d’autre que vouloir du bien à quelqu’un, il est évident que toutes choses existent parce que Dieu les aime.",
-      "en": "God is love (1 Jn 4:16) and He loves all that exists, since God creates all things by His will; that is, everything that has being is willed by God. And since to love is nothing other than to will the good of someone, it is evident that all things exist because God loves them."
+      "en": "God is love (1 Jn 4:16) and He loves all that exists, since God creates all things by His will; that is, everything that has being is willed by God. And since to love is nothing other than to will the good of someone, it is evident that all things exist because God loves them.",
+      "de": "Gott ist die Liebe (1 Joh 4,16), und er liebt alles, was existiert, denn Gott erschafft alle Dinge durch seinen Willen; das heißt, alles, was Sein hat, ist von Gott gewollt. Und da lieben nichts anderes ist, als jemandem das Gute zu wollen, ist offenkundig, dass alle Dinge existieren, weil Gott sie liebt."
      },
      "year": {
       "first": 2016,
