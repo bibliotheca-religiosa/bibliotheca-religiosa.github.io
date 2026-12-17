@@ -19451,27 +19451,45 @@
      "type": "otros",
      "slug": {
       "es": "instruccion-consejo-local",
-      "it": "istruzione-consiglio-locale"
+      "it": "istruzione-consiglio-locale",
+      "fr": "instruction-conseil-local",
+      "en": "instruction-local-council",
+      "de": "instruktion-lokalrat"
      },
      "title": {
       "es": "Instrucción sobre el Consejo Local",
-      "it": "Istruzione sul Consiglio locale"
+      "it": "Istruzione sul Consiglio locale",
+      "fr": "Instruction sur le Conseil local",
+      "en": "Instruction on the Local Council",
+      "de": "Instruktion über den Lokalrat"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": "",
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-el-Consejo-Local-ES.pdf",
-      "it": "documenta/pdf/Istruzione-sul-Consiglio-locale-IT.pdf"
+      "it": "documenta/pdf/Istruzione-sul-Consiglio-locale-IT.pdf",
+      "fr": "documenta/pdf/Instruction-sur-le-Conseil-local-FR.pdf",
+      "en": "documenta/pdf/Instruction-on-the-Local-Council-EN.pdf",
+      "de": "documenta/pdf/Instruktion-ueber-den-Lokalrat-DE.pdf"
      },
      "pages": {
       "es": 15,
-      "it": 15
+      "it": 15,
+      "fr": 15,
+      "en": 15,
+      "de": 16
      },
      "cover": {
       "es": "documenta/img/instruccion-consejo-local-es.jpg",
-      "it": "documenta/img/instruccion-consejo-local-it.jpg"
+      "it": "documenta/img/instruccion-consejo-local-it.jpg",
+      "fr": "documenta/img/instruccion-consejo-local-fr.jpg",
+      "en": "documenta/img/instruccion-consejo-local-en.jpg",
+      "de": "documenta/img/instruccion-consejo-local-de.jpg"
      },
      "toc": {
       "es": [
@@ -19529,11 +19547,56 @@
         "",
         "3. Le funzioni del consiglio locale"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. La raison d’être du conseil local"
+       ],
+       [
+        "",
+        "2. Les membres du conseil local"
+       ],
+       [
+        "",
+        "3. Les fonctions du conseil local"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "1. The reason for the local council"
+       ],
+       [
+        "",
+        "2. The members of the local council"
+       ],
+       [
+        "",
+        "3. The functions of the local council"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Der grund für den lokalrat"
+       ],
+       [
+        "",
+        "2. Die mitglieder des lokalrates"
+       ],
+       [
+        "",
+        "3. Die aufgaben des lokalrates"
+       ]
       ]
      },
      "excerpt": {
       "es": "El Código de Derecho Canónico, al mismo tiempo que reivindica el rol específico del Superior, reclama también la responsabilidad de todos los miembros a la vida del Instituto y a la participación.",
-      "it": "Il Codice di Diritto Canonico, mentre rivendica il ruolo specifico del Superiore, richiama anche la responsabilità di tutti i membri nella vita dell’Istituto e la loro partecipazione."
+      "it": "Il Codice di Diritto Canonico, mentre rivendica il ruolo specifico del Superiore, richiama anche la responsabilità di tutti i membri nella vita dell’Istituto e la loro partecipazione.",
+      "fr": "Le Code de droit canonique, tout en affirmant le rôle spécifique du Supérieur, fait appel aussi à la responsabilité de tous les membres dans la vie de l’Institut et à leur participation.",
+      "en": "The Code of Canon Law, while affirming the specific role of the Superior, also calls for the responsibility of all members in the life of the Institute and for their participation.",
+      "de": "Der Codex des kanonischen Rechtes betont die besondere Rolle des Oberen und fordert zugleich die Verantwortung aller Mitglieder für das Leben des Instituts und ihre Beteiligung ein."
      },
      "year": {
       "first": 2016,
