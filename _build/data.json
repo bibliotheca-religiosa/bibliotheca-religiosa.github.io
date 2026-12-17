@@ -14683,27 +14683,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-parroquias",
-      "it": "direttorio-parrocchie"
+      "it": "direttorio-parrocchie",
+      "fr": "directoire-paroisses"
      },
      "title": {
       "es": "Directorio de Parroquias",
-      "it": "Direttorio delle Parrocchie"
+      "it": "Direttorio delle Parrocchie",
+      "fr": "Directoire des Paroisses"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
-      "it": "documenta/pdf/Direttorio-delle-Parrocchie-IT.pdf"
+      "it": "documenta/pdf/Direttorio-delle-Parrocchie-IT.pdf",
+      "fr": "documenta/pdf/Directoire-des-Paroisses-FR.pdf"
      },
      "pages": {
       "es": 54,
-      "it": 53
+      "it": 53,
+      "fr": 54
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
-      "it": "documenta/img/directorio-parroquias-it.jpg"
+      "it": "documenta/img/directorio-parroquias-it.jpg",
+      "fr": "documenta/img/directorio-parroquias-fr.jpg"
      },
      "toc": {
       "es": [
@@ -14969,11 +14975,138 @@
         "",
         "Allegato 2. possibile guida da tenere presente per il lavoro delle SSVM in una parrocchia"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. La vie religieuse dans la paroisse"
+       ],
+       [
+        "",
+        "A. gouvernement"
+       ],
+       [
+        "",
+        "B. les sujettes"
+       ],
+       [
+        "",
+        "Construire la communauté"
+       ],
+       [
+        "",
+        "2. La vie pastorale"
+       ],
+       [
+        "",
+        "Tout travail paroissial doit être informé par l’esprit religieux"
+       ],
+       [
+        "",
+        "Il doit jaillir de l’union avec dieu et y conduire"
+       ],
+       [
+        "",
+        "Il doit être accompli en union avec l’église"
+       ],
+       [
+        "",
+        "La pratique pastorale"
+       ],
+       [
+        "",
+        "3. Les âmes qui nous sont confiées"
+       ],
+       [
+        "",
+        "L’enfant"
+       ],
+       [
+        "",
+        "Le jeune"
+       ],
+       [
+        "",
+        "Les adultes"
+       ],
+       [
+        "",
+        "Les personnes âgées"
+       ],
+       [
+        "",
+        "Les vocations à la vie consacrée"
+       ],
+       [
+        "",
+        "Les époux"
+       ],
+       [
+        "",
+        "Les riches et les pauvres"
+       ],
+       [
+        "",
+        "Les savants et les ignorants"
+       ],
+       [
+        "",
+        "Les professionnels"
+       ],
+       [
+        "",
+        "Les travailleurs en général"
+       ],
+       [
+        "",
+        "Les détenus"
+       ],
+       [
+        "",
+        "Les malades"
+       ],
+       [
+        "",
+        "Les pécheurs"
+       ],
+       [
+        "",
+        "Les innocents"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Annexe 1. la paroisse religieuse"
+       ],
+       [
+        "",
+        "Entente entre les évêques et les supérieurs dans l’organisation de l’apostolat des religieux"
+       ],
+       [
+        "",
+        "Coopération dans l’action apostolique sous la conduite de l’évêque (CIC, can. 680)"
+       ],
+       [
+        "",
+        "Confier des œuvres et conférer des offices (CIC, cann. 681 et 682)"
+       ],
+       [
+        "",
+        "Annexe 2. guide possible à prendre en compte pour le travail des SSVM dans une paroisse"
+       ]
       ]
      },
      "excerpt": {
       "es": "En el número 173 de las Constituciones se lee: “Atendiendo a los pedidos de Obispos, podrá aceptarse la ayuda en parroquias, preferentemente en zonas misioneras o más necesitadas”.",
-      "it": "Al numero 173 delle Costituzioni si legge: “Rispondendo alle richieste dei Vescovi, si potrà accettare l’aiuto nelle parrocchie, preferibilmente in zone missionarie o più bisognose”."
+      "it": "Al numero 173 delle Costituzioni si legge: “Rispondendo alle richieste dei Vescovi, si potrà accettare l’aiuto nelle parrocchie, preferibilmente in zone missionarie o più bisognose”.",
+      "fr": "Au numéro 173 des Constitutions, on lit : « Pour répondre aux demandes des Évêques, on pourra accepter l’aide dans des paroisses, de préférence dans des zones missionnaires ou plus nécessiteuses »."
      },
      "year": {
       "first": 2016,
