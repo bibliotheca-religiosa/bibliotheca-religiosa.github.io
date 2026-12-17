@@ -5475,27 +5475,33 @@
      "orig": "es",
      "slug": {
       "es": "libertad-y-consagracion",
-      "it": "liberta-e-consacrazione"
+      "it": "liberta-e-consacrazione",
+      "fr": "liberte-et-consecration"
      },
      "title": {
       "es": "Libertad y consagración",
-      "it": "Libertà e consacrazione"
+      "it": "Libertà e consacrazione",
+      "fr": "Liberté et consécration"
      },
      "subtitle": {
       "es": "Raíces protestantes de la crisis de la vida religiosa",
-      "it": "Radici protestanti della crisi della vita religiosa"
+      "it": "Radici protestanti della crisi della vita religiosa",
+      "fr": "Racines protestantes de la crise de la vie religieuse"
      },
      "pdf": {
       "es": "opuscula/pdf/Libertad-y-consagracion-ES.pdf",
-      "it": "opuscula/pdf/Liberta-e-consacrazione-IT.pdf"
+      "it": "opuscula/pdf/Liberta-e-consacrazione-IT.pdf",
+      "fr": "opuscula/pdf/Liberte-et-consecration-FR.pdf"
      },
      "pages": {
       "es": 106,
-      "it": 106
+      "it": 106,
+      "fr": 110
      },
      "cover": {
       "es": "opuscula/img/xii-es.jpg",
-      "it": "opuscula/img/xii-it.jpg"
+      "it": "opuscula/img/xii-it.jpg",
+      "fr": "opuscula/img/xii-fr.jpg"
      },
      "toc": {
       "es": [
@@ -5981,11 +5987,254 @@
         "",
         "Indice analitico"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Sigles et abréviations"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "sub",
+        "Pourquoi revenir à Luther"
+       ],
+       [
+        "sub",
+        "La thèse"
+       ],
+       [
+        "sub",
+        "Méthode et sources"
+       ],
+       [
+        "sub",
+        "Plan de l’opuscule"
+       ],
+       [
+        "",
+        "Chapitre 1. Le frère qui se retourna contre son état"
+       ],
+       [
+        "sub",
+        "1.1. La vie religieuse à la fin du XVᵉ siècle"
+       ],
+       [
+        "sub",
+        "1.2. Frère Martin : vocation et crise"
+       ],
+       [
+        "sub",
+        "1.3. Contre l’Observance"
+       ],
+       [
+        "sub",
+        "1.4. Worms et la Wartburg : le <i>Jugement sur les vœux</i>"
+       ],
+       [
+        "sub",
+        "1.5. L’exode de 1522 et le mariage"
+       ],
+       [
+        "sub",
+        "1.6. Bilan : supprimer, non réformer"
+       ],
+       [
+        "",
+        "Chapitre 2. Les racines : la foi seule, l’Écriture seule et l’Église invisible"
+       ],
+       [
+        "sub",
+        "2.1. Ockham : la liberté d’indifférence et le volontarisme"
+       ],
+       [
+        "sub",
+        "2.2. La foi seule : justice imputée et justice infuse"
+       ],
+       [
+        "sub",
+        "2.3. La croix : satisfaction du Christ et lecture pénale"
+       ],
+       [
+        "sub",
+        "2.4. L’Écriture seule : l’autorité passe à l’interprète"
+       ],
+       [
+        "sub",
+        "2.5. Une Église sans médiation"
+       ],
+       [
+        "sub",
+        "2.6. Ce qui en découle pour la vie religieuse"
+       ],
+       [
+        "",
+        "Chapitre 3. Les arguments du <i>Jugement sur les vœux monastiques</i>"
+       ],
+       [
+        "sub",
+        "3.1. L’occasion de l’écrit et la lettre au père"
+       ],
+       [
+        "sub",
+        "3.2. Première partie : les vœux contre la Parole de Dieu"
+       ],
+       [
+        "sub",
+        "3.3. Deuxième partie : les vœux contre la foi"
+       ],
+       [
+        "sub",
+        "3.4. Troisième partie : les vœux contre la liberté évangélique"
+       ],
+       [
+        "sub",
+        "3.5. Quatrième partie : les vœux contre les commandements de Dieu"
+       ],
+       [
+        "sub",
+        "3.6. Cinquième partie : la vie monastique contre la raison, et conclusion de l’écrit"
+       ],
+       [
+        "sub",
+        "3.7. Observations : ce que Luther concède et ce qu’il rejette"
+       ],
+       [
+        "",
+        "Chapitre 4. Les vœux face à la doctrine catholique"
+       ],
+       [
+        "sub",
+        "4.1. La position de Luther : la cible est le vœu"
+       ],
+       [
+        "sub",
+        "4.2. Premier argument : les vœux contre la Parole de Dieu"
+       ],
+       [
+        "sub",
+        "4.3. Deuxième argument : les vœux contre la foi"
+       ],
+       [
+        "sub",
+        "4.4. Troisième argument : les vœux contre la liberté évangélique"
+       ],
+       [
+        "sub",
+        "4.5. Quatrième argument : les vœux contre les commandements et la charité"
+       ],
+       [
+        "sub",
+        "4.6. Cinquième argument : la vie monastique contre la raison"
+       ],
+       [
+        "sub",
+        "4.7. Le fond ecclésiologique et bilan du chapitre"
+       ],
+       [
+        "",
+        "Chapitre 5. La vie religieuse appartient à l’Église"
+       ],
+       [
+        "sub",
+        "5.1. L’ecclésiologie de Luther et la place du vœu"
+       ],
+       [
+        "sub",
+        "5.2. L’état religieux est un état dans l’Église : saint Thomas"
+       ],
+       [
+        "sub",
+        "5.3. L’Église reçoit les vœux"
+       ],
+       [
+        "sub",
+        "5.4. L’Église défend l’état religieux : de Guillaume de Saint-Amour à Pistoie"
+       ],
+       [
+        "sub",
+        "5.5. Un état qui ne peut manquer à l’Église"
+       ],
+       [
+        "sub",
+        "5.6. Communion et médiation"
+       ],
+       [
+        "sub",
+        "5.7. Bilan du chapitre"
+       ],
+       [
+        "",
+        "Chapitre 6. De Luther à la crise postconciliaire"
+       ],
+       [
+        "sub",
+        "6.1. La question et la méthode"
+       ],
+       [
+        "sub",
+        "6.2. La répugnance pour les intermédiaires : du protestantisme à l’américanisme"
+       ],
+       [
+        "sub",
+        "6.3. La liberté sans fondement"
+       ],
+       [
+        "sub",
+        "6.4. Le Concile et sa réception"
+       ],
+       [
+        "sub",
+        "6.5. Le Code de 1983 et l’« appiattimento »"
+       ],
+       [
+        "sub",
+        "6.6. La réception expresse de Luther : <i>CONFER</i> 2017"
+       ],
+       [
+        "sub",
+        "6.7. La réponse du Magistère : obéissance et liberté"
+       ],
+       [
+        "sub",
+        "6.8. Bilan : ce que l’on peut affirmer et ce que l’on ne peut pas affirmer"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "sub",
+        "Ce qui a été montré"
+       ],
+       [
+        "sub",
+        "Retrouver l’état religieux et son ecclésialité"
+       ],
+       [
+        "sub",
+        "Lire le Concile dans la continuité"
+       ],
+       [
+        "sub",
+        "Pour la formation"
+       ],
+       [
+        "",
+        "Index des auteurs"
+       ],
+       [
+        "",
+        "Index des matières"
+       ]
       ]
      },
      "excerpt": {
       "es": "En noviembre de 1521, desde el castillo de Wartburg, Martín Lutero dedicó a su padre un libro titulado Juicio sobre los votos monásticos. En la carta que lo encabeza se describía a sí mismo con una fórmula que resume el libro: «ahora soy monje y al mismo tiempo no lo soy; soy una nueva criatura, no del papa, sino de Cristo». El libro sostenía que los votos monásticos eran contrarios a la palabra de Dios, a la fe, a la libertad cristiana, a los mandamientos y a la razón, y concluía que debían «evitarse y suprimirse por completo». En 1522 los agustinos de Wittenberg dejaron a la conciencia de cada uno salir del convento, y salieron en gran número; en el norte de Alemania, escribe Sáenz, apenas quedó algún monasterio benedictino (cap. 1.5).",
-      "it": "Nel novembre del 1521, dal castello della Wartburg, Martin Lutero dedicò a suo padre un libro intitolato Giudizio sui voti monastici. Nella lettera che lo apre descriveva se stesso con una formula che riassume il libro: «ora sono monaco e al tempo stesso non lo sono; sono una nuova creatura, non del papa, ma di Cristo». Il libro sosteneva che i voti monastici erano contrari alla parola di Dio, alla fede, alla libertà cristiana, ai comandamenti e alla ragione, e concludeva che dovevano «essere evitati e soppressi del tutto». Nel 1522 gli agostiniani di Wittenberg lasciarono alla coscienza di ciascuno l’uscita dal convento, e uscirono in gran numero; nel nord della Germania, scrive Sáenz, rimase appena qualche monastero benedettino (cap. 1.5)."
+      "it": "Nel novembre del 1521, dal castello della Wartburg, Martin Lutero dedicò a suo padre un libro intitolato Giudizio sui voti monastici. Nella lettera che lo apre descriveva se stesso con una formula che riassume il libro: «ora sono monaco e al tempo stesso non lo sono; sono una nuova creatura, non del papa, ma di Cristo». Il libro sosteneva che i voti monastici erano contrari alla parola di Dio, alla fede, alla libertà cristiana, ai comandamenti e alla ragione, e concludeva che dovevano «essere evitati e soppressi del tutto». Nel 1522 gli agostiniani di Wittenberg lasciarono alla coscienza di ciascuno l’uscita dal convento, e uscirono in gran numero; nel nord della Germania, scrive Sáenz, rimase appena qualche monastero benedettino (cap. 1.5).",
+      "fr": "En novembre 1521, depuis le château de la Wartburg, Martin Luther dédia à son père un livre intitulé Jugement sur les vœux monastiques. Dans la lettre qui l’ouvre, il se décrivait lui-même par une formule qui résume le livre : « maintenant je suis moine et en même temps je ne le suis pas ; je suis une créature nouvelle, non du pape, mais du Christ ». Le livre soutenait que les vœux monastiques étaient contraires à la parole de Dieu, à la foi, à la liberté chrétienne, aux commandements et à la raison, et concluait qu’il fallait « les éviter et les supprimer entièrement ». En 1522, les augustins de Wittenberg laissèrent chacun libre en conscience de quitter le couvent, et ils sortirent en grand nombre ; dans le nord de l’Allemagne, écrit Sáenz, il resta à peine quelque monastère bénédictin (chap. 1.5)."
      },
      "about": {
       "es": [
