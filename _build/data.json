@@ -18682,22 +18682,28 @@
      "orig": "es",
      "type": "reglamentos",
      "slug": {
-      "es": "reglamento-medios-comunicacion"
+      "es": "reglamento-medios-comunicacion",
+      "it": "regolamento-mezzi-comunicazione"
      },
      "title": {
-      "es": "Reglamento para el uso de los medios de comunicación"
+      "es": "Reglamento para el uso de los medios de comunicación",
+      "it": "Regolamento per l’uso dei mezzi di comunicazione"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf"
+      "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf",
+      "it": "documenta/pdf/Regolamento-per-l-uso-dei-mezzi-di-comunicazione-IT.pdf"
      },
      "pages": {
-      "es": 20
+      "es": 20,
+      "it": 19
      },
      "cover": {
-      "es": "documenta/img/reglamento-medios-comunicacion-es.jpg"
+      "es": "documenta/img/reglamento-medios-comunicacion-es.jpg",
+      "it": "documenta/img/reglamento-medios-comunicacion-it.jpg"
      },
      "toc": {
       "es": [
@@ -18709,10 +18715,21 @@
         "",
         "Parte normativa"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Parte dottrinale"
+       ],
+       [
+        "",
+        "Parte normativa"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El progreso de la tecnología influye profundamente en la sociedad de nuestros días al ofrecer constantemente nuevos instrumentos que poco a poco van modificando el modo de trabajar, la mentalidad, los pasatiempos, en una palabra, las costumbres. Este progreso es particularmente notable en la tecnología electrónica que va poniendo a disposición de la sociedad medios de comunicación cada vez más potentes y universales. La vida religiosa no está exenta del influjo de estos avances tecnológicos, que pueden ciertamente influir en el modo de vida y en los criterios de pensamiento dentro de las comunidades."
+      "es": "El progreso de la tecnología influye profundamente en la sociedad de nuestros días al ofrecer constantemente nuevos instrumentos que poco a poco van modificando el modo de trabajar, la mentalidad, los pasatiempos, en una palabra, las costumbres. Este progreso es particularmente notable en la tecnología electrónica que va poniendo a disposición de la sociedad medios de comunicación cada vez más potentes y universales. La vida religiosa no está exenta del influjo de estos avances tecnológicos, que pueden ciertamente influir en el modo de vida y en los criterios de pensamiento dentro de las comunidades.",
+      "it": "Il progresso della tecnologia influisce profondamente sulla società dei nostri giorni, offrendo costantemente nuovi strumenti che a poco a poco vanno modificando il modo di lavorare, la mentalità, i passatempi, in una parola, i costumi. Questo progresso è particolarmente notevole nella tecnologia elettronica, che mette a disposizione della società mezzi di comunicazione sempre più potenti e universali. La vita religiosa non è esente dall’influsso di questi progressi tecnologici, che possono certamente influire sul modo di vivere e sui criteri di pensiero all’interno delle comunità."
      },
      "year": {
       "first": 2016,
