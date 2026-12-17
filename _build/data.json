@@ -15392,27 +15392,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-rama-oriental",
-      "it": "direttorio-ramo-orientale"
+      "it": "direttorio-ramo-orientale",
+      "fr": "directoire-branche-orientale"
      },
      "title": {
       "es": "Directorio de la Rama oriental",
-      "it": "Direttorio del Ramo orientale"
+      "it": "Direttorio del Ramo orientale",
+      "fr": "Directoire de la Branche orientale"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-la-Rama-oriental-ES.pdf",
-      "it": "documenta/pdf/Direttorio-del-Ramo-orientale-IT.pdf"
+      "it": "documenta/pdf/Direttorio-del-Ramo-orientale-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-la-Branche-orientale-FR.pdf"
      },
      "pages": {
       "es": 83,
-      "it": 81
+      "it": 81,
+      "fr": 84
      },
      "cover": {
       "es": "documenta/img/directorio-rama-oriental-es.jpg",
-      "it": "documenta/img/directorio-rama-oriental-it.jpg"
+      "it": "documenta/img/directorio-rama-oriental-it.jpg",
+      "fr": "documenta/img/directorio-rama-oriental-fr.jpg"
      },
      "toc": {
       "es": [
@@ -15942,11 +15948,282 @@
         "",
         "Rapporti con gli esarchi"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Note"
+       ],
+       [
+        "",
+        "Organisation des églises catholiques orientales"
+       ],
+       [
+        "",
+        "Églises patriarcales"
+       ],
+       [
+        "",
+        "Églises archiépiscopales majeures"
+       ],
+       [
+        "",
+        "Églises métropolitaines sui iuris"
+       ],
+       [
+        "",
+        "Autres Églises orientales sui iuris"
+       ],
+       [
+        "",
+        "Églises ayant une hiérarchie propre"
+       ],
+       [
+        "",
+        "Églises sans hiérarchie propre"
+       ],
+       [
+        "",
+        "Aperçu historique de quelques unions avec le Pontife Romain"
+       ],
+       [
+        "",
+        "Concile de lyon"
+       ],
+       [
+        "",
+        "Concile de florence"
+       ],
+       [
+        "",
+        "Union de brest"
+       ],
+       [
+        "",
+        "Union d’oujhorod"
+       ],
+       [
+        "",
+        "L’union de l’église copte"
+       ],
+       [
+        "",
+        "Liturgie, rites et Églises"
+       ],
+       [
+        "",
+        "Origine des rites"
+       ],
+       [
+        "",
+        "Origine des Églises"
+       ],
+       [
+        "",
+        "Différents rites et Églises catholiques orientales"
+       ],
+       [
+        "",
+        "Rites d’Antioche"
+       ],
+       [
+        "",
+        "Rite syriaque occidental"
+       ],
+       [
+        "",
+        "Rite syriaque oriental"
+       ],
+       [
+        "",
+        "Rites byzantins"
+       ],
+       [
+        "",
+        "Rite arménien"
+       ],
+       [
+        "",
+        "Rite byzantin"
+       ],
+       [
+        "",
+        "Rites alexandrins"
+       ],
+       [
+        "",
+        "Liturgie copte"
+       ],
+       [
+        "",
+        "Liturgie byzantine"
+       ],
+       [
+        "",
+        "Évangélisation colossale des saints Cyrille et Méthode"
+       ],
+       [
+        "",
+        "Liturgie maronite"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Principes théologiques"
+       ],
+       [
+        "",
+        "2. Discipline canonique et culte liturgique"
+       ],
+       [
+        "",
+        "Inscriptions"
+       ],
+       [
+        "",
+        "Observance des rites"
+       ],
+       [
+        "",
+        "Conservation et estime du rite propre"
+       ],
+       [
+        "",
+        "Condition juridique"
+       ],
+       [
+        "",
+        "Érection-suppression"
+       ],
+       [
+        "",
+        "Supérieurs majeurs et hiérarques du lieu"
+       ],
+       [
+        "",
+        "Maisons de vie contemplative"
+       ],
+       [
+        "",
+        "Des maisons de formation"
+       ],
+       [
+        "",
+        "Aspirantats"
+       ],
+       [
+        "",
+        "Postulat"
+       ],
+       [
+        "",
+        "Noviciats"
+       ],
+       [
+        "",
+        "Studentat"
+       ],
+       [
+        "",
+        "Importance de l’étude de saint Thomas pour la formation selon le Cardinal Slipyj"
+       ],
+       [
+        "",
+        "Formation permanente des religieuses de l’Église orientale"
+       ],
+       [
+        "",
+        "Profession religieuse"
+       ],
+       [
+        "",
+        "Vœux publics"
+       ],
+       [
+        "",
+        "Profession temporaire"
+       ],
+       [
+        "",
+        "Profession perpétuelle"
+       ],
+       [
+        "",
+        "Clôture"
+       ],
+       [
+        "",
+        "Habit religieux"
+       ],
+       [
+        "",
+        "Passage"
+       ],
+       [
+        "",
+        "Exclaustration et sortie"
+       ],
+       [
+        "",
+        "Renvoi de l’institut"
+       ],
+       [
+        "",
+        "3. Aspects pastoraux et discipline sacramentelle"
+       ],
+       [
+        "",
+        "Contrats"
+       ],
+       [
+        "",
+        "Charisme propre"
+       ],
+       [
+        "",
+        "Choix des ministères"
+       ],
+       [
+        "",
+        "Des baptisés non catholiques qui parviennent à la pleine communion avec l’église catholique"
+       ],
+       [
+        "",
+        "Les grandes migrations : fidèles orientaux confiés au soin pastoral de curés latins"
+       ],
+       [
+        "",
+        "Apostolats auprès des fidèles latins dans les territoires orientaux"
+       ],
+       [
+        "",
+        "Apostolats auprès des fidèles orientaux dans les territoires latins"
+       ],
+       [
+        "",
+        "Relations avec les patriarches et archevêques majeurs"
+       ],
+       [
+        "",
+        "Relations avec les métropolites sui iuris"
+       ],
+       [
+        "",
+        "Relations avec les évêques éparchiaux"
+       ],
+       [
+        "",
+        "Relations avec les exarques"
+       ]
       ]
      },
      "excerpt": {
       "es": "Este Directorio consta de un largo preámbulo que no forma parte propiamente de la normativa, pero que es importante para entender el mundo oriental.",
-      "it": "Questo Direttorio comprende un lungo preambolo che non fa parte propriamente della normativa, ma che è importante per comprendere il mondo orientale."
+      "it": "Questo Direttorio comprende un lungo preambolo che non fa parte propriamente della normativa, ma che è importante per comprendere il mondo orientale.",
+      "fr": "Ce Directoire comprend un long préambule qui ne fait pas proprement partie de la normative, mais qui est important pour comprendre le monde oriental."
      },
      "year": {
       "first": 2016,
