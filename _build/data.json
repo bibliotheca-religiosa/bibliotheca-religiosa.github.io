@@ -13881,27 +13881,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-obras-misericordia",
-      "it": "direttorio-opere-misericordia"
+      "it": "direttorio-opere-misericordia",
+      "fr": "directoire-oeuvres-misericorde"
      },
      "title": {
       "es": "Directorio de Obras de misericordia",
-      "it": "Direttorio delle Opere di misericordia"
+      "it": "Direttorio delle Opere di misericordia",
+      "fr": "Directoire des Œuvres de miséricorde"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf",
-      "it": "documenta/pdf/Direttorio-delle-Opere-di-misericordia-IT.pdf"
+      "it": "documenta/pdf/Direttorio-delle-Opere-di-misericordia-IT.pdf",
+      "fr": "documenta/pdf/Directoire-des-Oeuvres-de-misericorde-FR.pdf"
      },
      "pages": {
       "es": 144,
-      "it": 141
+      "it": 141,
+      "fr": 147
      },
      "cover": {
       "es": "documenta/img/directorio-obras-misericordia-es.jpg",
-      "it": "documenta/img/directorio-obras-misericordia-it.jpg"
+      "it": "documenta/img/directorio-obras-misericordia-it.jpg",
+      "fr": "documenta/img/directorio-obras-misericordia-fr.jpg"
      },
      "toc": {
       "es": [
@@ -14059,11 +14065,86 @@
         "",
         "5. Amministrazione ed economia"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Doctrine sur la miséricorde"
+       ],
+       [
+        "",
+        "2. Les œuvres de miséricorde chez les servantes du seigneur et de la vierge de matará"
+       ],
+       [
+        "",
+        "3. Éléments sur la « cité de la charité »"
+       ],
+       [
+        "",
+        "Appendice 1 autres éléments qui peuvent aider"
+       ],
+       [
+        "",
+        "Appendice 2 l’église non tributaire est celle qui sert le christ"
+       ],
+       [
+        "",
+        "Annexe modèle de règlement pour la coordination des œuvres dans la cité de la charité"
+       ],
+       [
+        "",
+        "Travail avec les personnes âgées : développement"
+       ],
+       [
+        "",
+        "Travail dans les hôpitaux"
+       ],
+       [
+        "",
+        "Travail dans les foyers pour enfants abandonnés"
+       ],
+       [
+        "",
+        "Travail dans les maisons pour enfants et jeunes handicapés"
+       ],
+       [
+        "",
+        "Travail dans les crèches"
+       ],
+       [
+        "",
+        "Éléments communs aux œuvres de miséricorde"
+       ],
+       [
+        "",
+        "1. La communauté des religieuses"
+       ],
+       [
+        "",
+        "2. Le bénévolat social"
+       ],
+       [
+        "",
+        "3. Le travail avec le personnel laïc"
+       ],
+       [
+        "",
+        "4. Aspect légal"
+       ],
+       [
+        "",
+        "5. Administration et économie"
+       ]
       ]
      },
      "excerpt": {
       "es": "**1.* Dios es amor* (1Jn 4,16) y ama todo lo existente, ya que Dios crea todas las cosas por su voluntad, es decir, todo lo que tiene ser es querido por Dios y como amar no es otra cosa que desear el bien a alguien resulta evidente que todas las cosas existen porque Dios las ama.",
-      "it": "Dio è amore (1Gv 4,16) e ama tutto ciò che esiste, poiché Dio crea tutte le cose per sua volontà, cioè tutto ciò che ha l’essere è voluto da Dio; e siccome amare non è altro che volere il bene a qualcuno, è evidente che tutte le cose esistono perché Dio le ama."
+      "it": "Dio è amore (1Gv 4,16) e ama tutto ciò che esiste, poiché Dio crea tutte le cose per sua volontà, cioè tutto ciò che ha l’essere è voluto da Dio; e siccome amare non è altro che volere il bene a qualcuno, è evidente che tutte le cose esistono perché Dio le ama.",
+      "fr": "Dieu est amour (1 Jn 4, 16) et il aime tout ce qui existe, car Dieu crée toutes choses par sa volonté, c’est-à-dire que tout ce qui a l’être est voulu par Dieu ; et comme aimer n’est rien d’autre que vouloir du bien à quelqu’un, il est évident que toutes choses existent parce que Dieu les aime."
      },
      "year": {
       "first": 2016,
