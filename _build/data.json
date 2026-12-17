@@ -18220,22 +18220,28 @@
      "orig": "es",
      "type": "reglamentos",
      "slug": {
-      "es": "reglamento-administracion"
+      "es": "reglamento-administracion",
+      "it": "regolamento-amministrazione"
      },
      "title": {
-      "es": "Reglamento de Administración"
+      "es": "Reglamento de Administración",
+      "it": "Regolamento di Amministrazione"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Reglamento-de-Administracion-ES.pdf"
+      "es": "documenta/pdf/Reglamento-de-Administracion-ES.pdf",
+      "it": "documenta/pdf/Regolamento-di-Amministrazione-IT.pdf"
      },
      "pages": {
-      "es": 28
+      "es": 28,
+      "it": 28
      },
      "cover": {
-      "es": "documenta/img/reglamento-administracion-es.jpg"
+      "es": "documenta/img/reglamento-administracion-es.jpg",
+      "it": "documenta/img/reglamento-administracion-it.jpg"
      },
      "toc": {
       "es": [
@@ -18279,10 +18285,53 @@
         "",
         "Anexo 2 protocolo para construcciones"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Modo di vivere la povertà"
+       ],
+       [
+        "",
+        "2. Amministrazione dei beni"
+       ],
+       [
+        "",
+        "3. I rendiconti economici"
+       ],
+       [
+        "",
+        "4. Atti amministrativi"
+       ],
+       [
+        "",
+        "5. Documentazione"
+       ],
+       [
+        "",
+        "6. Decima"
+       ],
+       [
+        "",
+        "7. Benefattori"
+       ],
+       [
+        "",
+        "Allegati con possibili modelli di: rinuncia ai beni, testamento, cessione dell’amministrazione e dichiarazione"
+       ],
+       [
+        "",
+        "Allegato 2. protocollo per le costruzioni"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En el número 68 de nuestras Constituciones se dice que aspiramos a vivir más intensamente el cuarto grado de pobreza, es decir desprendiéndonos de todo, no sólo de los bienes materiales sino de todo cuanto no sea el mismo Dios. De modo que queremos vivir la perfecta pobreza, cada uno y todos como Congregación. Es importante resaltar el modo como, de hecho, nosotros vivimos la pobreza. Antiguamente las abadías y monasterios tenían en su poder grandes campos y propiedades de cuya renta vivían. Las órdenes mendicantes revolucionaron este aspecto, y abandonando estas propiedades vivían de la limosna de los fieles. Tal género de vida despertó la simpatía de los cristianos conquistando para Cristo muchas almas y suscitando gran admiración. Pero también como siempre ocurre despertó la envidia de muchos otros, de modo que estas órdenes que nacían fueron atacadas principalmente en el modo como […]"
+      "es": "En el número 68 de nuestras Constituciones se dice que aspiramos a vivir más intensamente el cuarto grado de pobreza, es decir desprendiéndonos de todo, no sólo de los bienes materiales sino de todo cuanto no sea el mismo Dios. De modo que queremos vivir la perfecta pobreza, cada uno y todos como Congregación. Es importante resaltar el modo como, de hecho, nosotros vivimos la pobreza. Antiguamente las abadías y monasterios tenían en su poder grandes campos y propiedades de cuya renta vivían. Las órdenes mendicantes revolucionaron este aspecto, y abandonando estas propiedades vivían de la limosna de los fieles. Tal género de vida despertó la simpatía de los cristianos conquistando para Cristo muchas almas y suscitando gran admiración. Pero también como siempre ocurre despertó la envidia de muchos otros, de modo que estas órdenes que nacían fueron atacadas principalmente en el modo como […]",
+      "it": "Al numero 68 delle nostre Costituzioni si dice che aspiriamo a vivere più intensamente il quarto grado di povertà, cioè distaccandoci da tutto, non solo dai beni materiali, ma da tutto ciò che non sia Dio stesso. Vogliamo dunque vivere la perfetta povertà, ciascuna e tutte insieme come Congregazione. È importante mettere in rilievo il modo in cui, di fatto, noi viviamo la povertà. Anticamente le abbazie e i monasteri possedevano grandi campi e proprietà, della cui rendita vivevano. Gli ordini mendicanti rivoluzionarono questo aspetto e, abbandonando tali proprietà, vivevano dell’elemosina dei fedeli. Questo genere di vita suscitò la simpatia dei cristiani, conquistando a Cristo molte anime e destando grande ammirazione. Ma, come sempre accade, suscitò anche l’invidia di molti altri, cosicché questi ordini nascenti furono attaccati soprattutto nel modo in cui vivevano la povertà. Una […]"
      },
      "year": {
       "first": 2016,
