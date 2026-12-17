@@ -18611,35 +18611,59 @@
      "type": "reglamentos",
      "slug": {
       "es": "reglamento-cartas-annuas",
-      "it": "regolamento-lettere-annue"
+      "it": "regolamento-lettere-annue",
+      "fr": "reglement-lettres-annuelles",
+      "en": "regulations-annual-letters",
+      "de": "reglement-jahresbriefe"
      },
      "title": {
       "es": "Reglamento para Cartas Annuas",
-      "it": "Regolamento per le Lettere annue"
+      "it": "Regolamento per le Lettere annue",
+      "fr": "Règlement des Lettres annuelles",
+      "en": "Regulations for Annual Letters",
+      "de": "Reglement für die Jahresbriefe"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": "",
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-Cartas-Annuas-ES.pdf",
-      "it": "documenta/pdf/Regolamento-per-le-Lettere-annue-IT.pdf"
+      "it": "documenta/pdf/Regolamento-per-le-Lettere-annue-IT.pdf",
+      "fr": "documenta/pdf/Reglement-des-Lettres-annuelles-FR.pdf",
+      "en": "documenta/pdf/Regulations-for-Annual-Letters-EN.pdf",
+      "de": "documenta/pdf/Reglement-fuer-die-Jahresbriefe-DE.pdf"
      },
      "pages": {
       "es": 12,
-      "it": 12
+      "it": 12,
+      "fr": 13,
+      "en": 13,
+      "de": 13
      },
      "cover": {
       "es": "documenta/img/reglamento-cartas-annuas-es.jpg",
-      "it": "documenta/img/reglamento-cartas-annuas-it.jpg"
+      "it": "documenta/img/reglamento-cartas-annuas-it.jpg",
+      "fr": "documenta/img/reglamento-cartas-annuas-fr.jpg",
+      "en": "documenta/img/reglamento-cartas-annuas-en.jpg",
+      "de": "documenta/img/reglamento-cartas-annuas-de.jpg"
      },
      "toc": {
       "es": [],
-      "it": []
+      "it": [],
+      "fr": [],
+      "en": [],
+      "de": []
      },
      "excerpt": {
       "es": "Viendo el crecimiento que Dios Nuestro Señor está dando a nuestro Instituto, y la variadísima actividad que están desarrollando nuestras hermanas en sus distintos destinos, parece conveniente dejar establecido cada año lo que han hecho ese año, de modo que por medio de estas Cartas puedan ser edificadas las almas, y se dé gloria a Dios Nuestro Señor, como decía San Ignacio de Loyola al instituir esta costumbre en la Compañía de Jesús: “Y así os exhorto, como soy tenido a mayor gloria de Dios Nuestro Señor, y os ruego por sólo su amor y reverencia, os enmendéis en vuestro escribir, preciándoos dello, y deseando edificar a vuestros hermanos y a los otros prójimos con vuestras letras, que la hora que en esto gastáredes, vaya sobre mí, que será bien gasta en el Señor”. Esto mismo se aplica a nuestras religiosas.",
-      "it": "Vedendo la crescita che Dio Nostro Signore sta dando al nostro Istituto e l’attività svariatissima che le nostre sorelle stanno svolgendo nelle loro diverse destinazioni, sembra conveniente lasciare scritto ogni anno ciò che hanno fatto in quell’anno, in modo che per mezzo di queste Lettere le anime possano essere edificate e si dia gloria a Dio Nostro Signore, come diceva sant’Ignazio di Loyola istituendo questa consuetudine nella Compagnia di Gesù: “E così vi esorto, come sono tenuto per la maggior gloria di Dio Nostro Signore, e vi prego per solo amore e riverenza di Lui, di emendarvi nel vostro scrivere, facendone stima e desiderando edificare i vostri fratelli e gli altri prossimi con le vostre lettere; e il tempo che spenderete in questo, mettetelo pure sul mio conto, perché sarà ben speso nel Signore”. Questo stesso si applica alle nostre religiose."
+      "it": "Vedendo la crescita che Dio Nostro Signore sta dando al nostro Istituto e l’attività svariatissima che le nostre sorelle stanno svolgendo nelle loro diverse destinazioni, sembra conveniente lasciare scritto ogni anno ciò che hanno fatto in quell’anno, in modo che per mezzo di queste Lettere le anime possano essere edificate e si dia gloria a Dio Nostro Signore, come diceva sant’Ignazio di Loyola istituendo questa consuetudine nella Compagnia di Gesù: “E così vi esorto, come sono tenuto per la maggior gloria di Dio Nostro Signore, e vi prego per solo amore e riverenza di Lui, di emendarvi nel vostro scrivere, facendone stima e desiderando edificare i vostri fratelli e gli altri prossimi con le vostre lettere; e il tempo che spenderete in questo, mettetelo pure sul mio conto, perché sarà ben speso nel Signore”. Questo stesso si applica alle nostre religiose.",
+      "fr": "Voyant la croissance que Dieu Notre-Seigneur donne à notre Institut, et l’activité très variée que nos sœurs déploient dans leurs diverses affectations, il semble convenable de consigner chaque année ce qu’elles ont fait au cours de cette année, afin que par ces Lettres les âmes puissent être édifiées et que gloire soit rendue à Dieu Notre-Seigneur, comme le disait saint Ignace de Loyola en instituant cette coutume dans la Compagnie de Jésus : « Et ainsi je vous exhorte, comme j’y suis tenu pour la plus grande gloire de Dieu Notre-Seigneur, et je vous prie, pour son seul amour et par révérence pour lui, de vous corriger dans votre manière d’écrire, en y attachant du prix et en désirant édifier vos frères et les autres prochains par vos lettres ; le temps que vous y passerez, mettez-le à mon compte, car il sera bien employé dans le Seigneur ». Cela même s’applique à nos religieuses.",
+      "en": "Seeing the growth that God our Lord is giving to our Institute, and the very varied activity our sisters are carrying out in their different assignments, it seems fitting to record each year what they have done during that year, so that through these Letters souls may be edified and glory given to God our Lord, as Saint Ignatius of Loyola said when he instituted this custom in the Society of Jesus: “And so I exhort you, as I am bound to do for the greater glory of God our Lord, and I beg you, solely for his love and reverence, to amend your writing, valuing it and desiring to edify your brothers and other neighbors with your letters; and let the time you spend on this be charged to me, for it will be well spent in the Lord.” The same applies to our religious.",
+      "de": "Angesichts des Wachstums, das Gott unser Herr unserem Institut schenkt, und der überaus vielfältigen Tätigkeit, die unsere Schwestern an ihren verschiedenen Einsatzorten entfalten, scheint es angebracht, jedes Jahr festzuhalten, was sie in diesem Jahr getan haben, damit durch diese Briefe die Seelen erbaut werden und Gott unserem Herrn Ehre gegeben wird, wie der heilige Ignatius von Loyola sagte, als er diesen Brauch in der Gesellschaft Jesu einführte: „Und so ermahne ich euch, wie ich es zur größeren Ehre Gottes unseres Herrn schuldig bin, und bitte euch allein um seiner Liebe und Ehrfurcht willen, euch in eurem Schreiben zu bessern, es wertzuschätzen und mit euren Briefen eure Brüder und die anderen Nächsten erbauen zu wollen; die Zeit, die ihr darauf verwendet, mag auf meine Rechnung gehen, denn sie wird im Herrn gut verwendet sein“. Dasselbe gilt für unsere Ordensfrauen."
      },
      "year": {
       "first": 2016,
