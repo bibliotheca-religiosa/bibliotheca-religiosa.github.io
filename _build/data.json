@@ -18610,28 +18610,36 @@
      "orig": "es",
      "type": "reglamentos",
      "slug": {
-      "es": "reglamento-cartas-annuas"
+      "es": "reglamento-cartas-annuas",
+      "it": "regolamento-lettere-annue"
      },
      "title": {
-      "es": "Reglamento para Cartas Annuas"
+      "es": "Reglamento para Cartas Annuas",
+      "it": "Regolamento per le Lettere annue"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Reglamento-para-Cartas-Annuas-ES.pdf"
+      "es": "documenta/pdf/Reglamento-para-Cartas-Annuas-ES.pdf",
+      "it": "documenta/pdf/Regolamento-per-le-Lettere-annue-IT.pdf"
      },
      "pages": {
-      "es": 12
+      "es": 12,
+      "it": 12
      },
      "cover": {
-      "es": "documenta/img/reglamento-cartas-annuas-es.jpg"
+      "es": "documenta/img/reglamento-cartas-annuas-es.jpg",
+      "it": "documenta/img/reglamento-cartas-annuas-it.jpg"
      },
      "toc": {
-      "es": []
+      "es": [],
+      "it": []
      },
      "excerpt": {
-      "es": "Viendo el crecimiento que Dios Nuestro Señor está dando a nuestro Instituto, y la variadísima actividad que están desarrollando nuestras hermanas en sus distintos destinos, parece conveniente dejar establecido cada año lo que han hecho ese año, de modo que por medio de estas Cartas puedan ser edificadas las almas, y se dé gloria a Dios Nuestro Señor, como decía San Ignacio de Loyola al instituir esta costumbre en la Compañía de Jesús: “Y así os exhorto, como soy tenido a mayor gloria de Dios Nuestro Señor, y os ruego por sólo su amor y reverencia, os enmendéis en vuestro escribir, preciándoos dello, y deseando edificar a vuestros hermanos y a los otros prójimos con vuestras letras, que la hora que en esto gastáredes, vaya sobre mí, que será bien gasta en el Señor”. Esto mismo se aplica a nuestras religiosas."
+      "es": "Viendo el crecimiento que Dios Nuestro Señor está dando a nuestro Instituto, y la variadísima actividad que están desarrollando nuestras hermanas en sus distintos destinos, parece conveniente dejar establecido cada año lo que han hecho ese año, de modo que por medio de estas Cartas puedan ser edificadas las almas, y se dé gloria a Dios Nuestro Señor, como decía San Ignacio de Loyola al instituir esta costumbre en la Compañía de Jesús: “Y así os exhorto, como soy tenido a mayor gloria de Dios Nuestro Señor, y os ruego por sólo su amor y reverencia, os enmendéis en vuestro escribir, preciándoos dello, y deseando edificar a vuestros hermanos y a los otros prójimos con vuestras letras, que la hora que en esto gastáredes, vaya sobre mí, que será bien gasta en el Señor”. Esto mismo se aplica a nuestras religiosas.",
+      "it": "Vedendo la crescita che Dio Nostro Signore sta dando al nostro Istituto e l’attività svariatissima che le nostre sorelle stanno svolgendo nelle loro diverse destinazioni, sembra conveniente lasciare scritto ogni anno ciò che hanno fatto in quell’anno, in modo che per mezzo di queste Lettere le anime possano essere edificate e si dia gloria a Dio Nostro Signore, come diceva sant’Ignazio di Loyola istituendo questa consuetudine nella Compagnia di Gesù: “E così vi esorto, come sono tenuto per la maggior gloria di Dio Nostro Signore, e vi prego per solo amore e riverenza di Lui, di emendarvi nel vostro scrivere, facendone stima e desiderando edificare i vostri fratelli e gli altri prossimi con le vostre lettere; e il tempo che spenderete in questo, mettetelo pure sul mio conto, perché sarà ben speso nel Signore”. Questo stesso si applica alle nostre religiose."
      },
      "year": {
       "first": 2016,
