@@ -19097,22 +19097,28 @@
      "orig": "es",
      "type": "lineamientos",
      "slug": {
-      "es": "lineamientos-menores"
+      "es": "lineamientos-menores",
+      "it": "linee-guida-minori"
      },
      "title": {
-      "es": "Lineamientos para el trabajo con menores y ante acusaciones"
+      "es": "Lineamientos para el trabajo con menores y ante acusaciones",
+      "it": "Linee guida per il lavoro con i minori e di fronte alle accuse"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf"
+      "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf",
+      "it": "documenta/pdf/Linee-guida-per-il-lavoro-con-i-minori-IT.pdf"
      },
      "pages": {
-      "es": 24
+      "es": 24,
+      "it": 24
      },
      "cover": {
-      "es": "documenta/img/lineamientos-menores-es.jpg"
+      "es": "documenta/img/lineamientos-menores-es.jpg",
+      "it": "documenta/img/lineamientos-menores-it.jpg"
      },
      "toc": {
       "es": [
@@ -19132,10 +19138,29 @@
         "",
         "3. Procedimiento público"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Linee guida preventive"
+       ],
+       [
+        "",
+        "2. Procedura interna"
+       ],
+       [
+        "",
+        "3. Procedura pubblica"
+       ]
       ]
      },
      "excerpt": {
-      "es": "“La Religiosa sobre todo debe ser madre, ya que engendra hijos por la cruz, por la oración, por el celo apostólico, por el ejemplo, por el anuncio”."
+      "es": "“La Religiosa sobre todo debe ser madre, ya que engendra hijos por la cruz, por la oración, por el celo apostólico, por el ejemplo, por el anuncio”.",
+      "it": "“La religiosa soprattutto deve essere madre, poiché genera figli per la croce, per la preghiera, per lo zelo apostolico, per l’esempio, per l’annuncio”."
      },
      "year": {
       "first": 2016,
