@@ -13512,27 +13512,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-noviciado",
-      "it": "direttorio-noviziati"
+      "it": "direttorio-noviziati",
+      "fr": "directoire-noviciats"
      },
      "title": {
       "es": "Directorio de Noviciados",
-      "it": "Direttorio dei Noviziati"
+      "it": "Direttorio dei Noviziati",
+      "fr": "Directoire des Noviciats"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Noviciados-ES.pdf",
-      "it": "documenta/pdf/Direttorio-dei-Noviziati-IT.pdf"
+      "it": "documenta/pdf/Direttorio-dei-Noviziati-IT.pdf",
+      "fr": "documenta/pdf/Directoire-des-Noviciats-FR.pdf"
      },
      "pages": {
       "es": 77,
-      "it": 75
+      "it": 75,
+      "fr": 79
      },
      "cover": {
       "es": "documenta/img/directorio-noviciado-es.jpg",
-      "it": "documenta/img/directorio-noviciado-it.jpg"
+      "it": "documenta/img/directorio-noviciado-it.jpg",
+      "fr": "documenta/img/directorio-noviciado-fr.jpg"
      },
      "toc": {
       "es": [
@@ -13662,11 +13668,70 @@
         "",
         "Orario indicativo del noviziato"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Nature"
+       ],
+       [
+        "",
+        "2. Admission au noviciat"
+       ],
+       [
+        "",
+        "3. Diverses étapes"
+       ],
+       [
+        "",
+        "4. Les formatrices"
+       ],
+       [
+        "",
+        "5. Contenus et moyens de formation"
+       ],
+       [
+        "",
+        "6. Les novices"
+       ],
+       [
+        "",
+        "7. Conclusion du noviciat"
+       ],
+       [
+        "",
+        "Annexe : règlement type pour le noviciat"
+       ],
+       [
+        "",
+        "Plan d’études"
+       ],
+       [
+        "",
+        "Annexe au Règlement"
+       ],
+       [
+        "",
+        "Horaires de la maison"
+       ],
+       [
+        "",
+        "Horaire indicatif du postulat"
+       ],
+       [
+        "",
+        "Horaire indicatif du noviciat"
+       ]
       ]
      },
      "excerpt": {
       "es": "Cuando Santo Tomás habla de los consejos evangélicos insiste en el adverbio “totalmente” como distintivo entre consejos y preceptos. La historia de los apóstoles, los primeros religiosos, se abre con un relictis omnibus –dejadas todas las cosas–, que subraya el evangelio de San Lucas (cf. 5,11). El desvío hacia las cosas mundanas envenena el amor que debemos enderezar a Dios en toda su pureza. Siempre en esta vertiente negativa, ascética, de la vida religiosa, no hay más que una sola actitud: es necesario destruir totalmente el apego a las cosas del mundo; dicho en otros términos: el apego a las cosas terrenas frena el impulso hacia el ideal, impidiendo que el hombre se entregue totalmente al servicio de Dios. El",
-      "it": "Quando san Tommaso parla dei consigli evangelici insiste sull’avverbio “totalmente” come elemento distintivo tra consigli e precetti. La storia degli apostoli, i primi religiosi, si apre con un relictis omnibus –lasciate tutte le cose–, che il vangelo di san Luca sottolinea (cf. 5,11). Il volgersi verso le cose mondane avvelena l’amore che dobbiamo indirizzare a Dio in tutta la sua purezza. Sempre in questo versante negativo, ascetico, della vita religiosa, non c’è che un solo atteggiamento: è necessario distruggere totalmente l’attaccamento alle cose del mondo; detto in altri termini: l’attaccamento alle cose terrene frena lo slancio verso l’ideale, impedendo che l’uomo si dedichi totalmente al servizio di Dio. Il passo si fa più leggero eliminando questa zavorra: si arriva più rapidamente rinunciando totalmente a tutti i beni di questo mondo. Non è altra la funzione riservata ai tre […]"
+      "it": "Quando san Tommaso parla dei consigli evangelici insiste sull’avverbio “totalmente” come elemento distintivo tra consigli e precetti. La storia degli apostoli, i primi religiosi, si apre con un relictis omnibus –lasciate tutte le cose–, che il vangelo di san Luca sottolinea (cf. 5,11). Il volgersi verso le cose mondane avvelena l’amore che dobbiamo indirizzare a Dio in tutta la sua purezza. Sempre in questo versante negativo, ascetico, della vita religiosa, non c’è che un solo atteggiamento: è necessario distruggere totalmente l’attaccamento alle cose del mondo; detto in altri termini: l’attaccamento alle cose terrene frena lo slancio verso l’ideale, impedendo che l’uomo si dedichi totalmente al servizio di Dio. Il passo si fa più leggero eliminando questa zavorra: si arriva più rapidamente rinunciando totalmente a tutti i beni di questo mondo. Non è altra la funzione riservata ai tre […]",
+      "fr": "Lorsque saint Thomas parle des conseils évangéliques, il insiste sur l’adverbe « totalement » comme élément qui distingue les conseils des préceptes. L’histoire des apôtres, les premiers religieux, s’ouvre par un relictis omnibus –ayant tout quitté–, que l’évangile de saint Luc souligne (cf. 5, 11). Se tourner vers les choses du monde empoisonne l’amour que nous devons adresser à Dieu dans toute sa pureté. Toujours sur ce versant négatif, ascétique, de la vie religieuse, il n’y a qu’une seule attitude : il faut détruire totalement l’attachement aux choses du monde ; autrement dit : l’attachement aux choses terrestres freine l’élan vers l’idéal, en empêchant que l’homme se consacre totalement au service de Dieu. Le pas devient plus léger quand on se débarrasse de ce lest : on arrive plus vite en renonçant totalement à tous les biens de ce monde. La fonction réservée aux trois vœux, qui […]"
      },
      "year": {
       "first": 2016,
