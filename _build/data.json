@@ -16799,37 +16799,43 @@
       "es": "directorio-tercera-orden",
       "it": "direttorio-terz-ordine",
       "fr": "directoire-tiers-ordre",
-      "en": "directory-third-order"
+      "en": "directory-third-order",
+      "de": "direktorium-dritter-orden"
      },
      "title": {
       "es": "Directorio de Tercera Orden",
       "it": "Direttorio del Terz’Ordine",
       "fr": "Directoire du Tiers-Ordre",
-      "en": "Directory of the Third Order"
+      "en": "Directory of the Third Order",
+      "de": "Direktorium des Dritten Ordens"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Tercera-Orden-ES.pdf",
       "it": "documenta/pdf/Direttorio-del-Terz-Ordine-IT.pdf",
       "fr": "documenta/pdf/Directoire-du-Tiers-Ordre-FR.pdf",
-      "en": "documenta/pdf/Directory-of-the-Third-Order-EN.pdf"
+      "en": "documenta/pdf/Directory-of-the-Third-Order-EN.pdf",
+      "de": "documenta/pdf/Direktorium-des-Dritten-Ordens-DE.pdf"
      },
      "pages": {
       "es": 235,
       "it": 237,
       "fr": 246,
-      "en": 241
+      "en": 241,
+      "de": 259
      },
      "cover": {
       "es": "documenta/img/directorio-tercera-orden-es.jpg",
       "it": "documenta/img/directorio-tercera-orden-it.jpg",
       "fr": "documenta/img/directorio-tercera-orden-fr.jpg",
-      "en": "documenta/img/directorio-tercera-orden-en.jpg"
+      "en": "documenta/img/directorio-tercera-orden-en.jpg",
+      "de": "documenta/img/directorio-tercera-orden-de.jpg"
      },
      "toc": {
       "es": [
@@ -17095,13 +17101,80 @@
         "",
         "Appendix 1"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Wesen und ziel"
+       ],
+       [
+        "",
+        "2. Spiritualität: das geheimnis des wortes"
+       ],
+       [
+        "",
+        "Das geheimnis des inkarnierten wortes"
+       ],
+       [
+        "",
+        "Epilog"
+       ],
+       [
+        "",
+        "3. Berufung"
+       ],
+       [
+        "",
+        "4. Brüderliches leben"
+       ],
+       [
+        "",
+        "5. Apostolat"
+       ],
+       [
+        "",
+        "6. Bildung"
+       ],
+       [
+        "",
+        "7. Leitung"
+       ],
+       [
+        "",
+        "Anhang. ergänzende normen"
+       ],
+       [
+        "",
+        "1. Nähere bestimmungen zur natur des säkularen dritten ordens"
+       ],
+       [
+        "",
+        "2. Die mitglieder des säkularen dritten ordens und die familie des inkarnierten wortes"
+       ],
+       [
+        "",
+        "3. Die familie des inkarnierten wortes und die mitglieder des säkularen dritten ordens"
+       ],
+       [
+        "",
+        "Rituale"
+       ],
+       [
+        "",
+        "Anhang 1"
+       ]
       ]
      },
      "excerpt": {
       "es": "Con el fin de dar una respuesta a las múltiples y polifacéticas “vocaciones, o sea a los diversos caminos espirituales y apostólicos que afectan a cada uno de los fieles laicos”, tal como nos urge insistentemente la Iglesia y el Papa, damos origen a la Tercera Orden Secular u orden laical de la Familia Religiosa del Verbo Encarnado.",
       "it": "Per dare una risposta alle molteplici e poliedriche “vocazioni, ossia ai diversi cammini spirituali e apostolici che riguardano i singoli fedeli laici”, come insistentemente ci sollecitano la Chiesa e il Papa, diamo origine al Terz’Ordine Secolare, o ordine laicale, della Famiglia Religiosa del Verbo Incarnato.",
       "fr": "Afin de répondre aux multiples et diverses « vocations, c’est-à-dire aux différents chemins spirituels et apostoliques qui concernent chacun des fidèles laïcs », comme l’Église et le Pape nous y pressent avec insistance, nous donnons naissance au Tiers-Ordre séculier, ou ordre laïc, de la Famille religieuse du Verbe Incarné.",
-      "en": "In order to respond to the many and varied “vocations, that is, to the different spiritual and apostolic paths which concern each one of the lay faithful,” as the Church and the Pope insistently urge us, we bring into being the Third Order Secular, or lay order, of the Religious Family of the Incarnate Word."
+      "en": "In order to respond to the many and varied “vocations, that is, to the different spiritual and apostolic paths which concern each one of the lay faithful,” as the Church and the Pope insistently urge us, we bring into being the Third Order Secular, or lay order, of the Religious Family of the Incarnate Word.",
+      "de": "Um auf die vielen und verschiedenen „Berufungen, das heißt auf die verschiedenen geistlichen und apostolischen Wege, die jeden einzelnen der Laien betreffen“, zu antworten, wie die Kirche und der Papst uns eindringlich auffordern, rufen wir den Säkularen Dritten Orden oder Laienorden der Ordensfamilie des Inkarnierten Wortes ins Leben."
      },
      "year": {
       "first": 2016,
