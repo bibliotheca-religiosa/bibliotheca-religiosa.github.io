@@ -14685,37 +14685,43 @@
       "es": "directorio-parroquias",
       "it": "direttorio-parrocchie",
       "fr": "directoire-paroisses",
-      "en": "directory-parishes"
+      "en": "directory-parishes",
+      "de": "direktorium-pfarreien"
      },
      "title": {
       "es": "Directorio de Parroquias",
       "it": "Direttorio delle Parrocchie",
       "fr": "Directoire des Paroisses",
-      "en": "Directory of Parishes"
+      "en": "Directory of Parishes",
+      "de": "Direktorium der Pfarreien"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Parrocchie-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Paroisses-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Parishes-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Parishes-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-Pfarreien-DE.pdf"
      },
      "pages": {
       "es": 54,
       "it": 53,
       "fr": 54,
-      "en": 53
+      "en": 53,
+      "de": 57
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
       "it": "documenta/img/directorio-parroquias-it.jpg",
       "fr": "documenta/img/directorio-parroquias-fr.jpg",
-      "en": "documenta/img/directorio-parroquias-en.jpg"
+      "en": "documenta/img/directorio-parroquias-en.jpg",
+      "de": "documenta/img/directorio-parroquias-de.jpg"
      },
      "toc": {
       "es": [
@@ -15233,13 +15239,140 @@
         "",
         "Appendix 2. a possible guide to keep in mind for the work of the SSVM in a parish"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einführung"
+       ],
+       [
+        "",
+        "1. Das ordensleben in der pfarrei"
+       ],
+       [
+        "",
+        "A. leitung"
+       ],
+       [
+        "",
+        "B. die untergebenen"
+       ],
+       [
+        "",
+        "Die gemeinschaft aufbauen"
+       ],
+       [
+        "",
+        "2. Das pastorale leben"
+       ],
+       [
+        "",
+        "Jede pfarrarbeit muss vom ordensgeist geprägt sein"
+       ],
+       [
+        "",
+        "Sie muss aus der vereinigung mit gott hervorgehen und zu ihr hinführen"
+       ],
+       [
+        "",
+        "Sie muss in einheit mit der kirche ausgeführt werden"
+       ],
+       [
+        "",
+        "Die pastorale praxis"
+       ],
+       [
+        "",
+        "3. Die uns anvertrauten seelen"
+       ],
+       [
+        "",
+        "Das kind"
+       ],
+       [
+        "",
+        "Der jugendliche"
+       ],
+       [
+        "",
+        "Die erwachsenen"
+       ],
+       [
+        "",
+        "Die alten menschen"
+       ],
+       [
+        "",
+        "Die berufungen zum geweihten leben"
+       ],
+       [
+        "",
+        "Die eheleute"
+       ],
+       [
+        "",
+        "Die reichen und die armen"
+       ],
+       [
+        "",
+        "Die gebildeten und die ungebildeten"
+       ],
+       [
+        "",
+        "Die berufstätigen"
+       ],
+       [
+        "",
+        "Die arbeitnehmer im allgemeinen"
+       ],
+       [
+        "",
+        "Die gefangenen"
+       ],
+       [
+        "",
+        "Die kranken"
+       ],
+       [
+        "",
+        "Die sünder"
+       ],
+       [
+        "",
+        "Die unschuldigen"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Anhang 1. die ordenspfarrei"
+       ],
+       [
+        "",
+        "Verständigung zwischen den bischöfen und den oberen bei der ordnung des apostolats der ordensleute"
+       ],
+       [
+        "",
+        "Zusammenarbeit im apostolischen wirken unter der leitung des bischofs (CIC, can. 680)"
+       ],
+       [
+        "",
+        "Übertragung von werken und verleihung von ämtern (CIC, cann. 681 und 682)"
+       ],
+       [
+        "",
+        "Anhang 2. möglicher leitfaden für die arbeit der SSVM in einer pfarrei"
+       ]
       ]
      },
      "excerpt": {
       "es": "En el número 173 de las Constituciones se lee: “Atendiendo a los pedidos de Obispos, podrá aceptarse la ayuda en parroquias, preferentemente en zonas misioneras o más necesitadas”.",
       "it": "Al numero 173 delle Costituzioni si legge: “Rispondendo alle richieste dei Vescovi, si potrà accettare l’aiuto nelle parrocchie, preferibilmente in zone missionarie o più bisognose”.",
       "fr": "Au numéro 173 des Constitutions, on lit : « Pour répondre aux demandes des Évêques, on pourra accepter l’aide dans des paroisses, de préférence dans des zones missionnaires ou plus nécessiteuses ».",
-      "en": "Number 173 of the Constitutions reads: “In response to the requests of Bishops, help in parishes may be accepted, preferably in missionary areas or those in greater need.”"
+      "en": "Number 173 of the Constitutions reads: “In response to the requests of Bishops, help in parishes may be accepted, preferably in missionary areas or those in greater need.”",
+      "de": "In Nummer 173 der Konstitutionen heißt es: „Auf Bitten der Bischöfe kann die Hilfe in Pfarreien angenommen werden, vorzugsweise in Missionsgebieten oder in bedürftigeren Gebieten.“"
      },
      "year": {
       "first": 2016,
