@@ -18731,22 +18731,46 @@
      "orig": "es",
      "type": "reglamentos",
      "slug": {
-      "es": "reglamento-vehiculos"
+      "es": "reglamento-vehiculos",
+      "it": "regolamento-uso-veicoli",
+      "fr": "reglement-usage-vehicules",
+      "en": "regulations-use-vehicles",
+      "de": "reglement-fahrzeuge"
      },
      "title": {
-      "es": "Reglamento para el uso de vehículos"
+      "es": "Reglamento para el uso de vehículos",
+      "it": "Regolamento per l’uso dei veicoli",
+      "fr": "Règlement pour l’usage des véhicules",
+      "en": "Regulations for the Use of Vehicles",
+      "de": "Reglement für die Benutzung von Fahrzeugen"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": "",
+      "fr": "",
+      "en": "",
+      "de": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Reglamento-para-el-uso-de-vehiculos-ES.pdf"
+      "es": "documenta/pdf/Reglamento-para-el-uso-de-vehiculos-ES.pdf",
+      "it": "documenta/pdf/Regolamento-per-l-uso-dei-veicoli-IT.pdf",
+      "fr": "documenta/pdf/Reglement-pour-l-usage-des-vehicules-FR.pdf",
+      "en": "documenta/pdf/Regulations-for-the-Use-of-Vehicles-EN.pdf",
+      "de": "documenta/pdf/Reglement-fuer-die-Benutzung-von-Fahrzeugen-DE.pdf"
      },
      "pages": {
-      "es": 12
+      "es": 12,
+      "it": 12,
+      "fr": 12,
+      "en": 12,
+      "de": 12
      },
      "cover": {
-      "es": "documenta/img/reglamento-vehiculos-es.jpg"
+      "es": "documenta/img/reglamento-vehiculos-es.jpg",
+      "it": "documenta/img/reglamento-vehiculos-it.jpg",
+      "fr": "documenta/img/reglamento-vehiculos-fr.jpg",
+      "en": "documenta/img/reglamento-vehiculos-en.jpg",
+      "de": "documenta/img/reglamento-vehiculos-de.jpg"
      },
      "toc": {
       "es": [
@@ -18766,10 +18790,70 @@
         "",
         "Transportadas"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Norme relative ai veicoli"
+       ],
+       [
+        "",
+        "Norme relative alla conducente"
+       ],
+       [
+        "",
+        "Norme relative alle cose trasportate"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Normes relatives aux véhicules"
+       ],
+       [
+        "",
+        "Normes relatives à la conductrice"
+       ],
+       [
+        "",
+        "Normes relatives aux objets transportés"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Norms concerning vehicles"
+       ],
+       [
+        "",
+        "Norms concerning the driver"
+       ],
+       [
+        "",
+        "Norms concerning things transported"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Normen für die fahrzeuge"
+       ],
+       [
+        "",
+        "Normen für die fahrerin"
+       ],
+       [
+        "",
+        "Normen für die beförderten gegenstände"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Dado el número creciente de los miembros del Instituto, y el multiplicarse, por consiguiente, de los viajes y de los vehículos, se ve necesario establecer algunas normas para garantizar la seguridad y evitar, en la medida de lo posible, que los miembros del Instituto o terceras personas se vean afectados por accidentes. Al mismo tiempo se quiere evitar que el Instituto o alguno de sus miembros queden involucrados en cuestiones legales de esta especie."
+      "es": "Dado el número creciente de los miembros del Instituto, y el multiplicarse, por consiguiente, de los viajes y de los vehículos, se ve necesario establecer algunas normas para garantizar la seguridad y evitar, en la medida de lo posible, que los miembros del Instituto o terceras personas se vean afectados por accidentes. Al mismo tiempo se quiere evitar que el Instituto o alguno de sus miembros queden involucrados en cuestiones legales de esta especie.",
+      "it": "Dato il numero crescente dei membri dell’Istituto e il conseguente moltiplicarsi dei viaggi e dei veicoli, appare necessario stabilire alcune norme per garantire la sicurezza ed evitare, per quanto possibile, che i membri dell’Istituto o terze persone siano coinvolti in incidenti. Allo stesso tempo si vuole evitare che l’Istituto o qualcuno dei suoi membri restino coinvolti in questioni legali di questo genere.",
+      "fr": "Étant donné le nombre croissant des membres de l’Institut et, par conséquent, la multiplication des voyages et des véhicules, il apparaît nécessaire d’établir quelques normes pour garantir la sécurité et éviter, dans la mesure du possible, que des membres de l’Institut ou des tiers soient victimes d’accidents. En même temps, on veut éviter que l’Institut ou l’un de ses membres soient impliqués dans des affaires judiciaires de ce genre.",
+      "en": "Given the growing number of members of the Institute, and the consequent increase in journeys and vehicles, it is necessary to establish some norms to ensure safety and to prevent, as far as possible, members of the Institute or third parties from being involved in accidents. At the same time the aim is to prevent the Institute or any of its members from becoming involved in legal matters of this kind.",
+      "de": "Angesichts der wachsenden Zahl der Mitglieder des Instituts und der damit einhergehenden Zunahme der Reisen und Fahrzeuge erscheint es notwendig, einige Normen festzulegen, um die Sicherheit zu gewährleisten und so weit wie möglich zu vermeiden, dass Mitglieder des Instituts oder Dritte in Unfälle verwickelt werden. Zugleich soll vermieden werden, dass das Institut oder eines seiner Mitglieder in Rechtsstreitigkeiten dieser Art hineingezogen wird."
      },
      "year": {
       "first": 2016,
