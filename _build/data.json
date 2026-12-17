@@ -20031,22 +20031,28 @@
      "orig": "es",
      "type": "otros",
      "slug": {
-      "es": "instruccion-consejos-provinciales"
+      "es": "instruccion-consejos-provinciales",
+      "it": "istruzione-consigli-provinciali"
      },
      "title": {
-      "es": "Instrucción sobre los Consejos Provinciales"
+      "es": "Instrucción sobre los Consejos Provinciales",
+      "it": "Istruzione sui Consigli Provinciali"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Instruccion-sobre-los-Consejos-Provinciales-ES.pdf"
+      "es": "documenta/pdf/Instruccion-sobre-los-Consejos-Provinciales-ES.pdf",
+      "it": "documenta/pdf/Istruzione-sui-Consigli-Provinciali-IT.pdf"
      },
      "pages": {
-      "es": 34
+      "es": 34,
+      "it": 33
      },
      "cover": {
-      "es": "documenta/img/instruccion-consejos-provinciales-es.jpg"
+      "es": "documenta/img/instruccion-consejos-provinciales-es.jpg",
+      "it": "documenta/img/instruccion-consejos-provinciales-it.jpg"
      },
      "toc": {
       "es": [
@@ -20078,10 +20084,37 @@
         "",
         "Apéndice dificultades particulares"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Il consiglio provinciale nel CIC"
+       ],
+       [
+        "",
+        "2. Il consiglio provinciale nelle costituzioni e nei direttori delle SSVM"
+       ],
+       [
+        "",
+        "3. Le consigliere provinciali"
+       ],
+       [
+        "",
+        "4. La riunione del consiglio provinciale"
+       ],
+       [
+        "",
+        "Appendice: difficoltà particolari"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad. Es por esto que el gobierno de un instituto tiene dimensiones trascendentes, ya que de una buena, correcta y eficaz ejecución del gobierno por parte de los superiores depende en gran medida, la vitalidad del instituto mismo, cuyo fin principal es la santificación de sus miembros."
+      "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad. Es por esto que el gobierno de un instituto tiene dimensiones trascendentes, ya que de una buena, correcta y eficaz ejecución del gobierno por parte de los superiores depende en gran medida, la vitalidad del instituto mismo, cuyo fin principal es la santificación de sus miembros.",
+      "it": "L’esercizio del governo nella vita religiosa è un ufficio sacro, poiché è diretto principalmente ed eminentemente alla santificazione dei religiosi che compongono una comunità. Spetta in modo particolare al Superiore religioso, mediante l’esercizio del suo governo – contando sulla collaborazione dei sudditi –, garantire che si viva la vita religiosa secondo il carisma e la modalità propria dell’istituto nel quale i religiosi hanno donato la loro vita con il sublime fine di raggiungere la perfezione della carità. Per questo il governo di un istituto ha dimensioni trascendenti, poiché da una buona, corretta ed efficace esecuzione del governo da parte dei superiori dipende in gran misura la vitalità dell’istituto stesso, il cui fine principale è la santificazione dei suoi membri."
      },
      "year": {
       "first": 2016,
