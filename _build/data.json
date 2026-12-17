@@ -19450,22 +19450,28 @@
      "orig": "es",
      "type": "otros",
      "slug": {
-      "es": "instruccion-consejo-local"
+      "es": "instruccion-consejo-local",
+      "it": "istruzione-consiglio-locale"
      },
      "title": {
-      "es": "Instrucción sobre el Consejo Local"
+      "es": "Instrucción sobre el Consejo Local",
+      "it": "Istruzione sul Consiglio locale"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Instruccion-sobre-el-Consejo-Local-ES.pdf"
+      "es": "documenta/pdf/Instruccion-sobre-el-Consejo-Local-ES.pdf",
+      "it": "documenta/pdf/Istruzione-sul-Consiglio-locale-IT.pdf"
      },
      "pages": {
-      "es": 15
+      "es": 15,
+      "it": 15
      },
      "cover": {
-      "es": "documenta/img/instruccion-consejo-local-es.jpg"
+      "es": "documenta/img/instruccion-consejo-local-es.jpg",
+      "it": "documenta/img/instruccion-consejo-local-it.jpg"
      },
      "toc": {
       "es": [
@@ -19509,10 +19515,25 @@
         "",
         "Reglamento local"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. La ragione del consiglio locale"
+       ],
+       [
+        "",
+        "2. I membri del consiglio locale"
+       ],
+       [
+        "",
+        "3. Le funzioni del consiglio locale"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El Código de Derecho Canónico, al mismo tiempo que reivindica el rol específico del Superior, reclama también la responsabilidad de todos los miembros a la vida del Instituto y a la participación."
+      "es": "El Código de Derecho Canónico, al mismo tiempo que reivindica el rol específico del Superior, reclama también la responsabilidad de todos los miembros a la vida del Instituto y a la participación.",
+      "it": "Il Codice di Diritto Canonico, mentre rivendica il ruolo specifico del Superiore, richiama anche la responsabilità di tutti i membri nella vita dell’Istituto e la loro partecipazione."
      },
      "year": {
       "first": 2016,
