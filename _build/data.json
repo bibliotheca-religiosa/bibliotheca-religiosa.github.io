@@ -19671,32 +19671,38 @@
      "slug": {
       "es": "coloquio",
       "it": "colloquio-superiora",
-      "fr": "entretien-superieure"
+      "fr": "entretien-superieure",
+      "en": "colloquy-superior"
      },
      "title": {
       "es": "El coloquio con la Superiora",
       "it": "Il colloquio con la Superiora",
-      "fr": "L’entretien avec la Supérieure"
+      "fr": "L’entretien avec la Supérieure",
+      "en": "The Colloquy with the Superior"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/El-coloquio-con-la-Superiora-ES.pdf",
       "it": "documenta/pdf/Il-colloquio-con-la-Superiora-IT.pdf",
-      "fr": "documenta/pdf/L-entretien-avec-la-Superieure-FR.pdf"
+      "fr": "documenta/pdf/L-entretien-avec-la-Superieure-FR.pdf",
+      "en": "documenta/pdf/The-Colloquy-with-the-Superior-EN.pdf"
      },
      "pages": {
       "es": 20,
       "it": 20,
-      "fr": 20
+      "fr": 20,
+      "en": 20
      },
      "cover": {
       "es": "documenta/img/coloquio-es.jpg",
       "it": "documenta/img/coloquio-it.jpg",
-      "fr": "documenta/img/coloquio-fr.jpg"
+      "fr": "documenta/img/coloquio-fr.jpg",
+      "en": "documenta/img/coloquio-en.jpg"
      },
      "toc": {
       "es": [
@@ -19776,12 +19782,39 @@
         "",
         "Limites de l’entretien"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "Nature and importance"
+       ],
+       [
+        "",
+        "Fundamental requirements"
+       ],
+       [
+        "",
+        "Frequency"
+       ],
+       [
+        "",
+        "Matter and manner of the colloquy"
+       ],
+       [
+        "",
+        "Limits of the colloquy"
+       ]
       ]
      },
      "excerpt": {
       "es": "Las Constituciones de las Servidoras del Señor y de la Virgen de Matará establecen en el número 146 la práctica del diálogo o coloquio que los miembros de una comunidad deben tener regularmente con la propia Superiora. El presente escrito tiene por objeto explicar en qué consiste esta práctica y mostrar su utilidad y límites, de manera que tanto las superioras como las demás hermanas puedan usar de ella de manera correcta y benéfica, obteniendo los frutos de santidad esperados.",
       "it": "Le Costituzioni delle Serve del Signore e della Vergine di Matará stabiliscono al numero 146 la pratica del dialogo o colloquio che i membri di una comunità devono avere regolarmente con la propria Superiora. Il presente scritto ha lo scopo di spiegare in che cosa consiste questa pratica e di mostrarne l’utilità e i limiti, in modo che tanto le superiore quanto le altre sorelle possano servirsene in modo corretto e benefico, ottenendo i frutti di santità attesi.",
-      "fr": "Les Constitutions des Servantes du Seigneur et de la Vierge de Matará établissent au numéro 146 la pratique du dialogue ou entretien que les membres d’une communauté doivent avoir régulièrement avec leur Supérieure. Le présent écrit a pour objet d’expliquer en quoi consiste cette pratique et d’en montrer l’utilité et les limites, afin que les supérieures comme les autres sœurs puissent s’en servir de manière correcte et bienfaisante, en obtenant les fruits de sainteté attendus."
+      "fr": "Les Constitutions des Servantes du Seigneur et de la Vierge de Matará établissent au numéro 146 la pratique du dialogue ou entretien que les membres d’une communauté doivent avoir régulièrement avec leur Supérieure. Le présent écrit a pour objet d’expliquer en quoi consiste cette pratique et d’en montrer l’utilité et les limites, afin que les supérieures comme les autres sœurs puissent s’en servir de manière correcte et bienfaisante, en obtenant les fruits de sainteté attendus.",
+      "en": "The Constitutions of the Servants of the Lord and the Virgin of Matará establish in number 146 the practice of the dialogue or colloquy that the members of a community must regularly have with their Superior. The purpose of this writing is to explain what this practice consists of and to show its usefulness and limits, so that both the Superiors and the other sisters may make correct and beneficial use of it, obtaining the hoped-for fruits of holiness."
      },
      "year": {
       "first": 2016,
