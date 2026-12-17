@@ -17946,37 +17946,43 @@
       "es": "directorio-vocaciones",
       "it": "direttorio-vocazioni",
       "fr": "directoire-vocations",
-      "en": "directory-vocations"
+      "en": "directory-vocations",
+      "de": "direktorium-berufungen"
      },
      "title": {
       "es": "Directorio de Vocaciones",
       "it": "Direttorio delle Vocazioni",
       "fr": "Directoire des Vocations",
-      "en": "Directory of Vocations"
+      "en": "Directory of Vocations",
+      "de": "Direktorium der Berufungen"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Vocazioni-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Vocations-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Vocations-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Vocations-EN.pdf",
+      "de": "documenta/pdf/Direktorium-der-Berufungen-DE.pdf"
      },
      "pages": {
       "es": 48,
       "it": 48,
       "fr": 49,
-      "en": 48
+      "en": 48,
+      "de": 51
      },
      "cover": {
       "es": "documenta/img/directorio-vocaciones-es.jpg",
       "it": "documenta/img/directorio-vocaciones-it.jpg",
       "fr": "documenta/img/directorio-vocaciones-fr.jpg",
-      "en": "documenta/img/directorio-vocaciones-en.jpg"
+      "en": "documenta/img/directorio-vocaciones-en.jpg",
+      "de": "documenta/img/directorio-vocaciones-de.jpg"
      },
      "toc": {
       "es": [
@@ -18146,13 +18152,56 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einführung"
+       ],
+       [
+        "",
+        "1. Die berufenen"
+       ],
+       [
+        "",
+        "2. Der ruf an sich"
+       ],
+       [
+        "",
+        "3. Wie ruft gott?"
+       ],
+       [
+        "",
+        "4. Listige einwände"
+       ],
+       [
+        "",
+        "Täuschungen, die den verstand betreffen"
+       ],
+       [
+        "",
+        "Täuschungen, die mehr den willen betreffen"
+       ],
+       [
+        "",
+        "Täuschungen, die mehr die sinnlichkeit betreffen"
+       ],
+       [
+        "",
+        "5. Die beharrlichkeit in der berufung"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "La abundancia de vocaciones es algo que ha caracterizado a nuestra Familia Religiosa en los primeros años de vida. Hemos de ser conscientes de que es un don gratuito de Dios para nuestros Institutos, y en lo que nos es dado, tenemos que preguntarnos las razones del beneplácito divino, para responder con fidelidad. Pensamos que son:",
       "it": "L’abbondanza di vocazioni è qualcosa che ha caratterizzato la nostra Famiglia Religiosa nei primi anni di vita. Dobbiamo essere consapevoli che è un dono gratuito di Dio per i nostri Istituti e, per quanto ci è dato, dobbiamo chiederci le ragioni del beneplacito divino, per rispondere con fedeltà. Pensiamo che siano:",
       "fr": "L’abondance des vocations est une chose qui a caractérisé notre Famille religieuse dans ses premières années de vie. Nous devons être conscients que c’est un don gratuit de Dieu pour nos Instituts et, dans la mesure où cela nous est donné, nous devons nous demander les raisons du bon plaisir divin, pour y répondre avec fidélité. Nous pensons que ce sont :",
-      "en": "The abundance of vocations is something that has characterized our Religious Family in its first years of life. We must be aware that it is a gratuitous gift of God for our Institutes and, as far as is given to us, we must ask ourselves the reasons for the divine good pleasure, in order to respond with fidelity. We think they are:"
+      "en": "The abundance of vocations is something that has characterized our Religious Family in its first years of life. We must be aware that it is a gratuitous gift of God for our Institutes and, as far as is given to us, we must ask ourselves the reasons for the divine good pleasure, in order to respond with fidelity. We think they are:",
+      "de": "Die Fülle an Berufungen ist etwas, das unsere Ordensfamilie in ihren ersten Lebensjahren gekennzeichnet hat. Wir müssen uns bewusst sein, dass sie ein ungeschuldetes Geschenk Gottes an unsere Institute ist, und wir müssen uns, soweit es uns gegeben ist, nach den Gründen des göttlichen Wohlgefallens fragen, um mit Treue zu antworten. Wir meinen, es sind:"
      },
      "year": {
       "first": 2016,
