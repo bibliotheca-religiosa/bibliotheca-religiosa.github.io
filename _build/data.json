@@ -19256,32 +19256,38 @@
      "slug": {
       "es": "ratio-formacion-permanente",
       "it": "ratio-formazione-permanente",
-      "fr": "ratio-formation-permanente"
+      "fr": "ratio-formation-permanente",
+      "en": "ratio-ongoing-formation"
      },
      "title": {
       "es": "Ratio de Formación Permanente",
       "it": "Ratio di Formazione permanente",
-      "fr": "Ratio de Formation permanente"
+      "fr": "Ratio de Formation permanente",
+      "en": "Ratio of Ongoing Formation"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Ratio-de-Formacion-Permanente-ES.pdf",
       "it": "documenta/pdf/Ratio-di-Formazione-permanente-IT.pdf",
-      "fr": "documenta/pdf/Ratio-de-Formation-permanente-FR.pdf"
+      "fr": "documenta/pdf/Ratio-de-Formation-permanente-FR.pdf",
+      "en": "documenta/pdf/Ratio-of-Ongoing-Formation-EN.pdf"
      },
      "pages": {
       "es": 22,
       "it": 22,
-      "fr": 22
+      "fr": 22,
+      "en": 22
      },
      "cover": {
       "es": "documenta/img/ratio-formacion-permanente-es.jpg",
       "it": "documenta/img/ratio-formacion-permanente-it.jpg",
-      "fr": "documenta/img/ratio-formacion-permanente-fr.jpg"
+      "fr": "documenta/img/ratio-formacion-permanente-fr.jpg",
+      "en": "documenta/img/ratio-formacion-permanente-en.jpg"
      },
      "toc": {
       "es": [
@@ -19325,12 +19331,27 @@
         "",
         "2. Normes générales"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. General principles"
+       ],
+       [
+        "",
+        "2. General norms"
+       ]
       ]
      },
      "excerpt": {
       "es": "Cada Instituto debe, según la prescripción del derecho universal, definir, establecer, elaborar las propias directivas y programa de formación (ratio) para sus miembros, no sólo en las etapas iniciales de la vida religiosa sino también, y en particular, para la formación permanente.",
       "it": "Ogni Istituto deve, secondo la prescrizione del diritto universale, definire, stabilire ed elaborare le proprie direttive e il proprio programma di formazione (ratio), Direttive sulla formazione negli istituti religiosi, 4.85.98. In seguito: Direttive sulla formazione…; San Giovanni Paolo II, Discorso ai partecipanti alla Plenaria della Congregazione per i Religiosi e gli Istituti secolari, 01/12/1988, 2; La collaborazione inter-istituti per la formazione, 10.24. per i suoi membri, non solo nelle tappe iniziali della vita religiosa ma anche, e in particolare, per la formazione permanente, Vita consecrata, 69; Discorso ai partecipanti alla Plenaria della Congregazione per i Religiosi e gli Istituti secolari, 01/12/1988, 4..",
-      "fr": "Chaque Institut doit, selon la prescription du droit universel, définir, établir et élaborer ses propres directives et son propre programme de formation (ratio), Directives sur la formation dans les instituts religieux, 4.85.98. Ci-après : Directives sur la formation… ; Saint Jean-Paul II, Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 2 ; La collaboration entre instituts pour la formation, 10.24. pour ses membres, non seulement dans les étapes initiales de la vie religieuse, mais aussi, et en particulier, pour la formation permanente, Vita consecrata, 69 ; Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 4.."
+      "fr": "Chaque Institut doit, selon la prescription du droit universel, définir, établir et élaborer ses propres directives et son propre programme de formation (ratio), Directives sur la formation dans les instituts religieux, 4.85.98. Ci-après : Directives sur la formation… ; Saint Jean-Paul II, Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 2 ; La collaboration entre instituts pour la formation, 10.24. pour ses membres, non seulement dans les étapes initiales de la vie religieuse, mais aussi, et en particulier, pour la formation permanente, Vita consecrata, 69 ; Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 4..",
+      "en": "Each Institute must, according to the prescription of universal law, define, establish and draw up its own directives and program of formation (ratio), Directives on Formation in Religious Institutes, 4.85.98. Hereafter: Directives on Formation…; Saint John Paul II, Address to the Participants in the Plenary Assembly of the Congregation for Religious and Secular Institutes, December 1, 1988, 2; Inter-Institute Collaboration for Formation, 10.24. for its members, not only in the initial stages of religious life but also, and in particular, for ongoing formation, Vita consecrata, 69; Address to the Participants in the Plenary Assembly of the Congregation for Religious and Secular Institutes, December 1, 1988, 4.."
      },
      "year": {
       "first": 2016,
