@@ -17677,37 +17677,43 @@
       "es": "directorio-vida-fraterna",
       "it": "direttorio-vita-fraterna",
       "fr": "directoire-vie-fraternelle",
-      "en": "directory-fraternal-life"
+      "en": "directory-fraternal-life",
+      "de": "direktorium-bruederliches-leben"
      },
      "title": {
       "es": "Directorio de Vida fraterna en común",
       "it": "Direttorio di Vita fraterna in comune",
       "fr": "Directoire de Vie fraternelle en commun",
-      "en": "Directory of Fraternal Life in Common"
+      "en": "Directory of Fraternal Life in Common",
+      "de": "Direktorium des brüderlichen Lebens in Gemeinschaft"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Vita-fraterna-in-comune-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-Vie-fraternelle-en-commun-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Fraternal-Life-in-Common-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Fraternal-Life-in-Common-EN.pdf",
+      "de": "documenta/pdf/Direktorium-des-bruederlichen-Lebens-in-Gemeinschaft-DE.pdf"
      },
      "pages": {
       "es": 45,
       "it": 42,
       "fr": 44,
-      "en": 43
+      "en": 43,
+      "de": 46
      },
      "cover": {
       "es": "documenta/img/directorio-vida-fraterna-es.jpg",
       "it": "documenta/img/directorio-vida-fraterna-it.jpg",
       "fr": "documenta/img/directorio-vida-fraterna-fr.jpg",
-      "en": "documenta/img/directorio-vida-fraterna-en.jpg"
+      "en": "documenta/img/directorio-vida-fraterna-en.jpg",
+      "de": "documenta/img/directorio-vida-fraterna-de.jpg"
      },
      "toc": {
       "es": [
@@ -17889,13 +17895,36 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "1. Notwendigkeit und bedeutung"
+       ],
+       [
+        "",
+        "2. Wesen des gemeinschaftslebens"
+       ],
+       [
+        "",
+        "3. Wachstum des gemeinschaftslebens"
+       ],
+       [
+        "",
+        "4. Wirkungen des gemeinschaftslebens"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "En nuestras Constituciones ponemos a la vida fraterna en común como una nota distintiva de nuestro Instituto, que lo vuelve peculiar: “Es justamente por la vida fraterna por la que nos mostramos, unidos en Cristo: todos vosotros sois uno en Cristo Jesús (Gal 3,28), como una Familia Religiosa peculiar…”.",
       "it": "Nelle nostre Costituzioni poniamo la vita fraterna in comune come una nota distintiva del nostro Istituto, che lo rende peculiare: “È proprio per la vita fraterna che ci mostriamo, uniti in Cristo: tutti voi siete uno in Cristo Gesù (Gal 3,28), come una famiglia religiosa peculiare…”.",
       "fr": "Dans nos Constitutions, nous présentons la vie fraternelle en commun comme une note distinctive de notre Institut, qui le rend particulier : « C’est précisément par la vie fraternelle que nous nous montrons, unis dans le Christ : vous tous, vous êtes un dans le Christ Jésus (Ga 3, 28), comme une famille religieuse particulière… ».",
-      "en": "In our Constitutions we present fraternal life in common as a distinctive note of our Institute, one that makes it particular: “It is precisely through fraternal life that we show ourselves, united in Christ, you are all one in Christ Jesus (Gal 3:28), as a distinct religious family…”."
+      "en": "In our Constitutions we present fraternal life in common as a distinctive note of our Institute, one that makes it particular: “It is precisely through fraternal life that we show ourselves, united in Christ, you are all one in Christ Jesus (Gal 3:28), as a distinct religious family…”.",
+      "de": "In unseren Konstitutionen stellen wir das brüderliche Leben in Gemeinschaft als ein Unterscheidungsmerkmal unseres Instituts dar, das ihm seine Eigenart verleiht: „Gerade durch das brüderliche Leben zeigen wir uns, in Christus vereint: denn ihr alle seid einer in Christus Jesus (Gal 3,28), als eine besondere Ordensfamilie …“."
      },
      "year": {
       "first": 2016,
