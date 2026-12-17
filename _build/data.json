@@ -17196,37 +17196,43 @@
       "es": "directorio-vida-consagrada",
       "it": "direttorio-vita-consacrata",
       "fr": "directoire-vie-consacree",
-      "en": "directory-consecrated-life"
+      "en": "directory-consecrated-life",
+      "de": "direktorium-geweihtes-leben"
      },
      "title": {
       "es": "Directorio de Vida consagrada",
       "it": "Direttorio di Vita consacrata",
       "fr": "Directoire de Vie consacrée",
-      "en": "Directory of Consecrated Life"
+      "en": "Directory of Consecrated Life",
+      "de": "Direktorium des geweihten Lebens"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Vita-consacrata-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-Vie-consacree-FR.pdf",
-      "en": "documenta/pdf/Directory-of-Consecrated-Life-EN.pdf"
+      "en": "documenta/pdf/Directory-of-Consecrated-Life-EN.pdf",
+      "de": "documenta/pdf/Direktorium-des-geweihten-Lebens-DE.pdf"
      },
      "pages": {
       "es": 151,
       "it": 145,
       "fr": 152,
-      "en": 148
+      "en": 148,
+      "de": 160
      },
      "cover": {
       "es": "documenta/img/directorio-vida-consagrada-es.jpg",
       "it": "documenta/img/directorio-vida-consagrada-it.jpg",
       "fr": "documenta/img/directorio-vida-consagrada-fr.jpg",
-      "en": "documenta/img/directorio-vida-consagrada-en.jpg"
+      "en": "documenta/img/directorio-vida-consagrada-en.jpg",
+      "de": "documenta/img/directorio-vida-consagrada-de.jpg"
      },
      "toc": {
       "es": [
@@ -17564,13 +17570,92 @@
         "",
         "3. Some characteristic aspects"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Einführung"
+       ],
+       [
+        "",
+        "Die ordensweihe"
+       ],
+       [
+        "",
+        "1. Wesen"
+       ],
+       [
+        "",
+        "2. Ordensleben und heiligkeit"
+       ],
+       [
+        "",
+        "3. Nachfolge christi"
+       ],
+       [
+        "",
+        "Die gelübde"
+       ],
+       [
+        "",
+        "1. Die gelübde im allgemeinen"
+       ],
+       [
+        "",
+        "2. Die gelübde im besonderen"
+       ],
+       [
+        "",
+        "Besondere merkmale der ordensweihe"
+       ],
+       [
+        "",
+        "1. Christologischer charakter des geweihten lebens"
+       ],
+       [
+        "",
+        "2. Trinitarischer charakter des geweihten lebens"
+       ],
+       [
+        "",
+        "3. Braut christi"
+       ],
+       [
+        "",
+        "4. Die braut christi und das menschsein jesu"
+       ],
+       [
+        "",
+        "5. Die geistliche mutterschaft"
+       ],
+       [
+        "",
+        "Apostolat"
+       ],
+       [
+        "",
+        "Ordensleben und charisma"
+       ],
+       [
+        "",
+        "1. Charismen der institute"
+       ],
+       [
+        "",
+        "2. Charisma unseres instituts"
+       ],
+       [
+        "",
+        "3. Einige kennzeichnende aspekte"
+       ]
       ]
      },
      "excerpt": {
       "es": "En relación a la vida consagrada y a nuestra propia configuración espiritual como Instituto religioso, según el carisma recibido del Fundador, contamos en primer lugar y principalmente con las Constituciones y el Directorio de Espiritualidad, como fuentes escritas. En otro nivel, específicamente distinto pero complementario, contamos con los Directorios relativos a la formación correspondiente a un Instituto religioso: noviciados, estudiantados, formación intelectual; también los Directorios de gobierno, de vida fraterna en común, de evangelización de la cultura, etc.",
       "it": "Riguardo alla vita consacrata e alla nostra configurazione spirituale come Istituto religioso, secondo il carisma ricevuto dal Fondatore, disponiamo in primo luogo e principalmente delle Costituzioni e del Direttorio di Spiritualità come fonti scritte. A un altro livello, specificamente distinto ma complementare, disponiamo dei Direttori relativi alla formazione propria di un Istituto religioso: noviziati, studentati, formazione intellettuale; e anche dei Direttori di governo, di vita fraterna in comune, di evangelizzazione della cultura, ecc.",
       "fr": "En ce qui concerne la vie consacrée et notre configuration spirituelle comme Institut religieux, selon le charisme reçu du Fondateur, nous disposons en premier lieu et principalement des Constitutions et du Directoire de Spiritualité comme sources écrites. À un autre niveau, spécifiquement distinct mais complémentaire, nous disposons des Directoires relatifs à la formation propre d’un Institut religieux : noviciats, studentats, formation intellectuelle ; et aussi des Directoires de gouvernement, de vie fraternelle en communauté, d’évangélisation de la culture, etc.",
-      "en": "With regard to consecrated life and our spiritual configuration as a religious Institute, according to the charism received from the Founder, we have first and foremost the Constitutions and the Directory of Spirituality as written sources. On another level, specifically distinct but complementary, we have the Directories concerning the formation proper to a religious Institute: novitiates, studentates, intellectual formation; and also the Directories of government, of fraternal life in community, of the evangelization of culture, etc."
+      "en": "With regard to consecrated life and our spiritual configuration as a religious Institute, according to the charism received from the Founder, we have first and foremost the Constitutions and the Directory of Spirituality as written sources. On another level, specifically distinct but complementary, we have the Directories concerning the formation proper to a religious Institute: novitiates, studentates, intellectual formation; and also the Directories of government, of fraternal life in community, of the evangelization of culture, etc.",
+      "de": "Was das geweihte Leben und unsere geistliche Gestalt als Ordensinstitut gemäß dem vom Gründer empfangenen Charisma betrifft, haben wir als schriftliche Quellen vor allem die Konstitutionen und das Direktorium der Spiritualität. Auf einer anderen Ebene, spezifisch verschieden, aber ergänzend, haben wir die Direktorien über die einem Ordensinstitut eigene Ausbildung: Noviziate, Studentate, intellektuelle Ausbildung; und ebenso die Direktorien der Leitung, des brüderlichen Lebens in Gemeinschaft, der Evangelisierung der Kultur usw."
      },
      "year": {
       "first": 2016,
