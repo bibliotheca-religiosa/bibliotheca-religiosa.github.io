@@ -16796,22 +16796,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-tercera-orden"
+      "es": "directorio-tercera-orden",
+      "it": "direttorio-terz-ordine"
      },
      "title": {
-      "es": "Directorio de Tercera Orden"
+      "es": "Directorio de Tercera Orden",
+      "it": "Direttorio del Terz’Ordine"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Tercera-Orden-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Tercera-Orden-ES.pdf",
+      "it": "documenta/pdf/Direttorio-del-Terz-Ordine-IT.pdf"
      },
      "pages": {
-      "es": 235
+      "es": 235,
+      "it": 237
      },
      "cover": {
-      "es": "documenta/img/directorio-tercera-orden-es.jpg"
+      "es": "documenta/img/directorio-tercera-orden-es.jpg",
+      "it": "documenta/img/directorio-tercera-orden-it.jpg"
      },
      "toc": {
       "es": [
@@ -16879,10 +16885,77 @@
         "",
         "Apéndice 1"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Natura e fine"
+       ],
+       [
+        "",
+        "2. Spiritualità: il mistero del verbo"
+       ],
+       [
+        "",
+        "Il mistero del verbo incarnato"
+       ],
+       [
+        "",
+        "Epilogo"
+       ],
+       [
+        "",
+        "3. La vocazione"
+       ],
+       [
+        "",
+        "4. Vita fraterna"
+       ],
+       [
+        "",
+        "5. Apostolato"
+       ],
+       [
+        "",
+        "6. Formazione"
+       ],
+       [
+        "",
+        "7. Governo"
+       ],
+       [
+        "",
+        "Appendice. norme complementari"
+       ],
+       [
+        "",
+        "1. Precisazioni sulla natura del terz’ordine secolare"
+       ],
+       [
+        "",
+        "2. I membri del terz’ordine secolare e la famiglia del verbo incarnato"
+       ],
+       [
+        "",
+        "3. La famiglia del verbo incarnato e i membri del terz’ordine secolare"
+       ],
+       [
+        "",
+        "Rituale"
+       ],
+       [
+        "",
+        "Appendice 1"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Con el fin de dar una respuesta a las múltiples y polifacéticas “vocaciones, o sea a los diversos caminos espirituales y apostólicos que afectan a cada uno de los fieles laicos”, tal como nos urge insistentemente la Iglesia y el Papa, damos origen a la Tercera Orden Secular u orden laical de la Familia Religiosa del Verbo Encarnado."
+      "es": "Con el fin de dar una respuesta a las múltiples y polifacéticas “vocaciones, o sea a los diversos caminos espirituales y apostólicos que afectan a cada uno de los fieles laicos”, tal como nos urge insistentemente la Iglesia y el Papa, damos origen a la Tercera Orden Secular u orden laical de la Familia Religiosa del Verbo Encarnado.",
+      "it": "Per dare una risposta alle molteplici e poliedriche “vocazioni, ossia ai diversi cammini spirituali e apostolici che riguardano i singoli fedeli laici”, come insistentemente ci sollecitano la Chiesa e il Papa, diamo origine al Terz’Ordine Secolare, o ordine laicale, della Famiglia Religiosa del Verbo Incarnato."
      },
      "year": {
       "first": 2016,
