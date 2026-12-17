@@ -18942,32 +18942,44 @@
      "slug": {
       "es": "instructivo-secretaria",
       "it": "istruzioni-segreteria",
-      "fr": "instructions-secretariat"
+      "fr": "instructions-secretariat",
+      "en": "secretariat-instructions",
+      "de": "instruktionen-sekretariat"
      },
      "title": {
       "es": "Instructivo de Secretaría Local y Provincial",
       "it": "Istruzioni per la Segreteria locale e provinciale",
-      "fr": "Instructions pour le Secrétariat local et provincial"
+      "fr": "Instructions pour le Secrétariat local et provincial",
+      "en": "Instructions for the Local and Provincial Secretariat",
+      "de": "Instruktionen für das Lokal- und Provinzsekretariat"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf",
       "it": "documenta/pdf/Istruzioni-per-la-Segreteria-locale-e-provinciale-IT.pdf",
-      "fr": "documenta/pdf/Instructions-pour-le-Secretariat-local-et-provincial-FR.pdf"
+      "fr": "documenta/pdf/Instructions-pour-le-Secretariat-local-et-provincial-FR.pdf",
+      "en": "documenta/pdf/Instructions-for-the-Local-and-Provincial-Secretariat-EN.pdf",
+      "de": "documenta/pdf/Instruktionen-fuer-das-Lokal-und-Provinzsekretariat-DE.pdf"
      },
      "pages": {
       "es": 25,
       "it": 25,
-      "fr": 26
+      "fr": 26,
+      "en": 25,
+      "de": 26
      },
      "cover": {
       "es": "documenta/img/instructivo-secretaria-es.jpg",
       "it": "documenta/img/instructivo-secretaria-it.jpg",
-      "fr": "documenta/img/instructivo-secretaria-fr.jpg"
+      "fr": "documenta/img/instructivo-secretaria-fr.jpg",
+      "en": "documenta/img/instructivo-secretaria-en.jpg",
+      "de": "documenta/img/instructivo-secretaria-de.jpg"
      },
      "toc": {
       "es": [
@@ -19023,12 +19035,50 @@
         "",
         "Rapport annuel du secrétariat provincial au secrétariat général"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Documentation of the local archive"
+       ],
+       [
+        "",
+        "Documentation of the provincial archive"
+       ],
+       [
+        "",
+        "Data each sister must have in her file"
+       ],
+       [
+        "",
+        "Annual report of the provincial secretariat to the general secretariat"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Dokumentation des hausarchivs"
+       ],
+       [
+        "",
+        "Dokumentation des provinzarchivs"
+       ],
+       [
+        "",
+        "Angaben, die jede schwester in ihrer personalakte haben muss"
+       ],
+       [
+        "",
+        "Jahresbericht des provinzsekretariats an das generalsekretariat"
+       ]
       ]
      },
      "excerpt": {
       "es": "a. De nombramiento de la Superiora local y aceptación de parte de la Superiora.",
       "it": "a. Di nomina della Superiora locale e accettazione da parte della Superiora.",
-      "fr": "a. De nomination de la Supérieure locale et acceptation de la part de la Supérieure."
+      "fr": "a. De nomination de la Supérieure locale et acceptation de la part de la Supérieure.",
+      "en": "a. Of appointment of the Local Superior and acceptance by the Superior.",
+      "de": "a. Über die Ernennung der Lokaloberin und die Annahme durch die Oberin."
      },
      "year": {
       "first": 2016,
