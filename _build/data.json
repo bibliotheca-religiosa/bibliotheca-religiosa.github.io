@@ -17674,22 +17674,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-vida-fraterna"
+      "es": "directorio-vida-fraterna",
+      "it": "direttorio-vita-fraterna"
      },
      "title": {
-      "es": "Directorio de Vida fraterna en común"
+      "es": "Directorio de Vida fraterna en común",
+      "it": "Direttorio di Vita fraterna in comune"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf",
+      "it": "documenta/pdf/Direttorio-di-Vita-fraterna-in-comune-IT.pdf"
      },
      "pages": {
-      "es": 45
+      "es": 45,
+      "it": 42
      },
      "cover": {
-      "es": "documenta/img/directorio-vida-fraterna-es.jpg"
+      "es": "documenta/img/directorio-vida-fraterna-es.jpg",
+      "it": "documenta/img/directorio-vida-fraterna-it.jpg"
      },
      "toc": {
       "es": [
@@ -17805,10 +17811,33 @@
         "",
         "Conclusión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1. Necessità e importanza"
+       ],
+       [
+        "",
+        "2. Natura della vita comunitaria"
+       ],
+       [
+        "",
+        "3. Crescita della vita comunitaria"
+       ],
+       [
+        "",
+        "4. Effetti della vita comunitaria"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En nuestras Constituciones ponemos a la vida fraterna en común como una nota distintiva de nuestro Instituto, que lo vuelve peculiar: “Es justamente por la vida fraterna por la que nos mostramos, unidos en Cristo: todos vosotros sois uno en Cristo Jesús (Gal 3,28), como una Familia Religiosa peculiar…”."
+      "es": "En nuestras Constituciones ponemos a la vida fraterna en común como una nota distintiva de nuestro Instituto, que lo vuelve peculiar: “Es justamente por la vida fraterna por la que nos mostramos, unidos en Cristo: todos vosotros sois uno en Cristo Jesús (Gal 3,28), como una Familia Religiosa peculiar…”.",
+      "it": "Nelle nostre Costituzioni poniamo la vita fraterna in comune come una nota distintiva del nostro Istituto, che lo rende peculiare: “È proprio per la vita fraterna che ci mostriamo, uniti in Cristo: tutti voi siete uno in Cristo Gesù (Gal 3,28), come una famiglia religiosa peculiare…”."
      },
      "year": {
       "first": 2016,
