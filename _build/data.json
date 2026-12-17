@@ -18940,22 +18940,28 @@
      "orig": "es",
      "type": "instructivo",
      "slug": {
-      "es": "instructivo-secretaria"
+      "es": "instructivo-secretaria",
+      "it": "istruzioni-segreteria"
      },
      "title": {
-      "es": "Instructivo de Secretaría Local y Provincial"
+      "es": "Instructivo de Secretaría Local y Provincial",
+      "it": "Istruzioni per la Segreteria locale e provinciale"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf"
+      "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf",
+      "it": "documenta/pdf/Istruzioni-per-la-Segreteria-locale-e-provinciale-IT.pdf"
      },
      "pages": {
-      "es": 25
+      "es": 25,
+      "it": 25
      },
      "cover": {
-      "es": "documenta/img/instructivo-secretaria-es.jpg"
+      "es": "documenta/img/instructivo-secretaria-es.jpg",
+      "it": "documenta/img/instructivo-secretaria-it.jpg"
      },
      "toc": {
       "es": [
@@ -18975,10 +18981,29 @@
         "",
         "Informe anual de la secretaría provincial a"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Documentazione dell’archivio locale"
+       ],
+       [
+        "",
+        "Documentazione dell’archivio provinciale"
+       ],
+       [
+        "",
+        "Dati che ogni sorella deve avere nel suo fascicolo"
+       ],
+       [
+        "",
+        "Relazione annuale della segreteria provinciale alla segreteria generale"
+       ]
       ]
      },
      "excerpt": {
-      "es": "a. De nombramiento de la Superiora local y aceptación de parte de la Superiora."
+      "es": "a. De nombramiento de la Superiora local y aceptación de parte de la Superiora.",
+      "it": "a. Di nomina della Superiora locale e accettazione da parte della Superiora."
      },
      "year": {
       "first": 2016,
