@@ -18497,22 +18497,28 @@
      "orig": "es",
      "type": "reglamentos",
      "slug": {
-      "es": "reglamento-liturgia"
+      "es": "reglamento-liturgia",
+      "it": "regolamento-liturgia"
      },
      "title": {
-      "es": "Reglamento de Liturgia"
+      "es": "Reglamento de Liturgia",
+      "it": "Regolamento di Liturgia"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Reglamento-de-Liturgia-ES.pdf"
+      "es": "documenta/pdf/Reglamento-de-Liturgia-ES.pdf",
+      "it": "documenta/pdf/Regolamento-di-Liturgia-IT.pdf"
      },
      "pages": {
-      "es": 153
+      "es": 153,
+      "it": 149
      },
      "cover": {
-      "es": "documenta/img/reglamento-liturgia-es.jpg"
+      "es": "documenta/img/reglamento-liturgia-es.jpg",
+      "it": "documenta/img/reglamento-liturgia-it.jpg"
      },
      "toc": {
       "es": [
@@ -18588,10 +18594,85 @@
         "",
         "Subsidio para la atención de una religiosa servidora del señor y de la virgen de matará en los momentos de enfermedad"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Norme generali per le celebrazioni liturgiche nel nostro istituto"
+       ],
+       [
+        "",
+        "2. Il culto alla santissima eucaristia"
+       ],
+       [
+        "",
+        "3. La liturgia delle ore"
+       ],
+       [
+        "",
+        "4. Altre celebrazioni liturgiche"
+       ],
+       [
+        "",
+        "5. Solennità e celebrazioni proprie"
+       ],
+       [
+        "",
+        "6. Tappe della vita religiosa nel nostro istituto: cerimonie proprie"
+       ],
+       [
+        "",
+        "7. La liturgia nel ramo contemplativo"
+       ],
+       [
+        "",
+        "8. Organizzazione della liturgia nel nostro istituto"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Allegati"
+       ],
+       [
+        "",
+        "Guida per le cerimonie proprie dell’istituto"
+       ],
+       [
+        "",
+        "Libro di preghiere dell’istituto serve del signore e della vergine di matará"
+       ],
+       [
+        "",
+        "Messa propria di nostra signora di luján"
+       ],
+       [
+        "",
+        "Ufficio proprio di nostra signora di luján – solennità –"
+       ],
+       [
+        "",
+        "Messa propria di san giovanni paolo II – memoria –"
+       ],
+       [
+        "",
+        "Ufficio proprio di san giovanni paolo II – memoria –"
+       ],
+       [
+        "",
+        "Sussidio per l’assistenza di una religiosa serva del signore e della vergine di matará nei momenti di malattia terminale e di morte"
+       ]
       ]
      },
      "excerpt": {
-      "es": "La Liturgia, por ser obra de Cristo sacerdote y de su Cuerpo, que es la Iglesia, “es acción sagrada por excelencia, cuya eficacia, con el mismo título y en el mismo grado no la iguala ninguna otra acción de la Iglesia”."
+      "es": "La Liturgia, por ser obra de Cristo sacerdote y de su Cuerpo, que es la Iglesia, “es acción sagrada por excelencia, cuya eficacia, con el mismo título y en el mismo grado no la iguala ninguna otra acción de la Iglesia”.",
+      "it": "La Liturgia, in quanto opera di Cristo sacerdote e del suo Corpo, che è la Chiesa, “è azione sacra per eccellenza, e nessun’altra azione della Chiesa ne uguaglia l’efficacia allo stesso titolo e allo stesso grado”, Sacrosanctum Concilium, 7.."
      },
      "year": {
       "first": 2016,
