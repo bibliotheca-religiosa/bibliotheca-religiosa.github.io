@@ -18684,32 +18684,44 @@
      "slug": {
       "es": "reglamento-medios-comunicacion",
       "it": "regolamento-mezzi-comunicazione",
-      "fr": "reglement-moyens-communication"
+      "fr": "reglement-moyens-communication",
+      "en": "regulations-means-communication",
+      "de": "reglement-kommunikationsmittel"
      },
      "title": {
       "es": "Reglamento para el uso de los medios de comunicación",
       "it": "Regolamento per l’uso dei mezzi di comunicazione",
-      "fr": "Règlement pour l’usage des moyens de communication"
+      "fr": "Règlement pour l’usage des moyens de communication",
+      "en": "Regulations for the Use of the Means of Communication",
+      "de": "Reglement für den Gebrauch der Kommunikationsmittel"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf",
       "it": "documenta/pdf/Regolamento-per-l-uso-dei-mezzi-di-comunicazione-IT.pdf",
-      "fr": "documenta/pdf/Reglement-pour-l-usage-des-moyens-de-communication-FR.pdf"
+      "fr": "documenta/pdf/Reglement-pour-l-usage-des-moyens-de-communication-FR.pdf",
+      "en": "documenta/pdf/Regulations-for-the-Use-of-the-Means-of-Communication-EN.pdf",
+      "de": "documenta/pdf/Reglement-fuer-den-Gebrauch-der-Kommunikationsmittel-DE.pdf"
      },
      "pages": {
       "es": 20,
       "it": 19,
-      "fr": 20
+      "fr": 20,
+      "en": 20,
+      "de": 20
      },
      "cover": {
       "es": "documenta/img/reglamento-medios-comunicacion-es.jpg",
       "it": "documenta/img/reglamento-medios-comunicacion-it.jpg",
-      "fr": "documenta/img/reglamento-medios-comunicacion-fr.jpg"
+      "fr": "documenta/img/reglamento-medios-comunicacion-fr.jpg",
+      "en": "documenta/img/reglamento-medios-comunicacion-en.jpg",
+      "de": "documenta/img/reglamento-medios-comunicacion-de.jpg"
      },
      "toc": {
       "es": [
@@ -18741,12 +18753,34 @@
         "",
         "Partie normative"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Doctrinal part"
+       ],
+       [
+        "",
+        "Normative part"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Lehrteil"
+       ],
+       [
+        "",
+        "Normativer teil"
+       ]
       ]
      },
      "excerpt": {
       "es": "El progreso de la tecnología influye profundamente en la sociedad de nuestros días al ofrecer constantemente nuevos instrumentos que poco a poco van modificando el modo de trabajar, la mentalidad, los pasatiempos, en una palabra, las costumbres. Este progreso es particularmente notable en la tecnología electrónica que va poniendo a disposición de la sociedad medios de comunicación cada vez más potentes y universales. La vida religiosa no está exenta del influjo de estos avances tecnológicos, que pueden ciertamente influir en el modo de vida y en los criterios de pensamiento dentro de las comunidades.",
       "it": "Il progresso della tecnologia influisce profondamente sulla società dei nostri giorni, offrendo costantemente nuovi strumenti che a poco a poco vanno modificando il modo di lavorare, la mentalità, i passatempi, in una parola, i costumi. Questo progresso è particolarmente notevole nella tecnologia elettronica, che mette a disposizione della società mezzi di comunicazione sempre più potenti e universali. La vita religiosa non è esente dall’influsso di questi progressi tecnologici, che possono certamente influire sul modo di vivere e sui criteri di pensiero all’interno delle comunità.",
-      "fr": "Le progrès de la technologie influe profondément sur la société de notre temps en offrant constamment de nouveaux instruments qui modifient peu à peu la manière de travailler, la mentalité, les loisirs, en un mot, les mœurs. Ce progrès est particulièrement notable dans la technologie électronique, qui met à la disposition de la société des moyens de communication toujours plus puissants et universels. La vie religieuse n’échappe pas à l’influence de ces avancées technologiques, qui peuvent certainement influer sur le mode de vie et sur les critères de pensée à l’intérieur des communautés."
+      "fr": "Le progrès de la technologie influe profondément sur la société de notre temps en offrant constamment de nouveaux instruments qui modifient peu à peu la manière de travailler, la mentalité, les loisirs, en un mot, les mœurs. Ce progrès est particulièrement notable dans la technologie électronique, qui met à la disposition de la société des moyens de communication toujours plus puissants et universels. La vie religieuse n’échappe pas à l’influence de ces avancées technologiques, qui peuvent certainement influer sur le mode de vie et sur les critères de pensée à l’intérieur des communautés.",
+      "en": "The progress of technology has a profound influence on present-day society, constantly offering new instruments that little by little change the way people work, their mentality, their pastimes, in a word, their customs. This progress is especially notable in electronic technology, which places ever more powerful and universal means of communication at society’s disposal. Religious life is not exempt from the influence of these technological advances, which can certainly affect the way of life and the criteria of thought within communities.",
+      "de": "Der technische Fortschritt beeinflusst die heutige Gesellschaft tiefgreifend, indem er ständig neue Instrumente anbietet, die nach und nach die Arbeitsweise, die Mentalität, die Freizeitgestaltung, mit einem Wort die Sitten verändern. Besonders bemerkenswert ist dieser Fortschritt in der elektronischen Technik, die der Gesellschaft immer leistungsfähigere und umfassendere Kommunikationsmittel zur Verfügung stellt. Das Ordensleben ist vom Einfluss dieser technischen Fortschritte nicht ausgenommen; sie können durchaus die Lebensweise und die Denkmaßstäbe innerhalb der Gemeinschaften beeinflussen."
      },
      "year": {
       "first": 2016,
