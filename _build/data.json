@@ -17194,27 +17194,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-vida-consagrada",
-      "it": "direttorio-vita-consacrata"
+      "it": "direttorio-vita-consacrata",
+      "fr": "directoire-vie-consacree"
      },
      "title": {
       "es": "Directorio de Vida consagrada",
-      "it": "Direttorio di Vita consacrata"
+      "it": "Direttorio di Vita consacrata",
+      "fr": "Directoire de Vie consacrée"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf",
-      "it": "documenta/pdf/Direttorio-di-Vita-consacrata-IT.pdf"
+      "it": "documenta/pdf/Direttorio-di-Vita-consacrata-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-Vie-consacree-FR.pdf"
      },
      "pages": {
       "es": 151,
-      "it": 145
+      "it": 145,
+      "fr": 152
      },
      "cover": {
       "es": "documenta/img/directorio-vida-consagrada-es.jpg",
-      "it": "documenta/img/directorio-vida-consagrada-it.jpg"
+      "it": "documenta/img/directorio-vida-consagrada-it.jpg",
+      "fr": "documenta/img/directorio-vida-consagrada-fr.jpg"
      },
      "toc": {
       "es": [
@@ -17396,11 +17402,90 @@
         "",
         "3. Alcuni aspetti caratteristici"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "Consécration religieuse"
+       ],
+       [
+        "",
+        "1. Nature"
+       ],
+       [
+        "",
+        "2. Vie religieuse et sainteté"
+       ],
+       [
+        "",
+        "3. Imitation du christ"
+       ],
+       [
+        "",
+        "Les vœux"
+       ],
+       [
+        "",
+        "1. Les vœux en général"
+       ],
+       [
+        "",
+        "2. Les vœux en particulier"
+       ],
+       [
+        "",
+        "Caractères particuliers de la consécration religieuse"
+       ],
+       [
+        "",
+        "1. Caractère christologique de la vie consacrée"
+       ],
+       [
+        "",
+        "2. Caractère trinitaire de la vie consacrée"
+       ],
+       [
+        "",
+        "3. Épouse du christ"
+       ],
+       [
+        "",
+        "4. L’épouse du christ et l’humanité de jésus"
+       ],
+       [
+        "",
+        "5. La maternité spirituelle"
+       ],
+       [
+        "",
+        "Apostolat"
+       ],
+       [
+        "",
+        "Vie religieuse et charisme"
+       ],
+       [
+        "",
+        "1. Charismes des instituts"
+       ],
+       [
+        "",
+        "2. Charisme de notre institut"
+       ],
+       [
+        "",
+        "3. Quelques aspects caractéristiques"
+       ]
       ]
      },
      "excerpt": {
       "es": "En relación a la vida consagrada y a nuestra propia configuración espiritual como Instituto religioso, según el carisma recibido del Fundador, contamos en primer lugar y principalmente con las Constituciones y el Directorio de Espiritualidad, como fuentes escritas. En otro nivel, específicamente distinto pero complementario, contamos con los Directorios relativos a la formación correspondiente a un Instituto religioso: noviciados, estudiantados, formación intelectual; también los Directorios de gobierno, de vida fraterna en común, de evangelización de la cultura, etc.",
-      "it": "Riguardo alla vita consacrata e alla nostra configurazione spirituale come Istituto religioso, secondo il carisma ricevuto dal Fondatore, disponiamo in primo luogo e principalmente delle Costituzioni e del Direttorio di Spiritualità come fonti scritte. A un altro livello, specificamente distinto ma complementare, disponiamo dei Direttori relativi alla formazione propria di un Istituto religioso: noviziati, studentati, formazione intellettuale; e anche dei Direttori di governo, di vita fraterna in comune, di evangelizzazione della cultura, ecc."
+      "it": "Riguardo alla vita consacrata e alla nostra configurazione spirituale come Istituto religioso, secondo il carisma ricevuto dal Fondatore, disponiamo in primo luogo e principalmente delle Costituzioni e del Direttorio di Spiritualità come fonti scritte. A un altro livello, specificamente distinto ma complementare, disponiamo dei Direttori relativi alla formazione propria di un Istituto religioso: noviziati, studentati, formazione intellettuale; e anche dei Direttori di governo, di vita fraterna in comune, di evangelizzazione della cultura, ecc.",
+      "fr": "En ce qui concerne la vie consacrée et notre configuration spirituelle comme Institut religieux, selon le charisme reçu du Fondateur, nous disposons en premier lieu et principalement des Constitutions et du Directoire de Spiritualité comme sources écrites. À un autre niveau, spécifiquement distinct mais complémentaire, nous disposons des Directoires relatifs à la formation propre d’un Institut religieux : noviciats, studentats, formation intellectuelle ; et aussi des Directoires de gouvernement, de vie fraternelle en communauté, d’évangélisation de la culture, etc."
      },
      "year": {
       "first": 2016,
