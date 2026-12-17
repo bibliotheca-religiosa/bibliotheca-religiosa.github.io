@@ -17676,32 +17676,38 @@
      "slug": {
       "es": "directorio-vida-fraterna",
       "it": "direttorio-vita-fraterna",
-      "fr": "directoire-vie-fraternelle"
+      "fr": "directoire-vie-fraternelle",
+      "en": "directory-fraternal-life"
      },
      "title": {
       "es": "Directorio de Vida fraterna en común",
       "it": "Direttorio di Vita fraterna in comune",
-      "fr": "Directoire de Vie fraternelle en commun"
+      "fr": "Directoire de Vie fraternelle en commun",
+      "en": "Directory of Fraternal Life in Common"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Vita-fraterna-in-comune-IT.pdf",
-      "fr": "documenta/pdf/Directoire-de-Vie-fraternelle-en-commun-FR.pdf"
+      "fr": "documenta/pdf/Directoire-de-Vie-fraternelle-en-commun-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Fraternal-Life-in-Common-EN.pdf"
      },
      "pages": {
       "es": 45,
       "it": 42,
-      "fr": 44
+      "fr": 44,
+      "en": 43
      },
      "cover": {
       "es": "documenta/img/directorio-vida-fraterna-es.jpg",
       "it": "documenta/img/directorio-vida-fraterna-it.jpg",
-      "fr": "documenta/img/directorio-vida-fraterna-fr.jpg"
+      "fr": "documenta/img/directorio-vida-fraterna-fr.jpg",
+      "en": "documenta/img/directorio-vida-fraterna-en.jpg"
      },
      "toc": {
       "es": [
@@ -17861,12 +17867,35 @@
         "",
         "Conclusion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "1. Need and importance"
+       ],
+       [
+        "",
+        "2. Nature of community life"
+       ],
+       [
+        "",
+        "3. Growth of community life"
+       ],
+       [
+        "",
+        "4. Effects of community life"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "En nuestras Constituciones ponemos a la vida fraterna en común como una nota distintiva de nuestro Instituto, que lo vuelve peculiar: “Es justamente por la vida fraterna por la que nos mostramos, unidos en Cristo: todos vosotros sois uno en Cristo Jesús (Gal 3,28), como una Familia Religiosa peculiar…”.",
       "it": "Nelle nostre Costituzioni poniamo la vita fraterna in comune come una nota distintiva del nostro Istituto, che lo rende peculiare: “È proprio per la vita fraterna che ci mostriamo, uniti in Cristo: tutti voi siete uno in Cristo Gesù (Gal 3,28), come una famiglia religiosa peculiare…”.",
-      "fr": "Dans nos Constitutions, nous présentons la vie fraternelle en commun comme une note distinctive de notre Institut, qui le rend particulier : « C’est précisément par la vie fraternelle que nous nous montrons, unis dans le Christ : vous tous, vous êtes un dans le Christ Jésus (Ga 3, 28), comme une famille religieuse particulière… »."
+      "fr": "Dans nos Constitutions, nous présentons la vie fraternelle en commun comme une note distinctive de notre Institut, qui le rend particulier : « C’est précisément par la vie fraternelle que nous nous montrons, unis dans le Christ : vous tous, vous êtes un dans le Christ Jésus (Ga 3, 28), comme une famille religieuse particulière… ».",
+      "en": "In our Constitutions we present fraternal life in common as a distinctive note of our Institute, one that makes it particular: “It is precisely through fraternal life that we show ourselves, united in Christ, you are all one in Christ Jesus (Gal 3:28), as a distinct religious family…”."
      },
      "year": {
       "first": 2016,
