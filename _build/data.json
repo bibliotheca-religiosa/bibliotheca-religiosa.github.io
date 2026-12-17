@@ -15391,22 +15391,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-rama-oriental"
+      "es": "directorio-rama-oriental",
+      "it": "direttorio-ramo-orientale"
      },
      "title": {
-      "es": "Directorio de la Rama oriental"
+      "es": "Directorio de la Rama oriental",
+      "it": "Direttorio del Ramo orientale"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-la-Rama-oriental-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-la-Rama-oriental-ES.pdf",
+      "it": "documenta/pdf/Direttorio-del-Ramo-orientale-IT.pdf"
      },
      "pages": {
-      "es": 83
+      "es": 83,
+      "it": 81
      },
      "cover": {
-      "es": "documenta/img/directorio-rama-oriental-es.jpg"
+      "es": "documenta/img/directorio-rama-oriental-es.jpg",
+      "it": "documenta/img/directorio-rama-oriental-it.jpg"
      },
      "toc": {
       "es": [
@@ -15666,10 +15672,281 @@
         "",
         "Relación con los exarcas"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Nota"
+       ],
+       [
+        "",
+        "Organizzazione delle chiese cattoliche orientali"
+       ],
+       [
+        "",
+        "Chiese patriarcali"
+       ],
+       [
+        "",
+        "Chiese arcivescovili maggiori"
+       ],
+       [
+        "",
+        "Chiese metropolitane sui iuris"
+       ],
+       [
+        "",
+        "Altre Chiese orientali sui iuris"
+       ],
+       [
+        "",
+        "Chiese con gerarchia propria"
+       ],
+       [
+        "",
+        "Chiese senza gerarchia propria"
+       ],
+       [
+        "",
+        "Cenni storici su alcune unioni con il Romano Pontefice"
+       ],
+       [
+        "",
+        "Concilio di lione"
+       ],
+       [
+        "",
+        "Concilio di firenze"
+       ],
+       [
+        "",
+        "Unione di brest"
+       ],
+       [
+        "",
+        "Unione di užhorod"
+       ],
+       [
+        "",
+        "L’unione della chiesa copta"
+       ],
+       [
+        "",
+        "Liturgia, riti e Chiese"
+       ],
+       [
+        "",
+        "Origine dei riti"
+       ],
+       [
+        "",
+        "Origine delle Chiese"
+       ],
+       [
+        "",
+        "Diversi riti e Chiese cattoliche orientali"
+       ],
+       [
+        "",
+        "Riti di Antiochia"
+       ],
+       [
+        "",
+        "Rito siro-occidentale"
+       ],
+       [
+        "",
+        "Rito siro-orientale"
+       ],
+       [
+        "",
+        "Riti bizantini"
+       ],
+       [
+        "",
+        "Rito armeno"
+       ],
+       [
+        "",
+        "Rito bizantino"
+       ],
+       [
+        "",
+        "Riti alessandrini"
+       ],
+       [
+        "",
+        "Liturgia copta"
+       ],
+       [
+        "",
+        "Liturgia bizantina"
+       ],
+       [
+        "",
+        "La grandiosa evangelizzazione dei Santi Cirillo e Metodio"
+       ],
+       [
+        "",
+        "Liturgia maronita"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Principi teologici"
+       ],
+       [
+        "",
+        "2. Disciplina canonica e culto liturgico"
+       ],
+       [
+        "",
+        "Ascrizioni"
+       ],
+       [
+        "",
+        "Osservanza dei riti"
+       ],
+       [
+        "",
+        "Conservazione e stima del proprio rito"
+       ],
+       [
+        "",
+        "Condizione giuridica"
+       ],
+       [
+        "",
+        "Erezione-soppressione"
+       ],
+       [
+        "",
+        "Superiori maggiori e gerarchi del luogo"
+       ],
+       [
+        "",
+        "Case di vita contemplativa"
+       ],
+       [
+        "",
+        "Delle case di formazione"
+       ],
+       [
+        "",
+        "Aspirantati"
+       ],
+       [
+        "",
+        "Postulandato"
+       ],
+       [
+        "",
+        "Noviziati"
+       ],
+       [
+        "",
+        "Studentato"
+       ],
+       [
+        "",
+        "Importanza dello studio di san Tommaso per la formazione secondo il Cardinale Slipyj"
+       ],
+       [
+        "",
+        "Formazione permanente delle religiose della Chiesa orientale"
+       ],
+       [
+        "",
+        "Professione religiosa"
+       ],
+       [
+        "",
+        "Voti pubblici"
+       ],
+       [
+        "",
+        "Professione temporanea"
+       ],
+       [
+        "",
+        "Professione perpetua"
+       ],
+       [
+        "",
+        "Clausura"
+       ],
+       [
+        "",
+        "Abito religioso"
+       ],
+       [
+        "",
+        "Passaggio"
+       ],
+       [
+        "",
+        "Esclaustrazione e uscita"
+       ],
+       [
+        "",
+        "Espulsione dall’istituto"
+       ],
+       [
+        "",
+        "3. Aspetti pastorali e disciplina sacramentale"
+       ],
+       [
+        "",
+        "Contratti"
+       ],
+       [
+        "",
+        "Carisma proprio"
+       ],
+       [
+        "",
+        "Scelta dei ministeri"
+       ],
+       [
+        "",
+        "Dei battezzati acattolici che giungono alla piena comunione con la chiesa cattolica"
+       ],
+       [
+        "",
+        "Le grandi migrazioni: fedeli orientali affidati alla cura pastorale di parroci latini"
+       ],
+       [
+        "",
+        "Apostolati con fedeli latini in territori orientali"
+       ],
+       [
+        "",
+        "Apostolati con fedeli orientali in territori latini"
+       ],
+       [
+        "",
+        "Rapporti con i patriarchi e arcivescovi maggiori"
+       ],
+       [
+        "",
+        "Rapporti con i metropoliti sui iuris"
+       ],
+       [
+        "",
+        "Rapporti con i vescovi eparchiali"
+       ],
+       [
+        "",
+        "Rapporti con gli esarchi"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Este Directorio consta de un largo preámbulo que no forma parte propiamente de la normativa, pero que es importante para entender el mundo oriental."
+      "es": "Este Directorio consta de un largo preámbulo que no forma parte propiamente de la normativa, pero que es importante para entender el mundo oriental.",
+      "it": "Questo Direttorio comprende un lungo preambolo che non fa parte propriamente della normativa, ma che è importante per comprendere il mondo orientale."
      },
      "year": {
       "first": 2016,
