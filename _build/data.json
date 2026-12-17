@@ -20234,32 +20234,38 @@
      "slug": {
       "es": "conclusiones-iv-cgo",
       "it": "conclusioni-iv-capitolo-generale",
-      "fr": "conclusions-ive-chapitre-general"
+      "fr": "conclusions-ive-chapitre-general",
+      "en": "conclusions-4th-general-chapter"
      },
      "title": {
       "es": "Conclusiones del IV Capítulo General Ordinario",
       "it": "Conclusioni del IV Capitolo Generale Ordinario",
-      "fr": "Conclusions du IVe Chapitre général ordinaire"
+      "fr": "Conclusions du IVe Chapitre général ordinaire",
+      "en": "Conclusions of the 4th Ordinary General Chapter"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-IV-Capitulo-General-Ordinario-ES.pdf",
       "it": "documenta/pdf/Conclusioni-del-IV-Capitolo-Generale-Ordinario-IT.pdf",
-      "fr": "documenta/pdf/Conclusions-du-IVe-Chapitre-general-ordinaire-FR.pdf"
+      "fr": "documenta/pdf/Conclusions-du-IVe-Chapitre-general-ordinaire-FR.pdf",
+      "en": "documenta/pdf/Conclusions-of-the-4th-Ordinary-General-Chapter-EN.pdf"
      },
      "pages": {
       "es": 41,
       "it": 37,
-      "fr": 37
+      "fr": 37,
+      "en": 36
      },
      "cover": {
       "es": "documenta/img/conclusiones-iv-cgo-es.jpg",
       "it": "documenta/img/conclusiones-iv-cgo-it.jpg",
-      "fr": "documenta/img/conclusiones-iv-cgo-fr.jpg"
+      "fr": "documenta/img/conclusiones-iv-cgo-fr.jpg",
+      "en": "documenta/img/conclusiones-iv-cgo-en.jpg"
      },
      "toc": {
       "es": [
@@ -20443,12 +20449,71 @@
         "",
         "Expansion"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Conclusions of the 4th Ordinary General Chapter 2016 of the Institute of the Servants of the Lord and the Virgin of Matará"
+       ],
+       [
+        "",
+        "Religious life"
+       ],
+       [
+        "",
+        "Houses of formation"
+       ],
+       [
+        "",
+        "Work with vocations and spiritual exercises"
+       ],
+       [
+        "",
+        "Ongoing formation"
+       ],
+       [
+        "",
+        "Government"
+       ],
+       [
+        "",
+        "Patrimony of the institute"
+       ],
+       [
+        "",
+        "Unity"
+       ],
+       [
+        "",
+        "Contemplative life"
+       ],
+       [
+        "",
+        "Mission and apostolates"
+       ],
+       [
+        "",
+        "Means of communication"
+       ],
+       [
+        "",
+        "Economy and administration"
+       ],
+       [
+        "",
+        "Secretariat and archives"
+       ],
+       [
+        "",
+        "Expansion"
+       ]
       ]
      },
      "excerpt": {
       "es": "La vida consagrada se nutre de una sólida vida espiritual. Cada Instituto y comunidad",
       "it": "La vita consacrata si nutre di una solida vita spirituale. Ogni Istituto e ogni comunità devono essere scuole di autentica spiritualità evangelica, di unità con la Santissima Trinità. Il nostro modo di vivere i quattro voti è delineato nelle Costituzioni.",
-      "fr": "La vie consacrée se nourrit d’une solide vie spirituelle. Chaque Institut et chaque communauté doivent être des écoles d’authentique spiritualité évangélique, d’unité avec la Très Sainte Trinité. Notre manière de vivre les quatre vœux est tracée dans les Constitutions."
+      "fr": "La vie consacrée se nourrit d’une solide vie spirituelle. Chaque Institut et chaque communauté doivent être des écoles d’authentique spiritualité évangélique, d’unité avec la Très Sainte Trinité. Notre manière de vivre les quatre vœux est tracée dans les Constitutions.",
+      "en": "Consecrated life is nourished by a solid spiritual life. Each Institute and community must be a school of authentic evangelical spirituality, of unity with the Most Holy Trinity. Our way of living the four vows is outlined in the Constitutions."
      },
      "year": {
       "first": 2016,
