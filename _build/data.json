@@ -16797,27 +16797,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-tercera-orden",
-      "it": "direttorio-terz-ordine"
+      "it": "direttorio-terz-ordine",
+      "fr": "directoire-tiers-ordre"
      },
      "title": {
       "es": "Directorio de Tercera Orden",
-      "it": "Direttorio del Terz’Ordine"
+      "it": "Direttorio del Terz’Ordine",
+      "fr": "Directoire du Tiers-Ordre"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Tercera-Orden-ES.pdf",
-      "it": "documenta/pdf/Direttorio-del-Terz-Ordine-IT.pdf"
+      "it": "documenta/pdf/Direttorio-del-Terz-Ordine-IT.pdf",
+      "fr": "documenta/pdf/Directoire-du-Tiers-Ordre-FR.pdf"
      },
      "pages": {
       "es": 235,
-      "it": 237
+      "it": 237,
+      "fr": 246
      },
      "cover": {
       "es": "documenta/img/directorio-tercera-orden-es.jpg",
-      "it": "documenta/img/directorio-tercera-orden-it.jpg"
+      "it": "documenta/img/directorio-tercera-orden-it.jpg",
+      "fr": "documenta/img/directorio-tercera-orden-fr.jpg"
      },
      "toc": {
       "es": [
@@ -16951,11 +16957,78 @@
         "",
         "Appendice 1"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Nature et fin"
+       ],
+       [
+        "",
+        "2. Spiritualité : le mystère du verbe"
+       ],
+       [
+        "",
+        "Le mystère du verbe incarné"
+       ],
+       [
+        "",
+        "Épilogue"
+       ],
+       [
+        "",
+        "3. La vocation"
+       ],
+       [
+        "",
+        "4. Vie fraternelle"
+       ],
+       [
+        "",
+        "5. Apostolat"
+       ],
+       [
+        "",
+        "6. Formation"
+       ],
+       [
+        "",
+        "7. Gouvernement"
+       ],
+       [
+        "",
+        "Appendice. normes complémentaires"
+       ],
+       [
+        "",
+        "1. Précisions sur la nature du tiers-ordre séculier"
+       ],
+       [
+        "",
+        "2. Les membres du tiers-ordre séculier et la famille du verbe incarné"
+       ],
+       [
+        "",
+        "3. La famille du verbe incarné et les membres du tiers-ordre séculier"
+       ],
+       [
+        "",
+        "Rituel"
+       ],
+       [
+        "",
+        "Appendice 1"
+       ]
       ]
      },
      "excerpt": {
       "es": "Con el fin de dar una respuesta a las múltiples y polifacéticas “vocaciones, o sea a los diversos caminos espirituales y apostólicos que afectan a cada uno de los fieles laicos”, tal como nos urge insistentemente la Iglesia y el Papa, damos origen a la Tercera Orden Secular u orden laical de la Familia Religiosa del Verbo Encarnado.",
-      "it": "Per dare una risposta alle molteplici e poliedriche “vocazioni, ossia ai diversi cammini spirituali e apostolici che riguardano i singoli fedeli laici”, come insistentemente ci sollecitano la Chiesa e il Papa, diamo origine al Terz’Ordine Secolare, o ordine laicale, della Famiglia Religiosa del Verbo Incarnato."
+      "it": "Per dare una risposta alle molteplici e poliedriche “vocazioni, ossia ai diversi cammini spirituali e apostolici che riguardano i singoli fedeli laici”, come insistentemente ci sollecitano la Chiesa e il Papa, diamo origine al Terz’Ordine Secolare, o ordine laicale, della Famiglia Religiosa del Verbo Incarnato.",
+      "fr": "Afin de répondre aux multiples et diverses « vocations, c’est-à-dire aux différents chemins spirituels et apostoliques qui concernent chacun des fidèles laïcs », comme l’Église et le Pape nous y pressent avec insistance, nous donnons naissance au Tiers-Ordre séculier, ou ordre laïc, de la Famille religieuse du Verbe Incarné."
      },
      "year": {
       "first": 2016,
