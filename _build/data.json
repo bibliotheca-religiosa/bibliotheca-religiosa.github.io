@@ -20032,27 +20032,33 @@
      "type": "otros",
      "slug": {
       "es": "instruccion-consejos-provinciales",
-      "it": "istruzione-consigli-provinciali"
+      "it": "istruzione-consigli-provinciali",
+      "fr": "instruction-conseils-provinciaux"
      },
      "title": {
       "es": "Instrucción sobre los Consejos Provinciales",
-      "it": "Istruzione sui Consigli Provinciali"
+      "it": "Istruzione sui Consigli Provinciali",
+      "fr": "Instruction sur les Conseils provinciaux"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-los-Consejos-Provinciales-ES.pdf",
-      "it": "documenta/pdf/Istruzione-sui-Consigli-Provinciali-IT.pdf"
+      "it": "documenta/pdf/Istruzione-sui-Consigli-Provinciali-IT.pdf",
+      "fr": "documenta/pdf/Instruction-sur-les-Conseils-provinciaux-FR.pdf"
      },
      "pages": {
       "es": 34,
-      "it": 33
+      "it": 33,
+      "fr": 34
      },
      "cover": {
       "es": "documenta/img/instruccion-consejos-provinciales-es.jpg",
-      "it": "documenta/img/instruccion-consejos-provinciales-it.jpg"
+      "it": "documenta/img/instruccion-consejos-provinciales-it.jpg",
+      "fr": "documenta/img/instruccion-consejos-provinciales-fr.jpg"
      },
      "toc": {
       "es": [
@@ -20110,11 +20116,38 @@
         "",
         "Appendice: difficoltà particolari"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Le conseil provincial dans le CIC"
+       ],
+       [
+        "",
+        "2. Le conseil provincial dans les constitutions et les directoires des SSVM"
+       ],
+       [
+        "",
+        "3. Les conseillères provinciales"
+       ],
+       [
+        "",
+        "4. La réunion du conseil provincial"
+       ],
+       [
+        "",
+        "Appendice : difficultés particulières"
+       ]
       ]
      },
      "excerpt": {
       "es": "El ejercicio de gobierno en la vida religiosa es un oficio sagrado, ya que se dirige principal y eminentemente a la santificación de los religiosos que componen una comunidad. Es al Superior religioso a quien le compete de manera particular mediante el ejercicio de su gobierno –contando con la colaboración de sus súbditos– garantizar que se viva la vida religiosa de acuerdo al carisma y a la modalidad propia del instituto en el cual los religiosos han entregado sus vidas con el sublime fin de alcanzar la perfección de la caridad. Es por esto que el gobierno de un instituto tiene dimensiones trascendentes, ya que de una buena, correcta y eficaz ejecución del gobierno por parte de los superiores depende en gran medida, la vitalidad del instituto mismo, cuyo fin principal es la santificación de sus miembros.",
-      "it": "L’esercizio del governo nella vita religiosa è un ufficio sacro, poiché è diretto principalmente ed eminentemente alla santificazione dei religiosi che compongono una comunità. Spetta in modo particolare al Superiore religioso, mediante l’esercizio del suo governo – contando sulla collaborazione dei sudditi –, garantire che si viva la vita religiosa secondo il carisma e la modalità propria dell’istituto nel quale i religiosi hanno donato la loro vita con il sublime fine di raggiungere la perfezione della carità. Per questo il governo di un istituto ha dimensioni trascendenti, poiché da una buona, corretta ed efficace esecuzione del governo da parte dei superiori dipende in gran misura la vitalità dell’istituto stesso, il cui fine principale è la santificazione dei suoi membri."
+      "it": "L’esercizio del governo nella vita religiosa è un ufficio sacro, poiché è diretto principalmente ed eminentemente alla santificazione dei religiosi che compongono una comunità. Spetta in modo particolare al Superiore religioso, mediante l’esercizio del suo governo – contando sulla collaborazione dei sudditi –, garantire che si viva la vita religiosa secondo il carisma e la modalità propria dell’istituto nel quale i religiosi hanno donato la loro vita con il sublime fine di raggiungere la perfezione della carità. Per questo il governo di un istituto ha dimensioni trascendenti, poiché da una buona, corretta ed efficace esecuzione del governo da parte dei superiori dipende in gran misura la vitalità dell’istituto stesso, il cui fine principale è la santificazione dei suoi membri.",
+      "fr": "L’exercice du gouvernement dans la vie religieuse est un office sacré, car il est ordonné principalement et éminemment à la sanctification des religieux qui composent une communauté. Il revient de manière particulière au Supérieur religieux, par l’exercice de son gouvernement – avec la collaboration de ses sujets –, de garantir que la vie religieuse soit vécue selon le charisme et la manière propre de l’institut dans lequel les religieux ont donné leur vie dans le but sublime d’atteindre la perfection de la charité. C’est pourquoi le gouvernement d’un institut a des dimensions transcendantes, car de l’exercice bon, correct et efficace du gouvernement par les supérieurs dépend dans une large mesure la vitalité de l’institut lui-même, dont la fin principale est la sanctification de ses membres."
      },
      "year": {
       "first": 2016,
