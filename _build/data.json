@@ -19589,27 +19589,33 @@
      "type": "otros",
      "slug": {
       "es": "regla-monastica",
-      "it": "regola-monastica"
+      "it": "regola-monastica",
+      "fr": "regle-monastique"
      },
      "title": {
       "es": "Regla Monástica",
-      "it": "Regola Monastica"
+      "it": "Regola Monastica",
+      "fr": "Règle monastique"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Regla-Monastica-ES.pdf",
-      "it": "documenta/pdf/Regola-Monastica-IT.pdf"
+      "it": "documenta/pdf/Regola-Monastica-IT.pdf",
+      "fr": "documenta/pdf/Regle-Monastique-FR.pdf"
      },
      "pages": {
       "es": 103,
-      "it": 98
+      "it": 98,
+      "fr": 101
      },
      "cover": {
       "es": "documenta/img/regla-monastica-es.jpg",
-      "it": "documenta/img/regla-monastica-it.jpg"
+      "it": "documenta/img/regla-monastica-it.jpg",
+      "fr": "documenta/img/regla-monastica-fr.jpg"
      },
      "toc": {
       "es": [
@@ -19947,11 +19953,174 @@
         "",
         "Piano di formazione per la vita monastica (per le sorelle che hanno già terminato la formazione iniziale)"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Nature et fin de la vie contemplative"
+       ],
+       [
+        "",
+        "Spiritualité"
+       ],
+       [
+        "",
+        "1. La vie de prière"
+       ],
+       [
+        "",
+        "2. La pénitence"
+       ],
+       [
+        "",
+        "3. Vie de silence"
+       ],
+       [
+        "",
+        "4. La cellule"
+       ],
+       [
+        "",
+        "Vie communautaire"
+       ],
+       [
+        "",
+        "1. Constitution organique de la communauté"
+       ],
+       [
+        "",
+        "2. Le travail"
+       ],
+       [
+        "",
+        "3. Le réfectoire"
+       ],
+       [
+        "",
+        "4. La récréation"
+       ],
+       [
+        "",
+        "5. L’apostolat"
+       ],
+       [
+        "",
+        "Formation"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Nature"
+       ],
+       [
+        "",
+        "2. Itinéraire de formation"
+       ],
+       [
+        "",
+        "3. Étude et vie contemplative"
+       ],
+       [
+        "",
+        "4. La contemplative et la culture"
+       ],
+       [
+        "",
+        "Clôture"
+       ],
+       [
+        "",
+        "1. Notion et sens de la clôture"
+       ],
+       [
+        "",
+        "2. Normes générales"
+       ],
+       [
+        "",
+        "Entrée, admission et séparation des membres"
+       ],
+       [
+        "",
+        "1. Entrée au monastère"
+       ],
+       [
+        "",
+        "2. Admission définitive"
+       ],
+       [
+        "",
+        "3. Séparation de la vie monastique"
+       ],
+       [
+        "",
+        "Gouvernement"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Les supérieures"
+       ],
+       [
+        "",
+        "2. Les chapitres"
+       ],
+       [
+        "",
+        "3. Le gouvernement du monastère"
+       ],
+       [
+        "",
+        "La représentante"
+       ],
+       [
+        "",
+        "Annexes"
+       ],
+       [
+        "",
+        "Choses à garder présentes à l’esprit"
+       ],
+       [
+        "",
+        "Règlement sur la manière de célébrer les solennités et les fêtes dans les monastères des SSVM"
+       ],
+       [
+        "",
+        "Clôture. lettre circulaire sur les permissions de sortie"
+       ],
+       [
+        "",
+        "Règlement type"
+       ],
+       [
+        "",
+        "Rite d’admission à la vie contemplative. servantes du seigneur et de la vierge de matará"
+       ],
+       [
+        "",
+        "Ratio studiorum pour le noviciat et le studentat monastique"
+       ],
+       [
+        "",
+        "Plan de formation pour la vie monastique (pour les sœurs qui ont déjà terminé la formation initiale)"
+       ]
       ]
      },
      "excerpt": {
       "es": "Toda la vida de los religiosos debe ordenarse a la contemplación como elemento constitutivo de la perfección cristiana; sin embargo, “…es necesario que algunos fieles expresen esta nota contemplativa de la Iglesia viviendo de modo peculiar, recogiéndose realmente en la soledad…”. En esta perspectiva las monjas contemplativas son testigos de lo trascendente, pues proclaman con su vocación y género de vida que Dios es todo y que debe ser todo en todos. Ellas están a la vanguardia del movimiento de retorno de toda la creación al Creador y tienen prisa de llevarlo a término renunciando a todo y apuntando directamente al Fin.",
-      "it": "Tutta la vita dei religiosi deve essere ordinata alla contemplazione, Contra impugnantes Dei cultum et religionem, cap. II, n. 20, Marietti, Torino 1972, 11. come elemento costitutivo della perfezione cristiana; tuttavia “…è necessario che alcuni fedeli esprimano questa nota contemplativa della Chiesa vivendo in modo peculiare, raccogliendosi realmente nella solitudine…”, Venite seorsum, 15/08/1969, 1. D’ora in poi: Venite seorsum.. In questa prospettiva le monache contemplative sono testimoni del trascendente, poiché proclamano con la loro vocazione e il loro genere di vita che Dio è tutto e deve essere tutto in tutti. Esse stanno all’avanguardia del movimento di ritorno di tutta la creazione al Creatore e hanno fretta di portarlo a compimento, rinunciando a tutto e puntando direttamente al Fine."
+      "it": "Tutta la vita dei religiosi deve essere ordinata alla contemplazione, Contra impugnantes Dei cultum et religionem, cap. II, n. 20, Marietti, Torino 1972, 11. come elemento costitutivo della perfezione cristiana; tuttavia “…è necessario che alcuni fedeli esprimano questa nota contemplativa della Chiesa vivendo in modo peculiare, raccogliendosi realmente nella solitudine…”, Venite seorsum, 15/08/1969, 1. D’ora in poi: Venite seorsum.. In questa prospettiva le monache contemplative sono testimoni del trascendente, poiché proclamano con la loro vocazione e il loro genere di vita che Dio è tutto e deve essere tutto in tutti. Esse stanno all’avanguardia del movimento di ritorno di tutta la creazione al Creatore e hanno fretta di portarlo a compimento, rinunciando a tutto e puntando direttamente al Fine.",
+      "fr": "Toute la vie des religieux doit être ordonnée à la contemplation, Contra impugnantes Dei cultum et religionem, chap. II, n. 20, Marietti, Turin 1972, 11. comme élément constitutif de la perfection chrétienne ; cependant, « … il est nécessaire que certains fidèles expriment cette note contemplative de l’Église en vivant d’une manière particulière, en se recueillant réellement dans la solitude… », Venite seorsum, 15/08/1969, 1. Ci-après : Venite seorsum.. Dans cette perspective, les moniales contemplatives sont témoins du transcendant, car elles proclament par leur vocation et leur genre de vie que Dieu est tout et qu’il doit être tout en tous. Elles sont à l’avant-garde du mouvement de retour de toute la création vers le Créateur et elles ont hâte de le mener à son terme en renonçant à tout et en visant directement la Fin."
      },
      "year": {
       "first": 2016,
