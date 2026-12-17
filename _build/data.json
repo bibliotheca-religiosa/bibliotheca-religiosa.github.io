@@ -17193,22 +17193,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-vida-consagrada"
+      "es": "directorio-vida-consagrada",
+      "it": "direttorio-vita-consacrata"
      },
      "title": {
-      "es": "Directorio de Vida consagrada"
+      "es": "Directorio de Vida consagrada",
+      "it": "Direttorio di Vita consacrata"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf",
+      "it": "documenta/pdf/Direttorio-di-Vita-consacrata-IT.pdf"
      },
      "pages": {
-      "es": 151
+      "es": 151,
+      "it": 145
      },
      "cover": {
-      "es": "documenta/img/directorio-vida-consagrada-es.jpg"
+      "es": "documenta/img/directorio-vida-consagrada-es.jpg",
+      "it": "documenta/img/directorio-vida-consagrada-it.jpg"
      },
      "toc": {
       "es": [
@@ -17312,10 +17318,89 @@
         "",
         "3. Algunos aspectos característicos"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "Consacrazione religiosa"
+       ],
+       [
+        "",
+        "1. Natura"
+       ],
+       [
+        "",
+        "2. Vita religiosa e santità"
+       ],
+       [
+        "",
+        "3. Imitazione di cristo"
+       ],
+       [
+        "",
+        "I voti"
+       ],
+       [
+        "",
+        "1. I voti in generale"
+       ],
+       [
+        "",
+        "2. I voti in particolare"
+       ],
+       [
+        "",
+        "Caratteri particolari della consacrazione religiosa"
+       ],
+       [
+        "",
+        "1. Carattere cristologico della vita consacrata"
+       ],
+       [
+        "",
+        "2. Carattere trinitario della vita consacrata"
+       ],
+       [
+        "",
+        "3. Sposa di cristo"
+       ],
+       [
+        "",
+        "4. La sposa di cristo e l’umanità di gesù"
+       ],
+       [
+        "",
+        "5. La maternità spirituale"
+       ],
+       [
+        "",
+        "Apostolato"
+       ],
+       [
+        "",
+        "Vita religiosa e carisma"
+       ],
+       [
+        "",
+        "1. Carismi degli istituti"
+       ],
+       [
+        "",
+        "2. Carisma del nostro istituto"
+       ],
+       [
+        "",
+        "3. Alcuni aspetti caratteristici"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En relación a la vida consagrada y a nuestra propia configuración espiritual como Instituto religioso, según el carisma recibido del Fundador, contamos en primer lugar y principalmente con las Constituciones y el Directorio de Espiritualidad, como fuentes escritas. En otro nivel, específicamente distinto pero complementario, contamos con los Directorios relativos a la formación correspondiente a un Instituto religioso: noviciados, estudiantados, formación intelectual; también los Directorios de gobierno, de vida fraterna en común, de evangelización de la cultura, etc."
+      "es": "En relación a la vida consagrada y a nuestra propia configuración espiritual como Instituto religioso, según el carisma recibido del Fundador, contamos en primer lugar y principalmente con las Constituciones y el Directorio de Espiritualidad, como fuentes escritas. En otro nivel, específicamente distinto pero complementario, contamos con los Directorios relativos a la formación correspondiente a un Instituto religioso: noviciados, estudiantados, formación intelectual; también los Directorios de gobierno, de vida fraterna en común, de evangelización de la cultura, etc.",
+      "it": "Riguardo alla vita consacrata e alla nostra configurazione spirituale come Istituto religioso, secondo il carisma ricevuto dal Fondatore, disponiamo in primo luogo e principalmente delle Costituzioni e del Direttorio di Spiritualità come fonti scritte. A un altro livello, specificamente distinto ma complementare, disponiamo dei Direttori relativi alla formazione propria di un Istituto religioso: noviziati, studentati, formazione intellettuale; e anche dei Direttori di governo, di vita fraterna in comune, di evangelizzazione della cultura, ecc."
      },
      "year": {
       "first": 2016,
