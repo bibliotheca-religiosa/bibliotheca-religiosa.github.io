@@ -19588,22 +19588,28 @@
      "orig": "es",
      "type": "otros",
      "slug": {
-      "es": "regla-monastica"
+      "es": "regla-monastica",
+      "it": "regola-monastica"
      },
      "title": {
-      "es": "Regla Monástica"
+      "es": "Regla Monástica",
+      "it": "Regola Monastica"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Regla-Monastica-ES.pdf"
+      "es": "documenta/pdf/Regla-Monastica-ES.pdf",
+      "it": "documenta/pdf/Regola-Monastica-IT.pdf"
      },
      "pages": {
-      "es": 103
+      "es": 103,
+      "it": 98
      },
      "cover": {
-      "es": "documenta/img/regla-monastica-es.jpg"
+      "es": "documenta/img/regla-monastica-es.jpg",
+      "it": "documenta/img/regla-monastica-it.jpg"
      },
      "toc": {
       "es": [
@@ -19779,10 +19785,173 @@
         "",
         "Plan de formación para la vida monástica (para las hermanas que ya han terminado la formación inicial)"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Natura e fine della vita contemplativa"
+       ],
+       [
+        "",
+        "Spiritualità"
+       ],
+       [
+        "",
+        "1. La vita di preghiera"
+       ],
+       [
+        "",
+        "2. La penitenza"
+       ],
+       [
+        "",
+        "3. Vita di silenzio"
+       ],
+       [
+        "",
+        "4. La cella"
+       ],
+       [
+        "",
+        "Vita comunitaria"
+       ],
+       [
+        "",
+        "1. Costituzione organica della comunità"
+       ],
+       [
+        "",
+        "2. Il lavoro"
+       ],
+       [
+        "",
+        "3. Il refettorio"
+       ],
+       [
+        "",
+        "4. La ricreazione"
+       ],
+       [
+        "",
+        "5. L’apostolato"
+       ],
+       [
+        "",
+        "Formazione"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Natura"
+       ],
+       [
+        "",
+        "2. Itinerario di formazione"
+       ],
+       [
+        "",
+        "3. Studio e vita contemplativa"
+       ],
+       [
+        "",
+        "4. La contemplativa e la cultura"
+       ],
+       [
+        "",
+        "Clausura"
+       ],
+       [
+        "",
+        "1. Nozione e senso della clausura"
+       ],
+       [
+        "",
+        "2. Norme generali"
+       ],
+       [
+        "",
+        "Ingresso, ammissione e separazione dei membri"
+       ],
+       [
+        "",
+        "1. Ingresso nel monastero"
+       ],
+       [
+        "",
+        "2. Ammissione definitiva"
+       ],
+       [
+        "",
+        "3. Separazione dalla vita monastica"
+       ],
+       [
+        "",
+        "Governo"
+       ],
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Le superiore"
+       ],
+       [
+        "",
+        "2. I capitoli"
+       ],
+       [
+        "",
+        "3. Il governo del monastero"
+       ],
+       [
+        "",
+        "La rappresentante"
+       ],
+       [
+        "",
+        "Allegati"
+       ],
+       [
+        "",
+        "Cose da tenere presenti"
+       ],
+       [
+        "",
+        "Regolamento sul modo di celebrare le solennità e le feste nei monasteri delle SSVM"
+       ],
+       [
+        "",
+        "Clausura. lettera circolare sui permessi di uscita"
+       ],
+       [
+        "",
+        "Regolamento modello"
+       ],
+       [
+        "",
+        "Rito di ammissione alla vita contemplativa. serve del signore e della vergine di matará"
+       ],
+       [
+        "",
+        "Ratio studiorum per il noviziato e lo studentato monastico"
+       ],
+       [
+        "",
+        "Piano di formazione per la vita monastica (per le sorelle che hanno già terminato la formazione iniziale)"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Toda la vida de los religiosos debe ordenarse a la contemplación como elemento constitutivo de la perfección cristiana; sin embargo, “…es necesario que algunos fieles expresen esta nota contemplativa de la Iglesia viviendo de modo peculiar, recogiéndose realmente en la soledad…”. En esta perspectiva las monjas contemplativas son testigos de lo trascendente, pues proclaman con su vocación y género de vida que Dios es todo y que debe ser todo en todos. Ellas están a la vanguardia del movimiento de retorno de toda la creación al Creador y tienen prisa de llevarlo a término renunciando a todo y apuntando directamente al Fin."
+      "es": "Toda la vida de los religiosos debe ordenarse a la contemplación como elemento constitutivo de la perfección cristiana; sin embargo, “…es necesario que algunos fieles expresen esta nota contemplativa de la Iglesia viviendo de modo peculiar, recogiéndose realmente en la soledad…”. En esta perspectiva las monjas contemplativas son testigos de lo trascendente, pues proclaman con su vocación y género de vida que Dios es todo y que debe ser todo en todos. Ellas están a la vanguardia del movimiento de retorno de toda la creación al Creador y tienen prisa de llevarlo a término renunciando a todo y apuntando directamente al Fin.",
+      "it": "Tutta la vita dei religiosi deve essere ordinata alla contemplazione, Contra impugnantes Dei cultum et religionem, cap. II, n. 20, Marietti, Torino 1972, 11. come elemento costitutivo della perfezione cristiana; tuttavia “…è necessario che alcuni fedeli esprimano questa nota contemplativa della Chiesa vivendo in modo peculiare, raccogliendosi realmente nella solitudine…”, Venite seorsum, 15/08/1969, 1. D’ora in poi: Venite seorsum.. In questa prospettiva le monache contemplative sono testimoni del trascendente, poiché proclamano con la loro vocazione e il loro genere di vita che Dio è tutto e deve essere tutto in tutti. Esse stanno all’avanguardia del movimento di ritorno di tutta la creazione al Creatore e hanno fretta di portarlo a compimento, rinunciando a tutto e puntando direttamente al Fine."
      },
      "year": {
       "first": 2016,
