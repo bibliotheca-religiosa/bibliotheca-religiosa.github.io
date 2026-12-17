@@ -14326,27 +14326,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-oratorio",
-      "it": "direttorio-oratorio"
+      "it": "direttorio-oratorio",
+      "fr": "directoire-oratoire"
      },
      "title": {
       "es": "Directorio de Oratorio",
-      "it": "Direttorio dell’Oratorio"
+      "it": "Direttorio dell’Oratorio",
+      "fr": "Directoire de l’Oratoire"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Oratorio-ES.pdf",
-      "it": "documenta/pdf/Direttorio-dell-Oratorio-IT.pdf"
+      "it": "documenta/pdf/Direttorio-dell-Oratorio-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-l-Oratoire-FR.pdf"
      },
      "pages": {
       "es": 61,
-      "it": 59
+      "it": 59,
+      "fr": 61
      },
      "cover": {
       "es": "documenta/img/directorio-oratorio-es.jpg",
-      "it": "documenta/img/directorio-oratorio-it.jpg"
+      "it": "documenta/img/directorio-oratorio-it.jpg",
+      "fr": "documenta/img/directorio-oratorio-fr.jpg"
      },
      "toc": {
       "es": [
@@ -14464,11 +14470,70 @@
         "",
         "Bibliografia raccomandata per chi esercita l’apostolato degli oratori"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "L’Oratoire"
+       ],
+       [
+        "",
+        "1. Nature"
+       ],
+       [
+        "",
+        "2. Importance"
+       ],
+       [
+        "",
+        "3. Fins de l’oratoire"
+       ],
+       [
+        "",
+        "4. Milieu de l’oratoire"
+       ],
+       [
+        "",
+        "Le fondement : les valeurs éternelles"
+       ],
+       [
+        "",
+        "La pédagogie des fins dernières"
+       ],
+       [
+        "",
+        "5. Le jeu dans le système de don bosco"
+       ],
+       [
+        "",
+        "6. Qualités de ceux qui travaillent à l’oratoire"
+       ],
+       [
+        "",
+        "L’esprit oratorien"
+       ],
+       [
+        "",
+        "1. Lieux et temps"
+       ],
+       [
+        "",
+        "2. Applications de l’esprit oratorien"
+       ],
+       [
+        "",
+        "Bibliographie recommandée pour ceux qui exercent l’apostolat des oratoires"
+       ]
       ]
      },
      "excerpt": {
       "es": "Afirman nuestras Constituciones que “sigue siendo muy actual el Oratorio”; se entiende, por lo dicho inmediatamente antes, que se trata del Oratorio “según el espíritu de San Felipe Neri y de San Juan Bosco”. Fue la primera institución educativa de este último y la de mayor importancia apostólica.",
-      "it": "Affermano le nostre Costituzioni che “l’Oratorio resta molto attuale”; si intende, da quanto detto immediatamente prima, che si tratta dell’Oratorio “secondo lo spirito di san Filippo Neri e di san Giovanni Bosco”. Fu la prima istituzione educativa di quest’ultimo e quella di maggiore importanza apostolica."
+      "it": "Affermano le nostre Costituzioni che “l’Oratorio resta molto attuale”; si intende, da quanto detto immediatamente prima, che si tratta dell’Oratorio “secondo lo spirito di san Filippo Neri e di san Giovanni Bosco”. Fu la prima istituzione educativa di quest’ultimo e quella di maggiore importanza apostolica.",
+      "fr": "Nos Constitutions affirment que « l’Oratoire demeure très actuel » ; on comprend, d’après ce qui est dit immédiatement avant, qu’il s’agit de l’Oratoire « selon l’esprit de saint Philippe Néri et de saint Jean Bosco ». Ce fut la première institution éducative de ce dernier et celle de plus grande importance apostolique."
      },
      "year": {
       "first": 2016,
