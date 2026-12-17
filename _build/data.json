@@ -18499,32 +18499,38 @@
      "slug": {
       "es": "reglamento-liturgia",
       "it": "regolamento-liturgia",
-      "fr": "reglement-liturgie"
+      "fr": "reglement-liturgie",
+      "en": "regulations-liturgy"
      },
      "title": {
       "es": "Reglamento de Liturgia",
       "it": "Regolamento di Liturgia",
-      "fr": "Règlement de Liturgie"
+      "fr": "Règlement de Liturgie",
+      "en": "Regulations for Liturgy"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Liturgia-ES.pdf",
       "it": "documenta/pdf/Regolamento-di-Liturgia-IT.pdf",
-      "fr": "documenta/pdf/Reglement-de-Liturgie-FR.pdf"
+      "fr": "documenta/pdf/Reglement-de-Liturgie-FR.pdf",
+      "en": "documenta/pdf/Regulations-for-Liturgy-EN.pdf"
      },
      "pages": {
       "es": 153,
       "it": 149,
-      "fr": 151
+      "fr": 151,
+      "en": 150
      },
      "cover": {
       "es": "documenta/img/reglamento-liturgia-es.jpg",
       "it": "documenta/img/reglamento-liturgia-it.jpg",
-      "fr": "documenta/img/reglamento-liturgia-fr.jpg"
+      "fr": "documenta/img/reglamento-liturgia-fr.jpg",
+      "en": "documenta/img/reglamento-liturgia-en.jpg"
      },
      "toc": {
       "es": [
@@ -18748,12 +18754,87 @@
         "",
         "Subside pour l’assistance d’une religieuse servante du seigneur et de la vierge de matará dans les moments de maladie en phase terminale et de mort"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. General norms for liturgical celebrations in our institute"
+       ],
+       [
+        "",
+        "2. The worship of the most holy eucharist"
+       ],
+       [
+        "",
+        "3. The liturgy of the hours"
+       ],
+       [
+        "",
+        "4. Other liturgical celebrations"
+       ],
+       [
+        "",
+        "5. Solemnities and proper celebrations"
+       ],
+       [
+        "",
+        "6. Stages of religious life in our institute: proper ceremonies"
+       ],
+       [
+        "",
+        "7. The liturgy in the contemplative branch"
+       ],
+       [
+        "",
+        "8. Organization of the liturgy in our institute"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Annexes"
+       ],
+       [
+        "",
+        "Guide for the proper ceremonies of the institute"
+       ],
+       [
+        "",
+        "Prayer book of the institute of the servants of the lord and of the virgin of matará"
+       ],
+       [
+        "",
+        "Proper mass of our lady of luján"
+       ],
+       [
+        "",
+        "Proper office of our lady of luján – solemnity –"
+       ],
+       [
+        "",
+        "Proper mass of saint john paul II – memorial –"
+       ],
+       [
+        "",
+        "Proper office of saint john paul II – memorial –"
+       ],
+       [
+        "",
+        "Aid for assisting a religious servant of the lord and of the virgin of matará in the moments of terminal illness and death"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Liturgia, por ser obra de Cristo sacerdote y de su Cuerpo, que es la Iglesia, “es acción sagrada por excelencia, cuya eficacia, con el mismo título y en el mismo grado no la iguala ninguna otra acción de la Iglesia”.",
       "it": "La Liturgia, in quanto opera di Cristo sacerdote e del suo Corpo, che è la Chiesa, “è azione sacra per eccellenza, e nessun’altra azione della Chiesa ne uguaglia l’efficacia allo stesso titolo e allo stesso grado”, Sacrosanctum Concilium, 7..",
-      "fr": "La Liturgie, parce qu’elle est l’œuvre du Christ prêtre et de son Corps, qui est l’Église, « est l’action sacrée par excellence dont nulle autre action de l’Église ne peut atteindre l’efficacité au même titre et au même degré », Sacrosanctum Concilium, 7.."
+      "fr": "La Liturgie, parce qu’elle est l’œuvre du Christ prêtre et de son Corps, qui est l’Église, « est l’action sacrée par excellence dont nulle autre action de l’Église ne peut atteindre l’efficacité au même titre et au même degré », Sacrosanctum Concilium, 7..",
+      "en": "The Liturgy, because it is the work of Christ the priest and of his Body, which is the Church, “is a sacred action surpassing all others; no other action of the Church can equal its efficacy by the same title and to the same degree”, Sacrosanctum Concilium, 7.."
      },
      "year": {
       "first": 2016,
