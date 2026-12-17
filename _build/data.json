@@ -19669,22 +19669,28 @@
      "orig": "es",
      "type": "otros",
      "slug": {
-      "es": "coloquio"
+      "es": "coloquio",
+      "it": "colloquio-superiora"
      },
      "title": {
-      "es": "El coloquio con la Superiora"
+      "es": "El coloquio con la Superiora",
+      "it": "Il colloquio con la Superiora"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/El-coloquio-con-la-Superiora-ES.pdf"
+      "es": "documenta/pdf/El-coloquio-con-la-Superiora-ES.pdf",
+      "it": "documenta/pdf/Il-colloquio-con-la-Superiora-IT.pdf"
      },
      "pages": {
-      "es": 20
+      "es": 20,
+      "it": 20
      },
      "cover": {
-      "es": "documenta/img/coloquio-es.jpg"
+      "es": "documenta/img/coloquio-es.jpg",
+      "it": "documenta/img/coloquio-it.jpg"
      },
      "toc": {
       "es": [
@@ -19712,10 +19718,37 @@
         "",
         "Límites del coloquio"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "Natura e importanza"
+       ],
+       [
+        "",
+        "Requisiti fondamentali"
+       ],
+       [
+        "",
+        "Frequenza"
+       ],
+       [
+        "",
+        "Materia e modo del colloquio"
+       ],
+       [
+        "",
+        "Limiti del colloquio"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Las Constituciones de las Servidoras del Señor y de la Virgen de Matará establecen en el número 146 la práctica del diálogo o coloquio que los miembros de una comunidad deben tener regularmente con la propia Superiora. El presente escrito tiene por objeto explicar en qué consiste esta práctica y mostrar su utilidad y límites, de manera que tanto las superioras como las demás hermanas puedan usar de ella de manera correcta y benéfica, obteniendo los frutos de santidad esperados."
+      "es": "Las Constituciones de las Servidoras del Señor y de la Virgen de Matará establecen en el número 146 la práctica del diálogo o coloquio que los miembros de una comunidad deben tener regularmente con la propia Superiora. El presente escrito tiene por objeto explicar en qué consiste esta práctica y mostrar su utilidad y límites, de manera que tanto las superioras como las demás hermanas puedan usar de ella de manera correcta y benéfica, obteniendo los frutos de santidad esperados.",
+      "it": "Le Costituzioni delle Serve del Signore e della Vergine di Matará stabiliscono al numero 146 la pratica del dialogo o colloquio che i membri di una comunità devono avere regolarmente con la propria Superiora. Il presente scritto ha lo scopo di spiegare in che cosa consiste questa pratica e di mostrarne l’utilità e i limiti, in modo che tanto le superiore quanto le altre sorelle possano servirsene in modo corretto e benefico, ottenendo i frutti di santità attesi."
      },
      "year": {
       "first": 2016,
