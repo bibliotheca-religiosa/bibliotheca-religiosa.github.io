@@ -20232,22 +20232,28 @@
      "orig": "es",
      "type": "conclusiones",
      "slug": {
-      "es": "conclusiones-iv-cgo"
+      "es": "conclusiones-iv-cgo",
+      "it": "conclusioni-iv-capitolo-generale"
      },
      "title": {
-      "es": "Conclusiones del IV Capítulo General Ordinario"
+      "es": "Conclusiones del IV Capítulo General Ordinario",
+      "it": "Conclusioni del IV Capitolo Generale Ordinario"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Conclusiones-del-IV-Capitulo-General-Ordinario-ES.pdf"
+      "es": "documenta/pdf/Conclusiones-del-IV-Capitulo-General-Ordinario-ES.pdf",
+      "it": "documenta/pdf/Conclusioni-del-IV-Capitolo-Generale-Ordinario-IT.pdf"
      },
      "pages": {
-      "es": 41
+      "es": 41,
+      "it": 37
      },
      "cover": {
-      "es": "documenta/img/conclusiones-iv-cgo-es.jpg"
+      "es": "documenta/img/conclusiones-iv-cgo-es.jpg",
+      "it": "documenta/img/conclusiones-iv-cgo-it.jpg"
      },
      "toc": {
       "es": [
@@ -20315,10 +20321,69 @@
         "",
         "Expansión"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Conclusioni del IV Capitolo Generale Ordinario 2016 dell’Istituto Serve del Signore e della Vergine di Matará"
+       ],
+       [
+        "",
+        "Vita religiosa"
+       ],
+       [
+        "",
+        "Case di formazione"
+       ],
+       [
+        "",
+        "Lavoro con le vocazioni ed esercizi spirituali"
+       ],
+       [
+        "",
+        "Formazione permanente"
+       ],
+       [
+        "",
+        "Governo"
+       ],
+       [
+        "",
+        "Patrimonio dell’istituto"
+       ],
+       [
+        "",
+        "Unità"
+       ],
+       [
+        "",
+        "Vita contemplativa"
+       ],
+       [
+        "",
+        "Missione e apostolati"
+       ],
+       [
+        "",
+        "Mezzi di comunicazione"
+       ],
+       [
+        "",
+        "Economia e amministrazione"
+       ],
+       [
+        "",
+        "Segreteria e archivi"
+       ],
+       [
+        "",
+        "Espansione"
+       ]
       ]
      },
      "excerpt": {
-      "es": "La vida consagrada se nutre de una sólida vida espiritual. Cada Instituto y comunidad"
+      "es": "La vida consagrada se nutre de una sólida vida espiritual. Cada Instituto y comunidad",
+      "it": "La vita consacrata si nutre di una solida vita spirituale. Ogni Istituto e ogni comunità devono essere scuole di autentica spiritualità evangelica, di unità con la Santissima Trinità. Il nostro modo di vivere i quattro voti è delineato nelle Costituzioni."
      },
      "year": {
       "first": 2016,
