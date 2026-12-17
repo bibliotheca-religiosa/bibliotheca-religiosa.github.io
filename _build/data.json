@@ -20235,37 +20235,43 @@
       "es": "conclusiones-iv-cgo",
       "it": "conclusioni-iv-capitolo-generale",
       "fr": "conclusions-ive-chapitre-general",
-      "en": "conclusions-4th-general-chapter"
+      "en": "conclusions-4th-general-chapter",
+      "de": "schlussfolgerungen-iv-generalkapitel"
      },
      "title": {
       "es": "Conclusiones del IV Capítulo General Ordinario",
       "it": "Conclusioni del IV Capitolo Generale Ordinario",
       "fr": "Conclusions du IVe Chapitre général ordinaire",
-      "en": "Conclusions of the 4th Ordinary General Chapter"
+      "en": "Conclusions of the 4th Ordinary General Chapter",
+      "de": "Schlussfolgerungen des IV. Ordentlichen Generalkapitels"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-IV-Capitulo-General-Ordinario-ES.pdf",
       "it": "documenta/pdf/Conclusioni-del-IV-Capitolo-Generale-Ordinario-IT.pdf",
       "fr": "documenta/pdf/Conclusions-du-IVe-Chapitre-general-ordinaire-FR.pdf",
-      "en": "documenta/pdf/Conclusions-of-the-4th-Ordinary-General-Chapter-EN.pdf"
+      "en": "documenta/pdf/Conclusions-of-the-4th-Ordinary-General-Chapter-EN.pdf",
+      "de": "documenta/pdf/Schlussfolgerungen-des-IV-Ordentlichen-Generalkapitels-DE.pdf"
      },
      "pages": {
       "es": 41,
       "it": 37,
       "fr": 37,
-      "en": 36
+      "en": 36,
+      "de": 39
      },
      "cover": {
       "es": "documenta/img/conclusiones-iv-cgo-es.jpg",
       "it": "documenta/img/conclusiones-iv-cgo-it.jpg",
       "fr": "documenta/img/conclusiones-iv-cgo-fr.jpg",
-      "en": "documenta/img/conclusiones-iv-cgo-en.jpg"
+      "en": "documenta/img/conclusiones-iv-cgo-en.jpg",
+      "de": "documenta/img/conclusiones-iv-cgo-de.jpg"
      },
      "toc": {
       "es": [
@@ -20507,13 +20513,72 @@
         "",
         "Expansion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Schlussfolgerungen des IV. Ordentlichen Generalkapitels 2016 des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará"
+       ],
+       [
+        "",
+        "Ordensleben"
+       ],
+       [
+        "",
+        "Ausbildungshäuser"
+       ],
+       [
+        "",
+        "Arbeit mit den berufungen und geistliche exerzitien"
+       ],
+       [
+        "",
+        "Ständige weiterbildung"
+       ],
+       [
+        "",
+        "Leitung"
+       ],
+       [
+        "",
+        "Erbe des instituts"
+       ],
+       [
+        "",
+        "Einheit"
+       ],
+       [
+        "",
+        "Kontemplatives leben"
+       ],
+       [
+        "",
+        "Sendung und apostolate"
+       ],
+       [
+        "",
+        "Kommunikationsmittel"
+       ],
+       [
+        "",
+        "Wirtschaft und verwaltung"
+       ],
+       [
+        "",
+        "Sekretariat und archive"
+       ],
+       [
+        "",
+        "Ausbreitung"
+       ]
       ]
      },
      "excerpt": {
       "es": "La vida consagrada se nutre de una sólida vida espiritual. Cada Instituto y comunidad",
       "it": "La vita consacrata si nutre di una solida vita spirituale. Ogni Istituto e ogni comunità devono essere scuole di autentica spiritualità evangelica, di unità con la Santissima Trinità. Il nostro modo di vivere i quattro voti è delineato nelle Costituzioni.",
       "fr": "La vie consacrée se nourrit d’une solide vie spirituelle. Chaque Institut et chaque communauté doivent être des écoles d’authentique spiritualité évangélique, d’unité avec la Très Sainte Trinité. Notre manière de vivre les quatre vœux est tracée dans les Constitutions.",
-      "en": "Consecrated life is nourished by a solid spiritual life. Each Institute and community must be a school of authentic evangelical spirituality, of unity with the Most Holy Trinity. Our way of living the four vows is outlined in the Constitutions."
+      "en": "Consecrated life is nourished by a solid spiritual life. Each Institute and community must be a school of authentic evangelical spirituality, of unity with the Most Holy Trinity. Our way of living the four vows is outlined in the Constitutions.",
+      "de": "Das geweihte Leben nährt sich aus einem soliden geistlichen Leben. Jedes Institut und jede Gemeinschaft müssen Schulen echter evangelischer Spiritualität sein, der Einheit mit der Heiligsten Dreifaltigkeit. Unsere Weise, die vier Gelübde zu leben, ist in den Konstitutionen umrissen."
      },
      "year": {
       "first": 2016,
