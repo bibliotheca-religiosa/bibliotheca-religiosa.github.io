@@ -14684,32 +14684,38 @@
      "slug": {
       "es": "directorio-parroquias",
       "it": "direttorio-parrocchie",
-      "fr": "directoire-paroisses"
+      "fr": "directoire-paroisses",
+      "en": "directory-parishes"
      },
      "title": {
       "es": "Directorio de Parroquias",
       "it": "Direttorio delle Parrocchie",
-      "fr": "Directoire des Paroisses"
+      "fr": "Directoire des Paroisses",
+      "en": "Directory of Parishes"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Parrocchie-IT.pdf",
-      "fr": "documenta/pdf/Directoire-des-Paroisses-FR.pdf"
+      "fr": "documenta/pdf/Directoire-des-Paroisses-FR.pdf",
+      "en": "documenta/pdf/Directory-of-Parishes-EN.pdf"
      },
      "pages": {
       "es": 54,
       "it": 53,
-      "fr": 54
+      "fr": 54,
+      "en": 53
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
       "it": "documenta/img/directorio-parroquias-it.jpg",
-      "fr": "documenta/img/directorio-parroquias-fr.jpg"
+      "fr": "documenta/img/directorio-parroquias-fr.jpg",
+      "en": "documenta/img/directorio-parroquias-en.jpg"
      },
      "toc": {
       "es": [
@@ -15101,12 +15107,139 @@
         "",
         "Annexe 2. guide possible à prendre en compte pour le travail des SSVM dans une paroisse"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Religious life in the parish"
+       ],
+       [
+        "",
+        "A. government"
+       ],
+       [
+        "",
+        "B. the subjects"
+       ],
+       [
+        "",
+        "Building community"
+       ],
+       [
+        "",
+        "2. Pastoral life"
+       ],
+       [
+        "",
+        "All parish work must be informed by the religious spirit"
+       ],
+       [
+        "",
+        "It must flow from union with god and lead to it"
+       ],
+       [
+        "",
+        "It must be carried out in union with the church"
+       ],
+       [
+        "",
+        "Pastoral practice"
+       ],
+       [
+        "",
+        "3. The souls entrusted to us"
+       ],
+       [
+        "",
+        "The child"
+       ],
+       [
+        "",
+        "The young person"
+       ],
+       [
+        "",
+        "Adults"
+       ],
+       [
+        "",
+        "The elderly"
+       ],
+       [
+        "",
+        "Vocations to consecrated life"
+       ],
+       [
+        "",
+        "Spouses"
+       ],
+       [
+        "",
+        "The rich and the poor"
+       ],
+       [
+        "",
+        "The learned and the unlearned"
+       ],
+       [
+        "",
+        "Professionals"
+       ],
+       [
+        "",
+        "Workers in general"
+       ],
+       [
+        "",
+        "Prisoners"
+       ],
+       [
+        "",
+        "The sick"
+       ],
+       [
+        "",
+        "Sinners"
+       ],
+       [
+        "",
+        "The innocent"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Appendix 1. the religious parish"
+       ],
+       [
+        "",
+        "Understanding between bishops and superiors in the organization of the apostolate of religious"
+       ],
+       [
+        "",
+        "Cooperation in apostolic action under the guidance of the bishop (CIC, can. 680)"
+       ],
+       [
+        "",
+        "Entrusting works and conferring offices (CIC, cans. 681 and 682)"
+       ],
+       [
+        "",
+        "Appendix 2. a possible guide to keep in mind for the work of the SSVM in a parish"
+       ]
       ]
      },
      "excerpt": {
       "es": "En el número 173 de las Constituciones se lee: “Atendiendo a los pedidos de Obispos, podrá aceptarse la ayuda en parroquias, preferentemente en zonas misioneras o más necesitadas”.",
       "it": "Al numero 173 delle Costituzioni si legge: “Rispondendo alle richieste dei Vescovi, si potrà accettare l’aiuto nelle parrocchie, preferibilmente in zone missionarie o più bisognose”.",
-      "fr": "Au numéro 173 des Constitutions, on lit : « Pour répondre aux demandes des Évêques, on pourra accepter l’aide dans des paroisses, de préférence dans des zones missionnaires ou plus nécessiteuses »."
+      "fr": "Au numéro 173 des Constitutions, on lit : « Pour répondre aux demandes des Évêques, on pourra accepter l’aide dans des paroisses, de préférence dans des zones missionnaires ou plus nécessiteuses ».",
+      "en": "Number 173 of the Constitutions reads: “In response to the requests of Bishops, help in parishes may be accepted, preferably in missionary areas or those in greater need.”"
      },
      "year": {
       "first": 2016,
