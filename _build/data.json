@@ -17675,27 +17675,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-vida-fraterna",
-      "it": "direttorio-vita-fraterna"
+      "it": "direttorio-vita-fraterna",
+      "fr": "directoire-vie-fraternelle"
      },
      "title": {
       "es": "Directorio de Vida fraterna en común",
-      "it": "Direttorio di Vita fraterna in comune"
+      "it": "Direttorio di Vita fraterna in comune",
+      "fr": "Directoire de Vie fraternelle en commun"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf",
-      "it": "documenta/pdf/Direttorio-di-Vita-fraterna-in-comune-IT.pdf"
+      "it": "documenta/pdf/Direttorio-di-Vita-fraterna-in-comune-IT.pdf",
+      "fr": "documenta/pdf/Directoire-de-Vie-fraternelle-en-commun-FR.pdf"
      },
      "pages": {
       "es": 45,
-      "it": 42
+      "it": 42,
+      "fr": 44
      },
      "cover": {
       "es": "documenta/img/directorio-vida-fraterna-es.jpg",
-      "it": "documenta/img/directorio-vida-fraterna-it.jpg"
+      "it": "documenta/img/directorio-vida-fraterna-it.jpg",
+      "fr": "documenta/img/directorio-vida-fraterna-fr.jpg"
      },
      "toc": {
       "es": [
@@ -17833,11 +17839,34 @@
         "",
         "Conclusione"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1. Nécessité et importance"
+       ],
+       [
+        "",
+        "2. Nature de la vie communautaire"
+       ],
+       [
+        "",
+        "3. Croissance de la vie communautaire"
+       ],
+       [
+        "",
+        "4. Effets de la vie communautaire"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "En nuestras Constituciones ponemos a la vida fraterna en común como una nota distintiva de nuestro Instituto, que lo vuelve peculiar: “Es justamente por la vida fraterna por la que nos mostramos, unidos en Cristo: todos vosotros sois uno en Cristo Jesús (Gal 3,28), como una Familia Religiosa peculiar…”.",
-      "it": "Nelle nostre Costituzioni poniamo la vita fraterna in comune come una nota distintiva del nostro Istituto, che lo rende peculiare: “È proprio per la vita fraterna che ci mostriamo, uniti in Cristo: tutti voi siete uno in Cristo Gesù (Gal 3,28), come una famiglia religiosa peculiare…”."
+      "it": "Nelle nostre Costituzioni poniamo la vita fraterna in comune come una nota distintiva del nostro Istituto, che lo rende peculiare: “È proprio per la vita fraterna che ci mostriamo, uniti in Cristo: tutti voi siete uno in Cristo Gesù (Gal 3,28), come una famiglia religiosa peculiare…”.",
+      "fr": "Dans nos Constitutions, nous présentons la vie fraternelle en commun comme une note distinctive de notre Institut, qui le rend particulier : « C’est précisément par la vie fraternelle que nous nous montrons, unis dans le Christ : vous tous, vous êtes un dans le Christ Jésus (Ga 3, 28), comme une famille religieuse particulière… »."
      },
      "year": {
       "first": 2016,
