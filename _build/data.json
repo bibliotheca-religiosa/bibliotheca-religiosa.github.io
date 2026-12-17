@@ -18683,27 +18683,33 @@
      "type": "reglamentos",
      "slug": {
       "es": "reglamento-medios-comunicacion",
-      "it": "regolamento-mezzi-comunicazione"
+      "it": "regolamento-mezzi-comunicazione",
+      "fr": "reglement-moyens-communication"
      },
      "title": {
       "es": "Reglamento para el uso de los medios de comunicación",
-      "it": "Regolamento per l’uso dei mezzi di comunicazione"
+      "it": "Regolamento per l’uso dei mezzi di comunicazione",
+      "fr": "Règlement pour l’usage des moyens de communication"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf",
-      "it": "documenta/pdf/Regolamento-per-l-uso-dei-mezzi-di-comunicazione-IT.pdf"
+      "it": "documenta/pdf/Regolamento-per-l-uso-dei-mezzi-di-comunicazione-IT.pdf",
+      "fr": "documenta/pdf/Reglement-pour-l-usage-des-moyens-de-communication-FR.pdf"
      },
      "pages": {
       "es": 20,
-      "it": 19
+      "it": 19,
+      "fr": 20
      },
      "cover": {
       "es": "documenta/img/reglamento-medios-comunicacion-es.jpg",
-      "it": "documenta/img/reglamento-medios-comunicacion-it.jpg"
+      "it": "documenta/img/reglamento-medios-comunicacion-it.jpg",
+      "fr": "documenta/img/reglamento-medios-comunicacion-fr.jpg"
      },
      "toc": {
       "es": [
@@ -18725,11 +18731,22 @@
         "",
         "Parte normativa"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Partie doctrinale"
+       ],
+       [
+        "",
+        "Partie normative"
+       ]
       ]
      },
      "excerpt": {
       "es": "El progreso de la tecnología influye profundamente en la sociedad de nuestros días al ofrecer constantemente nuevos instrumentos que poco a poco van modificando el modo de trabajar, la mentalidad, los pasatiempos, en una palabra, las costumbres. Este progreso es particularmente notable en la tecnología electrónica que va poniendo a disposición de la sociedad medios de comunicación cada vez más potentes y universales. La vida religiosa no está exenta del influjo de estos avances tecnológicos, que pueden ciertamente influir en el modo de vida y en los criterios de pensamiento dentro de las comunidades.",
-      "it": "Il progresso della tecnologia influisce profondamente sulla società dei nostri giorni, offrendo costantemente nuovi strumenti che a poco a poco vanno modificando il modo di lavorare, la mentalità, i passatempi, in una parola, i costumi. Questo progresso è particolarmente notevole nella tecnologia elettronica, che mette a disposizione della società mezzi di comunicazione sempre più potenti e universali. La vita religiosa non è esente dall’influsso di questi progressi tecnologici, che possono certamente influire sul modo di vivere e sui criteri di pensiero all’interno delle comunità."
+      "it": "Il progresso della tecnologia influisce profondamente sulla società dei nostri giorni, offrendo costantemente nuovi strumenti che a poco a poco vanno modificando il modo di lavorare, la mentalità, i passatempi, in una parola, i costumi. Questo progresso è particolarmente notevole nella tecnologia elettronica, che mette a disposizione della società mezzi di comunicazione sempre più potenti e universali. La vita religiosa non è esente dall’influsso di questi progressi tecnologici, che possono certamente influire sul modo di vivere e sui criteri di pensiero all’interno delle comunità.",
+      "fr": "Le progrès de la technologie influe profondément sur la société de notre temps en offrant constamment de nouveaux instruments qui modifient peu à peu la manière de travailler, la mentalité, les loisirs, en un mot, les mœurs. Ce progrès est particulièrement notable dans la technologie électronique, qui met à la disposition de la société des moyens de communication toujours plus puissants et universels. La vie religieuse n’échappe pas à l’influence de ces avancées technologiques, qui peuvent certainement influer sur le mode de vie et sur les critères de pensée à l’intérieur des communautés."
      },
      "year": {
       "first": 2016,
