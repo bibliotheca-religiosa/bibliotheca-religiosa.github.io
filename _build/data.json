@@ -14682,22 +14682,28 @@
      "orig": "es",
      "type": "directorios",
      "slug": {
-      "es": "directorio-parroquias"
+      "es": "directorio-parroquias",
+      "it": "direttorio-parrocchie"
      },
      "title": {
-      "es": "Directorio de Parroquias"
+      "es": "Directorio de Parroquias",
+      "it": "Direttorio delle Parrocchie"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf"
+      "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
+      "it": "documenta/pdf/Direttorio-delle-Parrocchie-IT.pdf"
      },
      "pages": {
-      "es": 54
+      "es": 54,
+      "it": 53
      },
      "cover": {
-      "es": "documenta/img/directorio-parroquias-es.jpg"
+      "es": "documenta/img/directorio-parroquias-es.jpg",
+      "it": "documenta/img/directorio-parroquias-it.jpg"
      },
      "toc": {
       "es": [
@@ -14837,10 +14843,137 @@
         "",
         "Anexo 2 posible guía para tener en cuenta sobre el trabajo de las SSVM en una parroquia"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. La vita religiosa nella parrocchia"
+       ],
+       [
+        "",
+        "A. governo"
+       ],
+       [
+        "",
+        "B. le suddite"
+       ],
+       [
+        "",
+        "Costruire la comunità"
+       ],
+       [
+        "",
+        "2. La vita pastorale"
+       ],
+       [
+        "",
+        "Ogni lavoro parrocchiale deve essere informato dallo spirito religioso"
+       ],
+       [
+        "",
+        "Deve scaturire dall’unione con dio e condurre ad essa"
+       ],
+       [
+        "",
+        "Deve essere svolto in unione con la chiesa"
+       ],
+       [
+        "",
+        "La pratica pastorale"
+       ],
+       [
+        "",
+        "3. Le anime a noi affidate"
+       ],
+       [
+        "",
+        "Il bambino"
+       ],
+       [
+        "",
+        "Il giovane"
+       ],
+       [
+        "",
+        "Gli adulti"
+       ],
+       [
+        "",
+        "Gli anziani"
+       ],
+       [
+        "",
+        "Le vocazioni alla vita consacrata"
+       ],
+       [
+        "",
+        "Gli sposi"
+       ],
+       [
+        "",
+        "I ricchi e i poveri"
+       ],
+       [
+        "",
+        "I dotti e gli ignoranti"
+       ],
+       [
+        "",
+        "I professionisti"
+       ],
+       [
+        "",
+        "I lavoratori in generale"
+       ],
+       [
+        "",
+        "I detenuti"
+       ],
+       [
+        "",
+        "I malati"
+       ],
+       [
+        "",
+        "I peccatori"
+       ],
+       [
+        "",
+        "Gli innocenti"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Allegato 1. la parrocchia religiosa"
+       ],
+       [
+        "",
+        "Intesa tra i vescovi e i superiori nell’organizzazione dell’apostolato dei religiosi"
+       ],
+       [
+        "",
+        "Cooperazione nell’azione apostolica sotto la guida del vescovo (CIC, can. 680)"
+       ],
+       [
+        "",
+        "Affidamento di opere e conferimento di uffici (CIC, cann. 681 e 682)"
+       ],
+       [
+        "",
+        "Allegato 2. possibile guida da tenere presente per il lavoro delle SSVM in una parrocchia"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En el número 173 de las Constituciones se lee: “Atendiendo a los pedidos de Obispos, podrá aceptarse la ayuda en parroquias, preferentemente en zonas misioneras o más necesitadas”."
+      "es": "En el número 173 de las Constituciones se lee: “Atendiendo a los pedidos de Obispos, podrá aceptarse la ayuda en parroquias, preferentemente en zonas misioneras o más necesitadas”.",
+      "it": "Al numero 173 delle Costituzioni si legge: “Rispondendo alle richieste dei Vescovi, si potrà accettare l’aiuto nelle parrocchie, preferibilmente in zone missionarie o più bisognose”."
      },
      "year": {
       "first": 2016,
