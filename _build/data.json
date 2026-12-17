@@ -17944,27 +17944,33 @@
      "type": "directorios",
      "slug": {
       "es": "directorio-vocaciones",
-      "it": "direttorio-vocazioni"
+      "it": "direttorio-vocazioni",
+      "fr": "directoire-vocations"
      },
      "title": {
       "es": "Directorio de Vocaciones",
-      "it": "Direttorio delle Vocazioni"
+      "it": "Direttorio delle Vocazioni",
+      "fr": "Directoire des Vocations"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf",
-      "it": "documenta/pdf/Direttorio-delle-Vocazioni-IT.pdf"
+      "it": "documenta/pdf/Direttorio-delle-Vocazioni-IT.pdf",
+      "fr": "documenta/pdf/Directoire-des-Vocations-FR.pdf"
      },
      "pages": {
       "es": 48,
-      "it": 48
+      "it": 48,
+      "fr": 49
      },
      "cover": {
       "es": "documenta/img/directorio-vocaciones-es.jpg",
-      "it": "documenta/img/directorio-vocaciones-it.jpg"
+      "it": "documenta/img/directorio-vocaciones-it.jpg",
+      "fr": "documenta/img/directorio-vocaciones-fr.jpg"
      },
      "toc": {
       "es": [
@@ -18050,11 +18056,54 @@
         "",
         "Conclusione"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Les appelés"
+       ],
+       [
+        "",
+        "2. L’appel en lui-même"
+       ],
+       [
+        "",
+        "3. Comment dieu appelle-t-il ?"
+       ],
+       [
+        "",
+        "4. Objections astucieuses"
+       ],
+       [
+        "",
+        "Illusions qui touchent l’intelligence"
+       ],
+       [
+        "",
+        "Illusions qui touchent surtout la volonté"
+       ],
+       [
+        "",
+        "Illusions qui touchent surtout la sensibilité"
+       ],
+       [
+        "",
+        "5. La persévérance dans la vocation"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
       ]
      },
      "excerpt": {
       "es": "La abundancia de vocaciones es algo que ha caracterizado a nuestra Familia Religiosa en los primeros años de vida. Hemos de ser conscientes de que es un don gratuito de Dios para nuestros Institutos, y en lo que nos es dado, tenemos que preguntarnos las razones del beneplácito divino, para responder con fidelidad. Pensamos que son:",
-      "it": "L’abbondanza di vocazioni è qualcosa che ha caratterizzato la nostra Famiglia Religiosa nei primi anni di vita. Dobbiamo essere consapevoli che è un dono gratuito di Dio per i nostri Istituti e, per quanto ci è dato, dobbiamo chiederci le ragioni del beneplacito divino, per rispondere con fedeltà. Pensiamo che siano:"
+      "it": "L’abbondanza di vocazioni è qualcosa che ha caratterizzato la nostra Famiglia Religiosa nei primi anni di vita. Dobbiamo essere consapevoli che è un dono gratuito di Dio per i nostri Istituti e, per quanto ci è dato, dobbiamo chiederci le ragioni del beneplacito divino, per rispondere con fedeltà. Pensiamo che siano:",
+      "fr": "L’abondance des vocations est une chose qui a caractérisé notre Famille religieuse dans ses premières années de vie. Nous devons être conscients que c’est un don gratuit de Dieu pour nos Instituts et, dans la mesure où cela nous est donné, nous devons nous demander les raisons du bon plaisir divin, pour y répondre avec fidélité. Nous pensons que ce sont :"
      },
      "year": {
       "first": 2016,
