@@ -18222,32 +18222,38 @@
      "slug": {
       "es": "reglamento-administracion",
       "it": "regolamento-amministrazione",
-      "fr": "reglement-administration"
+      "fr": "reglement-administration",
+      "en": "regulations-administration"
      },
      "title": {
       "es": "Reglamento de Administración",
       "it": "Regolamento di Amministrazione",
-      "fr": "Règlement d’Administration"
+      "fr": "Règlement d’Administration",
+      "en": "Regulations for Administration"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Administracion-ES.pdf",
       "it": "documenta/pdf/Regolamento-di-Amministrazione-IT.pdf",
-      "fr": "documenta/pdf/Reglement-d-Administration-FR.pdf"
+      "fr": "documenta/pdf/Reglement-d-Administration-FR.pdf",
+      "en": "documenta/pdf/Regulations-for-Administration-EN.pdf"
      },
      "pages": {
       "es": 28,
       "it": 28,
-      "fr": 29
+      "fr": 29,
+      "en": 27
      },
      "cover": {
       "es": "documenta/img/reglamento-administracion-es.jpg",
       "it": "documenta/img/reglamento-administracion-it.jpg",
-      "fr": "documenta/img/reglamento-administracion-fr.jpg"
+      "fr": "documenta/img/reglamento-administracion-fr.jpg",
+      "en": "documenta/img/reglamento-administracion-en.jpg"
      },
      "toc": {
       "es": [
@@ -18375,12 +18381,55 @@
         "",
         "Annexe 2. protocole pour les constructions"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. The way of living poverty"
+       ],
+       [
+        "",
+        "2. Administration of goods"
+       ],
+       [
+        "",
+        "3. Financial reports"
+       ],
+       [
+        "",
+        "4. Administrative acts"
+       ],
+       [
+        "",
+        "5. Documentation"
+       ],
+       [
+        "",
+        "6. Tithe"
+       ],
+       [
+        "",
+        "7. Benefactors"
+       ],
+       [
+        "",
+        "Annexes: possible models of renunciation of goods, will, cession of administration and declaration"
+       ],
+       [
+        "",
+        "Annex 2. protocol for construction"
+       ]
       ]
      },
      "excerpt": {
       "es": "En el número 68 de nuestras Constituciones se dice que aspiramos a vivir más intensamente el cuarto grado de pobreza, es decir desprendiéndonos de todo, no sólo de los bienes materiales sino de todo cuanto no sea el mismo Dios. De modo que queremos vivir la perfecta pobreza, cada uno y todos como Congregación. Es importante resaltar el modo como, de hecho, nosotros vivimos la pobreza. Antiguamente las abadías y monasterios tenían en su poder grandes campos y propiedades de cuya renta vivían. Las órdenes mendicantes revolucionaron este aspecto, y abandonando estas propiedades vivían de la limosna de los fieles. Tal género de vida despertó la simpatía de los cristianos conquistando para Cristo muchas almas y suscitando gran admiración. Pero también como siempre ocurre despertó la envidia de muchos otros, de modo que estas órdenes que nacían fueron atacadas principalmente en el modo como […]",
       "it": "Al numero 68 delle nostre Costituzioni si dice che aspiriamo a vivere più intensamente il quarto grado di povertà, cioè distaccandoci da tutto, non solo dai beni materiali, ma da tutto ciò che non sia Dio stesso. Vogliamo dunque vivere la perfetta povertà, ciascuna e tutte insieme come Congregazione. È importante mettere in rilievo il modo in cui, di fatto, noi viviamo la povertà. Anticamente le abbazie e i monasteri possedevano grandi campi e proprietà, della cui rendita vivevano. Gli ordini mendicanti rivoluzionarono questo aspetto e, abbandonando tali proprietà, vivevano dell’elemosina dei fedeli. Questo genere di vita suscitò la simpatia dei cristiani, conquistando a Cristo molte anime e destando grande ammirazione. Ma, come sempre accade, suscitò anche l’invidia di molti altri, cosicché questi ordini nascenti furono attaccati soprattutto nel modo in cui vivevano la povertà. Una […]",
-      "fr": "Au numéro 68 de nos Constitutions, il est dit que nous aspirons à vivre plus intensément le quatrième degré de pauvreté, c’est-à-dire en nous détachant de tout, non seulement des biens matériels, mais de tout ce qui n’est pas Dieu lui-même. Nous voulons donc vivre la pauvreté parfaite, chacune et toutes ensemble comme Congrégation. Il est important de souligner la manière dont, de fait, nous vivons la pauvreté. Autrefois, les abbayes et les monastères possédaient de grands domaines et des propriétés dont ils vivaient du revenu. Les ordres mendiants révolutionnèrent cet aspect et, abandonnant ces propriétés, vivaient de l’aumône des fidèles. Ce genre de vie éveilla la sympathie des chrétiens, gagnant au Christ de nombreuses âmes et suscitant une grande admiration. Mais, comme toujours, il éveilla aussi l’envie de beaucoup d’autres, si bien que ces ordres naissants furent attaqués surtout […]"
+      "fr": "Au numéro 68 de nos Constitutions, il est dit que nous aspirons à vivre plus intensément le quatrième degré de pauvreté, c’est-à-dire en nous détachant de tout, non seulement des biens matériels, mais de tout ce qui n’est pas Dieu lui-même. Nous voulons donc vivre la pauvreté parfaite, chacune et toutes ensemble comme Congrégation. Il est important de souligner la manière dont, de fait, nous vivons la pauvreté. Autrefois, les abbayes et les monastères possédaient de grands domaines et des propriétés dont ils vivaient du revenu. Les ordres mendiants révolutionnèrent cet aspect et, abandonnant ces propriétés, vivaient de l’aumône des fidèles. Ce genre de vie éveilla la sympathie des chrétiens, gagnant au Christ de nombreuses âmes et suscitant une grande admiration. Mais, comme toujours, il éveilla aussi l’envie de beaucoup d’autres, si bien que ces ordres naissants furent attaqués surtout […]",
+      "en": "Number 68 of our Constitutions states that we aspire to live more intensely the fourth degree of poverty, that is, detaching ourselves from everything, not only from material goods but from all that is not God himself. Thus we wish to live perfect poverty, each one of us and all of us together as a Congregation. It is important to point out the way in which we actually live poverty. In former times abbeys and monasteries held large lands and properties and lived from their income. The mendicant orders revolutionized this aspect: abandoning such properties, they lived from the alms of the faithful. This way of life won the sympathy of Christians, gaining many souls for Christ and arousing great admiration. But, as always happens, it also aroused the envy of many others, so that these newborn orders were attacked above all in the way they lived poverty. One of the objections was that […]"
      },
      "year": {
       "first": 2016,
