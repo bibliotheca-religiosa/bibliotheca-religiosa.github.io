@@ -18498,27 +18498,33 @@
      "type": "reglamentos",
      "slug": {
       "es": "reglamento-liturgia",
-      "it": "regolamento-liturgia"
+      "it": "regolamento-liturgia",
+      "fr": "reglement-liturgie"
      },
      "title": {
       "es": "Reglamento de Liturgia",
-      "it": "Regolamento di Liturgia"
+      "it": "Regolamento di Liturgia",
+      "fr": "Règlement de Liturgie"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Liturgia-ES.pdf",
-      "it": "documenta/pdf/Regolamento-di-Liturgia-IT.pdf"
+      "it": "documenta/pdf/Regolamento-di-Liturgia-IT.pdf",
+      "fr": "documenta/pdf/Reglement-de-Liturgie-FR.pdf"
      },
      "pages": {
       "es": 153,
-      "it": 149
+      "it": 149,
+      "fr": 151
      },
      "cover": {
       "es": "documenta/img/reglamento-liturgia-es.jpg",
-      "it": "documenta/img/reglamento-liturgia-it.jpg"
+      "it": "documenta/img/reglamento-liturgia-it.jpg",
+      "fr": "documenta/img/reglamento-liturgia-fr.jpg"
      },
      "toc": {
       "es": [
@@ -18668,11 +18674,86 @@
         "",
         "Sussidio per l’assistenza di una religiosa serva del signore e della vergine di matará nei momenti di malattia terminale e di morte"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Normes générales pour les célébrations liturgiques dans notre institut"
+       ],
+       [
+        "",
+        "2. Le culte de la très sainte eucharistie"
+       ],
+       [
+        "",
+        "3. La liturgie des heures"
+       ],
+       [
+        "",
+        "4. Autres célébrations liturgiques"
+       ],
+       [
+        "",
+        "5. Solennités et célébrations propres"
+       ],
+       [
+        "",
+        "6. Étapes de la vie religieuse dans notre institut : cérémonies propres"
+       ],
+       [
+        "",
+        "7. La liturgie dans la branche contemplative"
+       ],
+       [
+        "",
+        "8. Organisation de la liturgie dans notre institut"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Annexes"
+       ],
+       [
+        "",
+        "Guide pour les cérémonies propres de l’institut"
+       ],
+       [
+        "",
+        "Livre de prières de l’institut des servantes du seigneur et de la vierge de matará"
+       ],
+       [
+        "",
+        "Messe propre de notre-dame de luján"
+       ],
+       [
+        "",
+        "Office propre de notre-dame de luján – solennité –"
+       ],
+       [
+        "",
+        "Messe propre de saint jean-paul II – mémoire –"
+       ],
+       [
+        "",
+        "Office propre de saint jean-paul II – mémoire –"
+       ],
+       [
+        "",
+        "Subside pour l’assistance d’une religieuse servante du seigneur et de la vierge de matará dans les moments de maladie en phase terminale et de mort"
+       ]
       ]
      },
      "excerpt": {
       "es": "La Liturgia, por ser obra de Cristo sacerdote y de su Cuerpo, que es la Iglesia, “es acción sagrada por excelencia, cuya eficacia, con el mismo título y en el mismo grado no la iguala ninguna otra acción de la Iglesia”.",
-      "it": "La Liturgia, in quanto opera di Cristo sacerdote e del suo Corpo, che è la Chiesa, “è azione sacra per eccellenza, e nessun’altra azione della Chiesa ne uguaglia l’efficacia allo stesso titolo e allo stesso grado”, Sacrosanctum Concilium, 7.."
+      "it": "La Liturgia, in quanto opera di Cristo sacerdote e del suo Corpo, che è la Chiesa, “è azione sacra per eccellenza, e nessun’altra azione della Chiesa ne uguaglia l’efficacia allo stesso titolo e allo stesso grado”, Sacrosanctum Concilium, 7..",
+      "fr": "La Liturgie, parce qu’elle est l’œuvre du Christ prêtre et de son Corps, qui est l’Église, « est l’action sacrée par excellence dont nulle autre action de l’Église ne peut atteindre l’efficacité au même titre et au même degré », Sacrosanctum Concilium, 7.."
      },
      "year": {
       "first": 2016,
