@@ -18941,27 +18941,33 @@
      "type": "instructivo",
      "slug": {
       "es": "instructivo-secretaria",
-      "it": "istruzioni-segreteria"
+      "it": "istruzioni-segreteria",
+      "fr": "instructions-secretariat"
      },
      "title": {
       "es": "Instructivo de Secretaría Local y Provincial",
-      "it": "Istruzioni per la Segreteria locale e provinciale"
+      "it": "Istruzioni per la Segreteria locale e provinciale",
+      "fr": "Instructions pour le Secrétariat local et provincial"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf",
-      "it": "documenta/pdf/Istruzioni-per-la-Segreteria-locale-e-provinciale-IT.pdf"
+      "it": "documenta/pdf/Istruzioni-per-la-Segreteria-locale-e-provinciale-IT.pdf",
+      "fr": "documenta/pdf/Instructions-pour-le-Secretariat-local-et-provincial-FR.pdf"
      },
      "pages": {
       "es": 25,
-      "it": 25
+      "it": 25,
+      "fr": 26
      },
      "cover": {
       "es": "documenta/img/instructivo-secretaria-es.jpg",
-      "it": "documenta/img/instructivo-secretaria-it.jpg"
+      "it": "documenta/img/instructivo-secretaria-it.jpg",
+      "fr": "documenta/img/instructivo-secretaria-fr.jpg"
      },
      "toc": {
       "es": [
@@ -18999,11 +19005,30 @@
         "",
         "Relazione annuale della segreteria provinciale alla segreteria generale"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Documentation des archives locales"
+       ],
+       [
+        "",
+        "Documentation des archives provinciales"
+       ],
+       [
+        "",
+        "Données que chaque sœur doit avoir dans son dossier"
+       ],
+       [
+        "",
+        "Rapport annuel du secrétariat provincial au secrétariat général"
+       ]
       ]
      },
      "excerpt": {
       "es": "a. De nombramiento de la Superiora local y aceptación de parte de la Superiora.",
-      "it": "a. Di nomina della Superiora locale e accettazione da parte della Superiora."
+      "it": "a. Di nomina della Superiora locale e accettazione da parte della Superiora.",
+      "fr": "a. De nomination de la Supérieure locale et acceptation de la part de la Supérieure."
      },
      "year": {
       "first": 2016,
