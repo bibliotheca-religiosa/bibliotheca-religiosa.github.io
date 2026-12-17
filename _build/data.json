@@ -5477,37 +5477,43 @@
       "es": "libertad-y-consagracion",
       "it": "liberta-e-consacrazione",
       "fr": "liberte-et-consecration",
-      "en": "freedom-and-consecration"
+      "en": "freedom-and-consecration",
+      "de": "freiheit-und-weihe"
      },
      "title": {
       "es": "Libertad y consagración",
       "it": "Libertà e consacrazione",
       "fr": "Liberté et consécration",
-      "en": "Freedom and Consecration"
+      "en": "Freedom and Consecration",
+      "de": "Freiheit und Weihe"
      },
      "subtitle": {
       "es": "Raíces protestantes de la crisis de la vida religiosa",
       "it": "Radici protestanti della crisi della vita religiosa",
       "fr": "Racines protestantes de la crise de la vie religieuse",
-      "en": "The Protestant Roots of the Crisis of Religious Life"
+      "en": "The Protestant Roots of the Crisis of Religious Life",
+      "de": "Die protestantischen Wurzeln der Krise des Ordenslebens"
      },
      "pdf": {
       "es": "opuscula/pdf/Libertad-y-consagracion-ES.pdf",
       "it": "opuscula/pdf/Liberta-e-consacrazione-IT.pdf",
       "fr": "opuscula/pdf/Liberte-et-consecration-FR.pdf",
-      "en": "opuscula/pdf/Freedom-and-Consecration-EN.pdf"
+      "en": "opuscula/pdf/Freedom-and-Consecration-EN.pdf",
+      "de": "opuscula/pdf/Freiheit-und-Weihe-DE.pdf"
      },
      "pages": {
       "es": 106,
       "it": 106,
       "fr": 110,
-      "en": 106
+      "en": 106,
+      "de": 119
      },
      "cover": {
       "es": "opuscula/img/xii-es.jpg",
       "it": "opuscula/img/xii-it.jpg",
       "fr": "opuscula/img/xii-fr.jpg",
-      "en": "opuscula/img/xii-en.jpg"
+      "en": "opuscula/img/xii-en.jpg",
+      "de": "opuscula/img/xii-de.jpg"
      },
      "toc": {
       "es": [
@@ -6477,13 +6483,256 @@
         "",
         "Index of Subjects"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Abkürzungen"
+       ],
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "sub",
+        "Warum zu Luther zurückkehren"
+       ],
+       [
+        "sub",
+        "Die These"
+       ],
+       [
+        "sub",
+        "Methode und Quellen"
+       ],
+       [
+        "sub",
+        "Aufbau des Opusculums"
+       ],
+       [
+        "",
+        "Kapitel 1. Der Mönch, der sich gegen seinen Stand wandte"
+       ],
+       [
+        "sub",
+        "1.1. Das Ordensleben am Ende des 15. Jahrhunderts"
+       ],
+       [
+        "sub",
+        "1.2. Bruder Martin: Berufung und Krise"
+       ],
+       [
+        "sub",
+        "1.3. Gegen die Observanz"
+       ],
+       [
+        "sub",
+        "1.4. Worms und die Wartburg: das <i>Urteil über die Gelübde</i>"
+       ],
+       [
+        "sub",
+        "1.5. Der Auszug von 1522 und die Heirat"
+       ],
+       [
+        "sub",
+        "1.6. Bilanz: abschaffen, nicht reformieren"
+       ],
+       [
+        "",
+        "Kapitel 2. Die Wurzeln: allein der Glaube, allein die Schrift und die unsichtbare Kirche"
+       ],
+       [
+        "sub",
+        "2.1. Ockham: die Freiheit der Indifferenz und der Voluntarismus"
+       ],
+       [
+        "sub",
+        "2.2. Allein der Glaube: zugerechnete und eingegossene Gerechtigkeit"
+       ],
+       [
+        "sub",
+        "2.3. Das Kreuz: Genugtuung Christi und strafrechtliche Deutung"
+       ],
+       [
+        "sub",
+        "2.4. Allein die Schrift: Die Autorität geht auf den Ausleger über"
+       ],
+       [
+        "sub",
+        "2.5. Eine Kirche ohne Vermittlung"
+       ],
+       [
+        "sub",
+        "2.6. Was für das Ordensleben bleibt"
+       ],
+       [
+        "",
+        "Kapitel 3. Die Argumente des <i>Urteils über die Mönchsgelübde</i>"
+       ],
+       [
+        "sub",
+        "3.1. Anlass der Schrift und Brief an den Vater"
+       ],
+       [
+        "sub",
+        "3.2. Erster Teil: die Gelübde gegen das Wort Gottes"
+       ],
+       [
+        "sub",
+        "3.3. Zweiter Teil: die Gelübde gegen den Glauben"
+       ],
+       [
+        "sub",
+        "3.4. Dritter Teil: die Gelübde gegen die evangelische Freiheit"
+       ],
+       [
+        "sub",
+        "3.5. Vierter Teil: die Gelübde gegen die Gebote Gottes"
+       ],
+       [
+        "sub",
+        "3.6. Fünfter Teil: das Mönchsleben gegen die Vernunft, und Schluss der Schrift"
+       ],
+       [
+        "sub",
+        "3.7. Bemerkungen: was Luther zugesteht und was er verwirft"
+       ],
+       [
+        "",
+        "Kapitel 4. Die Gelübde vor der katholischen Lehre"
+       ],
+       [
+        "sub",
+        "4.1. Luthers Ansatz: Das Ziel ist das Gelübde"
+       ],
+       [
+        "sub",
+        "4.2. Erstes Argument: die Gelübde gegen das Wort Gottes"
+       ],
+       [
+        "sub",
+        "4.3. Zweites Argument: die Gelübde gegen den Glauben"
+       ],
+       [
+        "sub",
+        "4.4. Drittes Argument: die Gelübde gegen die evangelische Freiheit"
+       ],
+       [
+        "sub",
+        "4.5. Viertes Argument: die Gelübde gegen die Gebote und die Liebe"
+       ],
+       [
+        "sub",
+        "4.6. Fünftes Argument: das Mönchsleben gegen die Vernunft"
+       ],
+       [
+        "sub",
+        "4.7. Der ekklesiologische Hintergrund und Bilanz des Kapitels"
+       ],
+       [
+        "",
+        "Kapitel 5. Das Ordensleben gehört der Kirche"
+       ],
+       [
+        "sub",
+        "5.1. Luthers Ekklesiologie und der Ort des Gelübdes"
+       ],
+       [
+        "sub",
+        "5.2. Der Ordensstand ist ein Stand in der Kirche: der heilige Thomas"
+       ],
+       [
+        "sub",
+        "5.3. Die Kirche nimmt die Gelübde an"
+       ],
+       [
+        "sub",
+        "5.4. Die Kirche verteidigt den Ordensstand: von Wilhelm von Saint-Amour bis Pistoia"
+       ],
+       [
+        "sub",
+        "5.5. Ein Stand, der der Kirche nicht fehlen kann"
+       ],
+       [
+        "sub",
+        "5.6. Gemeinschaft und Vermittlung"
+       ],
+       [
+        "sub",
+        "5.7. Bilanz des Kapitels"
+       ],
+       [
+        "",
+        "Kapitel 6. Von Luther zur nachkonziliaren Krise"
+       ],
+       [
+        "sub",
+        "6.1. Die Frage und die Methode"
+       ],
+       [
+        "sub",
+        "6.2. Die Abneigung gegen Vermittler: vom Protestantismus zum Amerikanismus"
+       ],
+       [
+        "sub",
+        "6.3. Die Freiheit ohne Grund"
+       ],
+       [
+        "sub",
+        "6.4. Das Konzil und seine Rezeption"
+       ],
+       [
+        "sub",
+        "6.5. Der Codex von 1983 und das „appiattimento“"
+       ],
+       [
+        "sub",
+        "6.6. Die ausdrückliche Rezeption Luthers: <i>CONFER</i> 2017"
+       ],
+       [
+        "sub",
+        "6.7. Die Antwort des Lehramts: Gehorsam und Freiheit"
+       ],
+       [
+        "sub",
+        "6.8. Bilanz: was sich behaupten lässt und was nicht"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "sub",
+        "Was gezeigt wurde"
+       ],
+       [
+        "sub",
+        "Den Ordensstand und seine Kirchlichkeit wiedergewinnen"
+       ],
+       [
+        "sub",
+        "Das Konzil in Kontinuität lesen"
+       ],
+       [
+        "sub",
+        "Für die Ausbildung"
+       ],
+       [
+        "",
+        "Personenregister"
+       ],
+       [
+        "",
+        "Sachregister"
+       ]
       ]
      },
      "excerpt": {
       "es": "En noviembre de 1521, desde el castillo de Wartburg, Martín Lutero dedicó a su padre un libro titulado Juicio sobre los votos monásticos. En la carta que lo encabeza se describía a sí mismo con una fórmula que resume el libro: «ahora soy monje y al mismo tiempo no lo soy; soy una nueva criatura, no del papa, sino de Cristo». El libro sostenía que los votos monásticos eran contrarios a la palabra de Dios, a la fe, a la libertad cristiana, a los mandamientos y a la razón, y concluía que debían «evitarse y suprimirse por completo». En 1522 los agustinos de Wittenberg dejaron a la conciencia de cada uno salir del convento, y salieron en gran número; en el norte de Alemania, escribe Sáenz, apenas quedó algún monasterio benedictino (cap. 1.5).",
       "it": "Nel novembre del 1521, dal castello della Wartburg, Martin Lutero dedicò a suo padre un libro intitolato Giudizio sui voti monastici. Nella lettera che lo apre descriveva se stesso con una formula che riassume il libro: «ora sono monaco e al tempo stesso non lo sono; sono una nuova creatura, non del papa, ma di Cristo». Il libro sosteneva che i voti monastici erano contrari alla parola di Dio, alla fede, alla libertà cristiana, ai comandamenti e alla ragione, e concludeva che dovevano «essere evitati e soppressi del tutto». Nel 1522 gli agostiniani di Wittenberg lasciarono alla coscienza di ciascuno l’uscita dal convento, e uscirono in gran numero; nel nord della Germania, scrive Sáenz, rimase appena qualche monastero benedettino (cap. 1.5).",
       "fr": "En novembre 1521, depuis le château de la Wartburg, Martin Luther dédia à son père un livre intitulé Jugement sur les vœux monastiques. Dans la lettre qui l’ouvre, il se décrivait lui-même par une formule qui résume le livre : « maintenant je suis moine et en même temps je ne le suis pas ; je suis une créature nouvelle, non du pape, mais du Christ ». Le livre soutenait que les vœux monastiques étaient contraires à la parole de Dieu, à la foi, à la liberté chrétienne, aux commandements et à la raison, et concluait qu’il fallait « les éviter et les supprimer entièrement ». En 1522, les augustins de Wittenberg laissèrent chacun libre en conscience de quitter le couvent, et ils sortirent en grand nombre ; dans le nord de l’Allemagne, écrit Sáenz, il resta à peine quelque monastère bénédictin (chap. 1.5).",
-      "en": "In November 1521, from Wartburg Castle, Martin Luther dedicated to his father a book entitled Judgment on Monastic Vows. In the letter that opens it he described himself with a formula that sums up the book: «now I am a monk and at the same time I am not; I am a new creature, not of the pope, but of Christ». The book maintained that monastic vows were contrary to the word of God, to faith, to Christian freedom, to the commandments and to reason, and concluded that they were to be «avoided and abolished altogether». In 1522 the Augustinians of Wittenberg left it to each one’s conscience to leave the friary, and they left in great numbers; in northern Germany, writes Sáenz, scarcely a single Benedictine monastery remained (ch. 1.5)."
+      "en": "In November 1521, from Wartburg Castle, Martin Luther dedicated to his father a book entitled Judgment on Monastic Vows. In the letter that opens it he described himself with a formula that sums up the book: «now I am a monk and at the same time I am not; I am a new creature, not of the pope, but of Christ». The book maintained that monastic vows were contrary to the word of God, to faith, to Christian freedom, to the commandments and to reason, and concluded that they were to be «avoided and abolished altogether». In 1522 the Augustinians of Wittenberg left it to each one’s conscience to leave the friary, and they left in great numbers; in northern Germany, writes Sáenz, scarcely a single Benedictine monastery remained (ch. 1.5).",
+      "de": "Im November 1521 widmete Martin Luther von der Wartburg aus seinem Vater ein Buch mit dem Titel Urteil über die Mönchsgelübde. In dem Brief, der ihm vorangeht, beschrieb er sich selbst mit einer Formel, die das Buch zusammenfasst: «jetzt bin ich Mönch und zugleich bin ich es nicht; ich bin eine neue Kreatur, nicht des Papstes, sondern Christi». Das Buch vertrat die These, die Mönchsgelübde stünden im Widerspruch zum Wort Gottes, zum Glauben, zur christlichen Freiheit, zu den Geboten und zur Vernunft, und folgerte, sie seien «zu meiden und ganz und gar abzuschaffen». 1522 stellten die Augustiner von Wittenberg es dem Gewissen jedes Einzelnen anheim, das Kloster zu verlassen, und sie verließen es in großer Zahl; in Norddeutschland, schreibt Sáenz, blieb kaum ein Benediktinerkloster übrig (Kap. 1.5)."
      },
      "about": {
       "es": [
