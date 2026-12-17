@@ -19098,27 +19098,33 @@
      "type": "lineamientos",
      "slug": {
       "es": "lineamientos-menores",
-      "it": "linee-guida-minori"
+      "it": "linee-guida-minori",
+      "fr": "lignes-directrices-mineurs"
      },
      "title": {
       "es": "Lineamientos para el trabajo con menores y ante acusaciones",
-      "it": "Linee guida per il lavoro con i minori e di fronte alle accuse"
+      "it": "Linee guida per il lavoro con i minori e di fronte alle accuse",
+      "fr": "Lignes directrices pour le travail avec les mineurs et face aux accusations"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf",
-      "it": "documenta/pdf/Linee-guida-per-il-lavoro-con-i-minori-IT.pdf"
+      "it": "documenta/pdf/Linee-guida-per-il-lavoro-con-i-minori-IT.pdf",
+      "fr": "documenta/pdf/Lignes-directrices-pour-le-travail-avec-les-mineurs-FR.pdf"
      },
      "pages": {
       "es": 24,
-      "it": 24
+      "it": 24,
+      "fr": 25
      },
      "cover": {
       "es": "documenta/img/lineamientos-menores-es.jpg",
-      "it": "documenta/img/lineamientos-menores-it.jpg"
+      "it": "documenta/img/lineamientos-menores-it.jpg",
+      "fr": "documenta/img/lineamientos-menores-fr.jpg"
      },
      "toc": {
       "es": [
@@ -19156,11 +19162,30 @@
         "",
         "3. Procedura pubblica"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Lignes directrices préventives"
+       ],
+       [
+        "",
+        "2. Procédure interne"
+       ],
+       [
+        "",
+        "3. Procédure publique"
+       ]
       ]
      },
      "excerpt": {
       "es": "“La Religiosa sobre todo debe ser madre, ya que engendra hijos por la cruz, por la oración, por el celo apostólico, por el ejemplo, por el anuncio”.",
-      "it": "“La religiosa soprattutto deve essere madre, poiché genera figli per la croce, per la preghiera, per lo zelo apostolico, per l’esempio, per l’annuncio”."
+      "it": "“La religiosa soprattutto deve essere madre, poiché genera figli per la croce, per la preghiera, per lo zelo apostolico, per l’esempio, per l’annuncio”.",
+      "fr": "« La religieuse doit être avant tout mère, puisqu’elle engendre des enfants par la croix, par la prière, par le zèle apostolique, par l’exemple, par l’annonce »."
      },
      "year": {
       "first": 2016,
