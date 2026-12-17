@@ -19590,32 +19590,38 @@
      "slug": {
       "es": "regla-monastica",
       "it": "regola-monastica",
-      "fr": "regle-monastique"
+      "fr": "regle-monastique",
+      "en": "monastic-rule"
      },
      "title": {
       "es": "Regla Monástica",
       "it": "Regola Monastica",
-      "fr": "Règle monastique"
+      "fr": "Règle monastique",
+      "en": "Monastic Rule"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Regla-Monastica-ES.pdf",
       "it": "documenta/pdf/Regola-Monastica-IT.pdf",
-      "fr": "documenta/pdf/Regle-Monastique-FR.pdf"
+      "fr": "documenta/pdf/Regle-Monastique-FR.pdf",
+      "en": "documenta/pdf/Monastic-Rule-EN.pdf"
      },
      "pages": {
       "es": 103,
       "it": 98,
-      "fr": 101
+      "fr": 101,
+      "en": 98
      },
      "cover": {
       "es": "documenta/img/regla-monastica-es.jpg",
       "it": "documenta/img/regla-monastica-it.jpg",
-      "fr": "documenta/img/regla-monastica-fr.jpg"
+      "fr": "documenta/img/regla-monastica-fr.jpg",
+      "en": "documenta/img/regla-monastica-en.jpg"
      },
      "toc": {
       "es": [
@@ -20115,12 +20121,175 @@
         "",
         "Plan de formation pour la vie monastique (pour les sœurs qui ont déjà terminé la formation initiale)"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Nature and end of the contemplative life"
+       ],
+       [
+        "",
+        "Spirituality"
+       ],
+       [
+        "",
+        "1. The life of prayer"
+       ],
+       [
+        "",
+        "2. Penance"
+       ],
+       [
+        "",
+        "3. Life of silence"
+       ],
+       [
+        "",
+        "4. The cell"
+       ],
+       [
+        "",
+        "Community life"
+       ],
+       [
+        "",
+        "1. Organic constitution of the community"
+       ],
+       [
+        "",
+        "2. Work"
+       ],
+       [
+        "",
+        "3. The refectory"
+       ],
+       [
+        "",
+        "4. Recreation"
+       ],
+       [
+        "",
+        "5. The apostolate"
+       ],
+       [
+        "",
+        "Formation"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Nature"
+       ],
+       [
+        "",
+        "2. Formation itinerary"
+       ],
+       [
+        "",
+        "3. Study and contemplative life"
+       ],
+       [
+        "",
+        "4. The contemplative and culture"
+       ],
+       [
+        "",
+        "Enclosure"
+       ],
+       [
+        "",
+        "1. Notion and meaning of enclosure"
+       ],
+       [
+        "",
+        "2. General norms"
+       ],
+       [
+        "",
+        "Entry, admission and separation of members"
+       ],
+       [
+        "",
+        "1. Entry into the monastery"
+       ],
+       [
+        "",
+        "2. Definitive admission"
+       ],
+       [
+        "",
+        "3. Separation from monastic life"
+       ],
+       [
+        "",
+        "Government"
+       ],
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. The superiors"
+       ],
+       [
+        "",
+        "2. The chapters"
+       ],
+       [
+        "",
+        "3. The government of the monastery"
+       ],
+       [
+        "",
+        "The representative"
+       ],
+       [
+        "",
+        "Annexes"
+       ],
+       [
+        "",
+        "Things to keep in mind"
+       ],
+       [
+        "",
+        "Regulations on the manner of celebrating solemnities and feasts in the monasteries of the SSVM"
+       ],
+       [
+        "",
+        "Enclosure. circular letter on permissions to go out"
+       ],
+       [
+        "",
+        "Model regulations"
+       ],
+       [
+        "",
+        "Rite of admission to the contemplative life. servants of the lord and the virgin of matará"
+       ],
+       [
+        "",
+        "Ratio studiorum for the novitiate and the monastic studentate"
+       ],
+       [
+        "",
+        "Plan of formation for monastic life (for sisters who have already completed initial formation)"
+       ]
       ]
      },
      "excerpt": {
       "es": "Toda la vida de los religiosos debe ordenarse a la contemplación como elemento constitutivo de la perfección cristiana; sin embargo, “…es necesario que algunos fieles expresen esta nota contemplativa de la Iglesia viviendo de modo peculiar, recogiéndose realmente en la soledad…”. En esta perspectiva las monjas contemplativas son testigos de lo trascendente, pues proclaman con su vocación y género de vida que Dios es todo y que debe ser todo en todos. Ellas están a la vanguardia del movimiento de retorno de toda la creación al Creador y tienen prisa de llevarlo a término renunciando a todo y apuntando directamente al Fin.",
       "it": "Tutta la vita dei religiosi deve essere ordinata alla contemplazione, Contra impugnantes Dei cultum et religionem, cap. II, n. 20, Marietti, Torino 1972, 11. come elemento costitutivo della perfezione cristiana; tuttavia “…è necessario che alcuni fedeli esprimano questa nota contemplativa della Chiesa vivendo in modo peculiare, raccogliendosi realmente nella solitudine…”, Venite seorsum, 15/08/1969, 1. D’ora in poi: Venite seorsum.. In questa prospettiva le monache contemplative sono testimoni del trascendente, poiché proclamano con la loro vocazione e il loro genere di vita che Dio è tutto e deve essere tutto in tutti. Esse stanno all’avanguardia del movimento di ritorno di tutta la creazione al Creatore e hanno fretta di portarlo a compimento, rinunciando a tutto e puntando direttamente al Fine.",
-      "fr": "Toute la vie des religieux doit être ordonnée à la contemplation, Contra impugnantes Dei cultum et religionem, chap. II, n. 20, Marietti, Turin 1972, 11. comme élément constitutif de la perfection chrétienne ; cependant, « … il est nécessaire que certains fidèles expriment cette note contemplative de l’Église en vivant d’une manière particulière, en se recueillant réellement dans la solitude… », Venite seorsum, 15/08/1969, 1. Ci-après : Venite seorsum.. Dans cette perspective, les moniales contemplatives sont témoins du transcendant, car elles proclament par leur vocation et leur genre de vie que Dieu est tout et qu’il doit être tout en tous. Elles sont à l’avant-garde du mouvement de retour de toute la création vers le Créateur et elles ont hâte de le mener à son terme en renonçant à tout et en visant directement la Fin."
+      "fr": "Toute la vie des religieux doit être ordonnée à la contemplation, Contra impugnantes Dei cultum et religionem, chap. II, n. 20, Marietti, Turin 1972, 11. comme élément constitutif de la perfection chrétienne ; cependant, « … il est nécessaire que certains fidèles expriment cette note contemplative de l’Église en vivant d’une manière particulière, en se recueillant réellement dans la solitude… », Venite seorsum, 15/08/1969, 1. Ci-après : Venite seorsum.. Dans cette perspective, les moniales contemplatives sont témoins du transcendant, car elles proclament par leur vocation et leur genre de vie que Dieu est tout et qu’il doit être tout en tous. Elles sont à l’avant-garde du mouvement de retour de toute la création vers le Créateur et elles ont hâte de le mener à son terme en renonçant à tout et en visant directement la Fin.",
+      "en": "The whole life of religious must be ordered to contemplation, Contra impugnantes Dei cultum et religionem, ch. II, no. 20, Marietti, Turin 1972, 11. as a constitutive element of Christian perfection; nevertheless, “…it is necessary that some of the faithful express this contemplative note of the Church by living in a particular way, truly withdrawing into solitude…”, Venite seorsum, 15/08/1969, 1. Hereafter: Venite seorsum.. In this perspective, contemplative nuns are witnesses of the transcendent, for by their vocation and way of life they proclaim that God is all and must be all in all. They are in the vanguard of the movement by which all creation returns to the Creator, and they are in haste to bring it to completion, renouncing everything and aiming directly at the End."
      },
      "year": {
       "first": 2016,
