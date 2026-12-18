@@ -38,7 +38,7 @@
       "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf"
      },
      "pages": {
-      "es": 160,
+      "es": 158,
       "it": 156,
       "fr": 160,
       "en": 152,
@@ -284,7 +284,7 @@
      "leaves": {
       "es": {
        "dir": "opuscula/hojas/autorite-et-obeissance/es",
-       "n": 158
+       "n": 156
       },
       "it": {
        "dir": "opuscula/hojas/autorite-et-obeissance/it",
