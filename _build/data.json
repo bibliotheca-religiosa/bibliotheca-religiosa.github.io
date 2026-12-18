@@ -39,10 +39,10 @@
      },
      "pages": {
       "es": 152,
-      "it": 154,
-      "fr": 158,
+      "it": 152,
+      "fr": 154,
       "en": 150,
-      "de": 168
+      "de": 166
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
@@ -288,11 +288,11 @@
       },
       "it": {
        "dir": "opuscula/hojas/autorite-et-obeissance/it",
-       "n": 152
+       "n": 150
       },
       "fr": {
        "dir": "opuscula/hojas/autorite-et-obeissance/fr",
-       "n": 156
+       "n": 152
       },
       "en": {
        "dir": "opuscula/hojas/autorite-et-obeissance/en",
@@ -300,7 +300,7 @@
       },
       "de": {
        "dir": "opuscula/hojas/autorite-et-obeissance/de",
-       "n": 166
+       "n": 164
       }
      },
      "year": {
