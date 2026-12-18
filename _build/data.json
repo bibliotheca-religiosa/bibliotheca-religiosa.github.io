@@ -38,11 +38,11 @@
       "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf"
      },
      "pages": {
-      "es": 152,
-      "it": 150,
-      "fr": 156,
+      "es": 160,
+      "it": 156,
+      "fr": 160,
       "en": 152,
-      "de": 168
+      "de": 170
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
@@ -284,15 +284,15 @@
      "leaves": {
       "es": {
        "dir": "opuscula/hojas/autorite-et-obeissance/es",
-       "n": 150
+       "n": 158
       },
       "it": {
        "dir": "opuscula/hojas/autorite-et-obeissance/it",
-       "n": 152
+       "n": 154
       },
       "fr": {
        "dir": "opuscula/hojas/autorite-et-obeissance/fr",
-       "n": 154
+       "n": 158
       },
       "en": {
        "dir": "opuscula/hojas/autorite-et-obeissance/en",
@@ -300,7 +300,7 @@
       },
       "de": {
        "dir": "opuscula/hojas/autorite-et-obeissance/de",
-       "n": 166
+       "n": 168
       }
      },
      "year": {
@@ -348,11 +348,11 @@
       "de": "opuscula/pdf/Die-Kirchlichkeit-des-geweihten-Lebens-DE.pdf"
      },
      "pages": {
-      "it": 325,
-      "es": 333,
-      "fr": 333,
-      "en": 329,
-      "de": 357
+      "it": 336,
+      "es": 344,
+      "fr": 344,
+      "en": 338,
+      "de": 368
      },
      "cover": {
       "it": "opuscula/img/ii-it.jpg",
@@ -554,23 +554,23 @@
      "leaves": {
       "it": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/it",
-       "n": 323
+       "n": 334
       },
       "es": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/es",
-       "n": 331
+       "n": 342
       },
       "fr": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/fr",
-       "n": 331
+       "n": 342
       },
       "en": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/en",
-       "n": 327
+       "n": 336
       },
       "de": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/de",
-       "n": 355
+       "n": 366
       }
      },
      "year": {
@@ -611,11 +611,11 @@
       "de": "opuscula/pdf/Das-geweihte-Leben-Spur-der-Dreifaltigkeit-DE-vorlaeufig.pdf"
      },
      "pages": {
-      "es": 109,
-      "it": 109,
-      "fr": 109,
-      "en": 109,
-      "de": 113
+      "es": 111,
+      "it": 111,
+      "fr": 111,
+      "en": 111,
+      "de": 115
      },
      "cover": {
       "es": "opuscula/img/iii-es.jpg",
@@ -1087,11 +1087,11 @@
       "de": "opuscula/pdf/Die-Freiheit-des-Glaeubigen-DE.pdf"
      },
      "pages": {
-      "it": 56,
-      "es": 58,
-      "fr": 56,
-      "en": 56,
-      "de": 59
+      "it": 58,
+      "es": 60,
+      "fr": 58,
+      "en": 58,
+      "de": 63
      },
      "cover": {
       "it": "opuscula/img/iv-it.jpg",
@@ -1245,7 +1245,7 @@
       },
       "de": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/de",
-       "n": 59
+       "n": 61
       },
       "fr": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/fr",
@@ -1298,11 +1298,11 @@
       "de": "opuscula/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf"
      },
      "pages": {
-      "it": 870,
-      "es": 880,
-      "fr": 886,
-      "en": 870,
-      "de": 940
+      "it": 904,
+      "es": 922,
+      "fr": 926,
+      "en": 916,
+      "de": 992
      },
      "cover": {
       "it": "opuscula/img/v-it.jpg",
@@ -1524,23 +1524,23 @@
      "leaves": {
       "it": {
        "dir": "opuscula/hojas/la-natura-della-vita-consacrata/it",
-       "n": 868
+       "n": 902
       },
       "de": {
        "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/de",
-       "n": 938
+       "n": 990
       },
       "es": {
        "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/es",
-       "n": 878
+       "n": 920
       },
       "fr": {
        "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/fr",
-       "n": 884
+       "n": 924
       },
       "en": {
        "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/en",
-       "n": 868
+       "n": 914
       }
      },
      "year": {
@@ -1588,11 +1588,11 @@
       "de": "opuscula/pdf/Die-Problematik-von-can-207-DE.pdf"
      },
      "pages": {
-      "it": 28,
-      "es": 31,
-      "fr": 31,
-      "en": 30,
-      "de": 32
+      "it": 33,
+      "es": 35,
+      "fr": 35,
+      "en": 35,
+      "de": 37
      },
      "cover": {
       "it": "opuscula/img/vi-it.jpg",
@@ -1785,23 +1785,23 @@
      "leaves": {
       "it": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/it",
-       "n": 28
+       "n": 31
       },
       "es": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/es",
-       "n": 31
+       "n": 33
       },
       "fr": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/fr",
-       "n": 31
+       "n": 33
       },
       "en": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/en",
-       "n": 30
+       "n": 33
       },
       "de": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/de",
-       "n": 32
+       "n": 35
       }
      }
     },
@@ -2188,11 +2188,11 @@
       "de": "opuscula/pdf/Die-Weihe-Gabe-Gottes-DE.pdf"
      },
      "pages": {
-      "fr": 50,
-      "it": 50,
-      "es": 50,
-      "en": 50,
-      "de": 52
+      "fr": 54,
+      "it": 54,
+      "es": 54,
+      "en": 52,
+      "de": 56
      },
      "cover": {
       "fr": "opuscula/img/viii-fr.jpg",
@@ -2505,15 +2505,15 @@
      "leaves": {
       "fr": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/fr",
-       "n": 50
+       "n": 52
       },
       "it": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/it",
-       "n": 50
+       "n": 52
       },
       "es": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/es",
-       "n": 50
+       "n": 52
       },
       "en": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/en",
@@ -2521,7 +2521,7 @@
       },
       "de": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/de",
-       "n": 52
+       "n": 54
       }
      }
     },
@@ -5504,8 +5504,8 @@
      "pages": {
       "es": 106,
       "it": 106,
-      "fr": 110,
-      "en": 106,
+      "fr": 114,
+      "en": 110,
       "de": 119
      },
      "cover": {
@@ -6833,11 +6833,11 @@
       "de": "sanctis/pdf/Johannes-vom-Kreuz-doctor-mysticus-DE.pdf"
      },
      "pages": {
-      "es": 71,
-      "it": 69,
-      "fr": 69,
-      "en": 69,
-      "de": 75
+      "es": 73,
+      "it": 73,
+      "fr": 71,
+      "en": 73,
+      "de": 77
      },
      "cover": {
       "es": "sanctis/img/i-es.jpg",
@@ -7025,23 +7025,23 @@
      "leaves": {
       "es": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/es",
-       "n": 69
+       "n": 71
       },
       "it": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/it",
-       "n": 67
+       "n": 71
       },
       "fr": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/fr",
-       "n": 67
+       "n": 69
       },
       "en": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/en",
-       "n": 67
+       "n": 71
       },
       "de": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/de",
-       "n": 73
+       "n": 75
       }
      }
     },
@@ -7078,11 +7078,11 @@
       "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-Braut-des-Blutes-DE.pdf"
      },
      "pages": {
-      "es": 73,
-      "it": 73,
+      "es": 74,
+      "it": 76,
       "fr": 75,
       "en": 75,
-      "de": 80
+      "de": 84
      },
      "cover": {
       "es": "sanctis/img/ii-es.jpg",
@@ -7264,11 +7264,11 @@
      "leaves": {
       "es": {
        "dir": "sanctis/hojas/santa-catalina-de-siena-esposa-de-sangre/es",
-       "n": 71
+       "n": 72
       },
       "it": {
        "dir": "sanctis/hojas/santa-catalina-de-siena-esposa-de-sangre/it",
-       "n": 71
+       "n": 74
       },
       "fr": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/fr",
@@ -7280,7 +7280,7 @@
       },
       "de": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/de",
-       "n": 78
+       "n": 82
       }
      }
     },
@@ -7319,7 +7319,7 @@
      "pages": {
       "es": 30,
       "it": 32,
-      "fr": 32,
+      "fr": 33,
       "en": 32,
       "de": 34
      },
@@ -7531,7 +7531,7 @@
       },
       "fr": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/fr",
-       "n": 30
+       "n": 31
       },
       "en": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/en",
@@ -7576,11 +7576,11 @@
       "de": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-DE.pdf"
      },
      "pages": {
-      "es": 28,
-      "it": 28,
+      "es": 29,
+      "it": 29,
       "fr": 29,
-      "en": 28,
-      "de": 30
+      "en": 30,
+      "de": 31
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
@@ -7801,11 +7801,11 @@
      "leaves": {
       "es": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/es",
-       "n": 26
+       "n": 27
       },
       "it": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/it",
-       "n": 26
+       "n": 27
       },
       "fr": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/fr",
@@ -7813,11 +7813,11 @@
       },
       "en": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/en",
-       "n": 26
+       "n": 28
       },
       "de": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/de",
-       "n": 28
+       "n": 29
       }
      }
     },
@@ -8302,11 +8302,11 @@
       "de": "iure/pdf/Die-Einheit-der-potestas-sacra-DE.pdf"
      },
      "pages": {
-      "fr": 76,
-      "it": 76,
-      "es": 76,
-      "en": "76",
-      "de": "80"
+      "fr": 80,
+      "it": 78,
+      "es": 80,
+      "en": 80,
+      "de": 84
      },
      "cover": {
       "fr": "iure/img/i-fr.jpg",
@@ -8488,23 +8488,23 @@
      "leaves": {
       "fr": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/fr",
-       "n": 74
+       "n": 78
       },
       "it": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/it",
-       "n": 74
+       "n": 76
       },
       "es": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/es",
-       "n": 74
+       "n": 78
       },
       "en": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/en",
-       "n": 74
+       "n": 78
       },
       "de": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/de",
-       "n": 78
+       "n": 82
       }
      }
     },
@@ -8541,11 +8541,11 @@
       "de": "iure/pdf/Das-Verwaltungsdekret-bei-der-Entlassung-DE.pdf"
      },
      "pages": {
-      "it": "28",
-      "es": "28",
-      "fr": "28",
-      "en": "28",
-      "de": "30"
+      "it": 29,
+      "es": 29,
+      "fr": 29,
+      "en": 29,
+      "de": 31
      },
      "cover": {
       "it": "iure/img/ii-it.jpg",
@@ -8707,23 +8707,23 @@
      "leaves": {
       "it": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/it",
-       "n": 26
+       "n": 27
       },
       "es": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/es",
-       "n": 26
+       "n": 27
       },
       "fr": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/fr",
-       "n": 26
+       "n": 27
       },
       "en": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/en",
-       "n": 26
+       "n": 27
       },
       "de": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/de",
-       "n": 28
+       "n": 29
       }
      }
     },
@@ -8760,11 +8760,11 @@
       "de": "iure/pdf/Innerer-und-aeusserer-Bereich-DE.pdf"
      },
      "pages": {
-      "es": "33",
-      "it": "33",
-      "fr": "34",
-      "en": "33",
-      "de": "35"
+      "es": 33,
+      "it": 33,
+      "fr": 34,
+      "en": 34,
+      "de": 35
      },
      "cover": {
       "es": "iure/img/iii-es.jpg",
@@ -9018,7 +9018,7 @@
       },
       "en": {
        "dir": "iure/hojas/for-interne-et-for-externe/en",
-       "n": 31
+       "n": 32
       },
       "de": {
        "dir": "iure/hojas/for-interne-et-for-externe/de",
@@ -9059,11 +9059,11 @@
       "de": "iure/pdf/Die-Wiederaufnahme-in-das-Ordensinstitut-DE.pdf"
      },
      "pages": {
-      "es": "26",
-      "it": "27",
-      "fr": "27",
-      "en": "26",
-      "de": "27"
+      "es": 27,
+      "it": 27,
+      "fr": 27,
+      "en": 27,
+      "de": 28
      },
      "cover": {
       "es": "iure/img/iv-es.jpg",
@@ -9345,7 +9345,7 @@
      "leaves": {
       "es": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/es",
-       "n": 24
+       "n": 25
       },
       "it": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/it",
@@ -9357,11 +9357,11 @@
       },
       "en": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/en",
-       "n": 24
+       "n": 25
       },
       "de": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/de",
-       "n": 25
+       "n": 26
       }
      }
     },
@@ -9398,11 +9398,11 @@
       "de": "iure/pdf/Das-Schuldkapitel-DE.pdf"
      },
      "pages": {
-      "es": "35",
-      "it": "35",
-      "fr": "36",
+      "es": 35,
+      "it": 35,
+      "fr": 36,
       "en": "35",
-      "de": "36"
+      "de": 36
      },
      "cover": {
       "es": "iure/img/v-es.jpg",
@@ -9717,11 +9717,11 @@
       "de": "iure/pdf/Das-Subsidiaritaetsprinzip-DE.pdf"
      },
      "pages": {
-      "es": "40",
-      "it": "40",
-      "fr": "41",
-      "en": "40",
-      "de": "43"
+      "es": 41,
+      "it": 40,
+      "fr": 41,
+      "en": 41,
+      "de": 44
      },
      "cover": {
       "es": "iure/img/vi-es.jpg",
@@ -9963,7 +9963,7 @@
      "leaves": {
       "es": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/es",
-       "n": 38
+       "n": 39
       },
       "it": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/it",
@@ -9975,11 +9975,11 @@
       },
       "en": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/en",
-       "n": 38
+       "n": 39
       },
       "de": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/de",
-       "n": 41
+       "n": 42
       }
      }
     },
@@ -10017,11 +10017,11 @@
       "de": "iure/pdf/Die-geistlichen-Familien-in-der-Kirche-DE.pdf"
      },
      "pages": {
-      "es": 355,
-      "it": 349,
-      "fr": 355,
-      "en": 353,
-      "de": 377
+      "es": 361,
+      "it": 353,
+      "fr": 359,
+      "en": 357,
+      "de": 381
      },
      "cover": {
       "es": "iure/img/vii-es.jpg",
@@ -10537,7 +10537,7 @@
      },
      "pages": {
       "es": 26,
-      "it": 25,
+      "it": 26,
       "fr": 26,
       "en": 26,
       "de": 27
@@ -10742,11 +10742,11 @@
       "de": "documenta/pdf/Konstitutionen-SSVM-DE.pdf"
      },
      "pages": {
-      "es": 273,
-      "it": 249,
-      "fr": 259,
-      "en": 254,
-      "de": 272
+      "es": 275,
+      "it": 250,
+      "fr": 261,
+      "en": 255,
+      "de": 276
      },
      "cover": {
       "es": "documenta/img/constituciones-es.jpg",
@@ -11063,11 +11063,11 @@
       "de": "documenta/pdf/Direktorium-der-Verkuendigung-des-Wortes-Gottes-DE.pdf"
      },
      "pages": {
-      "es": 47,
+      "es": 48,
       "it": 47,
       "fr": 48,
-      "en": 47,
-      "de": 50
+      "en": 48,
+      "de": 51
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
@@ -11520,11 +11520,11 @@
       "de": "documenta/pdf/Direktorium-des-Aspirantats-DE.pdf"
      },
      "pages": {
-      "es": 64,
-      "it": 63,
+      "es": 65,
+      "it": 64,
       "fr": 66,
       "en": 64,
-      "de": 69
+      "de": 70
      },
      "cover": {
       "es": "documenta/img/directorio-aspirantado-es.jpg",
@@ -12098,8 +12098,8 @@
      },
      "pages": {
       "es": 48,
-      "it": 47,
-      "fr": 48,
+      "it": 48,
+      "fr": 49,
       "en": 48,
       "de": 51
      },
@@ -12868,11 +12868,11 @@
       "de": "documenta/pdf/Direktorium-des-Oekumenismus-DE.pdf"
      },
      "pages": {
-      "es": 48,
+      "es": 49,
       "it": 48,
       "fr": 49,
       "en": 47,
-      "de": 51
+      "de": 52
      },
      "cover": {
       "es": "documenta/img/directorio-ecumenismo-es.jpg",
@@ -13037,9 +13037,9 @@
       "de": "documenta/pdf/Direktorium-der-intellektuellen-Ausbildung-DE.pdf"
      },
      "pages": {
-      "es": 45,
+      "es": 46,
       "it": 44,
-      "fr": 45,
+      "fr": 46,
       "en": 44,
       "de": 48
      },
@@ -13298,9 +13298,9 @@
       "de": "documenta/pdf/Direktorium-der-staendigen-Weiterbildung-DE.pdf"
      },
      "pages": {
-      "es": 40,
+      "es": 41,
       "it": 40,
-      "fr": 40,
+      "fr": 41,
       "en": 39,
       "de": 43
      },
@@ -13540,7 +13540,7 @@
      },
      "pages": {
       "es": 51,
-      "it": 49,
+      "it": 50,
       "fr": 51,
       "en": 50,
       "de": 53
@@ -13834,9 +13834,9 @@
      "pages": {
       "es": 45,
       "it": 44,
-      "fr": 45,
-      "en": 44,
-      "de": 47
+      "fr": 46,
+      "en": 45,
+      "de": 48
      },
      "cover": {
       "es": "documenta/img/directorio-liturgia-es.jpg",
@@ -14036,8 +14036,8 @@
       "es": 59,
       "it": 57,
       "fr": 59,
-      "en": 57,
-      "de": 62
+      "en": 58,
+      "de": 63
      },
      "cover": {
       "es": "documenta/img/directorio-mision-ad-gentes-es.jpg",
@@ -14287,9 +14287,9 @@
      },
      "pages": {
       "es": 77,
-      "it": 75,
+      "it": 76,
       "fr": 79,
-      "en": 76,
+      "en": 77,
       "de": 83
      },
      "cover": {
@@ -14655,11 +14655,11 @@
       "de": "documenta/pdf/Direktorium-der-Werke-der-Barmherzigkeit-DE.pdf"
      },
      "pages": {
-      "es": 144,
+      "es": 145,
       "it": 141,
-      "fr": 147,
-      "en": 140,
-      "de": 152
+      "fr": 148,
+      "en": 141,
+      "de": 153
      },
      "cover": {
       "es": "documenta/img/directorio-obras-misericordia-es.jpg",
@@ -15101,10 +15101,10 @@
      },
      "pages": {
       "es": 61,
-      "it": 59,
+      "it": 60,
       "fr": 61,
       "en": 60,
-      "de": 64
+      "de": 65
      },
      "cover": {
       "es": "documenta/img/directorio-oratorio-es.jpg",
@@ -15457,11 +15457,11 @@
       "de": "documenta/pdf/Direktorium-der-Pfarreien-DE.pdf"
      },
      "pages": {
-      "es": 54,
+      "es": 55,
       "it": 53,
-      "fr": 54,
+      "fr": 55,
       "en": 53,
-      "de": 57
+      "de": 58
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
@@ -16166,8 +16166,8 @@
       "de": "documenta/pdf/Direktorium-des-oestlichen-Zweiges-DE.pdf"
      },
      "pages": {
-      "es": 83,
-      "it": 81,
+      "es": 84,
+      "it": 82,
       "fr": 84,
       "en": 85,
       "de": 89
@@ -17571,11 +17571,11 @@
       "de": "documenta/pdf/Direktorium-des-Dritten-Ordens-DE.pdf"
      },
      "pages": {
-      "es": 235,
-      "it": 237,
-      "fr": 246,
-      "en": 241,
-      "de": 259
+      "es": 237,
+      "it": 239,
+      "fr": 247,
+      "en": 242,
+      "de": 261
      },
      "cover": {
       "es": "documenta/img/directorio-tercera-orden-es.jpg",
@@ -17968,11 +17968,11 @@
       "de": "documenta/pdf/Direktorium-des-geweihten-Lebens-DE.pdf"
      },
      "pages": {
-      "es": 151,
-      "it": 145,
-      "fr": 152,
-      "en": 148,
-      "de": 160
+      "es": 154,
+      "it": 148,
+      "fr": 153,
+      "en": 150,
+      "de": 162
      },
      "cover": {
       "es": "documenta/img/directorio-vida-consagrada-es.jpg",
@@ -18449,11 +18449,11 @@
       "de": "documenta/pdf/Direktorium-des-bruederlichen-Lebens-in-Gemeinschaft-DE.pdf"
      },
      "pages": {
-      "es": 45,
-      "it": 42,
+      "es": 44,
+      "it": 43,
       "fr": 44,
       "en": 43,
-      "de": 46
+      "de": 47
      },
      "cover": {
       "es": "documenta/img/directorio-vida-fraterna-es.jpg",
@@ -18718,11 +18718,11 @@
       "de": "documenta/pdf/Direktorium-der-Berufungen-DE.pdf"
      },
      "pages": {
-      "es": 48,
+      "es": 49,
       "it": 48,
-      "fr": 49,
+      "fr": 50,
       "en": 48,
-      "de": 51
+      "de": 52
      },
      "cover": {
       "es": "documenta/img/directorio-vocaciones-es.jpg",
@@ -19272,11 +19272,11 @@
       "de": "documenta/pdf/Reglement-fuer-die-Liturgie-DE.pdf"
      },
      "pages": {
-      "es": 153,
-      "it": 149,
-      "fr": 151,
-      "en": 150,
-      "de": 158
+      "es": 154,
+      "it": 150,
+      "fr": 153,
+      "en": 151,
+      "de": 159
      },
      "cover": {
       "es": "documenta/img/reglamento-liturgia-es.jpg",
@@ -19784,8 +19784,8 @@
       "es": 20,
       "it": 19,
       "fr": 20,
-      "en": 20,
-      "de": 20
+      "en": 19,
+      "de": 21
      },
      "cover": {
       "es": "documenta/img/reglamento-medios-comunicacion-es.jpg",
@@ -20196,7 +20196,7 @@
       "de": "documenta/pdf/Leitlinien-fuer-die-Arbeit-mit-Minderjaehrigen-DE.pdf"
      },
      "pages": {
-      "es": 24,
+      "es": 25,
       "it": 24,
       "fr": 25,
       "en": 24,
@@ -20353,7 +20353,7 @@
       "de": "documenta/pdf/Ratio-der-staendigen-Weiterbildung-DE.pdf"
      },
      "pages": {
-      "es": 22,
+      "es": 23,
       "it": 22,
       "fr": 22,
       "en": 22,
@@ -20490,11 +20490,11 @@
       "de": "documenta/pdf/Verwaltungspraxis-in-der-Leitung-der-Ordensprovinz-DE.pdf"
      },
      "pages": {
-      "es": 69,
-      "it": 63,
+      "es": 70,
+      "it": 64,
       "fr": 65,
-      "en": 63,
-      "de": 68
+      "en": 64,
+      "de": 69
      },
      "cover": {
       "es": "documenta/img/praxis-administrativa-es.jpg",
@@ -20687,11 +20687,11 @@
       "de": "documenta/pdf/Monastische-Regel-DE.pdf"
      },
      "pages": {
-      "es": 103,
-      "it": 98,
-      "fr": 101,
-      "en": 98,
-      "de": 104
+      "es": 105,
+      "it": 99,
+      "fr": 102,
+      "en": 99,
+      "de": 106
      },
      "cover": {
       "es": "documenta/img/regla-monastica-es.jpg",
@@ -21580,7 +21580,7 @@
       "it": 20,
       "fr": 20,
       "en": 20,
-      "de": 21
+      "de": 22
      },
      "cover": {
       "es": "documenta/img/coloquio-es.jpg",
