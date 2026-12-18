@@ -38,11 +38,11 @@
       "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf"
      },
      "pages": {
-      "es": 158,
-      "it": 156,
-      "fr": 160,
-      "en": 152,
-      "de": 170
+      "es": 156,
+      "it": 154,
+      "fr": 158,
+      "en": 150,
+      "de": 168
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
@@ -82,12 +82,12 @@
         "El restablecimiento de la autoridad y de la obediencia en la familia, en la escuela, en la sociedad y en la Iglesia"
        ],
        [
-        "VII",
-        "El futuro de la vida religiosa: fidelidad a Cristo, a la tradición y a la propia identidad"
-       ],
-       [
         "",
         "Conclusión"
+       ],
+       [
+        "Excursus",
+        "El futuro de la vida religiosa: fidelidad a Cristo, a la tradición y a la propia identidad"
        ]
       ],
       "it": [
@@ -120,12 +120,12 @@
         "Il ristabilimento dell’autorità e dell’obbedienza nella famiglia, nella scuola, nella società e nella Chiesa"
        ],
        [
-        "VII",
-        "Il futuro della vita religiosa: fedeltà a Cristo, alla tradizione e alla propria identità"
-       ],
-       [
         "",
         "Conclusione"
+       ],
+       [
+        "Excursus",
+        "Il futuro della vita religiosa: fedeltà a Cristo, alla tradizione e alla propria identità"
        ]
       ],
       "fr": [
@@ -158,12 +158,12 @@
         "Le rétablissement de l’autorité et de l’obéissance dans la famille, à l’école, dans la société et dans l’Église"
        ],
        [
-        "VII",
-        "L’avenir de la vie religieuse : fidélité au Christ, à la tradition et à sa propre identité"
-       ],
-       [
         "",
         "Conclusion"
+       ],
+       [
+        "Excursus",
+        "L’avenir de la vie religieuse : fidélité au Christ, à la tradition et à sa propre identité"
        ]
       ],
       "en": [
@@ -196,12 +196,12 @@
         "The Restoration of Authority and Obedience in the Family, at School, in Society and in the Church"
        ],
        [
-        "VII",
-        "The Future of Religious Life: Fidelity to Christ, to Tradition and to Its Own Identity"
-       ],
-       [
         "",
         "Conclusion"
+       ],
+       [
+        "Excursus",
+        "The Future of Religious Life: Fidelity to Christ, to Tradition and to Its Own Identity"
        ]
       ],
       "de": [
@@ -234,12 +234,12 @@
         "Die Wiederherstellung von Autorität und Gehorsam in der Familie, in der Schule, in der Gesellschaft und in der Kirche"
        ],
        [
-        "VII",
-        "Die Zukunft des Ordenslebens: Treue zu Christus, zur Tradition und zur eigenen Identität"
-       ],
-       [
         "",
         "Schluss"
+       ],
+       [
+        "Exkurs",
+        "Die Zukunft des Ordenslebens: Treue zu Christus, zur Tradition und zur eigenen Identität"
        ]
       ]
      },
@@ -284,23 +284,23 @@
      "leaves": {
       "es": {
        "dir": "opuscula/hojas/autorite-et-obeissance/es",
-       "n": 156
+       "n": 154
       },
       "it": {
        "dir": "opuscula/hojas/autorite-et-obeissance/it",
-       "n": 154
+       "n": 152
       },
       "fr": {
        "dir": "opuscula/hojas/autorite-et-obeissance/fr",
-       "n": 158
+       "n": 156
       },
       "en": {
        "dir": "opuscula/hojas/autorite-et-obeissance/en",
-       "n": 150
+       "n": 148
       },
       "de": {
        "dir": "opuscula/hojas/autorite-et-obeissance/de",
-       "n": 168
+       "n": 166
       }
      },
      "year": {
