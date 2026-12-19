@@ -1544,314 +1544,77 @@
     {
      "num": "V",
      "author": "María Vergine dei Tramonti Simmermacher, SSVM",
-     "orig": "it",
+     "orig": "es",
+     "pdfview": true,
      "slug": {
-      "it": "la-natura-della-vita-consacrata",
-      "es": "la-naturaleza-de-la-vida-consagrada",
-      "fr": "la-nature-de-la-vie-consacree",
-      "en": "the-nature-of-consecrated-life",
-      "de": "die-natur-des-geweihten-lebens"
+      "es": "una-tarde-con-el-p-gumpel"
      },
      "title": {
-      "it": "La natura della vita consacrata",
-      "es": "La naturaleza de la vida consagrada",
-      "fr": "La nature de la vie consacrée",
-      "en": "The Nature of Consecrated Life",
-      "de": "Die Natur des geweihten Lebens"
+      "es": "Una tarde con el P. Gumpel"
      },
      "subtitle": {
-      "it": "Uno studio teologico-giuridico sull’ecclesialità della vita consacrata (can. 207, CIC 1983) · Versione provvisoria (dicembre 2026)",
-      "es": "Estudio teológico-jurídico sobre la eclesialidad de la vida consagrada (can. 207, CIC 1983) · Versión provisional (diciembre de 2026)",
-      "fr": "Étude théologico-juridique sur l’ecclésialité de la vie consacrée (can. 207, CIC 1983) · Version provisoire (décembre 2026)",
-      "en": "A Theological-Juridical Study on the Ecclesiality of Consecrated Life (can. 207, CIC 1983) · Provisional version (December 2026)",
-      "de": "Eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens (can. 207, CIC 1983) · Vorläufige Fassung (Dezember 2026)"
-     },
-     "preface": {
-      "it": "Presentazione di P. Domingo Andrés Gutiérrez",
-      "es": "Presentación del P. Domingo Andrés Gutiérrez",
-      "fr": "Présentation du P. Domingo Andrés Gutiérrez (en espagnol)",
-      "en": "Presentation by Fr Domingo Andrés Gutiérrez (in Spanish)",
-      "de": "Vorstellung von P. Domingo Andrés Gutiérrez (auf Spanisch)"
+      "es": "Notas de una entrevista sobre el capítulo VI de <i>Lumen gentium</i> (Roma, 2018)"
      },
      "pdf": {
-      "it": "opuscula/pdf/La-natura-della-vita-consacrata-IT-provvisoria.pdf",
-      "es": "opuscula/pdf/La-naturaleza-de-la-vida-consagrada-ES-provisional.pdf",
-      "fr": "opuscula/pdf/La-nature-de-la-vie-consacree-FR-provisoire.pdf",
-      "en": "opuscula/pdf/The-Nature-of-Consecrated-Life-EN-provisional.pdf",
-      "de": "opuscula/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf"
+      "es": "opuscula/pdf/Una-tarde-con-el-P-Gumpel-ES.pdf"
      },
      "pages": {
-      "it": 904,
-      "es": 922,
-      "fr": 926,
-      "en": 916,
-      "de": 992
+      "es": 27
      },
      "cover": {
-      "it": "opuscula/img/v-it.jpg",
-      "es": "opuscula/img/v-es.jpg",
-      "fr": "opuscula/img/v-fr.jpg",
-      "en": "opuscula/img/v-en.jpg",
-      "de": "opuscula/img/v-de.jpg"
+      "es": "opuscula/img/gumpel-es.jpg"
      },
      "toc": {
-      "it": [
-       [
-        "",
-        "Introduzione"
-       ],
-       [
-        "Parte prima",
-        "L’ecclesialità dello “stato religioso” e degli altri stati giuridici di perfezione nell’epoca pre-conciliare"
-       ],
-       [
-        "Capitolo I",
-        "Il <i>Codex Iuris Canonici</i> del 1917"
-       ],
-       [
-        "Capitolo II",
-        "Il Magistero di Pio XII"
-       ],
-       [
-        "Parte seconda",
-        "L’ecclesialità dello “stato religioso” o dello “stato di vita consacrata” nel Concilio Vaticano II e nel CIC 1983"
-       ],
-       [
-        "Capitolo I",
-        "L’ecclesialità dello “stato religioso” nel Concilio Vaticano II"
-       ],
-       [
-        "Capitolo II",
-        "L’ecclesialità dello “stato di vita consacrata” nel <i>Codex Iuris Canonici</i> del 1983"
-       ],
-       [
-        "",
-        "Conclusioni generali"
-       ]
-      ],
       "es": [
        [
         "",
-        "Introducción"
-       ],
-       [
-        "Parte primera",
-        "La eclesialidad del “estado religioso” y de los demás estados jurídicos de perfección en la época preconciliar"
-       ],
-       [
-        "Capítulo I",
-        "El <i>Codex Iuris Canonici</i> de 1917"
-       ],
-       [
-        "Capítulo II",
-        "El Magisterio de Pío XII"
-       ],
-       [
-        "Parte segunda",
-        "La eclesialidad del “estado religioso” o del “estado de vida consagrada” en el Concilio Vaticano II y en el CIC 1983"
-       ],
-       [
-        "Capítulo I",
-        "La eclesialidad del “estado religioso” en el Concilio Vaticano II"
-       ],
-       [
-        "Capítulo II",
-        "La eclesialidad del “estado de vida consagrada” en el <i>Codex Iuris Canonici</i> de 1983"
+        "Presentación"
        ],
        [
         "",
-        "Conclusiones generales"
-       ]
-      ],
-      "fr": [
-       [
-        "",
-        "Introduction"
-       ],
-       [
-        "Première Partie",
-        "L’ecclésialité de l’« état religieux » et des autres états juridiques de perfection à l’époque préconciliaire"
-       ],
-       [
-        "Chapitre I",
-        "Le <i>Codex Iuris Canonici</i> de 1917"
-       ],
-       [
-        "Chapitre II",
-        "Le Magistère de Pie XII"
-       ],
-       [
-        "Deuxième Partie",
-        "L’ecclésialité de l’« état religieux » ou de l’« état de vie consacrée » au concile Vatican II et dans le CIC 1983"
-       ],
-       [
-        "Chapitre I",
-        "L’ecclésialité de l’« état religieux » au concile Vatican II"
-       ],
-       [
-        "Chapitre II",
-        "L’ecclésialité de l’« état de vie consacrée » dans le <i>Codex Iuris Canonici</i> de 1983"
+        "1. El padre Gumpel y el padre Molinari"
        ],
        [
         "",
-        "Conclusions générales"
-       ]
-      ],
-      "en": [
-       [
-        "",
-        "Introduction"
-       ],
-       [
-        "Part One",
-        "The Ecclesiality of the “Religious State” and of the Other Juridical States of Perfection in the Pre-conciliar Period"
-       ],
-       [
-        "Chapter I",
-        "The <i>Codex Iuris Canonici</i> of 1917"
-       ],
-       [
-        "Chapter II",
-        "The Magisterium of Pius XII"
-       ],
-       [
-        "Part Two",
-        "The Ecclesiality of the “Religious State” or of the “State of Consecrated Life” in the Second Vatican Council and in the CIC 1983"
-       ],
-       [
-        "Chapter I",
-        "The Ecclesiality of the “Religious State” in the Second Vatican Council"
-       ],
-       [
-        "Chapter II",
-        "The Ecclesiality of the “State of Consecrated Life” in the <i>Codex Iuris Canonici</i> of 1983"
+        "2. Al servicio de los papas durante el Concilio"
        ],
        [
         "",
-        "General Conclusions"
-       ]
-      ],
-      "de": [
-       [
-        "",
-        "Einleitung"
-       ],
-       [
-        "Erster Teil",
-        "Die Kirchlichkeit des „Ordensstandes“ und der anderen rechtlichen Stände der Vollkommenheit in der vorkonziliaren Zeit"
-       ],
-       [
-        "Kapitel I",
-        "Der <i>Codex Iuris Canonici</i> von 1917"
-       ],
-       [
-        "Kapitel II",
-        "Das Lehramt Pius’ XII."
-       ],
-       [
-        "Zweiter Teil",
-        "Die Kirchlichkeit des „Ordensstandes“ oder des „Standes des geweihten Lebens“ im Zweiten Vatikanischen Konzil und im CIC 1983"
-       ],
-       [
-        "Kapitel I",
-        "Die Kirchlichkeit des „Ordensstandes“ im Zweiten Vatikanischen Konzil"
-       ],
-       [
-        "Kapitel II",
-        "Die Kirchlichkeit des „Standes des geweihten Lebens“ im <i>Codex Iuris Canonici</i> von 1983"
+        "3. Cómo se salvó el capítulo sobre los religiosos"
        ],
        [
         "",
-        "Allgemeine Schlussfolgerungen"
+        "4. Mis preguntas sobre la vida religiosa en el Código"
+       ],
+       [
+        "",
+        "5. Dos misiones"
+       ],
+       [
+        "",
+        "6. La causa de Pío XII"
+       ],
+       [
+        "",
+        "Despedida"
        ]
       ]
      },
      "excerpt": {
-      "it": "<i>Operari sequitur esse</i>. L’opera presenta uno studio teologico-giuridico sull’ecclesialità della vita consacrata. L’ecclesialità è in stretto rapporto con l’essenza, con la natura della vita consacrata, viene definita da essa. Lo studio di tutte le fonti canoniche e teologiche del can. 207, CIC 1983 e il paragone con il Codice dei Canoni della Chiese Orientali ci permette di comprendere in profondità e definire nitidamente – e dunque, di vivere, con piena consapevolezza – ciò che chiamiamo la “vita consacrata per mezzo dei consigli evangelici”.",
-      "es": "<i>Operari sequitur esse</i>. La obra presenta un estudio teológico-jurídico sobre la eclesialidad de la vida consagrada. La eclesialidad guarda estrecha relación con la esencia, con la naturaleza de la vida consagrada, y es definida por ella. El estudio de todas las fuentes canónicas y teológicas del can. 207, CIC 1983, y la comparación con el Código de los Cánones de las Iglesias Orientales nos permiten comprender en profundidad y definir con nitidez –y, por tanto, vivir con plena conciencia– lo que llamamos la “vida consagrada por medio de los consejos evangélicos”.",
-      "fr": "<i>Operari sequitur esse</i>. L’ouvrage présente une étude théologico-juridique sur l’ecclésialité de la vie consacrée. L’ecclésialité est étroitement liée à l’essence, à la nature de la vie consacrée, et elle est définie par elle. L’étude de toutes les sources canoniques et théologiques du can. 207, CIC 1983, et la comparaison avec le Code des canons des Églises orientales nous permettent de comprendre en profondeur et de définir avec netteté – et donc de vivre en pleine conscience – ce que nous appelons la « vie consacrée par les conseils évangéliques ».",
-      "en": "<i>Operari sequitur esse</i>. The work presents a theological-juridical study on the ecclesiality of consecrated life. Ecclesiality is closely linked to the essence, to the nature of consecrated life, and is defined by it. The study of all the canonical and theological sources of can. 207, CIC 1983, and the comparison with the Code of Canons of the Eastern Churches allow us to understand in depth and to define clearly – and therefore to live in full awareness – what we call “consecrated life through the evangelical counsels”.",
-      "de": "<i>Operari sequitur esse</i>. Das Werk legt eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens vor. Die Kirchlichkeit ist eng mit dem Wesen, mit der Natur des geweihten Lebens verbunden und wird von ihr bestimmt. Die Untersuchung aller kanonischen und theologischen Quellen des can. 207 CIC 1983 und der Vergleich mit dem Kodex der Canones der Ostkirchen erlauben es, das, was wir „geweihtes Leben durch die evangelischen Räte“ nennen, tief zu verstehen und klar zu bestimmen – und es daher in vollem Bewusstsein zu leben."
+      "es": "El 14 de diciembre de 2018 fui a ver al padre Peter Gumpel, de la Compañía de Jesús, a la casa de Roma donde vivía con otros jesuitas ancianos y enfermos. Yo estaba escribiendo mi tesis doctoral en derecho canónico sobre la eclesialidad de la vida religiosa, bajo la dirección del P. Andrea D’Auria, en la Pontificia Universidad Urbaniana. Había leído el libro que el padre Gumpel escribió con el padre Paolo Molinari sobre el capítulo VI de la constitución <i>Lumen gentium</i>, «De religiosis», y quería preguntarle cómo se había llegado a ese texto. Fue el postulador general de la Compañía, el P. Pascual Cebollada, quien me sugirió que hablara con él.\n\nEl padre había cumplido noventa y cinco años un mes antes. Oía poco, y tuve que hablarle despacio y en voz alta, pero su memoria estaba intacta. Me recibió con mucha amabilidad. La conversación duró algo más de dos horas y se interrumpió dos veces: primero vino un sacerdote a confesarse; después, las personas que cuidaban la casa, que tenían a su cargo una veintena de enfermos, a arreglarle la habitación. Él las trataba con mucha delicadeza."
      },
      "about": {
-      "it": [
-       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
-       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
-       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
-      ],
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
-      ],
-      "fr": [
-       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
-       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
-       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
-      ],
-      "en": [
-       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
-       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
-       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
-      ],
-      "de": [
-       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
-       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
-       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
-      ],
-      "pt": [
-       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
-       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
-       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
-      ],
-      "uk": [
-       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
-       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
-       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
-      ],
-      "ar": [
-       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
-       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
-       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
       ]
      },
-     "motto": {
-      "x": "Instaurare omnia in Christo",
-      "ref": "Eph 1:10"
-     },
-     "leaves": {
-      "it": {
-       "dir": "opuscula/hojas/la-natura-della-vita-consacrata/it",
-       "n": 902
-      },
-      "de": {
-       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/de",
-       "n": 990
-      },
-      "es": {
-       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/es",
-       "n": 920
-      },
-      "fr": {
-       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/fr",
-       "n": 924
-      },
-      "en": {
-       "dir": "opuscula/hojas/la-nature-de-la-vie-consacree/en",
-       "n": 914
-      }
-     },
      "year": {
-      "first": 2021,
-      "this": 2026
+      "first": "2026",
+      "this": "2026"
      },
-     "firsted": {
-      "it": "La prima edizione è stata pubblicata da Editrice del Verbo Incarnato (ED.IVI), Roma 2021. <a href=\"https://amzn.eu/d/0dqAhqMc\" target=\"_blank\" rel=\"noopener\">Acquista il libro a stampa</a>",
-      "es": "La primera edición fue publicada por Editrice del Verbo Incarnato (ED.IVI), Roma 2021.",
-      "fr": "La première édition a été publiée par Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
-      "en": "The first edition was published by Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
-      "de": "Die Erstausgabe ist bei der Editrice del Verbo Incarnato (ED.IVI), Rom 2021, erschienen."
-     }
+     "leaves": {}
     },
     {
      "num": "VI",
@@ -7812,81 +7575,6 @@
        "n": 117
       }
      }
-    },
-    {
-     "num": "XIV",
-     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
-     "orig": "es",
-     "pdfview": true,
-     "slug": {
-      "es": "una-tarde-con-el-p-gumpel"
-     },
-     "title": {
-      "es": "Una tarde con el P. Gumpel"
-     },
-     "subtitle": {
-      "es": "Notas de una entrevista sobre el capítulo VI de <i>Lumen gentium</i> (Roma, 2018)"
-     },
-     "pdf": {
-      "es": "opuscula/pdf/Una-tarde-con-el-P-Gumpel-ES.pdf"
-     },
-     "pages": {
-      "es": 27
-     },
-     "cover": {
-      "es": "opuscula/img/gumpel-es.jpg"
-     },
-     "toc": {
-      "es": [
-       [
-        "",
-        "Presentación"
-       ],
-       [
-        "",
-        "1. El padre Gumpel y el padre Molinari"
-       ],
-       [
-        "",
-        "2. Al servicio de los papas durante el Concilio"
-       ],
-       [
-        "",
-        "3. Cómo se salvó el capítulo sobre los religiosos"
-       ],
-       [
-        "",
-        "4. Mis preguntas sobre la vida religiosa en el Código"
-       ],
-       [
-        "",
-        "5. Dos misiones"
-       ],
-       [
-        "",
-        "6. La causa de Pío XII"
-       ],
-       [
-        "",
-        "Despedida"
-       ]
-      ]
-     },
-     "excerpt": {
-      "es": "El 14 de diciembre de 2018 fui a ver al padre Peter Gumpel, de la Compañía de Jesús, a la casa de Roma donde vivía con otros jesuitas ancianos y enfermos. Yo estaba escribiendo mi tesis doctoral en derecho canónico sobre la eclesialidad de la vida religiosa, bajo la dirección del P. Andrea D’Auria, en la Pontificia Universidad Urbaniana. Había leído el libro que el padre Gumpel escribió con el padre Paolo Molinari sobre el capítulo VI de la constitución <i>Lumen gentium</i>, «De religiosis», y quería preguntarle cómo se había llegado a ese texto. Fue el postulador general de la Compañía, el P. Pascual Cebollada, quien me sugirió que hablara con él.\n\nEl padre había cumplido noventa y cinco años un mes antes. Oía poco, y tuve que hablarle despacio y en voz alta, pero su memoria estaba intacta. Me recibió con mucha amabilidad. La conversación duró algo más de dos horas y se interrumpió dos veces: primero vino un sacerdote a confesarse; después, las personas que cuidaban la casa, que tenían a su cargo una veintena de enfermos, a arreglarle la habitación. Él las trataba con mucha delicadeza."
-     },
-     "about": {
-      "es": [
-       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
-       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
-       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
-      ]
-     },
-     "year": {
-      "first": "2026",
-      "this": "2026"
-     },
-     "leaves": {}
     }
    ],
    "desc": {
@@ -12288,6 +11976,838 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
+      "es": "la-vida-eremitica-en-la-iglesia"
+     },
+     "title": {
+      "es": "La vida eremítica en la Iglesia"
+     },
+     "subtitle": {
+      "es": "El ermitaño diocesano, los institutos eremíticos y la soledad en la vida monástica"
+     },
+     "pdf": {
+      "es": "iure/pdf/La-vida-eremitica-en-la-Iglesia-ES.pdf"
+     },
+     "pages": {
+      "es": 41
+     },
+     "cover": {
+      "es": "iure/img/xi-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. El nombre y la historia"
+       ],
+       [
+        "",
+        "2. Los elementos de la vida eremítica"
+       ],
+       [
+        "",
+        "3. Las formas canónicas de la vida eremítica"
+       ],
+       [
+        "",
+        "4. La vida eremítica en nuestro Instituto"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La vida eremítica es una vida retirada en el «desierto». Se la llama también anacorética, porque el ermitaño, el solitario, se retira del mundo para vivir en soledad. De Oriente a Occidente, «la tradición cristiana se ha visto enriquecida por la presencia luminosa de hombres y mujeres que han vivido, con peculiar radicalidad, la <i>sequela pressius Christi</i> en la forma de vida eremítica». La Iglesia, consciente del deber de custodiar la identidad de esta forma de vida, la más antigua y la más rigurosa en la separación del mundo, le ha dado por primera vez una legislación universal: el can. 603 del Código de 1983 y, para las Iglesias orientales, los cann. 481-485 y 570 del Código de 1990. La Congregación para los Institutos de vida consagrada y las Sociedades de vida apostólica ha publicado además unas orientaciones dirigidas a los ermitaños y ermitañas que dependen directamente del Obispo diocesano.\n\nJuan Pablo II nombra juntos a los distintos ermitaños: «Los eremitas pertenecientes a Órdenes antiguas o a Institutos nuevos, o incluso dependientes directamente del Obispo, con la separación interior y exterior del mundo testimonian el carácter provisorio del tiempo presente, con el ayuno y la penitencia atestiguan que no sólo de pan vive el hombre, sino de la Palabra de Dios (cf. <i>Mt</i> 4, 4). Esta vida “en el desierto” es una invitación para los demás y para la misma comunidad eclesial a no perder de vista la suprema vocación, que es la de estar siempre con el Señor». El texto distingue tres situaciones que comparten un mismo ideal pero no un mismo estatuto jurídico. Esa distinción es el objeto principal de este estudio."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2026",
+      "this": "2026"
+     },
+     "leaves": {}
+    },
+    {
+     "num": "VIII",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
+      "es": "admisiones-y-duracion-del-noviciado",
+      "it": "ammissioni-e-durata-del-noviziato",
+      "fr": "admissions-et-duree-du-noviciat",
+      "en": "admissions-and-the-length-of-the-novitiate",
+      "de": "zulassungen-und-dauer-des-noviziats",
+      "uk": "pryiniattia-ta-tryvalist-noviciatu",
+      "ar": "al-qubul-wa-muddat-al-ibtida"
+     },
+     "title": {
+      "es": "Admisiones y duración del noviciado",
+      "it": "Ammissioni e durata del noviziato",
+      "fr": "Admissions et durée du noviciat",
+      "en": "Admissions and the Length of the Novitiate",
+      "de": "Zulassungen und Dauer des Noviziats",
+      "uk": "Прийняття та тривалість новіціату",
+      "ar": "القبول ومدّة الابتداء"
+     },
+     "subtitle": {
+      "es": "La competencia para admitir, la intimidad de las candidatas y el tiempo de prueba",
+      "it": "La competenza ad ammettere, la riservatezza delle candidate e il tempo di prova",
+      "fr": "La compétence pour admettre, la vie privée des candidates et le temps de probation",
+      "en": "Competence to Admit, the Privacy of Candidates and the Time of Probation",
+      "de": "Die Zuständigkeit für die Zulassung, der Schutz der Intimsphäre der Kandidatinnen und die Probezeit",
+      "uk": "Компетенція приймати, приватність кандидаток і час випробування",
+      "ar": "صلاحية القبول، وخصوصية المرشّحات، وزمن الاختبار"
+     },
+     "pdf": {
+      "es": "iure/pdf/Admisiones-y-duracion-del-noviciado-ES.pdf",
+      "it": "iure/pdf/Ammissioni-e-durata-del-noviziato-IT.pdf",
+      "fr": "iure/pdf/Admissions-et-duree-du-noviciat-FR.pdf",
+      "en": "iure/pdf/Admissions-and-the-Length-of-the-Novitiate-EN.pdf",
+      "de": "iure/pdf/Zulassungen-und-Dauer-des-Noviziats-DE.pdf",
+      "uk": "iure/pdf/Pryiniattia-ta-tryvalist-noviciatu-UK.pdf",
+      "ar": "iure/pdf/Al-qubul-wa-muddat-al-ibtida-AR.pdf"
+     },
+     "pages": {
+      "es": 26,
+      "it": 26,
+      "fr": 26,
+      "en": 26,
+      "de": 27,
+      "uk": 26,
+      "ar": 23
+     },
+     "cover": {
+      "es": "iure/img/viii-es.jpg",
+      "it": "iure/img/viii-it.jpg",
+      "fr": "iure/img/viii-fr.jpg",
+      "en": "iure/img/viii-en.jpg",
+      "de": "iure/img/viii-de.jpg",
+      "uk": "iure/img/viii-uk.jpg",
+      "ar": "iure/img/viii-ar.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. La competencia para admitir al noviciado y a la profesión"
+       ],
+       [
+        "",
+        "2. La intimidad de las candidatas: informes personales y recurso a peritos"
+       ],
+       [
+        "",
+        "3. La duración del noviciado"
+       ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. La competenza ad ammettere al noviziato e alla professione"
+       ],
+       [
+        "",
+        "2. La riservatezza delle candidate: relazioni personali e ricorso a esperti"
+       ],
+       [
+        "",
+        "3. La durata del noviziato"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. La compétence pour admettre au noviciat et à la profession"
+       ],
+       [
+        "",
+        "2. La vie privée des candidates : rapports personnels et recours à des experts"
+       ],
+       [
+        "",
+        "3. La durée du noviciat"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Competence to admit to the novitiate and to profession"
+       ],
+       [
+        "",
+        "2. The privacy of candidates: personal reports and recourse to experts"
+       ],
+       [
+        "",
+        "3. The length of the novitiate"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Die Zuständigkeit für die Zulassung zum Noviziat und zur Profess"
+       ],
+       [
+        "",
+        "2. Der Schutz der Intimsphäre der Kandidatinnen: persönliche Berichte und Hinzuziehung von Sachverständigen"
+       ],
+       [
+        "",
+        "3. Die Dauer des Noviziats"
+       ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Компетенція допускати до новіціату і до професії"
+       ],
+       [
+        "",
+        "2. Приватність кандидаток: особові звіти і залучення експертів"
+       ],
+       [
+        "",
+        "3. Тривалість новіціату"
+       ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. صلاحية القبول في الابتداء وفي النذر"
+       ],
+       [
+        "",
+        "2. خصوصية المرشّحات: التقارير الشخصية والاستعانة بالخبراء"
+       ],
+       [
+        "",
+        "3. مدّة الابتداء"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Este estudio reúne tres cuestiones canónicas que se plantean en la vida de un instituto religioso cuando se revisa el modo de recibir y formar a las candidatas. La primera es a quién compete admitir al noviciado, a la profesión temporal y a la profesión perpetua, y qué ventajas y desventajas tendría reservar esas admisiones a la superiora general y su consejo (§ 1). La segunda es el respeto de la intimidad de las candidatas en la elaboración y el uso de los informes personales y en el recurso a peritos (§ 2). La tercera es la duración del noviciado: si conviene exigir dos años en lugar del mínimo de uno (§ 3).\n\nComo ejemplo de derecho propio se citan las Constituciones de las Servidoras del Señor y de la Virgen de Matará (SSVM). Junto a los cánones del Código de 1983 se recogen los cánones correspondientes del Código de los Cánones de las Iglesias Orientales (CCEO, 1990), que permiten ver cómo resuelve las mismas cuestiones la otra codificación de la Iglesia.",
+      "it": "Questo studio raccoglie tre questioni canoniche che si pongono nella vita di un istituto religioso quando si rivede il modo di ricevere e formare le candidate. La prima è a chi spetti ammettere al noviziato, alla professione temporanea e alla professione perpetua, e quali vantaggi e svantaggi avrebbe riservare tali ammissioni alla superiora generale e al suo consiglio (§ 1). La seconda è il rispetto della riservatezza delle candidate nella redazione e nell’uso delle relazioni personali e nel ricorso a esperti (§ 2). La terza è la durata del noviziato: se convenga esigere due anni invece del minimo di uno (§ 3).\n\nCome esempio di diritto proprio si citano le Costituzioni delle Serve del Signore e della Vergine di Matará (SSVM). Accanto ai canoni del Codice del 1983 si riportano i canoni corrispondenti del Codice dei Canoni delle Chiese Orientali (CCEO, 1990), che permettono di vedere come l’altra codificazione della Chiesa risolve le stesse questioni.",
+      "fr": "Cette étude réunit trois questions canoniques qui se posent dans la vie d’un institut religieux lorsqu’on révise la manière de recevoir et de former les candidates. La première est de savoir à qui il revient d’admettre au noviciat, à la profession temporaire et à la profession perpétuelle, et quels avantages et inconvénients il y aurait à réserver ces admissions à la supérieure générale et à son conseil (§ 1). La deuxième est le respect de la vie privée des candidates dans la rédaction et l’usage des rapports personnels et dans le recours à des experts (§ 2). La troisième est la durée du noviciat : convient-il d’exiger deux ans au lieu du minimum d’un an (§ 3) ?\n\nComme exemple de droit propre, on cite les Constitutions des Servantes du Seigneur et de la Vierge de Matará (SSVM). À côté des canons du Code de 1983, on rapporte les canons correspondants du Code des Canons des Églises Orientales (CCEO, 1990), qui permettent de voir comment l’autre codification de l’Église résout les mêmes questions.",
+      "en": "This study brings together three canonical questions that arise in the life of a religious institute when the way of receiving and forming candidates is reviewed. The first is who is competent to admit to the novitiate, to temporary profession and to perpetual profession, and what advantages and disadvantages there would be in reserving these admissions to the superior general and her council (§ 1). The second is respect for the privacy of candidates in the drafting and use of personal reports and in recourse to experts (§ 2). The third is the length of the novitiate: whether it is advisable to require two years instead of the minimum of one (§ 3).\n\nAs an example of proper law, the Constitutions of the Servants of the Lord and the Virgin of Matará (SSVM) are cited. Alongside the canons of the 1983 Code, the corresponding canons of the Code of Canons of the Eastern Churches (CCEO, 1990) are given, which show how the Church’s other codification resolves the same questions.",
+      "de": "Diese Studie behandelt drei kanonische Fragen, die sich im Leben eines Ordensinstituts stellen, wenn die Art und Weise überprüft wird, wie Kandidatinnen aufgenommen und ausgebildet werden. Die erste lautet, wem die Zulassung zum Noviziat, zur zeitlichen und zur ewigen Profess zusteht und welche Vor- und Nachteile es hätte, diese Zulassungen der Generaloberin und ihrem Rat vorzubehalten (§ 1). Die zweite betrifft die Achtung der Intimsphäre der Kandidatinnen bei der Abfassung und Verwendung persönlicher Berichte und bei der Hinzuziehung von Sachverständigen (§ 2). Die dritte ist die Dauer des Noviziats: ob es ratsam ist, zwei Jahre statt des Mindestmaßes von einem Jahr zu verlangen (§ 3).\n\nAls Beispiel für Eigenrecht werden die Konstitutionen der Dienerinnen des Herrn und der Jungfrau von Matará (SSVM) angeführt. Neben den Canones des Codex von 1983 werden die entsprechenden Canones des Gesetzbuches der Katholischen Ostkirchen (CCEO, 1990) wiedergegeben, die zeigen, wie die andere Kodifikation der Kirche dieselben Fragen löst.",
+      "uk": "У цьому дослідженні зібрано три канонічні питання, що постають у житті чернечого інституту, коли переглядають спосіб приймати й формувати кандидаток. Перше: кому належить допускати до новіціату, до тимчасової професії та до вічної професії і які переваги й недоліки мало б застереження цих допусків за Генеральною настоятелькою та її радою (§ 1). Друге: повага до приватності кандидаток під час укладання й використання особових звітів і залучення експертів (§ 2). Третє: тривалість новіціату, тобто чи варто вимагати двох років замість мінімального одного (§ 3).\n\nЯк приклад власного права наводяться Конституції Служебниць Господа і Діви Марії з Матару (SSVM). Поряд із канонами Кодексу 1983 року подано відповідні канони Кодексу канонів Східних Церков (CCEO, 1990), які показують, як ті самі питання розв’язує інша кодифікація Церкви.",
+      "ar": "تجمع هذه الدراسة ثلاث مسائل قانونية تُطرح في حياة معهد رهباني حين يُعاد النظر في طريقة استقبال المرشّحات وتنشئتهنّ. الأولى: لمن تعود صلاحية القبول في الابتداء، وفي النذر المؤقّت، وفي النذر الدائم، وما مزايا حصر هذا القبول في الرئيسة العامّة ومجلسها وما مساوئه (§ 1). والثانية: احترام خصوصية المرشّحات في إعداد التقارير الشخصية واستعمالها وفي الاستعانة بالخبراء (§ 2). والثالثة: مدّة الابتداء، وهل يُستحسن اشتراط سنتين بدلًا من الحدّ الأدنى، أي سنة واحدة (§ 3).\n\nونورد مثالًا على الحقّ الخاصّ قوانينَ (دستورَ) رهبنة خادمات الرب وعذراء ماتارا (SSVM). وإلى جانب قوانين مجموعة 1983 نذكر القوانين المقابلة في مجموعة قوانين الكنائس الشرقية (CCEO، 1990)، التي تتيح أن نرى كيف تعالج التقنينةُ الأخرى في الكنيسة المسائلَ نفسها."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
+      ],
+      "pt": [
+       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
+       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
+       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
+      ],
+      "uk": [
+       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
+       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
+       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
+      ],
+      "ar": [
+       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
+       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
+       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ]
+     },
+     "year": {
+      "first": "2025",
+      "this": "2026"
+     },
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/es",
+       "n": 24
+      },
+      "ar": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/ar",
+       "n": 21
+      },
+      "it": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/it",
+       "n": 24
+      },
+      "fr": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/fr",
+       "n": 24
+      },
+      "en": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/en",
+       "n": 24
+      },
+      "de": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/de",
+       "n": 25
+      }
+     }
+    },
+    {
+     "num": "IX",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
+      "es": "la-ausencia-de-la-casa-religiosa"
+     },
+     "title": {
+      "es": "La ausencia de la casa religiosa"
+     },
+     "subtitle": {
+      "es": "Comentario al can. 665 y a sus modificaciones posteriores"
+     },
+     "pdf": {
+      "es": "iure/pdf/La-ausencia-de-la-casa-religiosa-ES.pdf"
+     },
+     "pages": {
+      "es": 37
+     },
+     "cover": {
+      "es": "iure/img/ix-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. El texto del canon y sus fuentes"
+       ],
+       [
+        "",
+        "2. La residencia en la propia casa religiosa"
+       ],
+       [
+        "",
+        "3. La ausencia prolongada"
+       ],
+       [
+        "",
+        "4. Las tres causas sin límite de tiempo"
+       ],
+       [
+        "",
+        "5. La condición jurídica del religioso ausente"
+       ],
+       [
+        "",
+        "6. Ausencia y exclaustración"
+       ],
+       [
+        "",
+        "7. La ausencia ilegítima"
+       ],
+       [
+        "",
+        "8. Las monjas de clausura"
+       ],
+       [
+        "",
+        "9. El derecho propio: el ejemplo de las Constituciones SSVM"
+       ],
+       [
+        "",
+        "Respuesta a la consulta"
+       ],
+       [
+        "",
+        "Apéndice: modelo de permiso de ausencia"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Este estudio nació de una consulta: ¿hay un límite para el permiso de ausencia prolongada?, ¿por cuánto tiempo puede una religiosa estar ausente de su comunidad? La pregunta es frecuente y de respuesta menos sencilla de lo que parece, porque el canon que regula la materia, el can. 665, distingue situaciones muy diversas bajo una misma palabra.\n\nEl canon contiene una obligación, residir en la propia casa haciendo vida en común, y tres permisos de alcance distinto: la licencia ordinaria del superior para salir de casa, la licencia del superior mayor para vivir fuera de las casas del instituto hasta un año, y la misma licencia sin límite de tiempo cuando la causa es la enfermedad, los estudios o el apostolado en nombre del instituto. El § 2 se ocupa del caso contrario: el religioso que se ausenta sin permiso para sustraerse a la obediencia."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2022",
+      "this": "2026"
+     },
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/la-ausencia-de-la-casa-religiosa/es",
+       "n": 35
+      }
+     }
+    },
+    {
+     "num": "X",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
+      "es": "la-eleccion-de-la-superiora-general"
+     },
+     "title": {
+      "es": "La elección de la superiora general"
+     },
+     "subtitle": {
+      "es": "y la designación de los otros superiores"
+     },
+     "pdf": {
+      "es": "iure/pdf/La-eleccion-de-la-superiora-general-ES.pdf"
+     },
+     "pages": {
+      "es": 36
+     },
+     "cover": {
+      "es": "iure/img/x-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "1. El oficio de superior y su provisión"
+       ],
+       [
+        "",
+        "2. Las condiciones de la persona que puede ser elegida"
+       ],
+       [
+        "",
+        "3. El tiempo del oficio (can. 624)"
+       ],
+       [
+        "",
+        "4. La elección de la superiora general"
+       ],
+       [
+        "",
+        "5. La designación de los otros superiores"
+       ],
+       [
+        "",
+        "6. Elegir a las verdaderamente dignas y aptas (can. 626)"
+       ],
+       [
+        "",
+        "7. Saber elegir: criterios de discernimiento"
+       ],
+       [
+        "",
+        "Síntesis de las condiciones"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "La designación de quien ha de gobernar un instituto religioso es uno de los actos más graves de su vida. Del acierto en la elección de la superiora general depende en gran medida la marcha de todo el instituto durante varios años; del acierto en la designación de las superioras provinciales y locales dependen la paz de las comunidades, la formación de las hermanas y la fecundidad de los apostolados.\n\nEste estudio reúne las condiciones que, de modo general, han de tenerse en cuenta en cualquier instituto religioso para elegir a la superiora general y para designar a los demás superiores. Sigue el orden de los cánones del Código de Derecho Canónico de 1983 que tratan de los superiores (cann. 617-626) y del capítulo general (can. 631), junto con las normas generales sobre los oficios eclesiásticos y las elecciones (cann. 145-196). Como comentario se sigue el del cardenal Velasio De Paolis, <i>La vida consagrada en la Iglesia</i>[^dp]. Para los criterios prácticos de discernimiento se recoge el capítulo «Saber elegir» del padre Carlos Miguel Buela, publicado en el quinto tomo de <i>Las Servidoras</i>[^buela], que plantea con sencillez las preguntas que deberían hacerse quienes eligen."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2026",
+      "this": "2026"
+     },
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/la-eleccion-de-la-superiora-general/es",
+       "n": 34
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "libri",
+   "kind": "libri",
+   "name": "Libri",
+   "short": "Libri",
+   "color": "#4A2F4F",
+   "logo": "assets/img/libri-logo-web.svg",
+   "logo_size": [
+    190.6,
+    63.6
+   ],
+   "desc": {
+    "es": "Obras extensas: tesis, monografías y manuales sobre la vida religiosa y el derecho canónico.",
+    "it": "Opere più ampie: tesi, monografie e manuali sulla vita religiosa e sul diritto canonico.",
+    "fr": "Ouvrages de plus grande ampleur : thèses, monographies et manuels sur la vie religieuse et le droit canonique.",
+    "en": "Longer works: theses, monographs and handbooks on religious life and canon law.",
+    "de": "Umfangreichere Werke: Dissertationen, Monographien und Handbücher zum Ordensleben und zum Kirchenrecht.",
+    "pt": "Obras extensas: teses, monografias e manuais sobre a vida religiosa e o direito canônico.",
+    "uk": "Більші праці: дисертації, монографії та посібники про чернече життя і канонічне право.",
+    "ar": "مؤلفات مطوّلة: أطروحات ودراسات وكتب مرجعية في الحياة الرهبانية والقانون الكنسي."
+   },
+   "items": [
+    {
+     "num": "I",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "it",
+     "slug": {
+      "it": "la-natura-della-vita-consacrata",
+      "es": "la-naturaleza-de-la-vida-consagrada",
+      "fr": "la-nature-de-la-vie-consacree",
+      "en": "the-nature-of-consecrated-life",
+      "de": "die-natur-des-geweihten-lebens"
+     },
+     "title": {
+      "it": "La natura della vita consacrata",
+      "es": "La naturaleza de la vida consagrada",
+      "fr": "La nature de la vie consacrée",
+      "en": "The Nature of Consecrated Life",
+      "de": "Die Natur des geweihten Lebens"
+     },
+     "subtitle": {
+      "it": "Uno studio teologico-giuridico sull’ecclesialità della vita consacrata (can. 207, CIC 1983) · Versione provvisoria (dicembre 2026)",
+      "es": "Estudio teológico-jurídico sobre la eclesialidad de la vida consagrada (can. 207, CIC 1983) · Versión provisional (diciembre de 2026)",
+      "fr": "Étude théologico-juridique sur l’ecclésialité de la vie consacrée (can. 207, CIC 1983) · Version provisoire (décembre 2026)",
+      "en": "A Theological-Juridical Study on the Ecclesiality of Consecrated Life (can. 207, CIC 1983) · Provisional version (December 2026)",
+      "de": "Eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens (can. 207, CIC 1983) · Vorläufige Fassung (Dezember 2026)"
+     },
+     "preface": {
+      "it": "Presentazione di P. Domingo Andrés Gutiérrez",
+      "es": "Presentación del P. Domingo Andrés Gutiérrez",
+      "fr": "Présentation du P. Domingo Andrés Gutiérrez (en espagnol)",
+      "en": "Presentation by Fr Domingo Andrés Gutiérrez (in Spanish)",
+      "de": "Vorstellung von P. Domingo Andrés Gutiérrez (auf Spanisch)"
+     },
+     "pdf": {
+      "it": "libri/pdf/La-natura-della-vita-consacrata-IT-provvisoria.pdf",
+      "es": "libri/pdf/La-naturaleza-de-la-vida-consagrada-ES-provisional.pdf",
+      "fr": "libri/pdf/La-nature-de-la-vie-consacree-FR-provisoire.pdf",
+      "en": "libri/pdf/The-Nature-of-Consecrated-Life-EN-provisional.pdf",
+      "de": "libri/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf"
+     },
+     "pages": {
+      "it": 904,
+      "es": 922,
+      "fr": 926,
+      "en": 916,
+      "de": 992
+     },
+     "cover": {
+      "it": "libri/img/i-it.jpg",
+      "es": "libri/img/i-es.jpg",
+      "fr": "libri/img/i-fr.jpg",
+      "en": "libri/img/i-en.jpg",
+      "de": "libri/img/i-de.jpg"
+     },
+     "toc": {
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "Parte prima",
+        "L’ecclesialità dello “stato religioso” e degli altri stati giuridici di perfezione nell’epoca pre-conciliare"
+       ],
+       [
+        "Capitolo I",
+        "Il <i>Codex Iuris Canonici</i> del 1917"
+       ],
+       [
+        "Capitolo II",
+        "Il Magistero di Pio XII"
+       ],
+       [
+        "Parte seconda",
+        "L’ecclesialità dello “stato religioso” o dello “stato di vita consacrata” nel Concilio Vaticano II e nel CIC 1983"
+       ],
+       [
+        "Capitolo I",
+        "L’ecclesialità dello “stato religioso” nel Concilio Vaticano II"
+       ],
+       [
+        "Capitolo II",
+        "L’ecclesialità dello “stato di vita consacrata” nel <i>Codex Iuris Canonici</i> del 1983"
+       ],
+       [
+        "",
+        "Conclusioni generali"
+       ]
+      ],
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "Parte primera",
+        "La eclesialidad del “estado religioso” y de los demás estados jurídicos de perfección en la época preconciliar"
+       ],
+       [
+        "Capítulo I",
+        "El <i>Codex Iuris Canonici</i> de 1917"
+       ],
+       [
+        "Capítulo II",
+        "El Magisterio de Pío XII"
+       ],
+       [
+        "Parte segunda",
+        "La eclesialidad del “estado religioso” o del “estado de vida consagrada” en el Concilio Vaticano II y en el CIC 1983"
+       ],
+       [
+        "Capítulo I",
+        "La eclesialidad del “estado religioso” en el Concilio Vaticano II"
+       ],
+       [
+        "Capítulo II",
+        "La eclesialidad del “estado de vida consagrada” en el <i>Codex Iuris Canonici</i> de 1983"
+       ],
+       [
+        "",
+        "Conclusiones generales"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "Première Partie",
+        "L’ecclésialité de l’« état religieux » et des autres états juridiques de perfection à l’époque préconciliaire"
+       ],
+       [
+        "Chapitre I",
+        "Le <i>Codex Iuris Canonici</i> de 1917"
+       ],
+       [
+        "Chapitre II",
+        "Le Magistère de Pie XII"
+       ],
+       [
+        "Deuxième Partie",
+        "L’ecclésialité de l’« état religieux » ou de l’« état de vie consacrée » au concile Vatican II et dans le CIC 1983"
+       ],
+       [
+        "Chapitre I",
+        "L’ecclésialité de l’« état religieux » au concile Vatican II"
+       ],
+       [
+        "Chapitre II",
+        "L’ecclésialité de l’« état de vie consacrée » dans le <i>Codex Iuris Canonici</i> de 1983"
+       ],
+       [
+        "",
+        "Conclusions générales"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "Part One",
+        "The Ecclesiality of the “Religious State” and of the Other Juridical States of Perfection in the Pre-conciliar Period"
+       ],
+       [
+        "Chapter I",
+        "The <i>Codex Iuris Canonici</i> of 1917"
+       ],
+       [
+        "Chapter II",
+        "The Magisterium of Pius XII"
+       ],
+       [
+        "Part Two",
+        "The Ecclesiality of the “Religious State” or of the “State of Consecrated Life” in the Second Vatican Council and in the CIC 1983"
+       ],
+       [
+        "Chapter I",
+        "The Ecclesiality of the “Religious State” in the Second Vatican Council"
+       ],
+       [
+        "Chapter II",
+        "The Ecclesiality of the “State of Consecrated Life” in the <i>Codex Iuris Canonici</i> of 1983"
+       ],
+       [
+        "",
+        "General Conclusions"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "Erster Teil",
+        "Die Kirchlichkeit des „Ordensstandes“ und der anderen rechtlichen Stände der Vollkommenheit in der vorkonziliaren Zeit"
+       ],
+       [
+        "Kapitel I",
+        "Der <i>Codex Iuris Canonici</i> von 1917"
+       ],
+       [
+        "Kapitel II",
+        "Das Lehramt Pius’ XII."
+       ],
+       [
+        "Zweiter Teil",
+        "Die Kirchlichkeit des „Ordensstandes“ oder des „Standes des geweihten Lebens“ im Zweiten Vatikanischen Konzil und im CIC 1983"
+       ],
+       [
+        "Kapitel I",
+        "Die Kirchlichkeit des „Ordensstandes“ im Zweiten Vatikanischen Konzil"
+       ],
+       [
+        "Kapitel II",
+        "Die Kirchlichkeit des „Standes des geweihten Lebens“ im <i>Codex Iuris Canonici</i> von 1983"
+       ],
+       [
+        "",
+        "Allgemeine Schlussfolgerungen"
+       ]
+      ]
+     },
+     "excerpt": {
+      "it": "<i>Operari sequitur esse</i>. L’opera presenta uno studio teologico-giuridico sull’ecclesialità della vita consacrata. L’ecclesialità è in stretto rapporto con l’essenza, con la natura della vita consacrata, viene definita da essa. Lo studio di tutte le fonti canoniche e teologiche del can. 207, CIC 1983 e il paragone con il Codice dei Canoni della Chiese Orientali ci permette di comprendere in profondità e definire nitidamente – e dunque, di vivere, con piena consapevolezza – ciò che chiamiamo la “vita consacrata per mezzo dei consigli evangelici”.",
+      "es": "<i>Operari sequitur esse</i>. La obra presenta un estudio teológico-jurídico sobre la eclesialidad de la vida consagrada. La eclesialidad guarda estrecha relación con la esencia, con la naturaleza de la vida consagrada, y es definida por ella. El estudio de todas las fuentes canónicas y teológicas del can. 207, CIC 1983, y la comparación con el Código de los Cánones de las Iglesias Orientales nos permiten comprender en profundidad y definir con nitidez –y, por tanto, vivir con plena conciencia– lo que llamamos la “vida consagrada por medio de los consejos evangélicos”.",
+      "fr": "<i>Operari sequitur esse</i>. L’ouvrage présente une étude théologico-juridique sur l’ecclésialité de la vie consacrée. L’ecclésialité est étroitement liée à l’essence, à la nature de la vie consacrée, et elle est définie par elle. L’étude de toutes les sources canoniques et théologiques du can. 207, CIC 1983, et la comparaison avec le Code des canons des Églises orientales nous permettent de comprendre en profondeur et de définir avec netteté – et donc de vivre en pleine conscience – ce que nous appelons la « vie consacrée par les conseils évangéliques ».",
+      "en": "<i>Operari sequitur esse</i>. The work presents a theological-juridical study on the ecclesiality of consecrated life. Ecclesiality is closely linked to the essence, to the nature of consecrated life, and is defined by it. The study of all the canonical and theological sources of can. 207, CIC 1983, and the comparison with the Code of Canons of the Eastern Churches allow us to understand in depth and to define clearly – and therefore to live in full awareness – what we call “consecrated life through the evangelical counsels”.",
+      "de": "<i>Operari sequitur esse</i>. Das Werk legt eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens vor. Die Kirchlichkeit ist eng mit dem Wesen, mit der Natur des geweihten Lebens verbunden und wird von ihr bestimmt. Die Untersuchung aller kanonischen und theologischen Quellen des can. 207 CIC 1983 und der Vergleich mit dem Kodex der Canones der Ostkirchen erlauben es, das, was wir „geweihtes Leben durch die evangelischen Räte“ nennen, tief zu verstehen und klar zu bestimmen – und es daher in vollem Bewusstsein zu leben."
+     },
+     "about": {
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
+      ],
+      "pt": [
+       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
+       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
+       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
+      ],
+      "uk": [
+       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
+       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
+       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
+      ],
+      "ar": [
+       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
+       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
+       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ]
+     },
+     "motto": {
+      "x": "Instaurare omnia in Christo",
+      "ref": "Eph 1:10"
+     },
+     "leaves": {},
+     "year": {
+      "first": 2021,
+      "this": 2026
+     },
+     "firsted": {
+      "it": "La prima edizione è stata pubblicata da Editrice del Verbo Incarnato (ED.IVI), Roma 2021. <a href=\"https://amzn.eu/d/0dqAhqMc\" target=\"_blank\" rel=\"noopener\">Acquista il libro a stampa</a>",
+      "es": "La primera edición fue publicada por Editrice del Verbo Incarnato (ED.IVI), Roma 2021.",
+      "fr": "La première édition a été publiée par Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
+      "en": "The first edition was published by Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
+      "de": "Die Erstausgabe ist bei der Editrice del Verbo Incarnato (ED.IVI), Rom 2021, erschienen."
+     },
+     "pdfview": true
+    },
+    {
+     "num": "II",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
       "es": "las-familias-espirituales-en-la-iglesia",
       "it": "le-famiglie-spirituali-nella-chiesa",
       "fr": "les-familles-spirituelles-dans-l-eglise",
@@ -12309,11 +12829,11 @@
       "de": "Theologische und kanonische Grundlegung. Vergleichende Studie von dreizehn Partikulargesetzgebungen und ihrer familiären Beziehungen"
      },
      "pdf": {
-      "es": "iure/pdf/Las-familias-espirituales-en-la-Iglesia-ES.pdf",
-      "it": "iure/pdf/Le-famiglie-spirituali-nella-Chiesa-IT.pdf",
-      "fr": "iure/pdf/Les-familles-spirituelles-dans-l-Eglise-FR.pdf",
-      "en": "iure/pdf/Spiritual-Families-in-the-Church-EN.pdf",
-      "de": "iure/pdf/Die-geistlichen-Familien-in-der-Kirche-DE.pdf"
+      "es": "libri/pdf/Las-familias-espirituales-en-la-Iglesia-ES.pdf",
+      "it": "libri/pdf/Le-famiglie-spirituali-nella-Chiesa-IT.pdf",
+      "fr": "libri/pdf/Les-familles-spirituelles-dans-l-Eglise-FR.pdf",
+      "en": "libri/pdf/Spiritual-Families-in-the-Church-EN.pdf",
+      "de": "libri/pdf/Die-geistlichen-Familien-in-der-Kirche-DE.pdf"
      },
      "pages": {
       "es": 361,
@@ -12323,11 +12843,11 @@
       "de": 381
      },
      "cover": {
-      "es": "iure/img/vii-es.jpg",
-      "it": "iure/img/vii-it.jpg",
-      "fr": "iure/img/vii-fr.jpg",
-      "en": "iure/img/vii-en.jpg",
-      "de": "iure/img/vii-de.jpg"
+      "es": "libri/img/ii-es.jpg",
+      "it": "libri/img/ii-it.jpg",
+      "fr": "libri/img/ii-fr.jpg",
+      "en": "libri/img/ii-en.jpg",
+      "de": "libri/img/ii-de.jpg"
      },
      "toc": {
       "es": [
@@ -12814,549 +13334,7 @@
       "first": "2025",
       "this": "2026"
      },
-     "leaves": {
-      "es": {
-       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/es",
-       "n": 359
-      },
-      "it": {
-       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/it",
-       "n": 351
-      },
-      "fr": {
-       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/fr",
-       "n": 357
-      },
-      "en": {
-       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/en",
-       "n": 355
-      },
-      "de": {
-       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/de",
-       "n": 379
-      }
-     }
-    },
-    {
-     "num": "VIII",
-     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
-     "orig": "es",
-     "pdfview": true,
-     "slug": {
-      "es": "admisiones-y-duracion-del-noviciado",
-      "it": "ammissioni-e-durata-del-noviziato",
-      "fr": "admissions-et-duree-du-noviciat",
-      "en": "admissions-and-the-length-of-the-novitiate",
-      "de": "zulassungen-und-dauer-des-noviziats",
-      "uk": "pryiniattia-ta-tryvalist-noviciatu",
-      "ar": "al-qubul-wa-muddat-al-ibtida"
-     },
-     "title": {
-      "es": "Admisiones y duración del noviciado",
-      "it": "Ammissioni e durata del noviziato",
-      "fr": "Admissions et durée du noviciat",
-      "en": "Admissions and the Length of the Novitiate",
-      "de": "Zulassungen und Dauer des Noviziats",
-      "uk": "Прийняття та тривалість новіціату",
-      "ar": "القبول ومدّة الابتداء"
-     },
-     "subtitle": {
-      "es": "La competencia para admitir, la intimidad de las candidatas y el tiempo de prueba",
-      "it": "La competenza ad ammettere, la riservatezza delle candidate e il tempo di prova",
-      "fr": "La compétence pour admettre, la vie privée des candidates et le temps de probation",
-      "en": "Competence to Admit, the Privacy of Candidates and the Time of Probation",
-      "de": "Die Zuständigkeit für die Zulassung, der Schutz der Intimsphäre der Kandidatinnen und die Probezeit",
-      "uk": "Компетенція приймати, приватність кандидаток і час випробування",
-      "ar": "صلاحية القبول، وخصوصية المرشّحات، وزمن الاختبار"
-     },
-     "pdf": {
-      "es": "iure/pdf/Admisiones-y-duracion-del-noviciado-ES.pdf",
-      "it": "iure/pdf/Ammissioni-e-durata-del-noviziato-IT.pdf",
-      "fr": "iure/pdf/Admissions-et-duree-du-noviciat-FR.pdf",
-      "en": "iure/pdf/Admissions-and-the-Length-of-the-Novitiate-EN.pdf",
-      "de": "iure/pdf/Zulassungen-und-Dauer-des-Noviziats-DE.pdf",
-      "uk": "iure/pdf/Pryiniattia-ta-tryvalist-noviciatu-UK.pdf",
-      "ar": "iure/pdf/Al-qubul-wa-muddat-al-ibtida-AR.pdf"
-     },
-     "pages": {
-      "es": 26,
-      "it": 26,
-      "fr": 26,
-      "en": 26,
-      "de": 27,
-      "uk": 26,
-      "ar": 23
-     },
-     "cover": {
-      "es": "iure/img/viii-es.jpg",
-      "it": "iure/img/viii-it.jpg",
-      "fr": "iure/img/viii-fr.jpg",
-      "en": "iure/img/viii-en.jpg",
-      "de": "iure/img/viii-de.jpg",
-      "uk": "iure/img/viii-uk.jpg",
-      "ar": "iure/img/viii-ar.jpg"
-     },
-     "toc": {
-      "es": [
-       [
-        "",
-        "Introducción"
-       ],
-       [
-        "",
-        "1. La competencia para admitir al noviciado y a la profesión"
-       ],
-       [
-        "",
-        "2. La intimidad de las candidatas: informes personales y recurso a peritos"
-       ],
-       [
-        "",
-        "3. La duración del noviciado"
-       ]
-      ],
-      "it": [
-       [
-        "",
-        "Introduzione"
-       ],
-       [
-        "",
-        "1. La competenza ad ammettere al noviziato e alla professione"
-       ],
-       [
-        "",
-        "2. La riservatezza delle candidate: relazioni personali e ricorso a esperti"
-       ],
-       [
-        "",
-        "3. La durata del noviziato"
-       ]
-      ],
-      "fr": [
-       [
-        "",
-        "Introduction"
-       ],
-       [
-        "",
-        "1. La compétence pour admettre au noviciat et à la profession"
-       ],
-       [
-        "",
-        "2. La vie privée des candidates : rapports personnels et recours à des experts"
-       ],
-       [
-        "",
-        "3. La durée du noviciat"
-       ]
-      ],
-      "en": [
-       [
-        "",
-        "Introduction"
-       ],
-       [
-        "",
-        "1. Competence to admit to the novitiate and to profession"
-       ],
-       [
-        "",
-        "2. The privacy of candidates: personal reports and recourse to experts"
-       ],
-       [
-        "",
-        "3. The length of the novitiate"
-       ]
-      ],
-      "de": [
-       [
-        "",
-        "Einleitung"
-       ],
-       [
-        "",
-        "1. Die Zuständigkeit für die Zulassung zum Noviziat und zur Profess"
-       ],
-       [
-        "",
-        "2. Der Schutz der Intimsphäre der Kandidatinnen: persönliche Berichte und Hinzuziehung von Sachverständigen"
-       ],
-       [
-        "",
-        "3. Die Dauer des Noviziats"
-       ]
-      ],
-      "uk": [
-       [
-        "",
-        "Вступ"
-       ],
-       [
-        "",
-        "1. Компетенція допускати до новіціату і до професії"
-       ],
-       [
-        "",
-        "2. Приватність кандидаток: особові звіти і залучення експертів"
-       ],
-       [
-        "",
-        "3. Тривалість новіціату"
-       ]
-      ],
-      "ar": [
-       [
-        "",
-        "مقدّمة"
-       ],
-       [
-        "",
-        "1. صلاحية القبول في الابتداء وفي النذر"
-       ],
-       [
-        "",
-        "2. خصوصية المرشّحات: التقارير الشخصية والاستعانة بالخبراء"
-       ],
-       [
-        "",
-        "3. مدّة الابتداء"
-       ]
-      ]
-     },
-     "excerpt": {
-      "es": "Este estudio reúne tres cuestiones canónicas que se plantean en la vida de un instituto religioso cuando se revisa el modo de recibir y formar a las candidatas. La primera es a quién compete admitir al noviciado, a la profesión temporal y a la profesión perpetua, y qué ventajas y desventajas tendría reservar esas admisiones a la superiora general y su consejo (§ 1). La segunda es el respeto de la intimidad de las candidatas en la elaboración y el uso de los informes personales y en el recurso a peritos (§ 2). La tercera es la duración del noviciado: si conviene exigir dos años en lugar del mínimo de uno (§ 3).\n\nComo ejemplo de derecho propio se citan las Constituciones de las Servidoras del Señor y de la Virgen de Matará (SSVM). Junto a los cánones del Código de 1983 se recogen los cánones correspondientes del Código de los Cánones de las Iglesias Orientales (CCEO, 1990), que permiten ver cómo resuelve las mismas cuestiones la otra codificación de la Iglesia.",
-      "it": "Questo studio raccoglie tre questioni canoniche che si pongono nella vita di un istituto religioso quando si rivede il modo di ricevere e formare le candidate. La prima è a chi spetti ammettere al noviziato, alla professione temporanea e alla professione perpetua, e quali vantaggi e svantaggi avrebbe riservare tali ammissioni alla superiora generale e al suo consiglio (§ 1). La seconda è il rispetto della riservatezza delle candidate nella redazione e nell’uso delle relazioni personali e nel ricorso a esperti (§ 2). La terza è la durata del noviziato: se convenga esigere due anni invece del minimo di uno (§ 3).\n\nCome esempio di diritto proprio si citano le Costituzioni delle Serve del Signore e della Vergine di Matará (SSVM). Accanto ai canoni del Codice del 1983 si riportano i canoni corrispondenti del Codice dei Canoni delle Chiese Orientali (CCEO, 1990), che permettono di vedere come l’altra codificazione della Chiesa risolve le stesse questioni.",
-      "fr": "Cette étude réunit trois questions canoniques qui se posent dans la vie d’un institut religieux lorsqu’on révise la manière de recevoir et de former les candidates. La première est de savoir à qui il revient d’admettre au noviciat, à la profession temporaire et à la profession perpétuelle, et quels avantages et inconvénients il y aurait à réserver ces admissions à la supérieure générale et à son conseil (§ 1). La deuxième est le respect de la vie privée des candidates dans la rédaction et l’usage des rapports personnels et dans le recours à des experts (§ 2). La troisième est la durée du noviciat : convient-il d’exiger deux ans au lieu du minimum d’un an (§ 3) ?\n\nComme exemple de droit propre, on cite les Constitutions des Servantes du Seigneur et de la Vierge de Matará (SSVM). À côté des canons du Code de 1983, on rapporte les canons correspondants du Code des Canons des Églises Orientales (CCEO, 1990), qui permettent de voir comment l’autre codification de l’Église résout les mêmes questions.",
-      "en": "This study brings together three canonical questions that arise in the life of a religious institute when the way of receiving and forming candidates is reviewed. The first is who is competent to admit to the novitiate, to temporary profession and to perpetual profession, and what advantages and disadvantages there would be in reserving these admissions to the superior general and her council (§ 1). The second is respect for the privacy of candidates in the drafting and use of personal reports and in recourse to experts (§ 2). The third is the length of the novitiate: whether it is advisable to require two years instead of the minimum of one (§ 3).\n\nAs an example of proper law, the Constitutions of the Servants of the Lord and the Virgin of Matará (SSVM) are cited. Alongside the canons of the 1983 Code, the corresponding canons of the Code of Canons of the Eastern Churches (CCEO, 1990) are given, which show how the Church’s other codification resolves the same questions.",
-      "de": "Diese Studie behandelt drei kanonische Fragen, die sich im Leben eines Ordensinstituts stellen, wenn die Art und Weise überprüft wird, wie Kandidatinnen aufgenommen und ausgebildet werden. Die erste lautet, wem die Zulassung zum Noviziat, zur zeitlichen und zur ewigen Profess zusteht und welche Vor- und Nachteile es hätte, diese Zulassungen der Generaloberin und ihrem Rat vorzubehalten (§ 1). Die zweite betrifft die Achtung der Intimsphäre der Kandidatinnen bei der Abfassung und Verwendung persönlicher Berichte und bei der Hinzuziehung von Sachverständigen (§ 2). Die dritte ist die Dauer des Noviziats: ob es ratsam ist, zwei Jahre statt des Mindestmaßes von einem Jahr zu verlangen (§ 3).\n\nAls Beispiel für Eigenrecht werden die Konstitutionen der Dienerinnen des Herrn und der Jungfrau von Matará (SSVM) angeführt. Neben den Canones des Codex von 1983 werden die entsprechenden Canones des Gesetzbuches der Katholischen Ostkirchen (CCEO, 1990) wiedergegeben, die zeigen, wie die andere Kodifikation der Kirche dieselben Fragen löst.",
-      "uk": "У цьому дослідженні зібрано три канонічні питання, що постають у житті чернечого інституту, коли переглядають спосіб приймати й формувати кандидаток. Перше: кому належить допускати до новіціату, до тимчасової професії та до вічної професії і які переваги й недоліки мало б застереження цих допусків за Генеральною настоятелькою та її радою (§ 1). Друге: повага до приватності кандидаток під час укладання й використання особових звітів і залучення експертів (§ 2). Третє: тривалість новіціату, тобто чи варто вимагати двох років замість мінімального одного (§ 3).\n\nЯк приклад власного права наводяться Конституції Служебниць Господа і Діви Марії з Матару (SSVM). Поряд із канонами Кодексу 1983 року подано відповідні канони Кодексу канонів Східних Церков (CCEO, 1990), які показують, як ті самі питання розв’язує інша кодифікація Церкви.",
-      "ar": "تجمع هذه الدراسة ثلاث مسائل قانونية تُطرح في حياة معهد رهباني حين يُعاد النظر في طريقة استقبال المرشّحات وتنشئتهنّ. الأولى: لمن تعود صلاحية القبول في الابتداء، وفي النذر المؤقّت، وفي النذر الدائم، وما مزايا حصر هذا القبول في الرئيسة العامّة ومجلسها وما مساوئه (§ 1). والثانية: احترام خصوصية المرشّحات في إعداد التقارير الشخصية واستعمالها وفي الاستعانة بالخبراء (§ 2). والثالثة: مدّة الابتداء، وهل يُستحسن اشتراط سنتين بدلًا من الحدّ الأدنى، أي سنة واحدة (§ 3).\n\nونورد مثالًا على الحقّ الخاصّ قوانينَ (دستورَ) رهبنة خادمات الرب وعذراء ماتارا (SSVM). وإلى جانب قوانين مجموعة 1983 نذكر القوانين المقابلة في مجموعة قوانين الكنائس الشرقية (CCEO، 1990)، التي تتيح أن نرى كيف تعالج التقنينةُ الأخرى في الكنيسة المسائلَ نفسها."
-     },
-     "about": {
-      "es": [
-       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
-       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
-       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
-      ],
-      "it": [
-       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
-       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
-       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
-      ],
-      "fr": [
-       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
-       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
-       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
-      ],
-      "en": [
-       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
-       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
-       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
-      ],
-      "de": [
-       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
-       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
-       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
-      ],
-      "pt": [
-       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
-       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
-       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
-      ],
-      "uk": [
-       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
-       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
-       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
-      ],
-      "ar": [
-       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
-       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
-       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
-      ]
-     },
-     "year": {
-      "first": "2025",
-      "this": "2026"
-     },
-     "leaves": {
-      "es": {
-       "dir": "iure/hojas/admissions-et-duree-du-noviciat/es",
-       "n": 24
-      },
-      "ar": {
-       "dir": "iure/hojas/admissions-et-duree-du-noviciat/ar",
-       "n": 21
-      },
-      "it": {
-       "dir": "iure/hojas/admissions-et-duree-du-noviciat/it",
-       "n": 24
-      },
-      "fr": {
-       "dir": "iure/hojas/admissions-et-duree-du-noviciat/fr",
-       "n": 24
-      },
-      "en": {
-       "dir": "iure/hojas/admissions-et-duree-du-noviciat/en",
-       "n": 24
-      },
-      "de": {
-       "dir": "iure/hojas/admissions-et-duree-du-noviciat/de",
-       "n": 25
-      }
-     }
-    },
-    {
-     "num": "IX",
-     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
-     "orig": "es",
-     "pdfview": true,
-     "slug": {
-      "es": "la-ausencia-de-la-casa-religiosa"
-     },
-     "title": {
-      "es": "La ausencia de la casa religiosa"
-     },
-     "subtitle": {
-      "es": "Comentario al can. 665 y a sus modificaciones posteriores"
-     },
-     "pdf": {
-      "es": "iure/pdf/La-ausencia-de-la-casa-religiosa-ES.pdf"
-     },
-     "pages": {
-      "es": 37
-     },
-     "cover": {
-      "es": "iure/img/ix-es.jpg"
-     },
-     "toc": {
-      "es": [
-       [
-        "",
-        "Introducción"
-       ],
-       [
-        "",
-        "1. El texto del canon y sus fuentes"
-       ],
-       [
-        "",
-        "2. La residencia en la propia casa religiosa"
-       ],
-       [
-        "",
-        "3. La ausencia prolongada"
-       ],
-       [
-        "",
-        "4. Las tres causas sin límite de tiempo"
-       ],
-       [
-        "",
-        "5. La condición jurídica del religioso ausente"
-       ],
-       [
-        "",
-        "6. Ausencia y exclaustración"
-       ],
-       [
-        "",
-        "7. La ausencia ilegítima"
-       ],
-       [
-        "",
-        "8. Las monjas de clausura"
-       ],
-       [
-        "",
-        "9. El derecho propio: el ejemplo de las Constituciones SSVM"
-       ],
-       [
-        "",
-        "Respuesta a la consulta"
-       ],
-       [
-        "",
-        "Apéndice: modelo de permiso de ausencia"
-       ]
-      ]
-     },
-     "excerpt": {
-      "es": "Este estudio nació de una consulta: ¿hay un límite para el permiso de ausencia prolongada?, ¿por cuánto tiempo puede una religiosa estar ausente de su comunidad? La pregunta es frecuente y de respuesta menos sencilla de lo que parece, porque el canon que regula la materia, el can. 665, distingue situaciones muy diversas bajo una misma palabra.\n\nEl canon contiene una obligación, residir en la propia casa haciendo vida en común, y tres permisos de alcance distinto: la licencia ordinaria del superior para salir de casa, la licencia del superior mayor para vivir fuera de las casas del instituto hasta un año, y la misma licencia sin límite de tiempo cuando la causa es la enfermedad, los estudios o el apostolado en nombre del instituto. El § 2 se ocupa del caso contrario: el religioso que se ausenta sin permiso para sustraerse a la obediencia."
-     },
-     "about": {
-      "es": [
-       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
-       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
-       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
-      ]
-     },
-     "year": {
-      "first": "2022",
-      "this": "2026"
-     },
-     "leaves": {
-      "es": {
-       "dir": "iure/hojas/la-ausencia-de-la-casa-religiosa/es",
-       "n": 35
-      }
-     }
-    },
-    {
-     "num": "X",
-     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
-     "orig": "es",
-     "pdfview": true,
-     "slug": {
-      "es": "la-eleccion-de-la-superiora-general"
-     },
-     "title": {
-      "es": "La elección de la superiora general"
-     },
-     "subtitle": {
-      "es": "y la designación de los otros superiores"
-     },
-     "pdf": {
-      "es": "iure/pdf/La-eleccion-de-la-superiora-general-ES.pdf"
-     },
-     "pages": {
-      "es": 36
-     },
-     "cover": {
-      "es": "iure/img/x-es.jpg"
-     },
-     "toc": {
-      "es": [
-       [
-        "",
-        "Introducción"
-       ],
-       [
-        "",
-        "1. El oficio de superior y su provisión"
-       ],
-       [
-        "",
-        "2. Las condiciones de la persona que puede ser elegida"
-       ],
-       [
-        "",
-        "3. El tiempo del oficio (can. 624)"
-       ],
-       [
-        "",
-        "4. La elección de la superiora general"
-       ],
-       [
-        "",
-        "5. La designación de los otros superiores"
-       ],
-       [
-        "",
-        "6. Elegir a las verdaderamente dignas y aptas (can. 626)"
-       ],
-       [
-        "",
-        "7. Saber elegir: criterios de discernimiento"
-       ],
-       [
-        "",
-        "Síntesis de las condiciones"
-       ]
-      ]
-     },
-     "excerpt": {
-      "es": "La designación de quien ha de gobernar un instituto religioso es uno de los actos más graves de su vida. Del acierto en la elección de la superiora general depende en gran medida la marcha de todo el instituto durante varios años; del acierto en la designación de las superioras provinciales y locales dependen la paz de las comunidades, la formación de las hermanas y la fecundidad de los apostolados.\n\nEste estudio reúne las condiciones que, de modo general, han de tenerse en cuenta en cualquier instituto religioso para elegir a la superiora general y para designar a los demás superiores. Sigue el orden de los cánones del Código de Derecho Canónico de 1983 que tratan de los superiores (cann. 617-626) y del capítulo general (can. 631), junto con las normas generales sobre los oficios eclesiásticos y las elecciones (cann. 145-196). Como comentario se sigue el del cardenal Velasio De Paolis, <i>La vida consagrada en la Iglesia</i>[^dp]. Para los criterios prácticos de discernimiento se recoge el capítulo «Saber elegir» del padre Carlos Miguel Buela, publicado en el quinto tomo de <i>Las Servidoras</i>[^buela], que plantea con sencillez las preguntas que deberían hacerse quienes eligen."
-     },
-     "about": {
-      "es": [
-       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
-       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
-       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
-      ]
-     },
-     "year": {
-      "first": "2026",
-      "this": "2026"
-     },
-     "leaves": {
-      "es": {
-       "dir": "iure/hojas/la-eleccion-de-la-superiora-general/es",
-       "n": 34
-      }
-     }
-    },
-    {
-     "num": "XI",
-     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
-     "orig": "es",
-     "pdfview": true,
-     "slug": {
-      "es": "la-vida-eremitica-en-la-iglesia"
-     },
-     "title": {
-      "es": "La vida eremítica en la Iglesia"
-     },
-     "subtitle": {
-      "es": "El ermitaño diocesano, los institutos eremíticos y la soledad en la vida monástica"
-     },
-     "pdf": {
-      "es": "iure/pdf/La-vida-eremitica-en-la-Iglesia-ES.pdf"
-     },
-     "pages": {
-      "es": 41
-     },
-     "cover": {
-      "es": "iure/img/xi-es.jpg"
-     },
-     "toc": {
-      "es": [
-       [
-        "",
-        "Introducción"
-       ],
-       [
-        "",
-        "1. El nombre y la historia"
-       ],
-       [
-        "",
-        "2. Los elementos de la vida eremítica"
-       ],
-       [
-        "",
-        "3. Las formas canónicas de la vida eremítica"
-       ],
-       [
-        "",
-        "4. La vida eremítica en nuestro Instituto"
-       ],
-       [
-        "",
-        "Conclusión"
-       ]
-      ]
-     },
-     "excerpt": {
-      "es": "La vida eremítica es una vida retirada en el «desierto». Se la llama también anacorética, porque el ermitaño, el solitario, se retira del mundo para vivir en soledad. De Oriente a Occidente, «la tradición cristiana se ha visto enriquecida por la presencia luminosa de hombres y mujeres que han vivido, con peculiar radicalidad, la <i>sequela pressius Christi</i> en la forma de vida eremítica». La Iglesia, consciente del deber de custodiar la identidad de esta forma de vida, la más antigua y la más rigurosa en la separación del mundo, le ha dado por primera vez una legislación universal: el can. 603 del Código de 1983 y, para las Iglesias orientales, los cann. 481-485 y 570 del Código de 1990. La Congregación para los Institutos de vida consagrada y las Sociedades de vida apostólica ha publicado además unas orientaciones dirigidas a los ermitaños y ermitañas que dependen directamente del Obispo diocesano.\n\nJuan Pablo II nombra juntos a los distintos ermitaños: «Los eremitas pertenecientes a Órdenes antiguas o a Institutos nuevos, o incluso dependientes directamente del Obispo, con la separación interior y exterior del mundo testimonian el carácter provisorio del tiempo presente, con el ayuno y la penitencia atestiguan que no sólo de pan vive el hombre, sino de la Palabra de Dios (cf. <i>Mt</i> 4, 4). Esta vida “en el desierto” es una invitación para los demás y para la misma comunidad eclesial a no perder de vista la suprema vocación, que es la de estar siempre con el Señor». El texto distingue tres situaciones que comparten un mismo ideal pero no un mismo estatuto jurídico. Esa distinción es el objeto principal de este estudio."
-     },
-     "about": {
-      "es": [
-       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
-       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
-       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
-      ]
-     },
-     "year": {
-      "first": "2026",
-      "this": "2026"
-     },
-     "leaves": {
-      "es": {
-       "dir": "iure/hojas/la-vida-eremitica-en-la-iglesia/es",
-       "n": 39
-      }
-     }
+     "leaves": {}
     }
    ]
   },
@@ -26173,6 +26151,48 @@
      }
     }
    ]
+  }
+ ],
+ "redirects": [
+  {
+   "from": "it/opuscula/la-natura-della-vita-consacrata/",
+   "to": "it/libri/la-natura-della-vita-consacrata/"
+  },
+  {
+   "from": "es/opuscula/la-naturaleza-de-la-vida-consagrada/",
+   "to": "es/libri/la-naturaleza-de-la-vida-consagrada/"
+  },
+  {
+   "from": "fr/opuscula/la-nature-de-la-vie-consacree/",
+   "to": "fr/libri/la-nature-de-la-vie-consacree/"
+  },
+  {
+   "from": "en/opuscula/the-nature-of-consecrated-life/",
+   "to": "en/libri/the-nature-of-consecrated-life/"
+  },
+  {
+   "from": "de/opuscula/die-natur-des-geweihten-lebens/",
+   "to": "de/libri/die-natur-des-geweihten-lebens/"
+  },
+  {
+   "from": "es/iure/las-familias-espirituales-en-la-iglesia/",
+   "to": "es/libri/las-familias-espirituales-en-la-iglesia/"
+  },
+  {
+   "from": "it/iure/le-famiglie-spirituali-nella-chiesa/",
+   "to": "it/libri/le-famiglie-spirituali-nella-chiesa/"
+  },
+  {
+   "from": "fr/iure/les-familles-spirituelles-dans-l-eglise/",
+   "to": "fr/libri/les-familles-spirituelles-dans-l-eglise/"
+  },
+  {
+   "from": "en/iure/spiritual-families-in-the-church/",
+   "to": "en/libri/spiritual-families-in-the-church/"
+  },
+  {
+   "from": "de/iure/die-geistlichen-familien-in-der-kirche/",
+   "to": "de/libri/die-geistlichen-familien-in-der-kirche/"
   }
  ]
 }
