@@ -5944,42 +5944,48 @@
       "it": "liberta-e-consacrazione",
       "fr": "liberte-et-consecration",
       "en": "freedom-and-consecration",
-      "de": "freiheit-und-weihe"
+      "de": "freiheit-und-weihe",
+      "uk": "svoboda-i-posviata"
      },
      "title": {
       "es": "Libertad y consagración",
       "it": "Libertà e consacrazione",
       "fr": "Liberté et consécration",
       "en": "Freedom and Consecration",
-      "de": "Freiheit und Weihe"
+      "de": "Freiheit und Weihe",
+      "uk": "Свобода і посвята"
      },
      "subtitle": {
       "es": "Raíces protestantes de la crisis de la vida religiosa",
       "it": "Radici protestanti della crisi della vita religiosa",
       "fr": "Racines protestantes de la crise de la vie religieuse",
       "en": "The Protestant Roots of the Crisis of Religious Life",
-      "de": "Die protestantischen Wurzeln der Krise des Ordenslebens"
+      "de": "Die protestantischen Wurzeln der Krise des Ordenslebens",
+      "uk": "Протестантське коріння кризи чернечого життя"
      },
      "pdf": {
       "es": "opuscula/pdf/Libertad-y-consagracion-ES.pdf",
       "it": "opuscula/pdf/Liberta-e-consacrazione-IT.pdf",
       "fr": "opuscula/pdf/Liberte-et-consecration-FR.pdf",
       "en": "opuscula/pdf/Freedom-and-Consecration-EN.pdf",
-      "de": "opuscula/pdf/Freiheit-und-Weihe-DE.pdf"
+      "de": "opuscula/pdf/Freiheit-und-Weihe-DE.pdf",
+      "uk": "opuscula/pdf/Svoboda-i-posviata-UK.pdf"
      },
      "pages": {
       "es": 106,
       "it": 106,
       "fr": 114,
       "en": 110,
-      "de": 119
+      "de": 119,
+      "uk": 108
      },
      "cover": {
       "es": "opuscula/img/xii-es.jpg",
       "it": "opuscula/img/xii-it.jpg",
       "fr": "opuscula/img/xii-fr.jpg",
       "en": "opuscula/img/xii-en.jpg",
-      "de": "opuscula/img/xii-de.jpg"
+      "de": "opuscula/img/xii-de.jpg",
+      "uk": "opuscula/img/xii-uk.jpg"
      },
      "toc": {
       "es": [
@@ -7191,6 +7197,248 @@
         "",
         "Sachregister"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Скорочення"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "sub",
+        "Чому повертатися до Лютера"
+       ],
+       [
+        "sub",
+        "Теза"
+       ],
+       [
+        "sub",
+        "Метод і джерела"
+       ],
+       [
+        "sub",
+        "План опускулу"
+       ],
+       [
+        "",
+        "Розділ 1. Чернець, що обернувся проти свого стану"
+       ],
+       [
+        "sub",
+        "1.1. Чернече життя наприкінці XV століття"
+       ],
+       [
+        "sub",
+        "1.2. Брат Мартін: покликання і криза"
+       ],
+       [
+        "sub",
+        "1.3. Проти обсервантів"
+       ],
+       [
+        "sub",
+        "1.4. Вормс і Вартбург: <i>Судження про обіти</i>"
+       ],
+       [
+        "sub",
+        "1.5. Вихід 1522 року і шлюб"
+       ],
+       [
+        "sub",
+        "1.6. Підсумок: скасувати, а не реформувати"
+       ],
+       [
+        "",
+        "Розділ 2. Коріння: тільки віра, тільки Письмо і невидима Церква"
+       ],
+       [
+        "sub",
+        "2.1. Оккам: свобода байдужості й волюнтаризм"
+       ],
+       [
+        "sub",
+        "2.2. Тільки віра: праведність приписана і праведність влита"
+       ],
+       [
+        "sub",
+        "2.3. Хрест: Христова сатисфакція і карне прочитання"
+       ],
+       [
+        "sub",
+        "2.4. Тільки Письмо: влада переходить до тлумача"
+       ],
+       [
+        "sub",
+        "2.5. Церква без посередництва"
+       ],
+       [
+        "sub",
+        "2.6. Що з цього випливає для чернечого життя"
+       ],
+       [
+        "",
+        "Розділ 3. Аргументи <i>Судження про чернечі обіти</i>"
+       ],
+       [
+        "sub",
+        "3.1. Нагода твору і лист до батька"
+       ],
+       [
+        "sub",
+        "3.2. Частина перша: обіти проти Божого слова"
+       ],
+       [
+        "sub",
+        "3.3. Частина друга: обіти проти віри"
+       ],
+       [
+        "sub",
+        "3.4. Частина третя: обіти проти євангельської свободи"
+       ],
+       [
+        "sub",
+        "3.5. Частина четверта: обіти проти Божих заповідей"
+       ],
+       [
+        "sub",
+        "3.6. Частина п’ята: чернече життя проти розуму, і висновок твору"
+       ],
+       [
+        "sub",
+        "3.7. Зауваги: що Лютер визнає і що відкидає"
+       ],
+       [
+        "",
+        "Розділ 4. Обіти перед католицьким ученням"
+       ],
+       [
+        "sub",
+        "4.1. Постановка Лютера: мішень — обіт"
+       ],
+       [
+        "sub",
+        "4.2. Перший аргумент: обіти проти Божого слова"
+       ],
+       [
+        "sub",
+        "4.3. Другий аргумент: обіти проти віри"
+       ],
+       [
+        "sub",
+        "4.4. Третій аргумент: обіти проти євангельської свободи"
+       ],
+       [
+        "sub",
+        "4.5. Четвертий аргумент: обіти проти заповідей і любові"
+       ],
+       [
+        "sub",
+        "4.6. П’ятий аргумент: чернече життя проти розуму"
+       ],
+       [
+        "sub",
+        "4.7. Еклезіологічне підґрунтя і підсумок розділу"
+       ],
+       [
+        "",
+        "Розділ 5. Чернече життя належить Церкві"
+       ],
+       [
+        "sub",
+        "5.1. Еклезіологія Лютера і місце обіту"
+       ],
+       [
+        "sub",
+        "5.2. Чернечий стан — це стан у Церкві: святий Тома"
+       ],
+       [
+        "sub",
+        "5.3. Церква приймає обіти"
+       ],
+       [
+        "sub",
+        "5.4. Церква боронить чернечий стан: від Вільгельма з Сент-Амура до Пістої"
+       ],
+       [
+        "sub",
+        "5.5. Стан, якого не може бракувати в Церкві"
+       ],
+       [
+        "sub",
+        "5.6. Сопричастя і посередництво"
+       ],
+       [
+        "sub",
+        "5.7. Підсумок розділу"
+       ],
+       [
+        "",
+        "Розділ 6. Від Лютера до післясоборової кризи"
+       ],
+       [
+        "sub",
+        "6.1. Питання і метод"
+       ],
+       [
+        "sub",
+        "6.2. Відраза до посередників: від протестантизму до американізму"
+       ],
+       [
+        "sub",
+        "6.3. Свобода без підстави"
+       ],
+       [
+        "sub",
+        "6.4. Собор і його сприйняття"
+       ],
+       [
+        "sub",
+        "6.5. Кодекс 1983 року і «appiattimento»"
+       ],
+       [
+        "sub",
+        "6.6. Явне сприйняття Лютера: <i>CONFER</i> 2017"
+       ],
+       [
+        "sub",
+        "6.7. Відповідь Учительства: послух і свобода"
+       ],
+       [
+        "sub",
+        "6.8. Підсумок: що можна стверджувати, а що ні"
+       ],
+       [
+        "",
+        "Висновок"
+       ],
+       [
+        "sub",
+        "Що показано"
+       ],
+       [
+        "sub",
+        "Відновити чернечий стан і його церковність"
+       ],
+       [
+        "sub",
+        "Читати Собор у тяглості"
+       ],
+       [
+        "sub",
+        "Для формації"
+       ],
+       [
+        "",
+        "Покажчик імен"
+       ],
+       [
+        "",
+        "Предметний покажчик"
+       ]
       ]
      },
      "excerpt": {
@@ -7198,7 +7446,8 @@
       "it": "Nel novembre del 1521, dal castello della Wartburg, Martin Lutero dedicò a suo padre un libro intitolato Giudizio sui voti monastici. Nella lettera che lo apre descriveva se stesso con una formula che riassume il libro: «ora sono monaco e al tempo stesso non lo sono; sono una nuova creatura, non del papa, ma di Cristo». Il libro sosteneva che i voti monastici erano contrari alla parola di Dio, alla fede, alla libertà cristiana, ai comandamenti e alla ragione, e concludeva che dovevano «essere evitati e soppressi del tutto». Nel 1522 gli agostiniani di Wittenberg lasciarono alla coscienza di ciascuno l’uscita dal convento, e uscirono in gran numero; nel nord della Germania, scrive Sáenz, rimase appena qualche monastero benedettino (cap. 1.5).",
       "fr": "En novembre 1521, depuis le château de la Wartburg, Martin Luther dédia à son père un livre intitulé Jugement sur les vœux monastiques. Dans la lettre qui l’ouvre, il se décrivait lui-même par une formule qui résume le livre : « maintenant je suis moine et en même temps je ne le suis pas ; je suis une créature nouvelle, non du pape, mais du Christ ». Le livre soutenait que les vœux monastiques étaient contraires à la parole de Dieu, à la foi, à la liberté chrétienne, aux commandements et à la raison, et concluait qu’il fallait « les éviter et les supprimer entièrement ». En 1522, les augustins de Wittenberg laissèrent chacun libre en conscience de quitter le couvent, et ils sortirent en grand nombre ; dans le nord de l’Allemagne, écrit Sáenz, il resta à peine quelque monastère bénédictin (chap. 1.5).",
       "en": "In November 1521, from Wartburg Castle, Martin Luther dedicated to his father a book entitled Judgment on Monastic Vows. In the letter that opens it he described himself with a formula that sums up the book: «now I am a monk and at the same time I am not; I am a new creature, not of the pope, but of Christ». The book maintained that monastic vows were contrary to the word of God, to faith, to Christian freedom, to the commandments and to reason, and concluded that they were to be «avoided and abolished altogether». In 1522 the Augustinians of Wittenberg left it to each one’s conscience to leave the friary, and they left in great numbers; in northern Germany, writes Sáenz, scarcely a single Benedictine monastery remained (ch. 1.5).",
-      "de": "Im November 1521 widmete Martin Luther von der Wartburg aus seinem Vater ein Buch mit dem Titel Urteil über die Mönchsgelübde. In dem Brief, der ihm vorangeht, beschrieb er sich selbst mit einer Formel, die das Buch zusammenfasst: «jetzt bin ich Mönch und zugleich bin ich es nicht; ich bin eine neue Kreatur, nicht des Papstes, sondern Christi». Das Buch vertrat die These, die Mönchsgelübde stünden im Widerspruch zum Wort Gottes, zum Glauben, zur christlichen Freiheit, zu den Geboten und zur Vernunft, und folgerte, sie seien «zu meiden und ganz und gar abzuschaffen». 1522 stellten die Augustiner von Wittenberg es dem Gewissen jedes Einzelnen anheim, das Kloster zu verlassen, und sie verließen es in großer Zahl; in Norddeutschland, schreibt Sáenz, blieb kaum ein Benediktinerkloster übrig (Kap. 1.5)."
+      "de": "Im November 1521 widmete Martin Luther von der Wartburg aus seinem Vater ein Buch mit dem Titel Urteil über die Mönchsgelübde. In dem Brief, der ihm vorangeht, beschrieb er sich selbst mit einer Formel, die das Buch zusammenfasst: «jetzt bin ich Mönch und zugleich bin ich es nicht; ich bin eine neue Kreatur, nicht des Papstes, sondern Christi». Das Buch vertrat die These, die Mönchsgelübde stünden im Widerspruch zum Wort Gottes, zum Glauben, zur christlichen Freiheit, zu den Geboten und zur Vernunft, und folgerte, sie seien «zu meiden und ganz und gar abzuschaffen». 1522 stellten die Augustiner von Wittenberg es dem Gewissen jedes Einzelnen anheim, das Kloster zu verlassen, und sie verließen es in großer Zahl; in Norddeutschland, schreibt Sáenz, blieb kaum ein Benediktinerkloster übrig (Kap. 1.5).",
+      "uk": "У листопаді 1521 року в замку Вартбург Мартін Лютер присвятив своєму батькові книжку під назвою Судження про чернечі обіти. У листі, що її відкриває, він описував себе формулою, яка підсумовує книжку: «тепер я чернець і водночас не чернець; я нове створіння, не папи, а Христа». Книжка стверджувала, що чернечі обіти суперечать Божому слову, вірі, християнській свободі, заповідям і розумові, і робила висновок, що їх слід «цілком уникати і скасувати». 1522 року августинці у Віттенберзі залишили на сумління кожного вихід з монастиря, і вийшло їх багато; на півночі Німеччини, пише Саенс, ледве залишився якийсь бенедиктинський монастир (розд. 1.5)."
      },
      "about": {
       "es": [
