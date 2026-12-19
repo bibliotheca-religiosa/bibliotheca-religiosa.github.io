@@ -24140,37 +24140,43 @@
       "es": "conclusiones-ii-cgo",
       "it": "conclusioni-ii-capitolo-generale",
       "fr": "conclusions-iie-chapitre-general",
-      "en": "conclusions-2nd-general-chapter"
+      "en": "conclusions-2nd-general-chapter",
+      "de": "schlussfolgerungen-ii-generalkapitel"
      },
      "title": {
       "es": "Conclusiones del II Capítulo General Ordinario",
       "it": "Conclusioni del II Capitolo Generale Ordinario",
       "fr": "Conclusions du IIe Chapitre général ordinaire",
-      "en": "Conclusions of the 2nd Ordinary General Chapter"
+      "en": "Conclusions of the 2nd Ordinary General Chapter",
+      "de": "Schlussfolgerungen des II. Ordentlichen Generalkapitels"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf",
       "it": "documenta/pdf/Conclusioni-del-II-Capitolo-Generale-Ordinario-IT.pdf",
       "fr": "documenta/pdf/Conclusions-du-IIe-Chapitre-general-ordinaire-FR.pdf",
-      "en": "documenta/pdf/Conclusions-of-the-2nd-Ordinary-General-Chapter-EN.pdf"
+      "en": "documenta/pdf/Conclusions-of-the-2nd-Ordinary-General-Chapter-EN.pdf",
+      "de": "documenta/pdf/Schlussfolgerungen-des-II-Ordentlichen-Generalkapitels-DE.pdf"
      },
      "pages": {
       "es": 41,
       "it": 40,
       "fr": 41,
-      "en": 40
+      "en": 40,
+      "de": 43
      },
      "cover": {
       "es": "documenta/img/conclusiones-ii-cgo-es.jpg",
       "it": "documenta/img/conclusiones-ii-cgo-it.jpg",
       "fr": "documenta/img/conclusiones-ii-cgo-fr.jpg",
-      "en": "documenta/img/conclusiones-ii-cgo-en.jpg"
+      "en": "documenta/img/conclusiones-ii-cgo-en.jpg",
+      "de": "documenta/img/conclusiones-ii-cgo-de.jpg"
      },
      "toc": {
       "es": [
@@ -24356,13 +24362,60 @@
         "",
         "J. economy"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Schlussfolgerungen des II. Ordentlichen Generalkapitels"
+       ],
+       [
+        "",
+        "A. ordensleben"
+       ],
+       [
+        "",
+        "B. konstitutionen"
+       ],
+       [
+        "",
+        "C. ausbildung"
+       ],
+       [
+        "",
+        "D. intellektuelle ausbildung"
+       ],
+       [
+        "",
+        "E. liturgie"
+       ],
+       [
+        "",
+        "F. kontemplatives leben"
+       ],
+       [
+        "",
+        "G. mission und apostolat"
+       ],
+       [
+        "",
+        "H. kommunikation"
+       ],
+       [
+        "",
+        "I. leitung"
+       ],
+       [
+        "",
+        "J. wirtschaft"
+       ]
       ]
      },
      "excerpt": {
       "es": "El fin al cual tiende la vida religiosa es la unión con Dios. La búsqueda incesante de esta unión es, en cierto sentido, nuestro “oficio” más propio. Todo lo demás está subordinado a ello: los votos, la vida comunitaria, la vida de oración y de penitencia, el apostolado, el trabajo cotidiano, las funciones de gobierno. Todo debe llevarnos a la perfecta unión con Dios, a la perfección de la caridad.",
       "it": "Il fine al quale tende la vita religiosa è l’unione con Dio. La ricerca incessante di questa unione è, in un certo senso, il nostro «ufficio» più proprio. Tutto il resto è subordinato ad essa: i voti, la vita comunitaria, la vita di preghiera e di penitenza, l’apostolato, il lavoro quotidiano, le funzioni di governo. Tutto deve condurci alla perfetta unione con Dio, alla perfezione della carità.",
       "fr": "La fin à laquelle tend la vie religieuse est l’union à Dieu. La recherche incessante de cette union est, en un certain sens, notre « office » le plus propre. Tout le reste lui est subordonné : les vœux, la vie communautaire, la vie de prière et de pénitence, l’apostolat, le travail quotidien, les fonctions de gouvernement. Tout doit nous conduire à la parfaite union à Dieu, à la perfection de la charité.",
-      "en": "The end toward which religious life tends is union with God. The unceasing search for this union is, in a certain sense, our most proper “office.” Everything else is subordinate to it: the vows, community life, the life of prayer and penance, the apostolate, daily work, the functions of government. Everything must lead us to perfect union with God, to the perfection of charity."
+      "en": "The end toward which religious life tends is union with God. The unceasing search for this union is, in a certain sense, our most proper “office.” Everything else is subordinate to it: the vows, community life, the life of prayer and penance, the apostolate, daily work, the functions of government. Everything must lead us to perfect union with God, to the perfection of charity.",
+      "de": "Das Ziel, auf das das Ordensleben hinstrebt, ist die Vereinigung mit Gott. Das unablässige Suchen dieser Vereinigung ist in gewissem Sinn unser eigentlichstes „Amt“. Alles andere ist ihm untergeordnet: die Gelübde, das Gemeinschaftsleben, das Leben des Gebets und der Buße, das Apostolat, die tägliche Arbeit, die Aufgaben der Leitung. Alles muss uns zur vollkommenen Vereinigung mit Gott führen, zur Vollkommenheit der Liebe."
      },
      "year": {
       "first": 2004,
