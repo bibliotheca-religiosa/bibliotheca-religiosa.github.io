@@ -23354,7 +23354,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -23363,56 +23364,64 @@
       "it": "regolamento-lettere-annue",
       "fr": "reglement-lettres-annuelles",
       "en": "regulations-annual-letters",
-      "de": "reglement-jahresbriefe"
+      "de": "reglement-jahresbriefe",
+      "uk": "rehlament-richni-lysty"
      },
      "title": {
       "es": "Reglamento para Cartas Annuas",
       "it": "Regolamento per le Lettere annue",
       "fr": "Règlement des Lettres annuelles",
       "en": "Regulations for Annual Letters",
-      "de": "Reglement für die Jahresbriefe"
+      "de": "Reglement für die Jahresbriefe",
+      "uk": "Регламент річних листів"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-Cartas-Annuas-ES.pdf",
       "it": "documenta/pdf/Regolamento-per-le-Lettere-annue-IT.pdf",
       "fr": "documenta/pdf/Reglement-des-Lettres-annuelles-FR.pdf",
       "en": "documenta/pdf/Regulations-for-Annual-Letters-EN.pdf",
-      "de": "documenta/pdf/Reglement-fuer-die-Jahresbriefe-DE.pdf"
+      "de": "documenta/pdf/Reglement-fuer-die-Jahresbriefe-DE.pdf",
+      "uk": "documenta/pdf/Rehlament-richnykh-lystiv-UK.pdf"
      },
      "pages": {
       "es": 12,
       "it": 12,
       "fr": 13,
       "en": 13,
-      "de": 13
+      "de": 13,
+      "uk": 13
      },
      "cover": {
       "es": "documenta/img/reglamento-cartas-annuas-es.jpg",
       "it": "documenta/img/reglamento-cartas-annuas-it.jpg",
       "fr": "documenta/img/reglamento-cartas-annuas-fr.jpg",
       "en": "documenta/img/reglamento-cartas-annuas-en.jpg",
-      "de": "documenta/img/reglamento-cartas-annuas-de.jpg"
+      "de": "documenta/img/reglamento-cartas-annuas-de.jpg",
+      "uk": "documenta/img/reglamento-cartas-annuas-uk.jpg"
      },
      "toc": {
       "es": [],
       "it": [],
       "fr": [],
       "en": [],
-      "de": []
+      "de": [],
+      "uk": []
      },
      "excerpt": {
       "es": "Viendo el crecimiento que Dios Nuestro Señor está dando a nuestro Instituto, y la variadísima actividad que están desarrollando nuestras hermanas en sus distintos destinos, parece conveniente dejar establecido cada año lo que han hecho ese año, de modo que por medio de estas Cartas puedan ser edificadas las almas, y se dé gloria a Dios Nuestro Señor, como decía San Ignacio de Loyola al instituir esta costumbre en la Compañía de Jesús: “Y así os exhorto, como soy tenido a mayor gloria de Dios Nuestro Señor, y os ruego por sólo su amor y reverencia, os enmendéis en vuestro escribir, preciándoos dello, y deseando edificar a vuestros hermanos y a los otros prójimos con vuestras letras, que la hora que en esto gastáredes, vaya sobre mí, que será bien gasta en el Señor”. Esto mismo se aplica a nuestras religiosas.",
       "it": "Vedendo la crescita che Dio Nostro Signore sta dando al nostro Istituto e l’attività svariatissima che le nostre sorelle stanno svolgendo nelle loro diverse destinazioni, sembra conveniente lasciare scritto ogni anno ciò che hanno fatto in quell’anno, in modo che per mezzo di queste Lettere le anime possano essere edificate e si dia gloria a Dio Nostro Signore, come diceva sant’Ignazio di Loyola istituendo questa consuetudine nella Compagnia di Gesù: “E così vi esorto, come sono tenuto per la maggior gloria di Dio Nostro Signore, e vi prego per solo amore e riverenza di Lui, di emendarvi nel vostro scrivere, facendone stima e desiderando edificare i vostri fratelli e gli altri prossimi con le vostre lettere; e il tempo che spenderete in questo, mettetelo pure sul mio conto, perché sarà ben speso nel Signore”. Questo stesso si applica alle nostre religiose.",
       "fr": "Voyant la croissance que Dieu Notre-Seigneur donne à notre Institut, et l’activité très variée que nos sœurs déploient dans leurs diverses affectations, il semble convenable de consigner chaque année ce qu’elles ont fait au cours de cette année, afin que par ces Lettres les âmes puissent être édifiées et que gloire soit rendue à Dieu Notre-Seigneur, comme le disait saint Ignace de Loyola en instituant cette coutume dans la Compagnie de Jésus : « Et ainsi je vous exhorte, comme j’y suis tenu pour la plus grande gloire de Dieu Notre-Seigneur, et je vous prie, pour son seul amour et par révérence pour lui, de vous corriger dans votre manière d’écrire, en y attachant du prix et en désirant édifier vos frères et les autres prochains par vos lettres ; le temps que vous y passerez, mettez-le à mon compte, car il sera bien employé dans le Seigneur ». Cela même s’applique à nos religieuses.",
       "en": "Seeing the growth that God our Lord is giving to our Institute, and the very varied activity our sisters are carrying out in their different assignments, it seems fitting to record each year what they have done during that year, so that through these Letters souls may be edified and glory given to God our Lord, as Saint Ignatius of Loyola said when he instituted this custom in the Society of Jesus: “And so I exhort you, as I am bound to do for the greater glory of God our Lord, and I beg you, solely for his love and reverence, to amend your writing, valuing it and desiring to edify your brothers and other neighbors with your letters; and let the time you spend on this be charged to me, for it will be well spent in the Lord.” The same applies to our religious.",
-      "de": "Angesichts des Wachstums, das Gott unser Herr unserem Institut schenkt, und der überaus vielfältigen Tätigkeit, die unsere Schwestern an ihren verschiedenen Einsatzorten entfalten, scheint es angebracht, jedes Jahr festzuhalten, was sie in diesem Jahr getan haben, damit durch diese Briefe die Seelen erbaut werden und Gott unserem Herrn Ehre gegeben wird, wie der heilige Ignatius von Loyola sagte, als er diesen Brauch in der Gesellschaft Jesu einführte: „Und so ermahne ich euch, wie ich es zur größeren Ehre Gottes unseres Herrn schuldig bin, und bitte euch allein um seiner Liebe und Ehrfurcht willen, euch in eurem Schreiben zu bessern, es wertzuschätzen und mit euren Briefen eure Brüder und die anderen Nächsten erbauen zu wollen; die Zeit, die ihr darauf verwendet, mag auf meine Rechnung gehen, denn sie wird im Herrn gut verwendet sein“. Dasselbe gilt für unsere Ordensfrauen."
+      "de": "Angesichts des Wachstums, das Gott unser Herr unserem Institut schenkt, und der überaus vielfältigen Tätigkeit, die unsere Schwestern an ihren verschiedenen Einsatzorten entfalten, scheint es angebracht, jedes Jahr festzuhalten, was sie in diesem Jahr getan haben, damit durch diese Briefe die Seelen erbaut werden und Gott unserem Herrn Ehre gegeben wird, wie der heilige Ignatius von Loyola sagte, als er diesen Brauch in der Gesellschaft Jesu einführte: „Und so ermahne ich euch, wie ich es zur größeren Ehre Gottes unseres Herrn schuldig bin, und bitte euch allein um seiner Liebe und Ehrfurcht willen, euch in eurem Schreiben zu bessern, es wertzuschätzen und mit euren Briefen eure Brüder und die anderen Nächsten erbauen zu wollen; die Zeit, die ihr darauf verwendet, mag auf meine Rechnung gehen, denn sie wird im Herrn gut verwendet sein“. Dasselbe gilt für unsere Ordensfrauen.",
+      "uk": "Бачачи зростання, яке Бог, наш Господь, дає нашому Інститутові, і вельми різноманітну діяльність, яку провадять наші сестри у своїх різних призначеннях, видається доцільним щороку записувати те, що вони зробили того року, щоб через ці Листи могли будуватися душі і щоб давалася слава Богові, нашому Господеві, як казав святий Ігнатій з Лойоли, запроваджуючи цей звичай у Товаристві Ісуса: «І тому закликаю вас, як я зобов’язаний задля більшої слави Бога, нашого Господа, і прошу вас лише з любові й пошани до Нього, виправитися у вашому писанні, дорожачи ним і прагнучи будувати ваших братів та інших ближніх вашими листами, щоб час, який ви на це витратите, був на мою відповідальність, бо він буде добре витрачений у Господі». Те саме стосується наших черниць."
      },
      "year": {
       "first": 2016,
@@ -23543,7 +23552,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -23552,42 +23562,48 @@
       "it": "regolamento-uso-veicoli",
       "fr": "reglement-usage-vehicules",
       "en": "regulations-use-vehicles",
-      "de": "reglement-fahrzeuge"
+      "de": "reglement-fahrzeuge",
+      "uk": "rehlament-transportni-zasoby"
      },
      "title": {
       "es": "Reglamento para el uso de vehículos",
       "it": "Regolamento per l’uso dei veicoli",
       "fr": "Règlement pour l’usage des véhicules",
       "en": "Regulations for the Use of Vehicles",
-      "de": "Reglement für die Benutzung von Fahrzeugen"
+      "de": "Reglement für die Benutzung von Fahrzeugen",
+      "uk": "Регламент користування транспортними засобами"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-vehiculos-ES.pdf",
       "it": "documenta/pdf/Regolamento-per-l-uso-dei-veicoli-IT.pdf",
       "fr": "documenta/pdf/Reglement-pour-l-usage-des-vehicules-FR.pdf",
       "en": "documenta/pdf/Regulations-for-the-Use-of-Vehicles-EN.pdf",
-      "de": "documenta/pdf/Reglement-fuer-die-Benutzung-von-Fahrzeugen-DE.pdf"
+      "de": "documenta/pdf/Reglement-fuer-die-Benutzung-von-Fahrzeugen-DE.pdf",
+      "uk": "documenta/pdf/Rehlament-korystuvannia-transportnymy-zasobamy-UK.pdf"
      },
      "pages": {
       "es": 12,
       "it": 12,
       "fr": 12,
       "en": 12,
-      "de": 12
+      "de": 12,
+      "uk": 12
      },
      "cover": {
       "es": "documenta/img/reglamento-vehiculos-es.jpg",
       "it": "documenta/img/reglamento-vehiculos-it.jpg",
       "fr": "documenta/img/reglamento-vehiculos-fr.jpg",
       "en": "documenta/img/reglamento-vehiculos-en.jpg",
-      "de": "documenta/img/reglamento-vehiculos-de.jpg"
+      "de": "documenta/img/reglamento-vehiculos-de.jpg",
+      "uk": "documenta/img/reglamento-vehiculos-uk.jpg"
      },
      "toc": {
       "es": [
@@ -23663,6 +23679,20 @@
         "",
         "Normen für die beförderten gegenstände"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Норми щодо транспортних засобів"
+       ],
+       [
+        "",
+        "Норми щодо водія"
+       ],
+       [
+        "",
+        "Норми щодо перевезених речей"
+       ]
       ]
      },
      "excerpt": {
@@ -23670,7 +23700,8 @@
       "it": "Dato il numero crescente dei membri dell’Istituto e il conseguente moltiplicarsi dei viaggi e dei veicoli, appare necessario stabilire alcune norme per garantire la sicurezza ed evitare, per quanto possibile, che i membri dell’Istituto o terze persone siano coinvolti in incidenti. Allo stesso tempo si vuole evitare che l’Istituto o qualcuno dei suoi membri restino coinvolti in questioni legali di questo genere.",
       "fr": "Étant donné le nombre croissant des membres de l’Institut et, par conséquent, la multiplication des voyages et des véhicules, il apparaît nécessaire d’établir quelques normes pour garantir la sécurité et éviter, dans la mesure du possible, que des membres de l’Institut ou des tiers soient victimes d’accidents. En même temps, on veut éviter que l’Institut ou l’un de ses membres soient impliqués dans des affaires judiciaires de ce genre.",
       "en": "Given the growing number of members of the Institute, and the consequent increase in journeys and vehicles, it is necessary to establish some norms to ensure safety and to prevent, as far as possible, members of the Institute or third parties from being involved in accidents. At the same time the aim is to prevent the Institute or any of its members from becoming involved in legal matters of this kind.",
-      "de": "Angesichts der wachsenden Zahl der Mitglieder des Instituts und der damit einhergehenden Zunahme der Reisen und Fahrzeuge erscheint es notwendig, einige Normen festzulegen, um die Sicherheit zu gewährleisten und so weit wie möglich zu vermeiden, dass Mitglieder des Instituts oder Dritte in Unfälle verwickelt werden. Zugleich soll vermieden werden, dass das Institut oder eines seiner Mitglieder in Rechtsstreitigkeiten dieser Art hineingezogen wird."
+      "de": "Angesichts der wachsenden Zahl der Mitglieder des Instituts und der damit einhergehenden Zunahme der Reisen und Fahrzeuge erscheint es notwendig, einige Normen festzulegen, um die Sicherheit zu gewährleisten und so weit wie möglich zu vermeiden, dass Mitglieder des Instituts oder Dritte in Unfälle verwickelt werden. Zugleich soll vermieden werden, dass das Institut oder eines seiner Mitglieder in Rechtsstreitigkeiten dieser Art hineingezogen wird.",
+      "uk": "З огляду на зростання кількості членів Інституту, а отже, і збільшення кількості поїздок і транспортних засобів, видається необхідним установити деякі норми, щоб гарантувати безпеку й уникнути, наскільки це можливо, того, щоб члени Інституту або треті особи постраждали в аваріях. Водночас ідеться про те, щоб Інститут або хтось із його членів не опинилися заплутаними в правових справах такого роду."
      },
      "year": {
       "first": 2016,
@@ -25418,7 +25449,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "otros",
@@ -25427,42 +25459,48 @@
       "it": "istruzione-consiglio-locale",
       "fr": "instruction-conseil-local",
       "en": "instruction-local-council",
-      "de": "instruktion-lokalrat"
+      "de": "instruktion-lokalrat",
+      "uk": "instruktsiia-mistseva-rada"
      },
      "title": {
       "es": "Instrucción sobre el Consejo Local",
       "it": "Istruzione sul Consiglio locale",
       "fr": "Instruction sur le Conseil local",
       "en": "Instruction on the Local Council",
-      "de": "Instruktion über den Lokalrat"
+      "de": "Instruktion über den Lokalrat",
+      "uk": "Інструкція про Місцеву раду"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-el-Consejo-Local-ES.pdf",
       "it": "documenta/pdf/Istruzione-sul-Consiglio-locale-IT.pdf",
       "fr": "documenta/pdf/Instruction-sur-le-Conseil-local-FR.pdf",
       "en": "documenta/pdf/Instruction-on-the-Local-Council-EN.pdf",
-      "de": "documenta/pdf/Instruktion-ueber-den-Lokalrat-DE.pdf"
+      "de": "documenta/pdf/Instruktion-ueber-den-Lokalrat-DE.pdf",
+      "uk": "documenta/pdf/Instruktsiia-pro-mistsevu-radu-UK.pdf"
      },
      "pages": {
       "es": 15,
       "it": 15,
       "fr": 15,
       "en": 15,
-      "de": 16
+      "de": 16,
+      "uk": 15
      },
      "cover": {
       "es": "documenta/img/instruccion-consejo-local-es.jpg",
       "it": "documenta/img/instruccion-consejo-local-it.jpg",
       "fr": "documenta/img/instruccion-consejo-local-fr.jpg",
       "en": "documenta/img/instruccion-consejo-local-en.jpg",
-      "de": "documenta/img/instruccion-consejo-local-de.jpg"
+      "de": "documenta/img/instruccion-consejo-local-de.jpg",
+      "uk": "documenta/img/instruccion-consejo-local-uk.jpg"
      },
      "toc": {
       "es": [
@@ -25562,6 +25600,48 @@
         "",
         "3. Die aufgaben des lokalrates"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "1. Про підставу місцевої ради"
+       ],
+       [
+        "",
+        "2. Про членів місцевої ради"
+       ],
+       [
+        "",
+        "Місцевий духовний порадник івс"
+       ],
+       [
+        "",
+        "3. Про функції місцевої ради"
+       ],
+       [
+        "",
+        "Щоденне життя спільноти"
+       ],
+       [
+        "",
+        "Літургійне життя"
+       ],
+       [
+        "",
+        "Скерування душпастирської діяльності"
+       ],
+       [
+        "",
+        "Постійна формація"
+       ],
+       [
+        "",
+        "Економіка дому"
+       ],
+       [
+        "",
+        "Місцевий регламент"
+       ]
       ]
      },
      "excerpt": {
@@ -25569,7 +25649,8 @@
       "it": "Il Codice di Diritto Canonico, mentre rivendica il ruolo specifico del Superiore, richiama anche la responsabilità di tutti i membri nella vita dell’Istituto e la loro partecipazione.",
       "fr": "Le Code de droit canonique, tout en affirmant le rôle spécifique du Supérieur, fait appel aussi à la responsabilité de tous les membres dans la vie de l’Institut et à leur participation.",
       "en": "The Code of Canon Law, while affirming the specific role of the Superior, also calls for the responsibility of all members in the life of the Institute and for their participation.",
-      "de": "Der Codex des kanonischen Rechtes betont die besondere Rolle des Oberen und fordert zugleich die Verantwortung aller Mitglieder für das Leben des Instituts und ihre Beteiligung ein."
+      "de": "Der Codex des kanonischen Rechtes betont die besondere Rolle des Oberen und fordert zugleich die Verantwortung aller Mitglieder für das Leben des Instituts und ihre Beteiligung ein.",
+      "uk": "Кодекс канонічного права, утверджуючи особливу роль Настоятеля, водночас вимагає і відповідальності всіх членів за життя Інституту та їхньої участі в ньому."
      },
      "year": {
       "first": 2016,
