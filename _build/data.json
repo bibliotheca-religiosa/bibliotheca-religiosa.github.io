@@ -25406,22 +25406,28 @@
      "orig": "es",
      "type": "cartas",
      "slug": {
-      "es": "cartas-circulares-corredentora"
+      "es": "cartas-circulares-corredentora",
+      "it": "lettere-circolari-corredentora"
      },
      "title": {
-      "es": "Cartas circulares de la M. María Corredentora"
+      "es": "Cartas circulares de la M. María Corredentora",
+      "it": "Lettere circolari della M. María Corredentora"
      },
      "subtitle": {
-      "es": "Superiora General · 2016–2019"
+      "es": "Superiora General · 2016–2019",
+      "it": "Superiora Generale · 2016–2019"
      },
      "pdf": {
-      "es": "documenta/pdf/Cartas-circulares-M-Maria-Corredentora-2016-2019-ES.pdf"
+      "es": "documenta/pdf/Cartas-circulares-M-Maria-Corredentora-2016-2019-ES.pdf",
+      "it": "documenta/pdf/Lettere-circolari-M-Maria-Corredentora-2016-2019-IT.pdf"
      },
      "pages": {
-      "es": 190
+      "es": 190,
+      "it": 186
      },
      "cover": {
-      "es": "documenta/img/cartas-circulares-corredentora-es.jpg"
+      "es": "documenta/img/cartas-circulares-corredentora-es.jpg",
+      "it": "documenta/img/cartas-circulares-corredentora-it.jpg"
      },
      "toc": {
       "es": [
@@ -25441,10 +25447,37 @@
         "",
         "2019"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "2016"
+       ],
+       [
+        "",
+        "2017"
+       ],
+       [
+        "",
+        "2018"
+       ],
+       [
+        "",
+        "2019"
+       ],
+       [
+        "",
+        "Tema dottrinale/di attualità"
+       ],
+       [
+        "",
+        "Tema di spiritualità o simile"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Durante la celebración del IV Capítulo General, hemos estudiado y aprobado con las Madres Capitules, una hermosa propuesta. Se trata de la consagración al Sagrado Corazón de Jesús de nuestra Familia Religiosa."
+      "es": "Durante la celebración del IV Capítulo General, hemos estudiado y aprobado con las Madres Capitules, una hermosa propuesta. Se trata de la consagración al Sagrado Corazón de Jesús de nuestra Familia Religiosa.",
+      "it": "durante la celebrazione del IV Capitolo Generale abbiamo studiato e approvato con le Madri Capitolari una bella proposta: la consacrazione della nostra Famiglia Religiosa al Sacro Cuore di Gesù."
      },
      "year": {
       "first": "2016-2019",
