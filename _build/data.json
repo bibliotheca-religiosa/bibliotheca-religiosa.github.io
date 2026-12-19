@@ -7623,6 +7623,22 @@
       "es": {
        "dir": "opuscula/hojas/liberte-et-consecration/es",
        "n": 104
+      },
+      "it": {
+       "dir": "opuscula/hojas/liberte-et-consecration/it",
+       "n": 104
+      },
+      "fr": {
+       "dir": "opuscula/hojas/liberte-et-consecration/fr",
+       "n": 112
+      },
+      "en": {
+       "dir": "opuscula/hojas/liberte-et-consecration/en",
+       "n": 108
+      },
+      "de": {
+       "dir": "opuscula/hojas/liberte-et-consecration/de",
+       "n": 117
       }
      }
     }
@@ -9575,6 +9591,22 @@
       "es": {
        "dir": "sanctis/hojas/l-office-principal/es",
        "n": 44
+      },
+      "it": {
+       "dir": "sanctis/hojas/l-office-principal/it",
+       "n": 44
+      },
+      "fr": {
+       "dir": "sanctis/hojas/l-office-principal/fr",
+       "n": 44
+      },
+      "en": {
+       "dir": "sanctis/hojas/l-office-principal/en",
+       "n": 44
+      },
+      "de": {
+       "dir": "sanctis/hojas/l-office-principal/de",
+       "n": 46
       }
      }
     }
@@ -10233,11 +10265,11 @@
       "ar": "iure/pdf/Al-majal-al-dakhili-wa-al-khariji-AR.pdf"
      },
      "pages": {
-      "es": 36,
-      "it": 33,
-      "fr": 34,
-      "en": 34,
-      "de": 35,
+      "es": "36",
+      "it": "35",
+      "fr": "37",
+      "en": "37",
+      "de": "38",
       "uk": "34",
       "ar": "30"
      },
@@ -10574,33 +10606,33 @@
       "this": "2026"
      },
      "leaves": {
-      "it": {
-       "dir": "iure/hojas/for-interne-et-for-externe/it",
-       "n": 31
-      },
-      "fr": {
-       "dir": "iure/hojas/for-interne-et-for-externe/fr",
-       "n": 32
-      },
-      "en": {
-       "dir": "iure/hojas/for-interne-et-for-externe/en",
-       "n": 32
-      },
-      "de": {
-       "dir": "iure/hojas/for-interne-et-for-externe/de",
-       "n": 33
-      },
       "uk": {
        "dir": "iure/hojas/for-interne-et-for-externe/uk",
        "n": 32
+      },
+      "ar": {
+       "dir": "iure/hojas/for-interne-et-for-externe/ar",
+       "n": 28
       },
       "es": {
        "dir": "iure/hojas/for-interne-et-for-externe/es",
        "n": 34
       },
-      "ar": {
-       "dir": "iure/hojas/for-interne-et-for-externe/ar",
-       "n": 28
+      "it": {
+       "dir": "iure/hojas/for-interne-et-for-externe/it",
+       "n": 33
+      },
+      "fr": {
+       "dir": "iure/hojas/for-interne-et-for-externe/fr",
+       "n": 35
+      },
+      "en": {
+       "dir": "iure/hojas/for-interne-et-for-externe/en",
+       "n": 35
+      },
+      "de": {
+       "dir": "iure/hojas/for-interne-et-for-externe/de",
+       "n": 36
       }
      }
     },
@@ -12411,6 +12443,22 @@
       "es": {
        "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/es",
        "n": 359
+      },
+      "it": {
+       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/it",
+       "n": 351
+      },
+      "fr": {
+       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/fr",
+       "n": 357
+      },
+      "en": {
+       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/en",
+       "n": 355
+      },
+      "de": {
+       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/de",
+       "n": 379
       }
      }
     },
@@ -12660,6 +12708,22 @@
       "es": {
        "dir": "iure/hojas/admissions-et-duree-du-noviciat/es",
        "n": 24
+      },
+      "it": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/it",
+       "n": 24
+      },
+      "fr": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/fr",
+       "n": 24
+      },
+      "en": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/en",
+       "n": 24
+      },
+      "de": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/de",
+       "n": 25
       }
      }
     },
