@@ -12870,42 +12870,48 @@
       "it": "le-famiglie-spirituali-nella-chiesa",
       "fr": "les-familles-spirituelles-dans-l-eglise",
       "en": "spiritual-families-in-the-church",
-      "de": "die-geistlichen-familien-in-der-kirche"
+      "de": "die-geistlichen-familien-in-der-kirche",
+      "uk": "dukhovni-rodyny-v-tserkvi"
      },
      "title": {
       "es": "Las familias espirituales en la Iglesia",
       "it": "Le famiglie spirituali nella Chiesa",
       "fr": "Les familles spirituelles dans l’Église",
       "en": "Spiritual Families in the Church",
-      "de": "Die geistlichen Familien in der Kirche"
+      "de": "Die geistlichen Familien in der Kirche",
+      "uk": "Духовні родини в Церкві"
      },
      "subtitle": {
       "es": "Fundamento teológico y canónico. Estudio comparativo de trece legislaciones particulares y de sus relaciones familiares",
       "it": "Fondamento teologico e canonico. Studio comparativo di tredici legislazioni particolari e delle loro relazioni familiari",
       "fr": "Fondement théologique et canonique. Étude comparative de treize législations particulières et de leurs relations familiales",
       "en": "Theological and canonical foundation. A comparative study of thirteen particular legislations and of their family relations",
-      "de": "Theologische und kanonische Grundlegung. Vergleichende Studie von dreizehn Partikulargesetzgebungen und ihrer familiären Beziehungen"
+      "de": "Theologische und kanonische Grundlegung. Vergleichende Studie von dreizehn Partikulargesetzgebungen und ihrer familiären Beziehungen",
+      "uk": "Богословські й канонічні засади. Порівняльне дослідження тринадцяти партикулярних законодавств і їхніх родинних стосунків"
      },
      "pdf": {
       "es": "libri/pdf/Las-familias-espirituales-en-la-Iglesia-ES.pdf",
       "it": "libri/pdf/Le-famiglie-spirituali-nella-Chiesa-IT.pdf",
       "fr": "libri/pdf/Les-familles-spirituelles-dans-l-Eglise-FR.pdf",
       "en": "libri/pdf/Spiritual-Families-in-the-Church-EN.pdf",
-      "de": "libri/pdf/Die-geistlichen-Familien-in-der-Kirche-DE.pdf"
+      "de": "libri/pdf/Die-geistlichen-Familien-in-der-Kirche-DE.pdf",
+      "uk": "libri/pdf/Dukhovni-rodyny-v-Tserkvi-UK.pdf"
      },
      "pages": {
       "es": 361,
       "it": 353,
       "fr": 359,
       "en": 357,
-      "de": 381
+      "de": 381,
+      "uk": 343
      },
      "cover": {
       "es": "libri/img/ii-es.jpg",
       "it": "libri/img/ii-it.jpg",
       "fr": "libri/img/ii-fr.jpg",
       "en": "libri/img/ii-en.jpg",
-      "de": "libri/img/ii-de.jpg"
+      "de": "libri/img/ii-de.jpg",
+      "uk": "libri/img/ii-uk.jpg"
      },
      "toc": {
       "es": [
@@ -13337,6 +13343,92 @@
         "",
         "Anhänge"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Передмова"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "Частина I. Богословська основа: єдність духовної родини"
+       ],
+       [
+        "",
+        "Частина II. Засновник і його «чернеча родина»"
+       ],
+       [
+        "",
+        "Частина III. Чернечі родини: порівняльне дослідження. Юридичні зв’язки між різними гілками"
+       ],
+       [
+        "",
+        "1. Вінсентинська родина"
+       ],
+       [
+        "",
+        "2. Монфортанська родина"
+       ],
+       [
+        "",
+        "3. Родина Regnum Christi"
+       ],
+       [
+        "",
+        "4. Кларетинська родина"
+       ],
+       [
+        "",
+        "5. Пасіоністська родина"
+       ],
+       [
+        "",
+        "6. Коттоленгівська родина"
+       ],
+       [
+        "",
+        "7. Салезіанська родина"
+       ],
+       [
+        "",
+        "8. Паулінська родина"
+       ],
+       [
+        "",
+        "9. Августинська родина"
+       ],
+       [
+        "",
+        "10. Домініканська родина"
+       ],
+       [
+        "",
+        "11. Францисканська родина"
+       ],
+       [
+        "",
+        "12. Кармелітська родина"
+       ],
+       [
+        "",
+        "13. Родина Втіленого Слова"
+       ],
+       [
+        "",
+        "Висновки"
+       ],
+       [
+        "",
+        "1. Поняття родини"
+       ],
+       [
+        "",
+        "Додатки"
+       ]
       ]
      },
      "excerpt": {
@@ -13344,7 +13436,8 @@
       "it": "La costituzione delle cosiddette famiglie spirituali rappresenta una realtà consolidata, benché insufficientemente sviluppata nella riflessione teologico-canonica contemporanea. Sotto questa denominazione si raggruppano diverse forme istituzionali – istituti religiosi maschili e femminili, società di vita apostolica, associazioni pubbliche o private di fedeli, terz’ordini, tra le altre – che partecipano di uno stesso carisma di fondazione, condividendo elementi sostanziali di spiritualità, missione e forma di vita, senza per questo perdere la propria autonomia giuridica.",
       "fr": "La constitution de ce que l’on appelle les familles spirituelles représente une réalité bien établie, quoique insuffisamment développée dans la réflexion théologico-canonique contemporaine. Sous cette dénomination se regroupent diverses formes institutionnelles – instituts religieux masculins et féminins, sociétés de vie apostolique, associations publiques ou privées de fidèles, tiers ordres, entre autres – qui participent d’un même charisme de fondation et partagent des éléments substantiels de spiritualité, de mission et de forme de vie, sans perdre pour autant leur autonomie juridique.",
       "en": "The constitution of the so-called spiritual families represents a well-established reality, though one insufficiently developed in contemporary theological-canonical reflection. Under this name are grouped various institutional forms – male and female religious institutes, societies of apostolic life, public or private associations of the faithful, third orders, among others – which share in one and the same founding charism, sharing substantial elements of spirituality, mission and form of life, without thereby losing their juridical autonomy.",
-      "de": "Die Bildung der sogenannten geistlichen Familien stellt eine gefestigte Wirklichkeit dar, die jedoch in der zeitgenössischen theologisch-kanonistischen Reflexion unzureichend entfaltet ist. Unter dieser Bezeichnung werden verschiedene institutionelle Formen zusammengefasst – männliche und weibliche Ordensinstitute, Gesellschaften des apostolischen Lebens, öffentliche oder private Vereinigungen von Gläubigen, Dritte Orden und andere –, die an ein und demselben Gründungscharisma teilhaben und wesentliche Elemente der Spiritualität, der Sendung und der Lebensform teilen, ohne dadurch ihre rechtliche Selbständigkeit zu verlieren."
+      "de": "Die Bildung der sogenannten geistlichen Familien stellt eine gefestigte Wirklichkeit dar, die jedoch in der zeitgenössischen theologisch-kanonistischen Reflexion unzureichend entfaltet ist. Unter dieser Bezeichnung werden verschiedene institutionelle Formen zusammengefasst – männliche und weibliche Ordensinstitute, Gesellschaften des apostolischen Lebens, öffentliche oder private Vereinigungen von Gläubigen, Dritte Orden und andere –, die an ein und demselben Gründungscharisma teilhaben und wesentliche Elemente der Spiritualität, der Sendung und der Lebensform teilen, ohne dadurch ihre rechtliche Selbständigkeit zu verlieren.",
+      "uk": "Існування так званих духовних родин — це усталена дійсність, хоча в сучасній богословсько-канонічній рефлексії вона розроблена недостатньо. Під цією назвою об’єднуються різні інституційні форми — чоловічі й жіночі чернечі інститути, товариства апостольського життя, публічні чи приватні об’єднання вірних, треті ордени та інші, — що беруть участь в одній засновницькій харизмі і поділяють суттєві елементи духовності, місії і способу життя, не втрачаючи при цьому своєї юридичної автономії."
      },
      "about": {
       "es": [
