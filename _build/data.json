@@ -25534,6 +25534,46 @@
      }
     },
     {
+     "num": "XXXIX-IIIa",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "conclusiones",
+     "slug": {
+      "es": "anexo-iii-cgo"
+     },
+     "title": {
+      "es": "Anexo a las Conclusiones del III Capítulo General Ordinario"
+     },
+     "subtitle": {
+      "es": "Conferencias y diálogos con el P. Buela"
+     },
+     "pdf": {
+      "es": "documenta/pdf/Anexo-Conclusiones-III-Capitulo-General-Conferencias-P-Buela-ES.pdf"
+     },
+     "pages": {
+      "es": 72
+     },
+     "cover": {
+      "es": "documenta/img/anexo-iii-cgo-es.jpg"
+     },
+     "toc": {
+      "es": []
+     },
+     "excerpt": {
+      "es": "Durante el III Capítulo General Ordinario de nuestro Instituto tuvimos la gracia de contar con la presencia del P. Buela, quien dedicó algunos momentos particulares a atender consultas de las Madres Capitulares. El Padre se puso a disposición de las Madres para responder todo tipo de preguntas. Todas sus respuestas fueron grabadas y consideramos esto un material precioso perteneciente al Patrimonio del Instituto. Este texto constituye un Anexo a las Conclusiones del Capítulo General."
+     },
+     "year": {
+      "first": 2010,
+      "this": 2026
+     }
+    },
+    {
      "num": "XXXIX",
      "author": {
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
