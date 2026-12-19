@@ -8256,42 +8256,48 @@
       "it": "l-ufficio-principale",
       "fr": "l-office-principal",
       "en": "the-principal-office",
-      "de": "das-vornehmste-amt"
+      "de": "das-vornehmste-amt",
+      "uk": "naiholovnishe-sluzhinnia"
      },
      "title": {
       "es": "El oficio principal",
       "it": "L’ufficio principale",
       "fr": "L’office principal",
       "en": "The Principal Office",
-      "de": "Das vornehmste Amt"
+      "de": "Das vornehmste Amt",
+      "uk": "Найголовніше служіння"
      },
      "subtitle": {
       "es": "Recreación piadosa. Diálogos sobre la vida religiosa entre santa Matilde de Hackeborn y santa Gertrudis",
       "it": "Ricreazione pia. Dialoghi sulla vita religiosa tra santa Matilde di Hackeborn e santa Geltrude",
       "fr": "Récréation pieuse. Dialogues sur la vie religieuse entre sainte Mechtilde de Hackeborn et sainte Gertrude",
       "en": "A pious recreation. Dialogues on religious life between Saint Mechtilde of Hackeborn and Saint Gertrude",
-      "de": "Eine fromme Rekreation. Zwiegespräche über das Ordensleben zwischen der heiligen Mechthild von Hackeborn und der heiligen Gertrud"
+      "de": "Eine fromme Rekreation. Zwiegespräche über das Ordensleben zwischen der heiligen Mechthild von Hackeborn und der heiligen Gertrud",
+      "uk": "Побожна рекреація. Діалоги про чернече життя між святою Мехтильдою з Гакеборну і святою Гертрудою"
      },
      "pdf": {
       "es": "sanctis/pdf/El-oficio-principal-ES.pdf",
       "it": "sanctis/pdf/L-ufficio-principale-IT.pdf",
       "fr": "sanctis/pdf/L-office-principal-FR.pdf",
       "en": "sanctis/pdf/The-Principal-Office-EN.pdf",
-      "de": "sanctis/pdf/Das-vornehmste-Amt-DE.pdf"
+      "de": "sanctis/pdf/Das-vornehmste-Amt-DE.pdf",
+      "uk": "sanctis/pdf/Naiholovnishe-sluzhinnia-UK.pdf"
      },
      "pages": {
       "es": 46,
       "it": 46,
       "fr": 46,
       "en": 46,
-      "de": 48
+      "de": 48,
+      "uk": 46
      },
      "cover": {
       "es": "sanctis/img/vi-es.jpg",
       "it": "sanctis/img/vi-it.jpg",
       "fr": "sanctis/img/vi-fr.jpg",
       "en": "sanctis/img/vi-en.jpg",
-      "de": "sanctis/img/vi-de.jpg"
+      "de": "sanctis/img/vi-de.jpg",
+      "uk": "sanctis/img/vi-uk.jpg"
      },
      "toc": {
       "es": [
@@ -8443,6 +8449,36 @@
         "",
         "Anhang. Eigenhändige Handschrift (Faksimile)"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Місце та історія"
+       ],
+       [
+        "",
+        "Сцена 1"
+       ],
+       [
+        "",
+        "Сцена 2"
+       ],
+       [
+        "",
+        "Сцена 3"
+       ],
+       [
+        "",
+        "Сцена 4"
+       ],
+       [
+        "",
+        "Сцена 5"
+       ],
+       [
+        "",
+        "Додаток. Автограф рукопису (факсиміле)"
+       ]
       ]
      },
      "excerpt": {
@@ -8450,7 +8486,8 @@
       "it": "Ecco la nostra principale occupazione, il nostro ufficio principale come religiose, come spose del Verbo Incarnato: consolare il divino Cuore di Gesù, che è spesso offeso dagli uomini. Per questo Egli desidera trovare cuori dove riposare dolcemente, così da potervi compiere la sua opera.",
       "fr": "Voici notre principale occupation, notre office principal comme religieuses, comme épouses du Verbe incarné : consoler le divin Cœur de Jésus, qui est souvent offensé par les hommes. C’est pourquoi Il désire trouver des cœurs où reposer doucement, afin de pouvoir y faire son œuvre.",
       "en": "Here is our chief occupation, our principal office as religious, as brides of the Incarnate Word: to console the divine Heart of Jesus, which is so often offended by men. That is why He longs to find hearts where He may rest gently, so that He can do His work there.",
-      "de": "Hier ist unsere wichtigste Beschäftigung, unser vornehmstes Amt als Ordensfrauen, als Bräute des menschgewordenen Wortes: das göttliche Herz Jesu zu trösten, das von den Menschen so oft beleidigt wird. Darum sehnt Er sich danach, Herzen zu finden, in denen Er sanft ruhen kann, um dort sein Werk zu wirken."
+      "de": "Hier ist unsere wichtigste Beschäftigung, unser vornehmstes Amt als Ordensfrauen, als Bräute des menschgewordenen Wortes: das göttliche Herz Jesu zu trösten, das von den Menschen so oft beleidigt wird. Darum sehnt Er sich danach, Herzen zu finden, in denen Er sanft ruhen kann, um dort sein Werk zu wirken.",
+      "uk": "Ось наше головне заняття, наше найголовніше служіння як монахинь, як наречених Воплоченого Слова: потішати божественне Серце Ісуса, яке люди так часто ображають. Тому Він прагне знайти серця, де міг би лагідно спочити, щоб чинити там Своє діло."
      },
      "about": {
       "es": [
@@ -8495,7 +8532,8 @@
       "it": "Ricreazione pia per novizie, con adattamenti di María de las Virtudes Maggi, SSVM (versione dattiloscritta, 2020). In appendice, il facsimile del manoscritto autografo (in spagnolo), prima stesura del testo. Traduzione dallo spagnolo.",
       "fr": "Récréation pieuse pour novices, avec des adaptations de María de las Virtudes Maggi, SSVM (version dactylographiée, 2020). En annexe, le fac-similé du manuscrit autographe (en espagnol), première rédaction du texte. Traduit de l’espagnol.",
       "en": "A pious recreation for novices, with adaptations by María de las Virtudes Maggi, SSVM (typed version, 2020). An appendix reproduces the autograph manuscript (in Spanish), the first draft of the text, in facsimile. Translated from the Spanish.",
-      "de": "Eine fromme Rekreation für Novizinnen, mit Bearbeitungen von María de las Virtudes Maggi, SSVM (maschinenschriftliche Fassung, 2020). Im Anhang das Faksimile der eigenhändigen Handschrift (spanisch), der ersten Fassung des Textes. Aus dem Spanischen übersetzt."
+      "de": "Eine fromme Rekreation für Novizinnen, mit Bearbeitungen von María de las Virtudes Maggi, SSVM (maschinenschriftliche Fassung, 2020). Im Anhang das Faksimile der eigenhändigen Handschrift (spanisch), der ersten Fassung des Textes. Aus dem Spanischen übersetzt.",
+      "uk": "Побожна рекреація для новичок, з доповненнями María de las Virtudes Maggi, SSVM (машинописна версія, 2020). У додатку відтворено факсиміле автографа рукопису (іспанською), першої редакції тексту. Переклад з іспанської."
      },
      "leaves": {}
     }
