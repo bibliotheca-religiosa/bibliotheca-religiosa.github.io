@@ -2320,42 +2320,48 @@
       "it": "la-consacrazione-dono-di-dio",
       "es": "la-consagracion-don-de-dios",
       "en": "consecration-gift-of-god",
-      "de": "die-weihe-gabe-gottes"
+      "de": "die-weihe-gabe-gottes",
+      "uk": "posviachennia-dar-boha"
      },
      "title": {
       "fr": "La consécration : don de Dieu et don de la personne",
       "it": "La consacrazione: dono di Dio e dono della persona",
       "es": "La consagración: don de Dios y don de la persona",
       "en": "Consecration: Gift of God and Gift of the Person",
-      "de": "Die Weihe: Gabe Gottes und Hingabe der Person"
+      "de": "Die Weihe: Gabe Gottes und Hingabe der Person",
+      "uk": "Посвячення: дар Бога і дар особи"
      },
      "subtitle": {
       "fr": "Théologie de la consécration et liturgie de la profession religieuse",
       "it": "Teologia della consacrazione e liturgia della professione religiosa",
       "es": "Teología de la consagración y liturgia de la profesión religiosa",
       "en": "Theology of Consecration and the Liturgy of Religious Profession",
-      "de": "Theologie der Weihe und Liturgie der Ordensprofess"
+      "de": "Theologie der Weihe und Liturgie der Ordensprofess",
+      "uk": "Богослов’я посвячення і літургія чернечої професії"
      },
      "pdf": {
       "fr": "opuscula/pdf/La-consecration-don-de-Dieu-FR.pdf",
       "it": "opuscula/pdf/La-consacrazione-dono-di-Dio-IT.pdf",
       "es": "opuscula/pdf/La-consagracion-don-de-Dios-ES.pdf",
       "en": "opuscula/pdf/Consecration-Gift-of-God-EN.pdf",
-      "de": "opuscula/pdf/Die-Weihe-Gabe-Gottes-DE.pdf"
+      "de": "opuscula/pdf/Die-Weihe-Gabe-Gottes-DE.pdf",
+      "uk": "opuscula/pdf/Posviachennia-dar-Boha-UK.pdf"
      },
      "pages": {
       "fr": 54,
       "it": 54,
       "es": 54,
       "en": 52,
-      "de": 56
+      "de": 56,
+      "uk": 54
      },
      "cover": {
       "fr": "opuscula/img/viii-fr.jpg",
       "it": "opuscula/img/viii-it.jpg",
       "es": "opuscula/img/viii-es.jpg",
       "en": "opuscula/img/viii-en.jpg",
-      "de": "opuscula/img/viii-de.jpg"
+      "de": "opuscula/img/viii-de.jpg",
+      "uk": "opuscula/img/viii-uk.jpg"
      },
      "toc": {
       "fr": [
@@ -2607,6 +2613,56 @@
         "",
         "Literaturverzeichnis"
        ]
+      ],
+      "uk": [
+       [
+        "Частина перша",
+        "Основи християнського посвячення"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Понятійні основи"
+       ],
+       [
+        "",
+        "2. Біблійні основи"
+       ],
+       [
+        "",
+        "3. Богословський розвиток"
+       ],
+       [
+        "",
+        "4. Висновок"
+       ],
+       [
+        "Частина друга",
+        "Літургійний підхід до посвячення через складання обітів євангельських порад за <i>Missale Romanum</i> і <i>Ordo professionis religiosae</i>"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "I. Богословські й канонічні основи «чернечого посвячення»"
+       ],
+       [
+        "",
+        "II. Літургійний вимір довічної професії"
+       ],
+       [
+        "",
+        "Висновок"
+       ],
+       [
+        "",
+        "Бібліографія"
+       ]
       ]
      },
      "excerpt": {
@@ -2614,7 +2670,8 @@
       "it": "La nozione di consacrazione è frequentemente usata nel linguaggio cristiano, ma il suo significato rimane spesso diversificato e talvolta equivoco. Le definizioni abituali – «messa a parte per Dio», «separazione dal profano» – sono troppo limitate per renderne conto. Come si è studiato nel corso di teologia della consacrazione, si tratta di una realtà molto più ricca. Per la presente sintesi abbiamo scelto di adottare una chiave di lettura, tratta dalle conclusioni del corso, che lo attraversa per intero.",
       "es": "La noción de consagración se usa con frecuencia en el lenguaje cristiano, pero su sentido sigue siendo a menudo diverso y a veces equívoco. Las definiciones habituales –«puesta aparte para Dios», «separación de lo profano»– son demasiado limitadas para dar cuenta de ella. Como se ha estudiado en el curso de teología de la consagración, se trata de una realidad mucho más rica. Para la presente síntesis hemos elegido adoptar una clave de lectura, tomada de las conclusiones del curso, que lo atraviesa por entero.",
       "en": "The notion of consecration is frequently used in Christian language, but its meaning often remains varied and at times equivocal. The usual definitions—“setting apart for God,” “separation from the profane”—are too narrow to account for it. As we studied in the course on the theology of consecration, it is a far richer reality. For the present synthesis we have chosen to adopt a key to reading, taken from the conclusions of the course, that runs through the whole of it.",
-      "de": "Der Begriff der Weihe wird in der christlichen Sprache häufig verwendet, doch bleibt seine Bedeutung oft vielfältig und bisweilen mehrdeutig. Die üblichen Definitionen – „Aussonderung für Gott“, „Trennung vom Profanen“ – sind zu eng, um ihm gerecht zu werden. Wie wir in der Vorlesung über die Theologie der Weihe gesehen haben, handelt es sich um eine weit reichere Wirklichkeit. Für die vorliegende Synthese haben wir einen Leseschlüssel gewählt, der den Ergebnissen der Vorlesung entnommen ist und sie als Ganze durchzieht."
+      "de": "Der Begriff der Weihe wird in der christlichen Sprache häufig verwendet, doch bleibt seine Bedeutung oft vielfältig und bisweilen mehrdeutig. Die üblichen Definitionen – „Aussonderung für Gott“, „Trennung vom Profanen“ – sind zu eng, um ihm gerecht zu werden. Wie wir in der Vorlesung über die Theologie der Weihe gesehen haben, handelt es sich um eine weit reichere Wirklichkeit. Für die vorliegende Synthese haben wir einen Leseschlüssel gewählt, der den Ergebnissen der Vorlesung entnommen ist und sie als Ganze durchzieht.",
+      "uk": "Поняття посвячення часто вживають у християнській мові, але його значення нерідко буває розмаїтим, а часом і двозначним. Звичні визначення — «відокремлення для Бога», «відділення від мирського» — надто вузькі, щоб його охопити. Як ми бачили в курсі богослов’я посвячення, ідеться про дійсність значно багатшу."
      },
      "about": {
       "es": [
@@ -2666,7 +2723,8 @@
       "it": "Lavoro di convalida presentato per il corso di teologia della consacrazione, Facoltà di teologia dell’Università di Friburgo (Svizzera), semestre primaverile 2025.",
       "es": "Trabajo de validación presentado para el curso de teología de la consagración, Facultad de Teología de la Universidad de Friburgo (Suiza), semestre de primavera de 2025.",
       "en": "Validation paper presented for the course in the theology of consecration, Faculty of Theology, University of Fribourg (Switzerland), spring semester 2025.",
-      "de": "Validierungsarbeit für die Vorlesung über die Theologie der Weihe, Theologische Fakultät der Universität Freiburg (Schweiz), Frühjahrssemester 2025."
+      "de": "Validierungsarbeit für die Vorlesung über die Theologie der Weihe, Theologische Fakultät der Universität Freiburg (Schweiz), Frühjahrssemester 2025.",
+      "uk": "Залікова робота, підготована для курсу богослов’я посвячення, Богословський факультет Університету Фрібура (Швейцарія), весняний семестр 2025 р."
      },
      "leaves": {
       "fr": {
@@ -2688,6 +2746,10 @@
       "de": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/de",
        "n": 54
+      },
+      "uk": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/uk",
+       "n": 52
       }
      }
     },
