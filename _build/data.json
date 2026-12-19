@@ -6778,7 +6778,9 @@
     "it": "Scritti brevi sulla vita religiosa, alla luce della tradizione della Chiesa, di san Tommaso e del Magistero.",
     "fr": "Courts écrits sur la vie religieuse, à la lumière de la tradition de l’Église, de saint Thomas et du Magistère.",
     "en": "Short writings on religious life, in the light of the Church’s tradition, Saint Thomas and the Magisterium.",
-    "de": "Kurze Schriften über das Ordensleben im Licht der Überlieferung der Kirche, des heiligen Thomas und des Lehramts."
+    "de": "Kurze Schriften über das Ordensleben im Licht der Überlieferung der Kirche, des heiligen Thomas und des Lehramts.",
+    "pt": "Escritos breves sobre a vida religiosa, à luz da tradição da Igreja, de santo Tomás e do Magistério.",
+    "uk": "Короткі твори про чернече життя у світлі передання Церкви, святого Томи та Учительського уряду."
    },
    "short": "De Vita Religiosa"
   },
@@ -6797,7 +6799,9 @@
     "it": "Scritti brevi sui santi: la loro vita, la loro dottrina e il loro posto nella tradizione della Chiesa.",
     "fr": "Courts écrits sur les saints : leur vie, leur doctrine et leur place dans la tradition de l’Église.",
     "en": "Short writings on the saints: their life, their teaching and their place in the tradition of the Church.",
-    "de": "Kurze Schriften über die Heiligen: ihr Leben, ihre Lehre und ihr Platz in der Überlieferung der Kirche."
+    "de": "Kurze Schriften über die Heiligen: ihr Leben, ihre Lehre und ihr Platz in der Überlieferung der Kirche.",
+    "pt": "Escritos breves sobre os santos: sua vida, sua doutrina e seu lugar na tradição da Igreja.",
+    "uk": "Короткі твори про святих: їхнє життя, їхнє вчення та їхнє місце в переданні Церкви."
    },
    "items": [
     {
@@ -8266,7 +8270,9 @@
     "it": "Studi brevi di diritto canonico e di ecclesiologia: la potestà nella Chiesa, le sue fonti e il suo esercizio.",
     "fr": "Brèves études de droit canonique et d’ecclésiologie : le pouvoir dans l’Église, ses sources et son exercice.",
     "en": "Short studies in canon law and ecclesiology: power in the Church, its sources and its exercise.",
-    "de": "Kurze Studien zum Kirchenrecht und zur Ekklesiologie: die Gewalt in der Kirche, ihre Quellen und ihre Ausübung."
+    "de": "Kurze Studien zum Kirchenrecht und zur Ekklesiologie: die Gewalt in der Kirche, ihre Quellen und ihre Ausübung.",
+    "pt": "Estudos breves de direito canônico e de eclesiologia: o poder na Igreja, suas fontes e seu exercício.",
+    "uk": "Короткі студії з канонічного права та еклезіології: влада в Церкві, її джерела та її здійснення."
    },
    "items": [
     {
@@ -10699,7 +10705,9 @@
     "it": "Testi del diritto proprio dell’Istituto Serve del Signore e della Vergine di Matará: Costituzioni, direttori, regolamenti e altri documenti, nel testo originale e in traduzione.",
     "fr": "Textes du droit propre de l’Institut des Servantes du Seigneur et de la Vierge de Matará : Constitutions, directoires, règlements et autres documents, dans leur texte original et en traduction.",
     "en": "Texts of the proper law of the Institute of the Servants of the Lord and of the Virgin of Matará: Constitutions, directories, regulations and other documents, in the original text and in translation.",
-    "de": "Texte des Eigenrechts des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará: Konstitutionen, Direktorien, Ordnungen und weitere Dokumente, im Originaltext und in Übersetzung."
+    "de": "Texte des Eigenrechts des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará: Konstitutionen, Direktorien, Ordnungen und weitere Dokumente, im Originaltext und in Übersetzung.",
+    "pt": "Textos do direito próprio do Instituto Servidoras do Senhor e da Virgem de Matará: Constituições, diretórios, regulamentos e outros documentos, no texto original e em tradução.",
+    "uk": "Тексти власного права Інституту Слугинь Господа і Діви з Матари: Конституції, директорії, регламенти та інші документи, в оригіналі та в перекладі."
    },
    "items": [
     {
