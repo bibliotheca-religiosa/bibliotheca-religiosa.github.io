@@ -470,15 +470,15 @@ def build_circulares(lang):
         for y, xs in years.items():
             li = ''.join(
                 f'<li class="cl" data-t="{x["tema"]}"><span class="cd">{e(cc_date(x, lang))}</span> '
-                f'<a href="{base}hojear/#{x["page"]}" lang="{fl}">{e(x["title"])}</a> '
-                f'<span class="ct">{temas[x["tema"]][lang]}</span> <span class="cp">{CC["p"][lang]} {x["page"]}</span></li>'
+                f'<a href="{base}hojear/#{x.get("pg", {}).get(fl, x["page"])}" lang="{fl}">{e(x.get("t", {}).get(fl, x["title"]))}</a> '
+                f'<span class="ct">{temas[x["tema"]][lang]}</span> <span class="cp">{CC["p"][lang]} {x.get("pg", {}).get(fl, x["page"])}</span></li>'
                 for x in xs)
             ys.append(f'<section class="cy"><h3>{y}</h3><ol class="cletters">{li}</ol></section>')
         head = f'{e(g["name"])} <span class="cgy">\u00b7 {CC["sg"][lang]} \u00b7 {g["years"]}</span>'
         govs.append(f'<section class="cgov">\n<h2 class="dtype">{head}</h2>\n'
                     f'<p class="cvol"><a href="{base}">{CC["vol"][lang]}</a> \u00b7 {len(g["letters"])} {CC["n"][lang]}</p>\n'
                     + ''.join(ys) + '\n</section>')
-    note = '' if lang == 'es' else f'<p class="cnote">{CC["orig"][lang]}</p>'
+    note = '' if lang == 'es' or all(has(it, lang) for it in c['items'] if any(it['cover'].get('es', '').endswith(g['item'] + '-es.jpg') for g in CIRC['govs'])) else f'<p class="cnote">{CC["orig"][lang]}</p>'
     body = (f'<div class="chead">\n<p class="crumb"><a href="../">{c["name"]}</a></p>\n'
             f'<h1 class="ctitle">{T["doctypes"]["cartas"][lang]}</h1>\n<p class="cdesc">{CC["intro"][lang]}</p>\n{note}\n'
             f'<p class="cchips">{chips}</p>\n</div>\n' + ''.join(govs) + f'\n<script>{CC_JS}</script>')
