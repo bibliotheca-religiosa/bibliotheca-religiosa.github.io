@@ -11,12 +11,12 @@ import json, os, html, hashlib, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
 SITE = 'https://bibliotheca-religiosa.github.io'
-LANGS = ['es', 'it', 'fr', 'en', 'de']
+LANGS = ['es', 'it', 'fr', 'en', 'de', 'pt', 'uk']
 
 def ver(path):
     # sufijo ?v=… para que el navegador no use una hoja de estilo vieja
     return hashlib.md5(open(os.path.join(ROOT, path), 'rb').read()).hexdigest()[:8]
-LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English', 'de': 'Deutsch'}
+LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English', 'de': 'Deutsch', 'pt': 'Português', 'uk': 'Українська'}
 
 T = {
  'tagline': {'de': 'Studien zum Ordensleben und zum Kirchenrecht', 'es': 'Estudios sobre la vida religiosa y el derecho canónico',
@@ -107,6 +107,79 @@ T = {
  'cover': {'de': 'Umschlag von', 'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
 }
 
+# Portugués (pt, norma de Brasil) y ucraniano (uk), añadidos el 19-12-2026 (Maria)
+T_PT_UK = {
+ 'tagline': ('Estudos sobre a vida religiosa e o direito canônico', 'Студії про чернече життя та канонічне право'),
+ 'tr_pending': ('Traduções em preparação', 'Переклади готуються'),
+ 'pending': ('Edição em português em preparação', 'Українське видання готується'),
+ 'collections': ('Opuscula · Séries', 'Opuscula · Серії'),
+ 'opuscula_intro': ('Todos os escritos da biblioteca são publicados como <i>opuscula</i>, em séries temáticas.',
+                    'Усі твори бібліотеки виходять друком як <i>opuscula</i>, у тематичних серіях.'),
+ 'all_series': ('Todas as séries', 'Усі серії'),
+ 'opus': ('Opúsculo', 'Opusculum'),
+ 'n_opus': (('opúsculo', 'opúsculos'), ('opusculum', 'opuscula')),
+ 'download': ('Baixar o PDF', 'Завантажити PDF'),
+ 'ed1': ('Primeira edição', 'Перше видання'),
+ 'ed2': ('Esta edição', 'Це видання'),
+ 'pages': ('páginas', 'с.'),
+ 'other': ('Em outras línguas', 'Іншими мовами'),
+ 'toc': ('Sumário', 'Зміст'),
+ 'part': ('Parte', 'Частина'),
+ 'chapter': ('Capítulo', 'Розділ'),
+ 'excerpt': ('Início da introdução', 'Початок вступу'),
+ 'about': ('Sobre a autora', 'Про авторку'),
+ 'orig': ('Texto original', 'Оригінальний текст'),
+ 'transl': ({'fr': 'Tradução do francês', 'it': 'Tradução do italiano', 'es': 'Tradução do espanhol'},
+            {'fr': 'Переклад з французької', 'it': 'Переклад з італійської', 'es': 'Переклад з іспанської'}),
+ 'browse': ('Folhear o livro', 'Гортати книгу'),
+ 'search': ('Pesquisar nos documentos', 'Пошук у документах'),
+ 'search_ph': ('Palavras ou “frase exata”', 'Слова або «точна фраза»'),
+ 'search_btn': ('Pesquisar', 'Шукати'),
+ 'search_lang': ('Documentos em', 'Документи мовою'),
+ 'search_help': ('A pesquisa abrange o texto completo dos documentos. Maiúsculas e acentos não contam.',
+                 'Пошук ведеться в повному тексті документів. Великі літери та наголоси не враховуються.'),
+ 'search_js': ({'loading': 'Carregando o índice…', 'none': 'Nenhum resultado.', 'n1': 'resultado', 'nn': 'resultados', 'in': 'em', 'docs1': 'documento', 'docsn': 'documentos', 'para': 'n.', 'page': 'p.', 'open': 'Abrir', 'more': 'Mais resultados'},
+               {'loading': 'Завантаження покажчика…', 'none': 'Нічого не знайдено.', 'n1': 'результат', 'nn': 'результатів', 'in': 'у', 'docs1': 'документі', 'docsn': 'документах', 'para': '№', 'page': 'с.', 'open': 'Відкрити', 'more': 'Більше результатів'}),
+ 'browse_doc': ('Folhear o documento', 'Гортати документ'),
+ 'zin': ('Ampliar', 'Збільшити'),
+ 'zout': ('Reduzir', 'Зменшити'),
+ 'prev': ('Anterior', 'Попередня'),
+ 'next': ('Seguinte', 'Наступна'),
+ 'back': ('Voltar à ficha', 'Повернутися до опису'),
+ 'home': ('Início', 'Головна'),
+ 'motto_ref': ('Ef 1,10', 'Еф 1, 10'),
+ 'see_coll': ('Ver a coleção', 'Переглянути серію'),
+ 'read': ('Ver a ficha', 'Переглянути опис'),
+ 'excerpt_doc': ('Início do texto', 'Початок тексту'),
+ 'doc': ('Documento', 'Документ'),
+ 'n_doc': (('documento', 'documentos'), ('документ', 'документи')),
+ 'cover': ('Capa de', 'Обкладинка:'),
+}
+DOCTYPES_PT_UK = {
+ 'constituciones': ('Constituições', 'Конституції'),
+ 'directorios': ('Diretórios', 'Директорії'),
+ 'reglamentos': ('Regulamentos', 'Регламенти'),
+ 'instructivo': ('Instruções práticas', 'Практичні інструкції'),
+ 'lineamientos': ('Diretrizes', 'Настанови'),
+ 'ratio': ('Ratio', 'Ratio'),
+ 'praxis': ('Praxis', 'Praxis'),
+ 'otros': ('Outros documentos', 'Інші документи'),
+ 'conclusiones': ('Conclusões dos Capítulos', 'Рішення Капітул'),
+ 'cartas': ('Cartas circulares', 'Циркулярні листи'),
+}
+for k, (pt, uk) in T_PT_UK.items():
+    T[k]['pt'], T[k]['uk'] = pt, uk
+for k, (pt, uk) in DOCTYPES_PT_UK.items():
+    T['doctypes'][k]['pt'], T['doctypes'][k]['uk'] = pt, uk
+T['langs'] = {
+ 'es': 'Publicaciones en español, italiano, francés, inglés, alemán, portugués y ucraniano.',
+ 'it': 'Pubblicazioni in italiano, spagnolo, francese, inglese, tedesco, portoghese e ucraino.',
+ 'fr': 'Publications en français, italien, espagnol, anglais, allemand, portugais et ukrainien.',
+ 'en': 'Publications in English, Italian, Spanish, French, German, Portuguese and Ukrainian.',
+ 'de': 'Veröffentlichungen auf Deutsch, Italienisch, Spanisch, Französisch, Englisch, Portugiesisch und Ukrainisch.',
+ 'pt': 'Publicações em português, italiano, espanhol, francês, inglês, alemão e ucraniano.',
+ 'uk': 'Видання українською, італійською, іспанською, французькою, англійською, німецькою та португальською мовами.'}
+
 def e(s):
     return html.escape(s, quote=True)
 
@@ -151,7 +224,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
 <header class="top">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
 <nav class="menu">{menu(lang, depth)}</nav>
-<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language','de':'Sprache'}[lang] }">{switch}</nav>
+<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language','de':'Sprache','pt':'Idioma','uk':'Мова'}[lang] }">{switch}</nav>
 </header>
 <main>
 {body}
@@ -176,7 +249,8 @@ COPY_SITE_YEAR = '2027'
 COPY_ITEM_YEAR = '2027'
 SHORT = 'M. Simmermacher'  # Maria, 16-12: nombre abreviado en las líneas ©
 RIGHTS = {'es': 'Todos los derechos reservados.', 'it': 'Tutti i diritti riservati.',
-          'fr': 'Tous droits réservés.', 'en': 'All rights reserved.', 'de': 'Alle Rechte vorbehalten.'}
+          'fr': 'Tous droits réservés.', 'en': 'All rights reserved.', 'de': 'Alle Rechte vorbehalten.',
+          'pt': 'Todos os direitos reservados.', 'uk': 'Усі права застережено.'}
 
 def copyright_line(lang, year, who=AUTHOR):
     return f'© {year} {e(who.replace(AUTHOR, SHORT))}. {RIGHTS[lang]}'
