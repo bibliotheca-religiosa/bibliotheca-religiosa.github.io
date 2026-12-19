@@ -26154,7 +26154,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -26163,42 +26164,48 @@
       "it": "conclusioni-ii-capitolo-generale",
       "fr": "conclusions-iie-chapitre-general",
       "en": "conclusions-2nd-general-chapter",
-      "de": "schlussfolgerungen-ii-generalkapitel"
+      "de": "schlussfolgerungen-ii-generalkapitel",
+      "uk": "vysnovky-ii-heneralnoi-kapituly"
      },
      "title": {
       "es": "Conclusiones del II Capítulo General Ordinario",
       "it": "Conclusioni del II Capitolo Generale Ordinario",
       "fr": "Conclusions du IIe Chapitre général ordinaire",
       "en": "Conclusions of the 2nd Ordinary General Chapter",
-      "de": "Schlussfolgerungen des II. Ordentlichen Generalkapitels"
+      "de": "Schlussfolgerungen des II. Ordentlichen Generalkapitels",
+      "uk": "Висновки II Звичайної Генеральної Капітули"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf",
       "it": "documenta/pdf/Conclusioni-del-II-Capitolo-Generale-Ordinario-IT.pdf",
       "fr": "documenta/pdf/Conclusions-du-IIe-Chapitre-general-ordinaire-FR.pdf",
       "en": "documenta/pdf/Conclusions-of-the-2nd-Ordinary-General-Chapter-EN.pdf",
-      "de": "documenta/pdf/Schlussfolgerungen-des-II-Ordentlichen-Generalkapitels-DE.pdf"
+      "de": "documenta/pdf/Schlussfolgerungen-des-II-Ordentlichen-Generalkapitels-DE.pdf",
+      "uk": "documenta/pdf/Vysnovky-II-Zvychainoi-Heneralnoi-Kapituly-UK.pdf"
      },
      "pages": {
       "es": 41,
       "it": 40,
       "fr": 41,
       "en": 40,
-      "de": 43
+      "de": 43,
+      "uk": 40
      },
      "cover": {
       "es": "documenta/img/conclusiones-ii-cgo-es.jpg",
       "it": "documenta/img/conclusiones-ii-cgo-it.jpg",
       "fr": "documenta/img/conclusiones-ii-cgo-fr.jpg",
       "en": "documenta/img/conclusiones-ii-cgo-en.jpg",
-      "de": "documenta/img/conclusiones-ii-cgo-de.jpg"
+      "de": "documenta/img/conclusiones-ii-cgo-de.jpg",
+      "uk": "documenta/img/conclusiones-ii-cgo-uk.jpg"
      },
      "toc": {
       "es": [
@@ -26430,6 +26437,52 @@
         "",
         "J. wirtschaft"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Висновки II Звичайної Генеральної Капітули"
+       ],
+       [
+        "",
+        "A. чернече життя"
+       ],
+       [
+        "",
+        "B. конституції"
+       ],
+       [
+        "",
+        "C. формація"
+       ],
+       [
+        "",
+        "D. інтелектуальна формація"
+       ],
+       [
+        "",
+        "E. літургія"
+       ],
+       [
+        "",
+        "F. споглядальне життя"
+       ],
+       [
+        "",
+        "G. місія і апостольство"
+       ],
+       [
+        "",
+        "H. комунікація"
+       ],
+       [
+        "",
+        "I. управління"
+       ],
+       [
+        "",
+        "J. економіка"
+       ]
       ]
      },
      "excerpt": {
@@ -26437,7 +26490,8 @@
       "it": "Il fine al quale tende la vita religiosa è l’unione con Dio. La ricerca incessante di questa unione è, in un certo senso, il nostro «ufficio» più proprio. Tutto il resto è subordinato ad essa: i voti, la vita comunitaria, la vita di preghiera e di penitenza, l’apostolato, il lavoro quotidiano, le funzioni di governo. Tutto deve condurci alla perfetta unione con Dio, alla perfezione della carità.",
       "fr": "La fin à laquelle tend la vie religieuse est l’union à Dieu. La recherche incessante de cette union est, en un certain sens, notre « office » le plus propre. Tout le reste lui est subordonné : les vœux, la vie communautaire, la vie de prière et de pénitence, l’apostolat, le travail quotidien, les fonctions de gouvernement. Tout doit nous conduire à la parfaite union à Dieu, à la perfection de la charité.",
       "en": "The end toward which religious life tends is union with God. The unceasing search for this union is, in a certain sense, our most proper “office.” Everything else is subordinate to it: the vows, community life, the life of prayer and penance, the apostolate, daily work, the functions of government. Everything must lead us to perfect union with God, to the perfection of charity.",
-      "de": "Das Ziel, auf das das Ordensleben hinstrebt, ist die Vereinigung mit Gott. Das unablässige Suchen dieser Vereinigung ist in gewissem Sinn unser eigentlichstes „Amt“. Alles andere ist ihm untergeordnet: die Gelübde, das Gemeinschaftsleben, das Leben des Gebets und der Buße, das Apostolat, die tägliche Arbeit, die Aufgaben der Leitung. Alles muss uns zur vollkommenen Vereinigung mit Gott führen, zur Vollkommenheit der Liebe."
+      "de": "Das Ziel, auf das das Ordensleben hinstrebt, ist die Vereinigung mit Gott. Das unablässige Suchen dieser Vereinigung ist in gewissem Sinn unser eigentlichstes „Amt“. Alles andere ist ihm untergeordnet: die Gelübde, das Gemeinschaftsleben, das Leben des Gebets und der Buße, das Apostolat, die tägliche Arbeit, die Aufgaben der Leitung. Alles muss uns zur vollkommenen Vereinigung mit Gott führen, zur Vollkommenheit der Liebe.",
+      "uk": "Мета, до якої прямує чернече життя, – це єднання з Богом. Невпинне шукання цього єднання є, в певному сенсі, нашим найвласнішим «обов’язком». Усе інше підпорядковане цьому: обіти, спільнотне життя, життя молитви і покаяння, апостольство, щоденна праця, функції управління. Усе має вести нас до досконалого єднання з Богом, до досконалості любові."
      },
      "year": {
       "first": 2004,
