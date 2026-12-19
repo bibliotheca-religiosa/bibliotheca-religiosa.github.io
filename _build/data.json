@@ -7619,7 +7619,12 @@
       "this": 2026
      },
      "pdfview": true,
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "opuscula/hojas/liberte-et-consecration/es",
+       "n": 104
+      }
+     }
     }
    ],
    "desc": {
@@ -9566,7 +9571,12 @@
       "uk": "Побожна рекреація для новичок, з доповненнями María de las Virtudes Maggi, SSVM (машинописна версія, 2020). У додатку відтворено факсиміле автографа рукопису (іспанською), першої редакції тексту. Переклад з іспанської.",
       "ar": "تمثيليّة تقويّة للمبتدئات، مع تعديلات <bdi>María de las Virtudes Maggi, SSVM</bdi> (النسخة المطبوعة على الآلة الكاتبة، 2020). في الملحق صورة طبق الأصل للمخطوطة الأصليّة بخطّ المؤلّفة (بالإسبانيّة)، وهي التحرير الأوّل للنصّ. مترجم عن الإسبانيّة."
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "sanctis/hojas/l-office-principal/es",
+       "n": 44
+      }
+     }
     }
    ]
   },
@@ -10219,7 +10229,7 @@
       "uk": "iure/pdf/Vnutrishnii-i-zovnishnii-forum-UK.pdf"
      },
      "pages": {
-      "es": 33,
+      "es": "36",
       "it": 33,
       "fr": 34,
       "en": 34,
@@ -10519,10 +10529,6 @@
       "this": "2026"
      },
      "leaves": {
-      "es": {
-       "dir": "iure/hojas/for-interne-et-for-externe/es",
-       "n": 31
-      },
       "it": {
        "dir": "iure/hojas/for-interne-et-for-externe/it",
        "n": 31
@@ -10542,6 +10548,10 @@
       "uk": {
        "dir": "iure/hojas/for-interne-et-for-externe/uk",
        "n": 32
+      },
+      "es": {
+       "dir": "iure/hojas/for-interne-et-for-externe/es",
+       "n": 34
       }
      }
     },
@@ -12348,7 +12358,12 @@
       "first": "2025",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/les-familles-spirituelles-dans-l-eglise/es",
+       "n": 359
+      }
+     }
     },
     {
      "num": "VIII",
@@ -12592,7 +12607,12 @@
       "first": "2025",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/es",
+       "n": 24
+      }
+     }
     },
     {
      "num": "IX",
@@ -12683,7 +12703,12 @@
       "first": "2022",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/la-ausencia-de-la-casa-religiosa/es",
+       "n": 35
+      }
+     }
     },
     {
      "num": "X",
@@ -12762,7 +12787,12 @@
       "first": "2026",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/la-eleccion-de-la-superiora-general/es",
+       "n": 34
+      }
+     }
     },
     {
      "num": "XI",
@@ -12829,7 +12859,12 @@
       "first": "2026",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/la-vida-eremitica-en-la-iglesia/es",
+       "n": 39
+      }
+     }
     }
    ]
   },
