@@ -735,7 +735,7 @@ def build_item(lang, c, it):
     d = 3
     lab = T.get(it.get('toclabel', 'chapter'), T['chapter'])[lang]
     toc = '\n'.join(
-        (f'<li class="sub">{t}</li>' if lv else f'<li><span class="tn">{n if " " in n or n in ("Excursus", "Exkurs", "Екскурс", "Excurso") else lab + " " + n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
+        (f'<li class="sub">{t}</li>' if lv else f'<li><span class="tn">{n if " " in n or n in ("Excursus", "Exkurs", "Екскурс", "Excurso", "استطراد") else lab + " " + n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
         for (n, t), lv in zip(it['toc'][lang], levels(it['toc'][lang])))
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '

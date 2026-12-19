@@ -15,7 +15,8 @@
       "en": "authority-and-obedience",
       "es": "autoridad-y-obediencia",
       "de": "autoritaet-und-gehorsam",
-      "uk": "vlada-i-poslukh"
+      "uk": "vlada-i-poslukh",
+      "ar": "al-sulta-wa-al-taa"
      },
      "title": {
       "es": "Autoridad y obediencia",
@@ -23,7 +24,8 @@
       "fr": "Autorité et obéissance",
       "en": "Authority and Obedience",
       "de": "Autorität und Gehorsam",
-      "uk": "Влада і послух"
+      "uk": "Влада і послух",
+      "ar": "السلطة والطاعة"
      },
      "subtitle": {
       "es": "Fundamentos humanos y cristianos, ejercicio legítimo y abuso de poder",
@@ -31,7 +33,8 @@
       "fr": "Fondements humains et chrétiens, exercice légitime et abus de pouvoir",
       "en": "Human and Christian Foundations, Legitimate Exercise and Abuse of Power",
       "de": "Menschliche und christliche Grundlagen, rechtmäßige Ausübung und Machtmissbrauch",
-      "uk": "Людські і християнські підвалини, законне здійснення і зловживання владою"
+      "uk": "Людські і християнські підвалини, законне здійснення і зловживання владою",
+      "ar": "الأسس الإنسانيّة والمسيحيّة، الممارسة الشرعيّة وإساءة استعمال السلطان"
      },
      "pdf": {
       "es": "opuscula/pdf/Autoridad-y-obediencia-ES.pdf",
@@ -39,7 +42,8 @@
       "fr": "opuscula/pdf/Autorite-et-obeissance-FR.pdf",
       "en": "opuscula/pdf/Authority-and-Obedience-EN.pdf",
       "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf",
-      "uk": "opuscula/pdf/Vlada-i-poslukh-UK.pdf"
+      "uk": "opuscula/pdf/Vlada-i-poslukh-UK.pdf",
+      "ar": "opuscula/pdf/Al-sulta-wa-al-taa-AR.pdf"
      },
      "pages": {
       "es": 152,
@@ -47,7 +51,8 @@
       "fr": 154,
       "en": 150,
       "de": 166,
-      "uk": 146
+      "uk": 146,
+      "ar": 134
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
@@ -55,7 +60,8 @@
       "fr": "opuscula/img/i-fr.jpg",
       "en": "opuscula/img/i-en.jpg",
       "de": "opuscula/img/i-de.jpg",
-      "uk": "opuscula/img/i-uk.jpg"
+      "uk": "opuscula/img/i-uk.jpg",
+      "ar": "opuscula/img/i-ar.jpg"
      },
      "toc": {
       "es": [
@@ -285,6 +291,44 @@
         "Екскурс",
         "Майбутнє чернечого життя: вірність Христові, традиції і власній тотожності"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "الفصل الأوّل",
+        "الطبيعة البشريّة والحرّيّة الحقيقيّة"
+       ],
+       [
+        "الفصل الثاني",
+        "السلطة والطاعة خيران بشريّان"
+       ],
+       [
+        "الفصل الثالث",
+        "طاعة المسيح والطاعة المسيحيّة"
+       ],
+       [
+        "الفصل الرابع",
+        "الطاعة في الحياة الرهبانيّة"
+       ],
+       [
+        "الفصل الخامس",
+        "شرعيّة السلطة وإساءة استعمال السلطة"
+       ],
+       [
+        "الفصل السادس",
+        "استعادة السلطة والطاعة في الأسرة والمدرسة والمجتمع والكنيسة"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "استطراد",
+        "مستقبل الحياة الرهبانيّة: الأمانة للمسيح وللتقليد ولهويّتها الخاصّة"
+       ]
       ]
      },
      "excerpt": {
@@ -293,7 +337,8 @@
       "fr": "L’autorité et l’obéissance sont des réalités inhérentes à la vie humaine et sociale. Là où les personnes vivent et agissent ensemble, il est nécessaire d’établir un ordre, de répartir les responsabilités et d’orienter les décisions vers un bien commun. L’autorité répond à ce besoin de direction ; l’obéissance permet aux personnes de reconnaître et d’accomplir les dispositions légitimes de ceux qui ont la responsabilité de gouverner. Toutes deux sont ainsi liées à la nature sociale de l’homme et à sa vocation à vivre avec les autres.",
       "en": "Authority and obedience are realities inherent in human and social life. Wherever people live and act together, it is necessary to establish an order, to distribute responsibilities and to direct decisions towards a common good. Authority responds to this need for direction; obedience enables persons to recognise and carry out the legitimate dispositions of those who have the responsibility of governing. Both are thus bound up with the social nature of man and with his vocation to live with others.",
       "de": "Autorität und Gehorsam sind Wirklichkeiten, die dem menschlichen und gesellschaftlichen Leben innewohnen. Wo Menschen zusammen leben und handeln, ist es notwendig, eine Ordnung herzustellen, die Verantwortung zu verteilen und die Entscheidungen auf ein Gemeinwohl auszurichten. Die Autorität antwortet auf dieses Bedürfnis nach Leitung; der Gehorsam ermöglicht es den Menschen, die rechtmäßigen Anordnungen derer anzuerkennen und zu erfüllen, die die Verantwortung für die Leitung tragen. Beide sind so mit der sozialen Natur des Menschen und mit seiner Berufung verbunden, mit den anderen zu leben.",
-      "uk": "Влада і послух — дійсності, притаманні людському і суспільному життю. Там, де люди живуть і діють разом, треба встановити порядок, розподілити відповідальність і спрямувати рішення до спільного блага. Влада відповідає на цю потребу в проводі; послух дає людям змогу визнавати й виконувати законні розпорядження тих, хто відповідає за управління. Отже, обидві пов’язані із суспільною природою людини та її покликанням жити з іншими."
+      "uk": "Влада і послух — дійсності, притаманні людському і суспільному життю. Там, де люди живуть і діють разом, треба встановити порядок, розподілити відповідальність і спрямувати рішення до спільного блага. Влада відповідає на цю потребу в проводі; послух дає людям змогу визнавати й виконувати законні розпорядження тих, хто відповідає за управління. Отже, обидві пов’язані із суспільною природою людини та її покликанням жити з іншими.",
+      "ar": "السلطة والطاعة واقعان ملازمان للحياة البشريّة والاجتماعيّة. فحيث يعيش الأشخاص ويعملون معًا، لا بدّ من إقامة نظام، وتوزيع المسؤوليّات، وتوجيه القرارات نحو خير عامّ. والسلطة تلبّي هذه الحاجة إلى التوجيه؛ والطاعة تتيح للأشخاص أن يعترفوا بالتدابير المشروعة التي يتّخذها مَن يتحمّلون مسؤوليّة التدبير وأن ينفّذوها. فكلتاهما مرتبطتان هكذا بطبيعة الإنسان الاجتماعيّة وبدعوته إلى العيش مع الآخرين."
      },
      "about": {
       "es": [
@@ -365,6 +410,10 @@
       "uk": {
        "dir": "opuscula/hojas/autorite-et-obeissance/uk",
        "n": 144
+      },
+      "ar": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/ar",
+       "n": 132
       }
      },
      "year": {
