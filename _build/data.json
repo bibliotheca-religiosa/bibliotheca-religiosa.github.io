@@ -23309,32 +23309,38 @@
      "slug": {
       "es": "conclusiones-iii-cgo",
       "it": "conclusioni-iii-capitolo-generale",
-      "fr": "conclusions-iiie-chapitre-general"
+      "fr": "conclusions-iiie-chapitre-general",
+      "en": "conclusions-3rd-general-chapter"
      },
      "title": {
       "es": "Conclusiones del III Capítulo General Ordinario",
       "it": "Conclusioni del III Capitolo Generale Ordinario",
-      "fr": "Conclusions du IIIe Chapitre général ordinaire"
+      "fr": "Conclusions du IIIe Chapitre général ordinaire",
+      "en": "Conclusions of the 3rd Ordinary General Chapter"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-III-Capitulo-General-Ordinario-ES.pdf",
       "it": "documenta/pdf/Conclusioni-del-III-Capitolo-Generale-Ordinario-IT.pdf",
-      "fr": "documenta/pdf/Conclusions-du-IIIe-Chapitre-general-ordinaire-FR.pdf"
+      "fr": "documenta/pdf/Conclusions-du-IIIe-Chapitre-general-ordinaire-FR.pdf",
+      "en": "documenta/pdf/Conclusions-of-the-3rd-Ordinary-General-Chapter-EN.pdf"
      },
      "pages": {
       "es": 45,
       "it": 45,
-      "fr": 47
+      "fr": 47,
+      "en": 45
      },
      "cover": {
       "es": "documenta/img/conclusiones-iii-cgo-es.jpg",
       "it": "documenta/img/conclusiones-iii-cgo-it.jpg",
-      "fr": "documenta/img/conclusiones-iii-cgo-fr.jpg"
+      "fr": "documenta/img/conclusiones-iii-cgo-fr.jpg",
+      "en": "documenta/img/conclusiones-iii-cgo-en.jpg"
      },
      "toc": {
       "es": [
@@ -23570,12 +23576,91 @@
         "",
         "Secrétariat et archives"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Conclusions of the 3rd Ordinary General Chapter 2010"
+       ],
+       [
+        "",
+        "of the Institute of the Servants of the Lord and of the Virgin of Matará"
+       ],
+       [
+        "",
+        "Religious life"
+       ],
+       [
+        "",
+        "Religious life on mission"
+       ],
+       [
+        "",
+        "Patrimony of the institute"
+       ],
+       [
+        "",
+        "Constitutions and directories"
+       ],
+       [
+        "",
+        "Government"
+       ],
+       [
+        "",
+        "Formation"
+       ],
+       [
+        "",
+        "Intellectual formation"
+       ],
+       [
+        "",
+        "Liturgy"
+       ],
+       [
+        "",
+        "Contemplative life"
+       ],
+       [
+        "",
+        "Eastern rites"
+       ],
+       [
+        "",
+        "Third order"
+       ],
+       [
+        "",
+        "Mission and apostolate"
+       ],
+       [
+        "",
+        "Works of mercy"
+       ],
+       [
+        "",
+        "Mission ad gentes"
+       ],
+       [
+        "",
+        "Communications"
+       ],
+       [
+        "",
+        "Economy and administration"
+       ],
+       [
+        "",
+        "Secretariat and archives"
+       ]
       ]
      },
      "excerpt": {
       "es": "Dios quiso que nuestro Instituto fuese un Instituto Religioso y no una sociedad de vida apostólica o Instituto secular, es por esto que es nuestro deseo vivir los consejos evangélicos y la vida comunitaria. El modo en que debemos vivir los consejos evangélicos no es de libre interpretación, sino que está descrito en nuestras Constituciones y es según el carisma, el cual colorea toda la realidad de una congregación y también los votos.",
       "it": "Dio ha voluto che il nostro Istituto fosse un Istituto Religioso e non una società di vita apostolica o un Istituto secolare; per questo è nostro desiderio vivere i consigli evangelici e la vita comunitaria. Il modo in cui dobbiamo vivere i consigli evangelici non è di libera interpretazione, ma è descritto nelle nostre Costituzioni ed è secondo il carisma, il quale colora tutta la realtà di una congregazione e anche i voti.",
-      "fr": "Dieu a voulu que notre Institut soit un Institut religieux et non une société de vie apostolique ou un Institut séculier ; c’est pourquoi nous désirons vivre les conseils évangéliques et la vie communautaire. La manière dont nous devons vivre les conseils évangéliques n’est pas laissée à la libre interprétation : elle est décrite dans nos Constitutions et elle est conforme au charisme, qui colore toute la réalité d’une congrégation, et aussi les vœux."
+      "fr": "Dieu a voulu que notre Institut soit un Institut religieux et non une société de vie apostolique ou un Institut séculier ; c’est pourquoi nous désirons vivre les conseils évangéliques et la vie communautaire. La manière dont nous devons vivre les conseils évangéliques n’est pas laissée à la libre interprétation : elle est décrite dans nos Constitutions et elle est conforme au charisme, qui colore toute la réalité d’une congrégation, et aussi les vœux.",
+      "en": "God willed that our Institute be a Religious Institute and not a society of apostolic life or a secular Institute; this is why it is our desire to live the evangelical counsels and community life. The way in which we must live the evangelical counsels is not open to free interpretation; rather, it is described in our Constitutions and is in accordance with the charism, which colors the whole reality of a congregation, and the vows as well."
      },
      "year": {
       "first": 2010,
