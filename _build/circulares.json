@@ -13,8 +13,12 @@
 "title": "Traslados y permisos en los monasterios",
 "tema": "vc",
 "page": 12,
-"t": {},
-"pg": {}
+"t": {
+"it": "Trasferimenti e permessi nei monasteri"
+},
+"pg": {
+"it": 10
+}
 },
 {
 "iso": "1998-10-09",
@@ -23,8 +27,12 @@
 "title": "Color del hábito en Ucrania",
 "tema": "gob",
 "page": 13,
-"t": {},
-"pg": {}
+"t": {
+"it": "Colore dell’abito in Ucraina"
+},
+"pg": {
+"it": 11
+}
 },
 {
 "iso": "1998-10-21",
@@ -33,8 +41,12 @@
 "title": "María Fix",
 "tema": "ref",
 "page": 14,
-"t": {},
-"pg": {}
+"t": {
+"it": "María Fix"
+},
+"pg": {
+"it": 12
+}
 },
 {
 "iso": "1998-10-22",
@@ -43,8 +55,12 @@
 "title": "Envío de las actas de las reuniones de Consejo provincial",
 "tema": "sec",
 "page": 16,
-"t": {},
-"pg": {}
+"t": {
+"it": "Invio dei verbali delle riunioni del Consiglio provinciale"
+},
+"pg": {
+"it": 14
+}
 },
 {
 "iso": "1998-11-22",
@@ -53,8 +69,12 @@
 "title": "Tiempo de Adviento en los monasterios",
 "tema": "vc",
 "page": 17,
-"t": {},
-"pg": {}
+"t": {
+"it": "Tempo di Avvento nei monasteri"
+},
+"pg": {
+"it": 14
+}
 },
 {
 "iso": "1998-12-03",
@@ -63,8 +83,12 @@
 "title": "Crónica del viaje a Taiwán",
 "tema": "ref",
 "page": 18,
-"t": {},
-"pg": {}
+"t": {
+"it": "Cronaca del viaggio a Taiwan"
+},
+"pg": {
+"it": 16
+}
 },
 {
 "iso": "1999-02-27",
@@ -73,8 +97,12 @@
 "title": "Aplicación de las normas del Capítulo General para todas las Servidoras",
 "tema": "cg",
 "page": 24,
-"t": {},
-"pg": {}
+"t": {
+"it": "Applicazione delle norme del Capitolo Generale per tutte le Serve"
+},
+"pg": {
+"it": 22
+}
 },
 {
 "iso": "1999-04-19",
@@ -83,8 +111,12 @@
 "title": "Votos perpetuos (seis años)",
 "tema": "gob",
 "page": 27,
-"t": {},
-"pg": {}
+"t": {
+"it": "Voti perpetui (sei anni)"
+},
+"pg": {
+"it": 25
+}
 },
 {
 "iso": "1999-04-24",
@@ -93,8 +125,12 @@
 "title": "Devoción a María",
 "tema": "ref",
 "page": 28,
-"t": {},
-"pg": {}
+"t": {
+"it": "Devozione a Maria"
+},
+"pg": {
+"it": 25
+}
 },
 {
 "iso": "1999-05-06",
@@ -103,8 +139,12 @@
 "title": "Nuevos patronos de casas",
 "tema": "gob",
 "page": 32,
-"t": {},
-"pg": {}
+"t": {
+"it": "Nuovi patroni delle case"
+},
+"pg": {
+"it": 29
+}
 },
 {
 "iso": "1999-05-22",
@@ -113,8 +153,12 @@
 "title": "Funcionamiento del Consejo local",
 "tema": "gob",
 "page": 35,
-"t": {},
-"pg": {}
+"t": {
+"it": "Funzionamento del Consiglio locale"
+},
+"pg": {
+"it": 33
+}
 },
 {
 "iso": "1999-06-17",
@@ -123,8 +167,12 @@
 "title": "Informes personales",
 "tema": "sec",
 "page": 41,
-"t": {},
-"pg": {}
+"t": {
+"it": "Relazioni personali"
+},
+"pg": {
+"it": 39
+}
 },
 {
 "iso": "1999-07-02",
@@ -133,8 +181,12 @@
 "title": "Naturaleza, convocatoria y elecciones de los Capítulos provinciales",
 "tema": "cp",
 "page": 45,
-"t": {},
-"pg": {}
+"t": {
+"it": "Natura, convocazione ed elezioni dei Capitoli provinciali"
+},
+"pg": {
+"it": 43
+}
 },
 {
 "iso": "1999-07-03",
@@ -143,8 +195,12 @@
 "title": "Aniversario del Capítulo",
 "tema": "cg",
 "page": 49,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anniversario del Capitolo"
+},
+"pg": {
+"it": 44
+}
 },
 {
 "iso": "1999-07-04",
@@ -153,8 +209,12 @@
 "title": "Saludos de África. Crónica del viaje a Sudán",
 "tema": "ref",
 "page": 54,
-"t": {},
-"pg": {}
+"t": {
+"it": "Saluti dall’Africa. Cronaca del viaggio in Sudan"
+},
+"pg": {
+"it": 48
+}
 },
 {
 "iso": "1999-11-23",
@@ -163,8 +223,12 @@
 "title": "Temas de los Capítulos provinciales",
 "tema": "cp",
 "page": 64,
-"t": {},
-"pg": {}
+"t": {
+"it": "Temi dei Capitoli provinciali"
+},
+"pg": {
+"it": 58
+}
 },
 {
 "iso": "1999-12-31",
@@ -173,8 +237,12 @@
 "title": "Año Jubilar Eucarístico",
 "tema": "ref",
 "page": 66,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anno Giubilare Eucaristico"
+},
+"pg": {
+"it": 60
+}
 },
 {
 "iso": "2000-01-19",
@@ -183,8 +251,12 @@
 "title": "Naturaleza, convocatoria, representación, temas y marcha del Capítulo provincial",
 "tema": "cp",
 "page": 69,
-"t": {},
-"pg": {}
+"t": {
+"it": "Natura, convocazione, rappresentanza, temi e svolgimento del Capitolo provinciale"
+},
+"pg": {
+"it": 62
+}
 },
 {
 "iso": "2000-02-28",
@@ -193,8 +265,12 @@
 "title": "Nombres de las nuevas comunidades",
 "tema": "gob",
 "page": 71,
-"t": {},
-"pg": {}
+"t": {
+"it": "Nomi delle nuove comunità"
+},
+"pg": {
+"it": 64
+}
 },
 {
 "iso": "2000-03-27",
@@ -203,8 +279,12 @@
 "title": "Iglesia peregrina. Dos mil años de la Encarnación del Verbo",
 "tema": "ref",
 "page": 74,
-"t": {},
-"pg": {}
+"t": {
+"it": "Chiesa pellegrina. Duemila anni dell’Incarnazione del Verbo"
+},
+"pg": {
+"it": 67
+}
 },
 {
 "iso": "2000-06-22",
@@ -213,8 +293,12 @@
 "title": "Congreso Eucarístico Internacional",
 "tema": "ref",
 "page": 77,
-"t": {},
-"pg": {}
+"t": {
+"it": "Congresso Eucaristico Internazionale"
+},
+"pg": {
+"it": 70
+}
 },
 {
 "iso": "2000-06-23",
@@ -223,8 +307,12 @@
 "title": "Adelantamiento de votos",
 "tema": "gob",
 "page": 79,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anticipo dei voti"
+},
+"pg": {
+"it": 72
+}
 },
 {
 "iso": "2000-10-25",
@@ -233,8 +321,12 @@
 "title": "Fecha de la Conferencia General y de la Reunión de formadoras",
 "tema": "conf",
 "page": 80,
-"t": {},
-"pg": {}
+"t": {
+"it": "Data della Conferenza Generale e della Riunione delle formatrici"
+},
+"pg": {
+"it": 72
+}
 },
 {
 "iso": "2000-11-11",
@@ -243,8 +335,12 @@
 "title": "Informes a los obispos",
 "tema": "gob",
 "page": 80,
-"t": {},
-"pg": {}
+"t": {
+"it": "Relazioni ai vescovi"
+},
+"pg": {
+"it": 73
+}
 },
 {
 "iso": "2000-11-15",
@@ -253,8 +349,12 @@
 "title": "Preparación de los monasterios para el Capítulo provincial",
 "tema": "cp",
 "page": 81,
-"t": {},
-"pg": {}
+"t": {
+"it": "Preparazione dei monasteri al Capitolo provinciale"
+},
+"pg": {
+"it": 74
+}
 },
 {
 "iso": "2000-11-29",
@@ -263,8 +363,12 @@
 "title": "Preparación de los monasterios para el Capítulo provincial (II)",
 "tema": "cp",
 "page": 82,
-"t": {},
-"pg": {}
+"t": {
+"it": "Preparazione dei monasteri al Capitolo provinciale (II)"
+},
+"pg": {
+"it": 75
+}
 },
 {
 "iso": "2001-01-11",
@@ -273,8 +377,12 @@
 "title": "Delegadas a los Capítulos provinciales",
 "tema": "cp",
 "page": 86,
-"t": {},
-"pg": {}
+"t": {
+"it": "Delegate ai Capitoli provinciali"
+},
+"pg": {
+"it": 79
+}
 },
 {
 "iso": "2001-01-11",
@@ -283,8 +391,12 @@
 "title": "Reflexión para la inauguración de los Capítulos provinciales",
 "tema": "cp",
 "page": 86,
-"t": {},
-"pg": {}
+"t": {
+"it": "Riflessione per l’inaugurazione dei Capitoli provinciali"
+},
+"pg": {
+"it": 79
+}
 },
 {
 "iso": "2001-01-27",
@@ -293,8 +405,12 @@
 "title": "Naturaleza y finalidad del Capítulo provincial",
 "tema": "cp",
 "page": 89,
-"t": {},
-"pg": {}
+"t": {
+"it": "Natura e finalità del Capitolo provinciale"
+},
+"pg": {
+"it": 82
+}
 },
 {
 "iso": "2001-02-01",
@@ -303,8 +419,12 @@
 "title": "Crónica del viaje a Perú, Ecuador y Brasil",
 "tema": "ref",
 "page": 91,
-"t": {},
-"pg": {}
+"t": {
+"it": "Cronaca del viaggio in Perù, Ecuador e Brasile"
+},
+"pg": {
+"it": 84
+}
 },
 {
 "iso": "2001-02-12",
@@ -313,8 +433,12 @@
 "title": "Convocatoria de la Conferencia General",
 "tema": "conf",
 "page": 96,
-"t": {},
-"pg": {}
+"t": {
+"it": "Convocazione della Conferenza Generale"
+},
+"pg": {
+"it": 89
+}
 },
 {
 "iso": "2001-02-13",
@@ -323,8 +447,12 @@
 "title": "Aniversario de la rama contemplativa",
 "tema": "vc",
 "page": 98,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anniversario del ramo contemplativo"
+},
+"pg": {
+"it": 90
+}
 },
 {
 "iso": "2001-03-07",
@@ -333,8 +461,12 @@
 "title": "Mensaje cuaresmal",
 "tema": "ref",
 "page": 99,
-"t": {},
-"pg": {}
+"t": {
+"it": "Messaggio quaresimale"
+},
+"pg": {
+"it": 92
+}
 },
 {
 "iso": "2001-03-12",
@@ -343,8 +475,12 @@
 "title": "Diez años de la rama contemplativa",
 "tema": "vc",
 "page": 102,
-"t": {},
-"pg": {}
+"t": {
+"it": "Dieci anni del ramo contemplativo"
+},
+"pg": {
+"it": 94
+}
 },
 {
 "iso": "2001-04-17",
@@ -353,8 +489,12 @@
 "title": "Participación de las contemplativas en la Conferencia General",
 "tema": "conf",
 "page": 105,
-"t": {},
-"pg": {}
+"t": {
+"it": "Partecipazione delle contemplative alla Conferenza Generale"
+},
+"pg": {
+"it": 98
+}
 },
 {
 "iso": "2001-04-17",
@@ -363,8 +503,12 @@
 "title": "Temática de la Conferencia General",
 "tema": "conf",
 "page": 106,
-"t": {},
-"pg": {}
+"t": {
+"it": "Tematica della Conferenza Generale"
+},
+"pg": {
+"it": 98
+}
 },
 {
 "iso": "2001-04-19",
@@ -373,8 +517,12 @@
 "title": "Reflexiones sobre la misión en Rusia",
 "tema": "ref",
 "page": 108,
-"t": {},
-"pg": {}
+"t": {
+"it": "Riflessioni sulla missione in Russia"
+},
+"pg": {
+"it": 100
+}
 },
 {
 "iso": "2001-07-10",
@@ -383,8 +531,12 @@
 "title": "Adelanto de los votos perpetuos a las misioneras",
 "tema": "gob",
 "page": 111,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anticipo dei voti perpetui per le missionarie"
+},
+"pg": {
+"it": 104
+}
 },
 {
 "iso": "2001-07-13",
@@ -393,8 +545,12 @@
 "title": "Crónica del viaje a Ucrania. Primera parte",
 "tema": "ref",
 "page": 112,
-"t": {},
-"pg": {}
+"t": {
+"it": "Cronaca del viaggio in Ucraina. Prima parte"
+},
+"pg": {
+"it": 104
+}
 },
 {
 "iso": "2001-07-16",
@@ -403,8 +559,12 @@
 "title": "Crónica del viaje a Ucrania. Segunda parte",
 "tema": "ref",
 "page": 116,
-"t": {},
-"pg": {}
+"t": {
+"it": "Cronaca del viaggio in Ucraina. Seconda parte"
+},
+"pg": {
+"it": 108
+}
 },
 {
 "iso": "2001-07-16",
@@ -413,8 +573,12 @@
 "title": "Crónica del viaje a Ucrania. Tercera parte: Polonia",
 "tema": "ref",
 "page": 120,
-"t": {},
-"pg": {}
+"t": {
+"it": "Cronaca del viaggio in Ucraina. Terza parte: Polonia"
+},
+"pg": {
+"it": 112
+}
 },
 {
 "iso": "2001-09-28",
@@ -423,8 +587,12 @@
 "title": "Admisión a los votos perpetuos",
 "tema": "gob",
 "page": 125,
-"t": {},
-"pg": {}
+"t": {
+"it": "Ammissione ai voti perpetui"
+},
+"pg": {
+"it": 117
+}
 },
 {
 "iso": "2001-10-17",
@@ -433,8 +601,12 @@
 "title": "Documentación para los archivos provinciales y locales",
 "tema": "sec",
 "page": 126,
-"t": {},
-"pg": {}
+"t": {
+"it": "Documentazione per gli archivi provinciali e locali"
+},
+"pg": {
+"it": 118
+}
 },
 {
 "iso": "2001-11-05",
@@ -443,8 +615,12 @@
 "title": "Colaboración en la página web",
 "tema": "com",
 "page": 136,
-"t": {},
-"pg": {}
+"t": {
+"it": "Collaborazione al sito web"
+},
+"pg": {
+"it": 128
+}
 },
 {
 "iso": "2001-11-29",
@@ -453,8 +629,12 @@
 "title": "Junta Coordinadora Central",
 "tema": "gob",
 "page": 136,
-"t": {},
-"pg": {}
+"t": {
+"it": "Giunta Coordinatrice Centrale"
+},
+"pg": {
+"it": 128
+}
 },
 {
 "iso": "2001-12-01",
@@ -463,8 +643,12 @@
 "title": "Tiempo de Adviento. Constructores de paz",
 "tema": "ref",
 "page": 137,
-"t": {},
-"pg": {}
+"t": {
+"it": "Tempo di Avvento. Costruttori di pace"
+},
+"pg": {
+"it": 129
+}
 },
 {
 "iso": "2001-12-01",
@@ -473,8 +657,12 @@
 "title": "Saludo a las contemplativas antes del Adviento",
 "tema": "vc",
 "page": 143,
-"t": {},
-"pg": {}
+"t": {
+"it": "Saluto alle contemplative prima dell’Avvento"
+},
+"pg": {
+"it": 135
+}
 },
 {
 "iso": "2001-12-15",
@@ -483,8 +671,12 @@
 "title": "Servicio de reenvíos",
 "tema": "com",
 "page": 144,
-"t": {},
-"pg": {}
+"t": {
+"it": "Servizio di inoltro"
+},
+"pg": {
+"it": 136
+}
 },
 {
 "iso": "2002-01-10",
@@ -493,8 +685,12 @@
 "title": "Sobre los estudios",
 "tema": "est",
 "page": 145,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sugli studi"
+},
+"pg": {
+"it": 137
+}
 },
 {
 "iso": "2002-02-07",
@@ -503,8 +699,12 @@
 "title": "Cartillas de admisión",
 "tema": "sec",
 "page": 149,
-"t": {},
-"pg": {}
+"t": {
+"it": "Schede di ammissione"
+},
+"pg": {
+"it": 141
+}
 },
 {
 "iso": "2002-06-15",
@@ -513,8 +713,12 @@
 "title": "Reglamento de consejeras",
 "tema": "gob",
 "page": 161,
-"t": {},
-"pg": {}
+"t": {
+"it": "Regolamento dei consiglieri"
+},
+"pg": {
+"it": 153
+}
 },
 {
 "iso": "2002-07-01",
@@ -523,8 +727,12 @@
 "title": "Fecha y lugar del II Capítulo General",
 "tema": "cg",
 "page": 172,
-"t": {},
-"pg": {}
+"t": {
+"it": "Data e luogo del II Capitolo Generale"
+},
+"pg": {
+"it": 163
+}
 },
 {
 "iso": "2002-07-02",
@@ -533,8 +741,12 @@
 "title": "El boletín «Annuntiavit nobis»",
 "tema": "com",
 "page": 172,
-"t": {},
-"pg": {}
+"t": {
+"it": "Il bollettino «Annuntiavit nobis»"
+},
+"pg": {
+"it": 164
+}
 },
 {
 "iso": "2002-07-18",
@@ -543,8 +755,12 @@
 "title": "Sobre los monasterios",
 "tema": "vc",
 "page": 173,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sui monasteri"
+},
+"pg": {
+"it": 165
+}
 },
 {
 "iso": "2002-07-23",
@@ -553,8 +769,12 @@
 "title": "Reflexiones sobre la misión en Egipto",
 "tema": "ref",
 "page": 177,
-"t": {},
-"pg": {}
+"t": {
+"it": "Riflessioni sulla missione in Egitto"
+},
+"pg": {
+"it": 168
+}
 },
 {
 "iso": "2002-07-25",
@@ -563,8 +783,12 @@
 "title": "Aclaración de la circular sobre los monasterios",
 "tema": "vc",
 "page": 184,
-"t": {},
-"pg": {}
+"t": {
+"it": "Chiarimento sulla circolare riguardante i monasteri"
+},
+"pg": {
+"it": 175
+}
 },
 {
 "iso": "2002-09-07",
@@ -573,8 +797,12 @@
 "title": "Reglamento para el uso de Internet",
 "tema": "com",
 "page": 184,
-"t": {},
-"pg": {}
+"t": {
+"it": "Regolamento per l’uso di Internet"
+},
+"pg": {
+"it": 175
+}
 },
 {
 "iso": "2002-09-17",
@@ -583,8 +811,12 @@
 "title": "Escritos de las Servidoras y servicio de reenvíos",
 "tema": "com",
 "page": 194,
-"t": {},
-"pg": {}
+"t": {
+"it": "Scritti delle Serve e servizio di inoltro"
+},
+"pg": {
+"it": 185
+}
 },
 {
 "iso": "2002-11-04",
@@ -593,8 +825,12 @@
 "title": "Crónica del viaje a China continental",
 "tema": "ref",
 "page": 195,
-"t": {},
-"pg": {}
+"t": {
+"it": "Cronaca del viaggio nella Cina continentale"
+},
+"pg": {
+"it": 185
+}
 },
 {
 "iso": "2002-11-07",
@@ -603,8 +839,12 @@
 "title": "El rezo del Rosario",
 "tema": "ref",
 "page": 199,
-"t": {},
-"pg": {}
+"t": {
+"it": "La recita del Rosario"
+},
+"pg": {
+"it": 190
+}
 },
 {
 "iso": "2002-12-12",
@@ -613,8 +853,12 @@
 "title": "Prórroga de los votos perpetuos",
 "tema": "gob",
 "page": 202,
-"t": {},
-"pg": {}
+"t": {
+"it": "Proroga dei voti perpetui"
+},
+"pg": {
+"it": 193
+}
 },
 {
 "iso": "2003-02-08",
@@ -623,8 +867,12 @@
 "title": "En la escuela de Nuestra Señora. Peregrinación a Fátima",
 "tema": "ref",
 "page": 204,
-"t": {},
-"pg": {}
+"t": {
+"it": "Alla scuola della Madonna. Pellegrinaggio a Fatima"
+},
+"pg": {
+"it": 195
+}
 },
 {
 "iso": "2003-05-20",
@@ -633,8 +881,12 @@
 "title": "Visitas canónicas",
 "tema": "gob",
 "page": 209,
-"t": {},
-"pg": {}
+"t": {
+"it": "Visite canoniche"
+},
+"pg": {
+"it": 200
+}
 },
 {
 "iso": "2003-07-13",
@@ -643,8 +895,12 @@
 "title": "II Capítulo General Ordinario (circular n. 2)",
 "tema": "cg",
 "page": 215,
-"t": {},
-"pg": {}
+"t": {
+"it": "II Capitolo Generale Ordinario (circolare n. 2)"
+},
+"pg": {
+"it": 206
+}
 },
 {
 "iso": "2003-09-11",
@@ -653,8 +909,12 @@
 "title": "II Capítulo General Ordinario: las hermanas contemplativas (circular n. 3)",
 "tema": "cg",
 "page": 217,
-"t": {},
-"pg": {}
+"t": {
+"it": "II Capitolo Generale Ordinario: le sorelle contemplative (circolare n. 3)"
+},
+"pg": {
+"it": 208
+}
 },
 {
 "iso": "2003-10-12",
@@ -663,8 +923,12 @@
 "title": "II Capítulo General Ordinario (circular n. 4)",
 "tema": "cg",
 "page": 219,
-"t": {},
-"pg": {}
+"t": {
+"it": "II Capitolo Generale Ordinario (circolare n. 4)"
+},
+"pg": {
+"it": 209
+}
 },
 {
 "iso": "2003-10-16",
@@ -673,8 +937,12 @@
 "title": "II Capítulo General Ordinario: elección de las prioras (circular n. 5)",
 "tema": "cg",
 "page": 222,
-"t": {},
-"pg": {}
+"t": {
+"it": "II Capitolo Generale Ordinario: elezione delle priore (circolare n. 5)"
+},
+"pg": {
+"it": 213
+}
 },
 {
 "iso": "2003-11-07",
@@ -683,8 +951,12 @@
 "title": "«Urgido por la justicia y animado por el amor». Las obras de misericordia",
 "tema": "ref",
 "page": 226,
-"t": {},
-"pg": {}
+"t": {
+"it": "«Spinto dalla giustizia e animato dall’amore». Le opere di misericordia"
+},
+"pg": {
+"it": 216
+}
 },
 {
 "iso": "2003-12-24",
@@ -693,8 +965,12 @@
 "title": "II Capítulo General Ordinario: Madres capitulares (circular n. 6)",
 "tema": "cg",
 "page": 231,
-"t": {},
-"pg": {}
+"t": {
+"it": "II Capitolo Generale Ordinario: Madri capitolari (circolare n. 6)"
+},
+"pg": {
+"it": 222
+}
 },
 {
 "iso": "2003-12-24",
@@ -703,8 +979,12 @@
 "title": "La esperanza del mundo nació en Belén",
 "tema": "ref",
 "page": 233,
-"t": {},
-"pg": {}
+"t": {
+"it": "La speranza del mondo è nata a Betlemme"
+},
+"pg": {
+"it": 223
+}
 },
 {
 "iso": "2004-01-08",
@@ -713,8 +993,12 @@
 "title": "La actualidad y la importancia del estudio de santo Tomás",
 "tema": "est",
 "page": 236,
-"t": {},
-"pg": {}
+"t": {
+"it": "Attualità e importanza dello studio di san Tommaso"
+},
+"pg": {
+"it": 226
+}
 },
 {
 "iso": "2004-01-18",
@@ -723,8 +1007,12 @@
 "title": "«María será el lazo que unirá las dos Iglesias». Unidad de los cristianos",
 "tema": "ref",
 "page": 241,
-"t": {},
-"pg": {}
+"t": {
+"it": "«Maria sarà il legame che unirà le due Chiese». Unità dei cristiani"
+},
+"pg": {
+"it": 231
+}
 },
 {
 "iso": "2004-01-23",
@@ -733,8 +1021,12 @@
 "title": "II Capítulo General Ordinario: nombramiento de las capitulares (circular n. 7)",
 "tema": "cg",
 "page": 244,
-"t": {},
-"pg": {}
+"t": {
+"it": "II Capitolo Generale Ordinario: nomina delle capitolari (circolare n. 7)"
+},
+"pg": {
+"it": 234
+}
 },
 {
 "iso": "2004-01-31",
@@ -743,8 +1035,12 @@
 "title": "Consulta sobre las Superioras provinciales",
 "tema": "gob",
 "page": 248,
-"t": {},
-"pg": {}
+"t": {
+"it": "Consultazione sulle Superiore provinciali"
+},
+"pg": {
+"it": 238
+}
 },
 {
 "iso": "2004-02-14",
@@ -753,8 +1049,12 @@
 "title": "II Capítulo General Ordinario: informes (circular n. 8)",
 "tema": "cg",
 "page": 251,
-"t": {},
-"pg": {}
+"t": {
+"it": "II Capitolo Generale Ordinario: relazioni (circolare n. 8)"
+},
+"pg": {
+"it": 241
+}
 },
 {
 "iso": "2004-03-24",
@@ -763,8 +1063,12 @@
 "title": "Proyección de gobierno. Período 2004-2010",
 "tema": "cg",
 "page": 254,
-"t": {},
-"pg": {}
+"t": {
+"it": "Proiezione di governo. Periodo 2004-2010"
+},
+"pg": {
+"it": 244
+}
 },
 {
 "iso": "2004-06-26",
@@ -773,8 +1077,12 @@
 "title": "Agradecimiento a la Tercera Orden",
 "tema": "var",
 "page": 277,
-"t": {},
-"pg": {}
+"t": {
+"it": "Ringraziamento al Terz’Ordine"
+},
+"pg": {
+"it": 266
+}
 },
 {
 "iso": "2004-11-21",
@@ -783,8 +1091,12 @@
 "title": "Sobre las conclusiones del II Capítulo General Ordinario",
 "tema": "cg",
 "page": 281,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sulle conclusioni del II Capitolo Generale Ordinario"
+},
+"pg": {
+"it": 270
+}
 },
 {
 "iso": "2004-11-27",
@@ -793,8 +1105,12 @@
 "title": "Capítulos provinciales 2005",
 "tema": "cp",
 "page": 285,
-"t": {},
-"pg": {}
+"t": {
+"it": "Capitoli provinciali 2005"
+},
+"pg": {
+"it": 273
+}
 },
 {
 "iso": "2004-12-11",
@@ -803,8 +1119,12 @@
 "title": "Año Eucarístico de las Servidoras",
 "tema": "var",
 "page": 288,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anno Eucaristico delle Serve"
+},
+"pg": {
+"it": 277
+}
 },
 {
 "iso": "2005-03-31",
@@ -813,8 +1133,12 @@
 "title": "La Virgen de Luján fundó en Holanda e Islandia",
 "tema": "ref",
 "page": 291,
-"t": {},
-"pg": {}
+"t": {
+"it": "La Vergine di Luján ha fondato in Olanda e in Islanda"
+},
+"pg": {
+"it": 279
+}
 },
 {
 "iso": "2005-07-11",
@@ -823,8 +1147,12 @@
 "title": "Las oraciones de Mutter María de Todos los Santos",
 "tema": "ref",
 "page": 294,
-"t": {},
-"pg": {}
+"t": {
+"it": "Le preghiere di Mutter María de Todos los Santos"
+},
+"pg": {
+"it": 282
+}
 },
 {
 "iso": "2005-08-06",
@@ -833,8 +1161,12 @@
 "title": "Sobre la clausura en los monasterios",
 "tema": "vc",
 "page": 299,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sulla clausura nei monasteri"
+},
+"pg": {
+"it": 287
+}
 },
 {
 "iso": "2005-11-07",
@@ -843,8 +1175,12 @@
 "title": "Año canónico del noviciado",
 "tema": "var",
 "page": 305,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anno canonico del noviziato"
+},
+"pg": {
+"it": 292
+}
 },
 {
 "iso": "2006-06-22",
@@ -853,8 +1189,12 @@
 "title": "Fecha límite para la admisión al noviciado",
 "tema": "gob",
 "page": 308,
-"t": {},
-"pg": {}
+"t": {
+"it": "Data limite per l’ammissione al noviziato"
+},
+"pg": {
+"it": 296
+}
 },
 {
 "iso": "2006-08-02",
@@ -863,8 +1203,12 @@
 "title": "Fiestas de los monasterios",
 "tema": "vc",
 "page": 309,
-"t": {},
-"pg": {}
+"t": {
+"it": "Feste dei monasteri"
+},
+"pg": {
+"it": 297
+}
 },
 {
 "iso": "2007-11-09",
@@ -873,8 +1217,12 @@
 "title": "Por el XX aniversario de fundación de las Servidoras",
 "tema": "gob",
 "page": 315,
-"t": {},
-"pg": {}
+"t": {
+"it": "Per il XX anniversario di fondazione delle Serve"
+},
+"pg": {
+"it": 303
+}
 },
 {
 "iso": "2007-11-21",
@@ -883,8 +1231,12 @@
 "title": "Sobre los Capítulos provinciales",
 "tema": "cp",
 "page": 316,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sui Capitoli provinciali"
+},
+"pg": {
+"it": 304
+}
 },
 {
 "iso": "2008-01-25",
@@ -893,8 +1245,12 @@
 "title": "Reflexiones sobre las conclusiones de la Conferencia General 2007",
 "tema": "conf",
 "page": 320,
-"t": {},
-"pg": {}
+"t": {
+"it": "Riflessioni sulle conclusioni della Conferenza Generale 2007"
+},
+"pg": {
+"it": 308
+}
 },
 {
 "iso": "2008-01-29",
@@ -903,8 +1259,12 @@
 "title": "Para las superioras",
 "tema": "conf",
 "page": 327,
-"t": {},
-"pg": {}
+"t": {
+"it": "Per le superiore"
+},
+"pg": {
+"it": 315
+}
 },
 {
 "iso": "2008-02-02",
@@ -913,8 +1273,12 @@
 "title": "Adoración eucarística por los sacerdotes",
 "tema": "gob",
 "page": 328,
-"t": {},
-"pg": {}
+"t": {
+"it": "Adorazione eucaristica per i sacerdoti"
+},
+"pg": {
+"it": 316
+}
 },
 {
 "iso": "2008-02-28",
@@ -923,8 +1287,12 @@
 "title": "Festejos por el XX aniversario de fundación. Novena de «Buenas noches»",
 "tema": "var",
 "page": 330,
-"t": {},
-"pg": {}
+"t": {
+"it": "Festeggiamenti per il XX anniversario di fondazione. Novena di «Buonanotte»"
+},
+"pg": {
+"it": 318
+}
 },
 {
 "iso": "2008-06-27",
@@ -933,8 +1301,12 @@
 "title": "Modificación del plan de estudios",
 "tema": "est",
 "page": 331,
-"t": {},
-"pg": {}
+"t": {
+"it": "Modifica del piano di studi"
+},
+"pg": {
+"it": 319
+}
 },
 {
 "iso": "2008-09-22",
@@ -943,8 +1315,12 @@
 "title": "Admisión y separación del Instituto",
 "tema": "sec",
 "page": 334,
-"t": {},
-"pg": {}
+"t": {
+"it": "Ammissione e separazione dall’Istituto"
+},
+"pg": {
+"it": 321
+}
 },
 {
 "iso": "2009-05-07",
@@ -953,8 +1329,12 @@
 "title": "Advocaciones de la Virgen",
 "tema": "var",
 "page": 365,
-"t": {},
-"pg": {}
+"t": {
+"it": "Titoli della Vergine"
+},
+"pg": {
+"it": 353
+}
 },
 {
 "iso": "2009-06-09",
@@ -963,8 +1343,12 @@
 "title": "Por el inicio del Año Sacerdotal",
 "tema": "var",
 "page": 366,
-"t": {},
-"pg": {}
+"t": {
+"it": "Per l’inizio dell’Anno Sacerdotale"
+},
+"pg": {
+"it": 354
+}
 },
 {
 "iso": "2009-08-01",
@@ -973,8 +1357,12 @@
 "title": "Pautas para los informes personales",
 "tema": "vc",
 "page": 368,
-"t": {},
-"pg": {}
+"t": {
+"it": "Indicazioni per le relazioni personali"
+},
+"pg": {
+"it": 357
+}
 },
 {
 "iso": "2009-10-09",
@@ -983,8 +1371,12 @@
 "title": "Sobre el uso de Facebook y otras «redes sociales interneticas»",
 "tema": "com",
 "page": 370,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sull’uso di Facebook e di altre «reti sociali» di internet"
+},
+"pg": {
+"it": 358
+}
 },
 {
 "iso": "2010-01-27",
@@ -993,8 +1385,12 @@
 "title": "Renovación de la fórmula de profesión",
 "tema": "gob",
 "page": 376,
-"t": {},
-"pg": {}
+"t": {
+"it": "Rinnovazione della formula di professione"
+},
+"pg": {
+"it": 364
+}
 },
 {
 "iso": "2010-11-01",
@@ -1003,8 +1399,12 @@
 "title": "Sobre los Capítulos provinciales",
 "tema": "cp",
 "page": 376,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sui Capitoli provinciali"
+},
+"pg": {
+"it": 364
+}
 },
 {
 "iso": "2011-03-12",
@@ -1013,8 +1413,12 @@
 "title": "En el XX aniversario de fundación del hogar Divina Providencia",
 "tema": "var",
 "page": 381,
-"t": {},
-"pg": {}
+"t": {
+"it": "Nel XX anniversario di fondazione della casa Divina Provvidenza"
+},
+"pg": {
+"it": 368
+}
 },
 {
 "iso": "2011-03-14",
@@ -1023,8 +1427,12 @@
 "title": "En el XX aniversario de fundación del primer monasterio del Instituto",
 "tema": "vc",
 "page": 384,
-"t": {},
-"pg": {}
+"t": {
+"it": "Nel XX anniversario di fondazione del primo monastero dell’Istituto"
+},
+"pg": {
+"it": 371
+}
 },
 {
 "iso": "2011-05-03",
@@ -1033,8 +1441,12 @@
 "title": "Propuesta de nombrar a la Virgen de Luján patrona del Instituto",
 "tema": "gob",
 "page": 387,
-"t": {},
-"pg": {}
+"t": {
+"it": "Proposta di nominare la Vergine di Luján patrona dell’Istituto"
+},
+"pg": {
+"it": 373
+}
 },
 {
 "iso": "2011-08-26",
@@ -1043,8 +1455,12 @@
 "title": "Traslado del Estudiantado internacional a Tuscania",
 "tema": "var",
 "page": 396,
-"t": {},
-"pg": {}
+"t": {
+"it": "Trasferimento dello Studentato internazionale a Tuscania"
+},
+"pg": {
+"it": 383
+}
 },
 {
 "iso": "2011-09-15",
@@ -1053,8 +1469,12 @@
 "title": "Por las intenciones de oración de los monasterios",
 "tema": "vc",
 "page": 399,
-"t": {},
-"pg": {}
+"t": {
+"it": "Per le intenzioni di preghiera dei monasteri"
+},
+"pg": {
+"it": 386
+}
 },
 {
 "iso": "2011-10-15",
@@ -1063,8 +1483,12 @@
 "title": "Sobre el escrito del P. Buela acerca de la alusión a santa Teresa en la Regla monástica",
 "tema": "vc",
 "page": 410,
-"t": {},
-"pg": {}
+"t": {
+"it": "Sullo scritto del P. Buela circa l’allusione a santa Teresa nella Regola monastica"
+},
+"pg": {
+"it": 395
+}
 },
 {
 "iso": "2011-12-19",
@@ -1073,8 +1497,12 @@
 "title": "La Virgen de Luján, patrona del Instituto: aprobación y decreto",
 "tema": "gob",
 "page": 411,
-"t": {},
-"pg": {}
+"t": {
+"it": "La Vergine di Luján, patrona dell’Istituto: approvazione e decreto"
+},
+"pg": {
+"it": 396
+}
 },
 {
 "iso": "2012-01-20",
@@ -1083,8 +1511,12 @@
 "title": "Colaboración con el Proyecto cultural «Cornelio Fabro»",
 "tema": "var",
 "page": 417,
-"t": {},
-"pg": {}
+"t": {
+"it": "Collaborazione con il Progetto culturale «Cornelio Fabro»"
+},
+"pg": {
+"it": 402
+}
 },
 {
 "iso": "2012-01-28",
@@ -1093,8 +1525,12 @@
 "title": "Instructivo para los Consejos provinciales",
 "tema": "gob",
 "page": 418,
-"t": {},
-"pg": {}
+"t": {
+"it": "Istruzione per i Consigli provinciali"
+},
+"pg": {
+"it": 403
+}
 },
 {
 "iso": "2012-02-20",
@@ -1103,8 +1539,12 @@
 "title": "Juan Pablo II, patrono secundario principal del Instituto",
 "tema": "gob",
 "page": 420,
-"t": {},
-"pg": {}
+"t": {
+"it": "Giovanni Paolo II, patrono secondario principale dell’Istituto"
+},
+"pg": {
+"it": 405
+}
 },
 {
 "iso": "2012-03-19",
@@ -1113,8 +1553,12 @@
 "title": "Fiesta de san José",
 "tema": "var",
 "page": 426,
-"t": {},
-"pg": {}
+"t": {
+"it": "Festa di san Giuseppe"
+},
+"pg": {
+"it": 410
+}
 },
 {
 "iso": "2012-04-09",
@@ -1123,8 +1567,12 @@
 "title": "Vida eremítica «ad experimentum»",
 "tema": "vc",
 "page": 427,
-"t": {},
-"pg": {}
+"t": {
+"it": "Vita eremitica «ad experimentum»"
+},
+"pg": {
+"it": 412
+}
 },
 {
 "iso": "2012-05-08",
@@ -1133,8 +1581,12 @@
 "title": "Por la solemnidad de la Virgen de Luján",
 "tema": "var",
 "page": 428,
-"t": {},
-"pg": {}
+"t": {
+"it": "Per la solennità della Vergine di Luján"
+},
+"pg": {
+"it": 413
+}
 },
 {
 "iso": "2012-05-31",
@@ -1143,8 +1595,12 @@
 "title": "Por el Año de la fe",
 "tema": "var",
 "page": 430,
-"t": {},
-"pg": {}
+"t": {
+"it": "Per l’Anno della fede"
+},
+"pg": {
+"it": 415
+}
 },
 {
 "iso": "2012-06-01",
@@ -1153,8 +1609,12 @@
 "title": "Proyecto educativo del Bachillerato humanista",
 "tema": "var",
 "page": 433,
-"t": {},
-"pg": {}
+"t": {
+"it": "Progetto educativo del Liceo umanistico"
+},
+"pg": {
+"it": 417
+}
 },
 {
 "iso": "2012-06-30",
@@ -1163,8 +1623,12 @@
 "title": "Espíritu de familia",
 "tema": "var",
 "page": 434,
-"t": {},
-"pg": {}
+"t": {
+"it": "Spirito di famiglia"
+},
+"pg": {
+"it": 419
+}
 },
 {
 "iso": "2012-09-21",
@@ -1173,8 +1637,12 @@
 "title": "Propuestas para el Año de la fe",
 "tema": "var",
 "page": 436,
-"t": {},
-"pg": {}
+"t": {
+"it": "Proposte per l’Anno della fede"
+},
+"pg": {
+"it": 420
+}
 },
 {
 "iso": "2012-12-12",
@@ -1183,8 +1651,12 @@
 "title": "Día de oración por la paz",
 "tema": "var",
 "page": 438,
-"t": {},
-"pg": {}
+"t": {
+"it": "Giornata di preghiera per la pace"
+},
+"pg": {
+"it": 422
+}
 },
 {
 "iso": "2012-12-26",
@@ -1193,8 +1665,12 @@
 "title": "Directorio de Tercera Orden",
 "tema": "gob",
 "page": 439,
-"t": {},
-"pg": {}
+"t": {
+"it": "Direttorio del Terz’Ordine"
+},
+"pg": {
+"it": 423
+}
 },
 {
 "iso": "2013-02-04",
@@ -1203,8 +1679,12 @@
 "title": "Proyecto «Sedes Sapientiae»",
 "tema": "gob",
 "page": 441,
-"t": {},
-"pg": {}
+"t": {
+"it": "Progetto «Sedes Sapientiae»"
+},
+"pg": {
+"it": 425
+}
 },
 {
 "iso": "2013-02-11",
@@ -1213,8 +1693,12 @@
 "title": "Lineamientos para el trabajo con menores",
 "tema": "gob",
 "page": 441,
-"t": {},
-"pg": {}
+"t": {
+"it": "Linee guida per il lavoro con i minori"
+},
+"pg": {
+"it": 425
+}
 },
 {
 "iso": "2013-03-18",
@@ -1223,8 +1707,12 @@
 "title": "XXV aniversario de fundación del Instituto",
 "tema": "var",
 "page": 442,
-"t": {},
-"pg": {}
+"t": {
+"it": "XXV anniversario di fondazione dell’Istituto"
+},
+"pg": {
+"it": 426
+}
 },
 {
 "iso": "2013-03-18",
@@ -1233,8 +1721,12 @@
 "title": "El libro «San José y las Servidoras»",
 "tema": "var",
 "page": 445,
-"t": {},
-"pg": {}
+"t": {
+"it": "Il libro «San Giuseppe e le Serve»"
+},
+"pg": {
+"it": 429
+}
 },
 {
 "iso": "2013-03-21",
@@ -1243,8 +1735,12 @@
 "title": "Carta de Su Santidad Francisco",
 "tema": "var",
 "page": 446,
-"t": {},
-"pg": {}
+"t": {
+"it": "Lettera di Sua Santità Francesco"
+},
+"pg": {
+"it": 430
+}
 },
 {
 "iso": "2013-04-26",
@@ -1253,8 +1749,12 @@
 "title": "Permisos de salida de los monasterios",
 "tema": "vc",
 "page": 448,
-"t": {},
-"pg": {}
+"t": {
+"it": "Permessi di uscita dai monasteri"
+},
+"pg": {
+"it": 432
+}
 },
 {
 "iso": "2013-05-21",
@@ -1263,8 +1763,12 @@
 "title": "Adoración eucarística en unión con el Santo Padre",
 "tema": "var",
 "page": 451,
-"t": {},
-"pg": {}
+"t": {
+"it": "Adorazione eucaristica in unione con il Santo Padre"
+},
+"pg": {
+"it": 435
+}
 },
 {
 "iso": "2013-05-28",
@@ -1273,8 +1777,12 @@
 "title": "Los Cánticos evangélicos en latín según la Neovulgata",
 "tema": "var",
 "page": 452,
-"t": {},
-"pg": {}
+"t": {
+"it": "I Cantici evangelici in latino secondo la Neovolgata"
+},
+"pg": {
+"it": 436
+}
 },
 {
 "iso": "2013-08-26",
@@ -1283,8 +1791,12 @@
 "title": "Día de oración por la paz en Siria y Egipto",
 "tema": "var",
 "page": 453,
-"t": {},
-"pg": {}
+"t": {
+"it": "Giornata di preghiera per la pace in Siria ed Egitto"
+},
+"pg": {
+"it": 437
+}
 },
 {
 "iso": "2013-10-11",
@@ -1293,8 +1805,12 @@
 "title": "Voto de perenne gratitud a san José",
 "tema": "var",
 "page": 455,
-"t": {},
-"pg": {}
+"t": {
+"it": "Voto di perenne gratitudine a san Giuseppe"
+},
+"pg": {
+"it": 438
+}
 },
 {
 "iso": "2013-10-23",
@@ -1303,8 +1819,12 @@
 "title": "Reunión de formadoras de junio de 2014",
 "tema": "gob",
 "page": 458,
-"t": {},
-"pg": {}
+"t": {
+"it": "Riunione delle formatrici del giugno 2014"
+},
+"pg": {
+"it": 442
+}
 },
 {
 "iso": "2014-01-20",
@@ -1313,8 +1833,12 @@
 "title": "Aniversario de Mons. Erba",
 "tema": "var",
 "page": 461,
-"t": {},
-"pg": {}
+"t": {
+"it": "Anniversario di Mons. Erba"
+},
+"pg": {
+"it": 444
+}
 },
 {
 "iso": "2014-01-29",
@@ -1323,8 +1847,12 @@
 "title": "Voluntariado",
 "tema": "var",
 "page": 463,
-"t": {},
-"pg": {}
+"t": {
+"it": "Volontariato"
+},
+"pg": {
+"it": 446
+}
 },
 {
 "iso": "2014-02-08",
@@ -1333,8 +1861,12 @@
 "title": "El «convivium»",
 "tema": "var",
 "page": 478,
-"t": {},
-"pg": {}
+"t": {
+"it": "Il «convivium»"
+},
+"pg": {
+"it": 460
+}
 },
 {
 "iso": "2014-03-10",
@@ -1343,8 +1875,12 @@
 "title": "Fiesta de san José y traslado de la Procura",
 "tema": "var",
 "page": 479,
-"t": {},
-"pg": {}
+"t": {
+"it": "Festa di san Giuseppe e trasferimento della Procura"
+},
+"pg": {
+"it": 462
+}
 },
 {
 "iso": "2014-03-12",
@@ -1353,8 +1889,12 @@
 "title": "Reunión de formadoras",
 "tema": "gob",
 "page": 481,
-"t": {},
-"pg": {}
+"t": {
+"it": "Riunione delle formatrici"
+},
+"pg": {
+"it": 464
+}
 },
 {
 "iso": "2014-04-10",
@@ -1363,8 +1903,12 @@
 "title": "Para las Obras de misericordia",
 "tema": "var",
 "page": 482,
-"t": {},
-"pg": {}
+"t": {
+"it": "Per le Opere di misericordia"
+},
+"pg": {
+"it": 465
+}
 },
 {
 "iso": "2014-05-31",
@@ -1373,8 +1917,12 @@
 "title": "Indulgencia plenaria para el Instituto",
 "tema": "var",
 "page": 483,
-"t": {},
-"pg": {}
+"t": {
+"it": "Indulgenza plenaria per l’Istituto"
+},
+"pg": {
+"it": 466
+}
 }
 ]
 },

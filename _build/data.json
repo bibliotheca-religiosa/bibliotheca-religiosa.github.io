@@ -26205,22 +26205,28 @@
      "orig": "es",
      "type": "cartas",
      "slug": {
-      "es": "cartas-circulares-anima-christi"
+      "es": "cartas-circulares-anima-christi",
+      "it": "lettere-circolari-anima-christi"
      },
      "title": {
-      "es": "Cartas circulares de la M. María de Anima Christi"
+      "es": "Cartas circulares de la M. María de Anima Christi",
+      "it": "Lettere circolari della M. María de Anima Christi"
      },
      "subtitle": {
-      "es": "Superiora General · 1998–2014"
+      "es": "Superiora General · 1998–2014",
+      "it": "Superiora Generale · 1998–2014"
      },
      "pdf": {
-      "es": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-ES.pdf"
+      "es": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-ES.pdf",
+      "it": "documenta/pdf/Lettere-circolari-M-Maria-de-Anima-Christi-1998-2014-IT.pdf"
      },
      "pages": {
-      "es": 488
+      "es": 483,
+      "it": 470
      },
      "cover": {
-      "es": "documenta/img/cartas-circulares-anima-christi-es.jpg"
+      "es": "documenta/img/cartas-circulares-anima-christi-es.jpg",
+      "it": "documenta/img/cartas-circulares-anima-christi-it.jpg"
      },
      "toc": {
       "es": [
@@ -26292,10 +26298,81 @@
         "",
         "2014"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "1998"
+       ],
+       [
+        "",
+        "1999"
+       ],
+       [
+        "",
+        "2000"
+       ],
+       [
+        "",
+        "2001"
+       ],
+       [
+        "",
+        "2002"
+       ],
+       [
+        "",
+        "2003"
+       ],
+       [
+        "",
+        "2004"
+       ],
+       [
+        "",
+        "2005"
+       ],
+       [
+        "",
+        "2006"
+       ],
+       [
+        "",
+        "2007"
+       ],
+       [
+        "",
+        "2008"
+       ],
+       [
+        "",
+        "2009"
+       ],
+       [
+        "",
+        "2010"
+       ],
+       [
+        "",
+        "2011"
+       ],
+       [
+        "",
+        "2012"
+       ],
+       [
+        "",
+        "2013"
+       ],
+       [
+        "",
+        "2014"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En base a una consulta que me hicieran, me pareció importante clarificar un punto sobre el traslado de una hermana de un monasterio a otro, como también dar algunos criterios acerca de los pedidos de permiso para salir de la clausura."
+      "es": "En base a una consulta que me hicieran, me pareció importante clarificar un punto sobre el traslado de una hermana de un monasterio a otro, como también dar algunos criterios acerca de los pedidos de permiso para salir de la clausura.",
+      "it": "in seguito a una consultazione che mi è stata fatta, mi è parso importante chiarire un punto sul trasferimento di una sorella da un monastero all’altro, come pure dare alcuni criteri circa le richieste di permesso per uscire dalla clausura."
      },
      "year": {
       "first": "1998-2014",
