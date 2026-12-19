@@ -10322,7 +10322,7 @@
       "fr": 34,
       "en": 34,
       "de": 35,
-      "uk": "34",
+      "uk": "36",
       "ar": "32"
      },
      "cover": {
@@ -10674,10 +10674,6 @@
        "dir": "iure/hojas/for-interne-et-for-externe/de",
        "n": 33
       },
-      "uk": {
-       "dir": "iure/hojas/for-interne-et-for-externe/uk",
-       "n": 32
-      },
       "es": {
        "dir": "iure/hojas/for-interne-et-for-externe/es",
        "n": 34
@@ -10685,6 +10681,10 @@
       "ar": {
        "dir": "iure/hojas/for-interne-et-for-externe/ar",
        "n": 30
+      },
+      "uk": {
+       "dir": "iure/hojas/for-interne-et-for-externe/uk",
+       "n": 34
       }
      }
     },
