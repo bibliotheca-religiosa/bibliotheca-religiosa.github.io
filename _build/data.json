@@ -607,42 +607,48 @@
       "it": "la-vita-consacrata-traccia-della-trinita",
       "fr": "la-vie-consacree-trace-de-la-trinite",
       "en": "consecrated-life-trace-of-the-trinity",
-      "de": "das-geweihte-leben-spur-der-dreifaltigkeit"
+      "de": "das-geweihte-leben-spur-der-dreifaltigkeit",
+      "uk": "bohoposviachene-zhyttia-slid-triitsi"
      },
      "title": {
       "es": "La vida consagrada como huella de la Trinidad en la historia",
       "it": "La vita consacrata come traccia della Trinità nella storia",
       "fr": "La vie consacrée, trace de la Trinité dans l’histoire",
       "en": "Consecrated Life as a Trace of the Trinity in History",
-      "de": "Das geweihte Leben als Spur der Dreifaltigkeit in der Geschichte"
+      "de": "Das geweihte Leben als Spur der Dreifaltigkeit in der Geschichte",
+      "uk": "Богопосвячене життя як слід Трійці в історії"
      },
      "subtitle": {
       "es": "Versión provisional (diciembre de 2026)",
       "it": "Versione provvisoria (dicembre 2026)",
       "fr": "Version provisoire (décembre 2026)",
       "en": "Provisional version (December 2026)",
-      "de": "Vorläufige Fassung (Dezember 2026)"
+      "de": "Vorläufige Fassung (Dezember 2026)",
+      "uk": "Попередня версія (грудень 2026)"
      },
      "pdf": {
       "es": "opuscula/pdf/La-vida-consagrada-huella-de-la-Trinidad-ES-provisional.pdf",
       "it": "opuscula/pdf/La-vita-consacrata-traccia-della-Trinita-IT-provvisoria.pdf",
       "fr": "opuscula/pdf/La-vie-consacree-trace-de-la-Trinite-FR-provisoire.pdf",
       "en": "opuscula/pdf/Consecrated-Life-Trace-of-the-Trinity-EN-provisional.pdf",
-      "de": "opuscula/pdf/Das-geweihte-Leben-Spur-der-Dreifaltigkeit-DE-vorlaeufig.pdf"
+      "de": "opuscula/pdf/Das-geweihte-Leben-Spur-der-Dreifaltigkeit-DE-vorlaeufig.pdf",
+      "uk": "opuscula/pdf/Bohoposviachene-zhyttia-slid-Triitsi-UK-poperednia.pdf"
      },
      "pages": {
       "es": 111,
       "it": 111,
       "fr": 111,
       "en": 111,
-      "de": 115
+      "de": 115,
+      "uk": 111
      },
      "cover": {
       "es": "opuscula/img/iii-es.jpg",
       "it": "opuscula/img/iii-it.jpg",
       "fr": "opuscula/img/iii-fr.jpg",
       "en": "opuscula/img/iii-en.jpg",
-      "de": "opuscula/img/iii-de.jpg"
+      "de": "opuscula/img/iii-de.jpg",
+      "uk": "opuscula/img/iii-uk.jpg"
      },
      "toc": {
       "es": [
@@ -1034,6 +1040,84 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "1",
+        "Дані про спад"
+       ],
+       [
+        "2",
+        "Причини за Де Паолісом"
+       ],
+       [
+        "3",
+        "Про що вже попереджала Vita consecrata"
+       ],
+       [
+        "4",
+        "Боже походження і логіка втілення"
+       ],
+       [
+        "5",
+        "Тринітарний вимір порад"
+       ],
+       [
+        "6",
+        "Дві тисячі років слідів"
+       ],
+       [
+        "7",
+        "Оновлювати — значить повертатися до джерел"
+       ],
+       [
+        "8",
+        "Вірність і плідність"
+       ],
+       [
+        "9",
+        "Природа, церковність і місія"
+       ],
+       [
+        "10",
+        "Стан досконалості за святим Томою"
+       ],
+       [
+        "11",
+        "Сприяння покликанням"
+       ],
+       [
+        "12",
+        "Етапи чернечого життя"
+       ],
+       [
+        "13",
+        "Розпізнавати знаки часу"
+       ],
+       [
+        "14",
+        "Чистота перед гедонізмом"
+       ],
+       [
+        "15",
+        "Убогість перед матеріалізмом і багатством"
+       ],
+       [
+        "16",
+        "Послух перед кризою влади і свободи"
+       ],
+       [
+        "17",
+        "Жити кожною обітницею на кожному етапі"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
       ]
      },
      "excerpt": {
@@ -1041,7 +1125,8 @@
       "it": "Nel 1996 Giovanni Paolo II scrisse che la vita consacrata «diventa una delle tracce concrete che la Trinità lascia nella storia, perché gli uomini possano avvertire il fascino e la nostalgia della bellezza divina» (VC 20). Trent’anni dopo, chi guarda la vita religiosa in Europa vede anzitutto che diminuisce. Questo libro si chiede come possa continuare a essere traccia della Trinità una forma di vita che sembra scomparire, e che cosa debba fare per esserlo.",
       "fr": "En 1996, Jean-Paul II écrivait que la vie consacrée « devient l’une des traces perceptibles laissées par la Trinité dans l’histoire, pour que les hommes puissent découvrir l’attrait et la nostalgie de la beauté divine » (VC 20). Trente ans plus tard, celui qui regarde la vie religieuse en Europe constate avant tout qu’elle diminue. Ce livre se demande comment une forme de vie qui semble disparaître peut rester une trace de la Trinité, et ce qu’elle doit faire pour l’être.",
       "en": "In 1996 John Paul II wrote that consecrated life “becomes one of the tangible seals which the Trinity impresses upon history, so that people can discover the attraction of divine beauty and long for it” (VC 20). Thirty years later, anyone who looks at religious life in Europe sees, above all, that it is declining. This book asks how a form of life that seems to be disappearing can remain a trace of the Trinity, and what it must do to be one.",
-      "de": "1996 schrieb Johannes Paul II., das geweihte Leben werde „zu einer der greifbaren Spuren, welche die Dreifaltigkeit in der Geschichte hinterlässt, damit die Menschen die Anziehungskraft der göttlichen Schönheit und die Sehnsucht nach ihr entdecken können“ (VC 20). Dreißig Jahre später sieht, wer auf das Ordensleben in Europa blickt, vor allem, dass es abnimmt. Dieses Buch fragt, wie eine Lebensform, die zu verschwinden scheint, Spur der Dreifaltigkeit bleiben kann und was sie tun muss, um es zu sein."
+      "de": "1996 schrieb Johannes Paul II., das geweihte Leben werde „zu einer der greifbaren Spuren, welche die Dreifaltigkeit in der Geschichte hinterlässt, damit die Menschen die Anziehungskraft der göttlichen Schönheit und die Sehnsucht nach ihr entdecken können“ (VC 20). Dreißig Jahre später sieht, wer auf das Ordensleben in Europa blickt, vor allem, dass es abnimmt. Dieses Buch fragt, wie eine Lebensform, die zu verschwinden scheint, Spur der Dreifaltigkeit bleiben kann und was sie tun muss, um es zu sein.",
+      "uk": "1996 року Іван Павло II писав, що богопосвячене життя «стає одним із конкретних слідів, які Трійця залишає в історії, щоб люди могли відкрити принадність Божественної краси і тугу за нею» (VC 20). Через тридцять років той, хто дивиться на чернече життя в Європі, бачить передусім, що воно зменшується. Ця книжка ставить питання, як може й далі бути слідом Трійці форма життя, що, здається, зникає, і що вона має робити, щоб ним бути."
      },
      "motto": {
       "x": "Instaurare omnia in Christo",
@@ -1066,6 +1151,10 @@
       },
       "es": {
        "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/es",
+       "n": 109
+      },
+      "uk": {
+       "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/uk",
        "n": 109
       }
      },
