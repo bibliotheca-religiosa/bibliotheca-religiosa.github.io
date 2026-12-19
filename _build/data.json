@@ -16385,7 +16385,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -16394,42 +16395,48 @@
       "it": "direttorio-direzione-spirituale",
       "fr": "directoire-direction-spirituelle",
       "en": "directory-spiritual-direction",
-      "de": "direktorium-geistliche-begleitung"
+      "de": "direktorium-geistliche-begleitung",
+      "uk": "dyrektorii-dukhovnoho-provodu"
      },
      "title": {
       "es": "Directorio de Dirección Espiritual",
       "it": "Direttorio di Direzione Spirituale",
       "fr": "Directoire de Direction spirituelle",
       "en": "Directory of Spiritual Direction",
-      "de": "Direktorium der geistlichen Begleitung"
+      "de": "Direktorium der geistlichen Begleitung",
+      "uk": "Директорій духовного проводу"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Direccion-Espiritual-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Direzione-Spirituale-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-Direction-Spirituelle-FR.pdf",
       "en": "documenta/pdf/Directory-of-Spiritual-Direction-EN.pdf",
-      "de": "documenta/pdf/Direktorium-der-geistlichen-Begleitung-DE.pdf"
+      "de": "documenta/pdf/Direktorium-der-geistlichen-Begleitung-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-dukhovnoho-provodu-UK.pdf"
      },
      "pages": {
       "es": 30,
       "it": 30,
       "fr": 31,
       "en": 30,
-      "de": 33
+      "de": 33,
+      "uk": 30
      },
      "cover": {
       "es": "documenta/img/directorio-direccion-espiritual-es.jpg",
       "it": "documenta/img/directorio-direccion-espiritual-it.jpg",
       "fr": "documenta/img/directorio-direccion-espiritual-fr.jpg",
       "en": "documenta/img/directorio-direccion-espiritual-en.jpg",
-      "de": "documenta/img/directorio-direccion-espiritual-de.jpg"
+      "de": "documenta/img/directorio-direccion-espiritual-de.jpg",
+      "uk": "documenta/img/directorio-direccion-espiritual-uk.jpg"
      },
      "toc": {
       "es": [
@@ -16541,6 +16548,28 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Основа і богословська природа духовного проводу"
+       ],
+       [
+        "",
+        "2. Спосіб здійснювати духовний провід"
+       ],
+       [
+        "",
+        "3. Предмет духовного проводу"
+       ],
+       [
+        "",
+        "Завершення"
+       ]
       ]
      },
      "excerpt": {
@@ -16548,7 +16577,8 @@
       "it": "È sempre stata consuetudine nella Chiesa crescere all’ombra degli Apostoli, dei padri del deserto, dei santi, degli uomini spirituali. Non meno nel nostro tempo la Chiesa raccomanda la pratica della direzione spirituale.",
       "fr": "L’Église a toujours eu coutume de grandir à l’ombre des Apôtres, des pères du désert, des saints, des hommes spirituels. Notre temps ne fait pas exception : l’Église recommande la pratique de la direction spirituelle.",
       "en": "It has always been the custom in the Church to grow in the shadow of the Apostles, of the Desert Fathers, of the saints, of spiritual men. In our time no less, the Church recommends the practice of spiritual direction.",
-      "de": "Es war in der Kirche immer Brauch, im Schatten der Apostel, der Wüstenväter, der Heiligen, der geistlichen Menschen heranzuwachsen. Nicht weniger empfiehlt die Kirche in unserer Zeit die Übung der geistlichen Begleitung."
+      "de": "Es war in der Kirche immer Brauch, im Schatten der Apostel, der Wüstenväter, der Heiligen, der geistlichen Menschen heranzuwachsen. Nicht weniger empfiehlt die Kirche in unserer Zeit die Übung der geistlichen Begleitung.",
+      "uk": "У Церкві завжди був звичай зростати в тіні Апостолів, отців пустелі, святих, духовних мужів. Не менше і в наш час Церква рекомендує практику духовного проводу."
      },
      "year": {
       "first": 2016,
@@ -25889,7 +25919,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "otros",
@@ -25898,42 +25929,48 @@
       "it": "istruzione-consigli-provinciali",
       "fr": "instruction-conseils-provinciaux",
       "en": "instruction-provincial-councils",
-      "de": "instruktion-provinzraete"
+      "de": "instruktion-provinzraete",
+      "uk": "instruktsiia-provintsiini-rady"
      },
      "title": {
       "es": "Instrucción sobre los Consejos Provinciales",
       "it": "Istruzione sui Consigli Provinciali",
       "fr": "Instruction sur les Conseils provinciaux",
       "en": "Instruction on the Provincial Councils",
-      "de": "Instruktion über die Provinzräte"
+      "de": "Instruktion über die Provinzräte",
+      "uk": "Інструкція про Провінційні ради"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-los-Consejos-Provinciales-ES.pdf",
       "it": "documenta/pdf/Istruzione-sui-Consigli-Provinciali-IT.pdf",
       "fr": "documenta/pdf/Instruction-sur-les-Conseils-provinciaux-FR.pdf",
       "en": "documenta/pdf/Instruction-on-the-Provincial-Councils-EN.pdf",
-      "de": "documenta/pdf/Instruktion-ueber-die-Provinzraete-DE.pdf"
+      "de": "documenta/pdf/Instruktion-ueber-die-Provinzraete-DE.pdf",
+      "uk": "documenta/pdf/Instruktsiia-pro-provintsiini-rady-UK.pdf"
      },
      "pages": {
       "es": 34,
       "it": 33,
       "fr": 34,
       "en": 34,
-      "de": 34
+      "de": 34,
+      "uk": 32
      },
      "cover": {
       "es": "documenta/img/instruccion-consejos-provinciales-es.jpg",
       "it": "documenta/img/instruccion-consejos-provinciales-it.jpg",
       "fr": "documenta/img/instruccion-consejos-provinciales-fr.jpg",
       "en": "documenta/img/instruccion-consejos-provinciales-en.jpg",
-      "de": "documenta/img/instruccion-consejos-provinciales-de.jpg"
+      "de": "documenta/img/instruccion-consejos-provinciales-de.jpg",
+      "uk": "documenta/img/instruccion-consejos-provinciales-uk.jpg"
      },
      "toc": {
       "es": [
@@ -26069,6 +26106,32 @@
         "",
         "Anhang: besondere schwierigkeiten"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Провінційна рада в ккп"
+       ],
+       [
+        "",
+        "2. Провінційна рада в конституціях і директоріях сссм"
+       ],
+       [
+        "",
+        "3. Провінційні радниці"
+       ],
+       [
+        "",
+        "4. Засідання провінційної ради"
+       ],
+       [
+        "",
+        "Додаток: особливі труднощі"
+       ]
       ]
      },
      "excerpt": {
@@ -26076,7 +26139,8 @@
       "it": "L’esercizio del governo nella vita religiosa è un ufficio sacro, poiché è diretto principalmente ed eminentemente alla santificazione dei religiosi che compongono una comunità. Spetta in modo particolare al Superiore religioso, mediante l’esercizio del suo governo – contando sulla collaborazione dei sudditi –, garantire che si viva la vita religiosa secondo il carisma e la modalità propria dell’istituto nel quale i religiosi hanno donato la loro vita con il sublime fine di raggiungere la perfezione della carità. Per questo il governo di un istituto ha dimensioni trascendenti, poiché da una buona, corretta ed efficace esecuzione del governo da parte dei superiori dipende in gran misura la vitalità dell’istituto stesso, il cui fine principale è la santificazione dei suoi membri.",
       "fr": "L’exercice du gouvernement dans la vie religieuse est un office sacré, car il est ordonné principalement et éminemment à la sanctification des religieux qui composent une communauté. Il revient de manière particulière au Supérieur religieux, par l’exercice de son gouvernement – avec la collaboration de ses sujets –, de garantir que la vie religieuse soit vécue selon le charisme et la manière propre de l’institut dans lequel les religieux ont donné leur vie dans le but sublime d’atteindre la perfection de la charité. C’est pourquoi le gouvernement d’un institut a des dimensions transcendantes, car de l’exercice bon, correct et efficace du gouvernement par les supérieurs dépend dans une large mesure la vitalité de l’institut lui-même, dont la fin principale est la sanctification de ses membres.",
       "en": "The exercise of government in religious life is a sacred office, because it is ordered principally and eminently to the sanctification of the religious who make up a community. It belongs in a particular way to the religious Superior, through the exercise of his government – with the collaboration of his subjects –, to ensure that religious life is lived according to the charism and the proper way of the institute in which the religious have given their lives for the sublime purpose of attaining the perfection of charity. For this reason the government of an institute has transcendent dimensions, since the vitality of the institute itself, whose main end is the sanctification of its members, depends to a great extent on the good, correct and effective exercise of government by the superiors.",
-      "de": "Die Ausübung der Leitung im Ordensleben ist ein heiliges Amt, denn sie ist hauptsächlich und vorzüglich auf die Heiligung der Ordensleute hingeordnet, die eine Gemeinschaft bilden. In besonderer Weise kommt es dem Ordensoberen zu, durch die Ausübung seiner Leitung – unter Mitwirkung seiner Untergebenen – zu gewährleisten, dass das Ordensleben gemäß dem Charisma und der eigenen Art des Instituts gelebt wird, in dem die Ordensleute ihr Leben hingegeben haben mit dem erhabenen Ziel, die Vollkommenheit der Liebe zu erlangen. Deshalb hat die Leitung eines Instituts transzendente Dimensionen, denn von der guten, richtigen und wirksamen Ausübung der Leitung durch die Oberen hängt in hohem Maß die Lebenskraft des Instituts selbst ab, dessen Hauptzweck die Heiligung seiner Mitglieder ist."
+      "de": "Die Ausübung der Leitung im Ordensleben ist ein heiliges Amt, denn sie ist hauptsächlich und vorzüglich auf die Heiligung der Ordensleute hingeordnet, die eine Gemeinschaft bilden. In besonderer Weise kommt es dem Ordensoberen zu, durch die Ausübung seiner Leitung – unter Mitwirkung seiner Untergebenen – zu gewährleisten, dass das Ordensleben gemäß dem Charisma und der eigenen Art des Instituts gelebt wird, in dem die Ordensleute ihr Leben hingegeben haben mit dem erhabenen Ziel, die Vollkommenheit der Liebe zu erlangen. Deshalb hat die Leitung eines Instituts transzendente Dimensionen, denn von der guten, richtigen und wirksamen Ausübung der Leitung durch die Oberen hängt in hohem Maß die Lebenskraft des Instituts selbst ab, dessen Hauptzweck die Heiligung seiner Mitglieder ist.",
+      "uk": "Здійснення управління в чернечому житті — священний уряд, бо воно спрямоване головним чином і передусім на освячення ченців, які складають спільноту. Саме чернечому Настоятелеві особливим чином належить через здійснення свого управління — за співпраці своїх підлеглих — забезпечувати, щоб чернечим життям жили згідно з харизмою і власним способом інституту, в якому ченці віддали своє життя з високою метою досягти досконалості любові. Тому управління інститутом має трансцендентні виміри, бо від доброго, правильного і дієвого здійснення управління настоятелями значною мірою залежить життєвість самого інституту, головна мета якого — освячення його членів."
      },
      "year": {
       "first": 2016,
