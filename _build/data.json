@@ -5499,7 +5499,8 @@
       "it": "la-continuita-della-vita-monastica",
       "en": "the-continuity-of-monastic-life",
       "de": "die-kontinuitaet-des-monastischen-lebens",
-      "uk": "tiahlist-monashoho-zhyttia"
+      "uk": "tiahlist-monashoho-zhyttia",
+      "ar": "istimrariyyat-al-hayat-al-rahbaniyya"
      },
      "title": {
       "fr": "La continuité de la vie monastique en Europe",
@@ -5507,7 +5508,8 @@
       "it": "La continuità della vita monastica in Europa",
       "en": "The Continuity of Monastic Life in Europe",
       "de": "Die Kontinuität des monastischen Lebens in Europa",
-      "uk": "Тяглість монашого життя в Європі"
+      "uk": "Тяглість монашого життя в Європі",
+      "ar": "استمراريّة الحياة الرهبانيّة في أوروبا"
      },
      "subtitle": {
       "fr": "Cohabitation de communautés de charismes différents en contexte de diminution des vocations",
@@ -5515,7 +5517,8 @@
       "it": "Coabitazione di comunità di carismi diversi in un contesto di diminuzione delle vocazioni",
       "en": "Cohabitation of Communities with Different Charisms amid Declining Vocations",
       "de": "Das Zusammenleben von Gemeinschaften unterschiedlicher Charismen in Zeiten abnehmender Berufungen",
-      "uk": "Співжиття спільнот з різними харизмами в умовах зменшення покликань"
+      "uk": "Співжиття спільнот з різними харизмами в умовах зменшення покликань",
+      "ar": "عيش جماعات من مواهب مختلفة معًا في سياق تراجع الدعوات"
      },
      "pdf": {
       "fr": "opuscula/pdf/La-continuite-de-la-vie-monastique-FR.pdf",
@@ -5523,7 +5526,8 @@
       "it": "opuscula/pdf/La-continuita-della-vita-monastica-IT.pdf",
       "en": "opuscula/pdf/The-Continuity-of-Monastic-Life-EN.pdf",
       "de": "opuscula/pdf/Die-Kontinuitaet-des-monastischen-Lebens-DE.pdf",
-      "uk": "opuscula/pdf/Tiahlist-monashoho-zhyttia-UK.pdf"
+      "uk": "opuscula/pdf/Tiahlist-monashoho-zhyttia-UK.pdf",
+      "ar": "opuscula/pdf/Istimrariyyat-al-hayat-al-rahbaniyya-AR.pdf"
      },
      "pages": {
       "fr": 35,
@@ -5531,7 +5535,8 @@
       "it": 35,
       "en": 35,
       "de": 35,
-      "uk": 35
+      "uk": 35,
+      "ar": 27
      },
      "cover": {
       "fr": "opuscula/img/xi-fr.jpg",
@@ -5539,7 +5544,8 @@
       "it": "opuscula/img/xi-it.jpg",
       "en": "opuscula/img/xi-en.jpg",
       "de": "opuscula/img/xi-de.jpg",
-      "uk": "opuscula/img/xi-uk.jpg"
+      "uk": "opuscula/img/xi-uk.jpg",
+      "ar": "opuscula/img/xi-ar.jpg"
      },
      "toc": {
       "fr": [
@@ -5889,6 +5895,64 @@
         "",
         "Світлини"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. تقديم الأشخاص الذين أُجريت معهم المقابلات والمنهجيّة"
+       ],
+       [
+        "",
+        "2. القسم الموضوعيّ الأوّل: أهمّيّة الدير للمجتمع المحلّيّ"
+       ],
+       [
+        "",
+        "2.1. الدير معلمًا تاريخيًّا ورمزيًّا: حالة شفيتس"
+       ],
+       [
+        "",
+        "2.2. حضور روحيّ معترف به يتجاوز الممارسة الدينيّة"
+       ],
+       [
+        "",
+        "2.3. الاعتراف الاجتماعيّ ورهانات الاستمراريّة"
+       ],
+       [
+        "",
+        "3. القسم الموضوعيّ الثاني: استمراريّة الحياة الرهبانيّة والعيش المشترك بين الجماعات"
+       ],
+       [
+        "",
+        "3.1. الاستمراريّة وحدود الجماعة الواحدة: حالة شفيتس"
+       ],
+       [
+        "",
+        "3.2. العيش المشترك بين الرهبانيّات جوابًا ملموسًا: حالة فالكنبورغ"
+       ],
+       [
+        "",
+        "3.3. الاستمراريّة والاقتصاد والخدمات المقدَّمة للمحيط المحلّيّ"
+       ],
+       [
+        "",
+        "3.4. حلّ قابل للحياة، لكنّه لا يخلو من التوتّرات"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "",
+        "منظور لاهوتيّ تكميليّ: صورة التطعيم"
+       ],
+       [
+        "",
+        "صور"
+       ]
       ]
      },
      "excerpt": {
@@ -5897,7 +5961,8 @@
       "it": "Negli ultimi decenni il monachesimo europeo si trova di fronte a trasformazioni profonde. La diminuzione delle vocazioni nelle congregazioni antiche, l’invecchiamento avanzato di numerose comunità e la chiusura progressiva di monasteri hanno modificato in modo visibile il paesaggio religioso del continente. Eppure, nonostante questo indebolimento istituzionale, la presenza monastica non scompare puramente e semplicemente: si trasforma. In alcuni luoghi compaiono forme nuove di continuità, tra cui la coabitazione, all’interno di uno stesso monastero, di comunità appartenenti a congregazioni e a carismi diversi.",
       "en": "In recent decades, European monasticism has faced profound transformations. The decline in vocations in the older congregations, the advanced ageing of many communities and the gradual closure of monasteries have visibly changed the religious landscape of the continent. Yet, despite this institutional weakening, monastic presence does not simply disappear: it is transformed. In some places new forms of continuity are emerging, among them the cohabitation, within one and the same monastery, of communities belonging to different congregations and charisms.",
       "de": "In den letzten Jahrzehnten steht das europäische Mönchtum vor tiefgreifenden Veränderungen. Der Rückgang der Berufungen in den alten Gemeinschaften, die starke Überalterung vieler Konvente und die schrittweise Schließung von Klöstern haben die religiöse Landschaft des Kontinents sichtbar verändert. Doch trotz dieser institutionellen Schwächung verschwindet die monastische Präsenz nicht einfach: Sie wandelt sich. An manchen Orten entstehen neue Formen der Kontinuität, darunter das Zusammenleben von Gemeinschaften verschiedener Kongregationen und Charismen in ein und demselben Kloster.",
-      "uk": "Упродовж останніх десятиліть європейське чернецтво зазнає глибоких змін. Зменшення кількості покликань у давніх конгрегаціях, значне старіння багатьох спільнот і поступове закриття монастирів помітно змінили релігійний краєвид континенту. Проте, попри це інституційне ослаблення, монаша присутність не зникає просто так: вона змінюється. У деяких місцях з’являються нові форми тяглості, серед них — співжиття в одному монастирі спільнот, що належать до різних конгрегацій і мають різні харизми."
+      "uk": "Упродовж останніх десятиліть європейське чернецтво зазнає глибоких змін. Зменшення кількості покликань у давніх конгрегаціях, значне старіння багатьох спільнот і поступове закриття монастирів помітно змінили релігійний краєвид континенту. Проте, попри це інституційне ослаблення, монаша присутність не зникає просто так: вона змінюється. У деяких місцях з’являються нові форми тяглості, серед них — співжиття в одному монастирі спільнот, що належать до різних конгрегацій і мають різні харизми.",
+      "ar": "تواجه الحياة الرهبانيّة في أوروبا، منذ العقود الأخيرة، تحوّلات عميقة. فتراجع الدعوات في الرهبانيّات القديمة، وتقدّم السنّ الكبير في جماعات كثيرة، والإغلاق المتتابع للأديار، كلّها غيّرت تغييرًا ظاهرًا المشهدَ الدينيّ في القارّة. ومع ذلك، ورغم هذا الوهن المؤسّسيّ، لا يزول الحضور الرهبانيّ زوالًا تامًّا، بل يتحوّل. ففي بعض الأماكن تظهر أشكال جديدة من الاستمراريّة، منها أن تعيش معًا، في الدير الواحد، جماعاتٌ تنتمي إلى رهبانيّات ومواهب مختلفة."
      },
      "about": {
       "es": [
@@ -5955,7 +6020,8 @@
       "it": "Lavoro di convalida presentato per il corso «Monachisme global» della professoressa Isabelle Jonveaux, Facoltà di teologia dell’Università di Friburgo (Svizzera), semestre autunnale 2025.",
       "en": "Validation paper presented for the course “Monachisme global” taught by Professor Isabelle Jonveaux, Faculty of Theology, University of Fribourg (Switzerland), autumn semester 2025.",
       "de": "Validierungsarbeit für die Lehrveranstaltung „Monachisme global“ von Prof. Isabelle Jonveaux, Theologische Fakultät der Universität Freiburg (Schweiz), Herbstsemester 2025.",
-      "uk": "Залікова праця, представлена для курсу «Monachisme global» професорки Ізабель Жонво, Богословський факультет Фрібурзького університету (Швейцарія), осінній семестр 2025 року."
+      "uk": "Залікова праця, представлена для курсу «Monachisme global» професорки Ізабель Жонво, Богословський факультет Фрібурзького університету (Швейцарія), осінній семестр 2025 року.",
+      "ar": "عمل تقييميّ قُدّم في مقرَّر «<span dir=\"ltr\">Monachisme global</span>» للأستاذة إيزابيل جونفو، كلّيّة اللاهوت في جامعة فريبورغ (سويسرا)، الفصل الخريفيّ 2025."
      },
      "leaves": {
       "fr": {
@@ -5981,6 +6047,10 @@
       "uk": {
        "dir": "opuscula/hojas/la-continuite-de-la-vie-monastique/uk",
        "n": 33
+      },
+      "ar": {
+       "dir": "opuscula/hojas/la-continuite-de-la-vie-monastique/ar",
+       "n": 25
       }
      }
     },
