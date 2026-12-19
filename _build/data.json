@@ -24031,32 +24031,38 @@
      "slug": {
       "es": "conclusiones-ii-cgo",
       "it": "conclusioni-ii-capitolo-generale",
-      "fr": "conclusions-iie-chapitre-general"
+      "fr": "conclusions-iie-chapitre-general",
+      "en": "conclusions-2nd-general-chapter"
      },
      "title": {
       "es": "Conclusiones del II Capítulo General Ordinario",
       "it": "Conclusioni del II Capitolo Generale Ordinario",
-      "fr": "Conclusions du IIe Chapitre général ordinaire"
+      "fr": "Conclusions du IIe Chapitre général ordinaire",
+      "en": "Conclusions of the 2nd Ordinary General Chapter"
      },
      "subtitle": {
       "es": "",
       "it": "",
-      "fr": ""
+      "fr": "",
+      "en": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf",
       "it": "documenta/pdf/Conclusioni-del-II-Capitolo-Generale-Ordinario-IT.pdf",
-      "fr": "documenta/pdf/Conclusions-du-IIe-Chapitre-general-ordinaire-FR.pdf"
+      "fr": "documenta/pdf/Conclusions-du-IIe-Chapitre-general-ordinaire-FR.pdf",
+      "en": "documenta/pdf/Conclusions-of-the-2nd-Ordinary-General-Chapter-EN.pdf"
      },
      "pages": {
       "es": 41,
       "it": 40,
-      "fr": 41
+      "fr": 41,
+      "en": 40
      },
      "cover": {
       "es": "documenta/img/conclusiones-ii-cgo-es.jpg",
       "it": "documenta/img/conclusiones-ii-cgo-it.jpg",
-      "fr": "documenta/img/conclusiones-ii-cgo-fr.jpg"
+      "fr": "documenta/img/conclusiones-ii-cgo-fr.jpg",
+      "en": "documenta/img/conclusiones-ii-cgo-en.jpg"
      },
      "toc": {
       "es": [
@@ -24196,12 +24202,59 @@
         "",
         "J. économie"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Conclusions of the 2nd Ordinary General Chapter"
+       ],
+       [
+        "",
+        "A. religious life"
+       ],
+       [
+        "",
+        "B. constitutions"
+       ],
+       [
+        "",
+        "C. formation"
+       ],
+       [
+        "",
+        "D. intellectual formation"
+       ],
+       [
+        "",
+        "E. liturgy"
+       ],
+       [
+        "",
+        "F. contemplative life"
+       ],
+       [
+        "",
+        "G. mission and apostolate"
+       ],
+       [
+        "",
+        "H. communications"
+       ],
+       [
+        "",
+        "I. government"
+       ],
+       [
+        "",
+        "J. economy"
+       ]
       ]
      },
      "excerpt": {
       "es": "El fin al cual tiende la vida religiosa es la unión con Dios. La búsqueda incesante de esta unión es, en cierto sentido, nuestro “oficio” más propio. Todo lo demás está subordinado a ello: los votos, la vida comunitaria, la vida de oración y de penitencia, el apostolado, el trabajo cotidiano, las funciones de gobierno. Todo debe llevarnos a la perfecta unión con Dios, a la perfección de la caridad.",
       "it": "Il fine al quale tende la vita religiosa è l’unione con Dio. La ricerca incessante di questa unione è, in un certo senso, il nostro «ufficio» più proprio. Tutto il resto è subordinato ad essa: i voti, la vita comunitaria, la vita di preghiera e di penitenza, l’apostolato, il lavoro quotidiano, le funzioni di governo. Tutto deve condurci alla perfetta unione con Dio, alla perfezione della carità.",
-      "fr": "La fin à laquelle tend la vie religieuse est l’union à Dieu. La recherche incessante de cette union est, en un certain sens, notre « office » le plus propre. Tout le reste lui est subordonné : les vœux, la vie communautaire, la vie de prière et de pénitence, l’apostolat, le travail quotidien, les fonctions de gouvernement. Tout doit nous conduire à la parfaite union à Dieu, à la perfection de la charité."
+      "fr": "La fin à laquelle tend la vie religieuse est l’union à Dieu. La recherche incessante de cette union est, en un certain sens, notre « office » le plus propre. Tout le reste lui est subordonné : les vœux, la vie communautaire, la vie de prière et de pénitence, l’apostolat, le travail quotidien, les fonctions de gouvernement. Tout doit nous conduire à la parfaite union à Dieu, à la perfection de la charité.",
+      "en": "The end toward which religious life tends is union with God. The unceasing search for this union is, in a certain sense, our most proper “office.” Everything else is subordinate to it: the vows, community life, the life of prayer and penance, the apostolate, daily work, the functions of government. Everything must lead us to perfect union with God, to the perfection of charity."
      },
      "year": {
       "first": 2004,
