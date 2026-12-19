@@ -7535,42 +7535,48 @@
       "it": "santa-caterina-da-siena-e-il-nostro-diritto-proprio",
       "fr": "sainte-catherine-de-sienne-et-notre-droit-propre",
       "en": "saint-catherine-of-siena-and-our-proper-law",
-      "de": "die-heilige-katharina-von-siena-und-unser-eigenrecht"
+      "de": "die-heilige-katharina-von-siena-und-unser-eigenrecht",
+      "uk": "sviata-kateryna-siienska-i-nashe-vlasne-pravo"
      },
      "title": {
       "es": "Santa Catalina de Siena y nuestro Derecho Propio",
       "it": "Santa Caterina da Siena e il nostro Diritto Proprio",
       "fr": "Sainte Catherine de Sienne et notre Droit propre",
       "en": "Saint Catherine of Siena and Our Proper Law",
-      "de": "Die heilige Katharina von Siena und unser Eigenrecht"
+      "de": "Die heilige Katharina von Siena und unser Eigenrecht",
+      "uk": "Свята Катерина Сієнська і наше Власне право"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf",
       "it": "sanctis/pdf/Santa-Caterina-da-Siena-e-il-nostro-Diritto-Proprio-IT.pdf",
       "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-et-notre-Droit-propre-FR.pdf",
       "en": "sanctis/pdf/Saint-Catherine-of-Siena-and-Our-Proper-Law-EN.pdf",
-      "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-und-unser-Eigenrecht-DE.pdf"
+      "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-und-unser-Eigenrecht-DE.pdf",
+      "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-i-nashe-Vlasne-pravo-UK.pdf"
      },
      "pages": {
       "es": 30,
       "it": 32,
       "fr": 33,
       "en": 32,
-      "de": 34
+      "de": 34,
+      "uk": 30
      },
      "cover": {
       "es": "sanctis/img/iii-es.jpg",
       "it": "sanctis/img/iii-it.jpg",
       "fr": "sanctis/img/iii-fr.jpg",
       "en": "sanctis/img/iii-en.jpg",
-      "de": "sanctis/img/iii-de.jpg"
+      "de": "sanctis/img/iii-de.jpg",
+      "uk": "sanctis/img/iii-uk.jpg"
      },
      "toc": {
       "es": [
@@ -7722,6 +7728,36 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Юридично-харизматичний пролог"
+       ],
+       [
+        "",
+        "1. Свята Катерина в наших конституціях і в нашому директорії духовності"
+       ],
+       [
+        "",
+        "2. Свята Катерина в Директорії богопосвяченого життя"
+       ],
+       [
+        "",
+        "3. Свята Катерина в Директорії духовного провідництва"
+       ],
+       [
+        "",
+        "4. Свята Катерина в Директорії і в <i>Ratio</i> постійної формації"
+       ],
+       [
+        "",
+        "5. Свята Катерина в Писаннях Засновника"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
       ]
      },
      "excerpt": {
@@ -7729,7 +7765,8 @@
       "it": "La Divina Provvidenza ha voluto che il nostro Diritto Proprio fosse arricchito in alcuni aspetti dalla dottrina di Santa Caterina da Siena. In un certo senso, si potrebbe dire che la santa senese fa parte del patrimonio spirituale della nostra Famiglia religiosa.",
       "fr": "La divine Providence a voulu que notre Droit propre soit enrichi, sur certains points, par la doctrine de sainte Catherine de Sienne. On pourrait dire, d’une certaine manière, que la sainte siennoise fait partie du patrimoine spirituel de notre Famille religieuse.",
       "en": "Divine Providence has willed that our Proper Law be enriched in certain respects by the teaching of Saint Catherine of Siena. In a certain sense, one could say that the saint of Siena is part of the spiritual patrimony of our religious Family.",
-      "de": "Die göttliche Vorsehung hat gewollt, dass unser Eigenrecht in bestimmten Punkten durch die Lehre der heiligen Katharina von Siena bereichert wird. In gewisser Weise könnte man sagen, dass die Heilige aus Siena zum geistlichen Erbe unserer Ordensfamilie gehört."
+      "de": "Die göttliche Vorsehung hat gewollt, dass unser Eigenrecht in bestimmten Punkten durch die Lehre der heiligen Katharina von Siena bereichert wird. In gewisser Weise könnte man sagen, dass die Heilige aus Siena zum geistlichen Erbe unserer Ordensfamilie gehört.",
+      "uk": "Божественне Провидіння захотіло, щоб наше Власне право було збагачене в певних аспектах наукою святої Катерини Сієнської. У певному сенсі можна сказати, що сієнська свята належить до духовної спадщини нашої чернечої Родини."
      },
      "about": {
       "es": [
@@ -7792,6 +7829,10 @@
       "de": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/de",
        "n": 32
+      },
+      "uk": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/uk",
+       "n": 28
       }
      }
     },
