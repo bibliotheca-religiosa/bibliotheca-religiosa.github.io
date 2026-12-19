@@ -381,49 +381,56 @@
       "es": "la-eclesialidad-de-la-vida-consagrada",
       "fr": "l-ecclesialite-de-la-vie-consacree",
       "en": "the-ecclesiality-of-consecrated-life",
-      "de": "die-kirchlichkeit-des-geweihten-lebens"
+      "de": "die-kirchlichkeit-des-geweihten-lebens",
+      "uk": "tserkovnist-bohoposviachenoho-zhyttia"
      },
      "title": {
       "it": "L’ecclesialità della vita consacrata",
       "es": "La eclesialidad de la vida consagrada",
       "fr": "L’ecclésialité de la vie consacrée",
       "en": "The Ecclesiality of Consecrated Life",
-      "de": "Die Kirchlichkeit des geweihten Lebens"
+      "de": "Die Kirchlichkeit des geweihten Lebens",
+      "uk": "Церковність богопосвяченого життя"
      },
      "subtitle": {
       "it": "Con particolare riferimento alla problematica del can. 207 del CIC 1983",
       "es": "Con particular referencia a la problemática del can. 207 del CIC 1983",
       "fr": "Avec une référence particulière à la problématique du can. 207 du CIC 1983",
       "en": "With Particular Reference to the Problem of Can. 207 of the 1983 CIC",
-      "de": "Unter besonderer Berücksichtigung der Problematik von can. 207 CIC 1983"
+      "de": "Unter besonderer Berücksichtigung der Problematik von can. 207 CIC 1983",
+      "uk": "З особливим посиланням на проблематику кан. 207 CIC 1983"
      },
      "preface": {
       "it": "Prefazione di don Andrea D’Auria",
       "es": "Prefacio de don Andrea D’Auria",
       "fr": "Préface de don Andrea D’Auria",
       "en": "Preface by don Andrea D’Auria",
-      "de": "Vorwort von Don Andrea D’Auria"
+      "de": "Vorwort von Don Andrea D’Auria",
+      "uk": "Передмова дона Андреа Д’Аурія"
      },
      "pdf": {
       "it": "opuscula/pdf/L-ecclesialita-della-vita-consacrata-IT.pdf",
       "es": "opuscula/pdf/La-eclesialidad-de-la-vida-consagrada-ES.pdf",
       "fr": "opuscula/pdf/L-ecclesialite-de-la-vie-consacree-FR.pdf",
       "en": "opuscula/pdf/The-Ecclesiality-of-Consecrated-Life-EN.pdf",
-      "de": "opuscula/pdf/Die-Kirchlichkeit-des-geweihten-Lebens-DE.pdf"
+      "de": "opuscula/pdf/Die-Kirchlichkeit-des-geweihten-Lebens-DE.pdf",
+      "uk": "opuscula/pdf/Tserkovnist-bohoposviachenoho-zhyttia-UK.pdf"
      },
      "pages": {
       "it": 336,
       "es": 344,
       "fr": 344,
       "en": 338,
-      "de": 368
+      "de": 368,
+      "uk": 330
      },
      "cover": {
       "it": "opuscula/img/ii-it.jpg",
       "es": "opuscula/img/ii-es.jpg",
       "fr": "opuscula/img/ii-fr.jpg",
       "en": "opuscula/img/ii-en.jpg",
-      "de": "opuscula/img/ii-de.jpg"
+      "de": "opuscula/img/ii-de.jpg",
+      "uk": "opuscula/img/ii-uk.jpg"
      },
      "toc": {
       "it": [
@@ -575,6 +582,36 @@
         "",
         "Bibliographie"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Передмова"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "I",
+        "Питання церковності в <i>iter</i> творення CIC 1983"
+       ],
+       [
+        "II",
+        "Церковність «стану богопосвяченого життя» в <i>Codex Iuris Canonici</i> 1983 року: «розбіжності» в канонах Кодексу"
+       ],
+       [
+        "III",
+        "Про церковність богопосвяченого життя: пропозиція перевпорядкування латинського Кодексу"
+       ],
+       [
+        "",
+        "Висновок"
+       ],
+       [
+        "",
+        "Бібліографія"
+       ]
       ]
      },
      "excerpt": {
@@ -582,7 +619,8 @@
       "es": "El presente estudio tiene por objeto la eclesialidad de la vida consagrada en el debate posconciliar, con especial referencia al Código de Derecho Canónico de 1983. Cuando hablamos de “eclesialidad de la vida consagrada” queremos referirnos al lugar que la vida consagrada ocupa –y a la función que desempeña– en la constitución de la Iglesia. Evidentemente, esto concierne –de manera conjunta e inseparable– a la teología y a la eclesiología, que a su vez son fundamento del derecho canónico.",
       "fr": "La présente étude a pour objet l’ecclésialité de la vie consacrée dans le débat postconciliaire, avec une référence particulière au Code de droit canonique de 1983. Lorsque nous parlons d’“ecclésialité de la vie consacrée”, nous voulons parler de la place que la vie consacrée occupe – et du rôle qu’elle joue – dans la constitution de l’Église. Cela concerne évidemment – de manière conjointe et inséparable – la théologie et l’ecclésiologie, qui sont à leur tour le fondement du droit canonique.",
       "en": "The object of this study is the ecclesiality of consecrated life in the post-conciliar debate, with special reference to the Code of Canon Law of 1983. When we speak of the “ecclesiality of consecrated life” we mean the place that consecrated life occupies – and the role it plays – in the constitution of the Church. Evidently, this concerns – jointly and inseparably – theology and ecclesiology, which in turn are the foundation of canon law.",
-      "de": "Gegenstand der vorliegenden Studie ist die Kirchlichkeit des geweihten Lebens in der nachkonziliaren Debatte, mit besonderem Bezug auf den Kodex des kanonischen Rechtes von 1983. Wenn wir von der „Kirchlichkeit des geweihten Lebens“ sprechen, meinen wir den Platz, den das geweihte Leben in der Verfassung der Kirche einnimmt, und die Rolle, die es darin spielt. Offensichtlich betrifft dies – in verbundener und untrennbarer Weise – die Theologie und die Ekklesiologie, die ihrerseits Grundlage des kanonischen Rechtes sind."
+      "de": "Gegenstand der vorliegenden Studie ist die Kirchlichkeit des geweihten Lebens in der nachkonziliaren Debatte, mit besonderem Bezug auf den Kodex des kanonischen Rechtes von 1983. Wenn wir von der „Kirchlichkeit des geweihten Lebens“ sprechen, meinen wir den Platz, den das geweihte Leben in der Verfassung der Kirche einnimmt, und die Rolle, die es darin spielt. Offensichtlich betrifft dies – in verbundener und untrennbarer Weise – die Theologie und die Ekklesiologie, die ihrerseits Grundlage des kanonischen Rechtes sind.",
+      "uk": "Предметом цього дослідження є церковність богопосвяченого життя в післясоборовій дискусії з особливим урахуванням Кодексу канонічного права 1983 року. Говорячи про «церковність богопосвяченого життя», ми маємо на увазі місце, яке богопосвячене життя посідає, — і роль, яку воно відіграє, — в устрої Церкви. Очевидно, це стосується — спільно й нероздільно — богослов’я та еклезіології, які, своєю чергою, є основою канонічного права."
      },
      "about": {
       "it": [
@@ -650,6 +688,10 @@
       "de": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/de",
        "n": 366
+      },
+      "uk": {
+       "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/uk",
+       "n": 328
       }
      },
      "year": {
@@ -1792,7 +1834,8 @@
       "fr": "la-problematique-du-can-207",
       "en": "the-problem-of-can-207",
       "de": "die-problematik-von-can-207",
-      "uk": "problematyka-kan-207"
+      "uk": "problematyka-kan-207",
+      "ar": "ishkaliyyat-al-qanun-207"
      },
      "title": {
       "it": "La problematica del can. 207 del Codice latino",
@@ -1800,7 +1843,8 @@
       "fr": "La problématique du can. 207 du Code latin",
       "en": "The Problem of Can. 207 of the Latin Code",
       "de": "Die Problematik von can. 207 des lateinischen Codex",
-      "uk": "Проблематика кан. 207 латинського Кодексу"
+      "uk": "Проблематика кан. 207 латинського Кодексу",
+      "ar": "إشكاليّة القانون 207 من المجموعة اللاتينيّة"
      },
      "subtitle": {
       "it": "sugli stati di vita nella Chiesa a 25 anni da <i>Vita consecrata</i>",
@@ -1808,7 +1852,8 @@
       "fr": "sur les états de vie dans l’Église, 25 ans après <i>Vita consecrata</i>",
       "en": "on the States of Life in the Church, 25 Years after <i>Vita consecrata</i>",
       "de": "über die Lebensstände in der Kirche, 25 Jahre nach <i>Vita consecrata</i>",
-      "uk": "про стани життя в Церкві, через 25 років після <i>Vita consecrata</i>"
+      "uk": "про стани життя в Церкві, через 25 років після <i>Vita consecrata</i>",
+      "ar": "في حالات الحياة في الكنيسة، بعد 25 سنة من <bdi><i>Vita consecrata</i></bdi>"
      },
      "pdf": {
       "it": "opuscula/pdf/La-problematica-del-can-207-IT.pdf",
@@ -1816,7 +1861,8 @@
       "fr": "opuscula/pdf/La-problematique-du-can-207-FR.pdf",
       "en": "opuscula/pdf/The-Problem-of-Can-207-EN.pdf",
       "de": "opuscula/pdf/Die-Problematik-von-can-207-DE.pdf",
-      "uk": "opuscula/pdf/Problematyka-kan-207-UK.pdf"
+      "uk": "opuscula/pdf/Problematyka-kan-207-UK.pdf",
+      "ar": "opuscula/pdf/Ishkaliyyat-al-qanun-207-AR.pdf"
      },
      "pages": {
       "it": 33,
@@ -1824,7 +1870,8 @@
       "fr": 35,
       "en": 35,
       "de": 37,
-      "uk": 35
+      "uk": 35,
+      "ar": 27
      },
      "cover": {
       "it": "opuscula/img/vi-it.jpg",
@@ -1832,7 +1879,8 @@
       "fr": "opuscula/img/vi-fr.jpg",
       "en": "opuscula/img/vi-en.jpg",
       "de": "opuscula/img/vi-de.jpg",
-      "uk": "opuscula/img/vi-uk.jpg"
+      "uk": "opuscula/img/vi-uk.jpg",
+      "ar": "opuscula/img/vi-ar.jpg"
      },
      "toc": {
       "it": [
@@ -1990,6 +2038,32 @@
         "",
         "6. Підсумкові міркування"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. غاية هذه المقالة"
+       ],
+       [
+        "",
+        "2. ماذا نعني بـ“كنسيّة الحياة المكرّسة”؟"
+       ],
+       [
+        "",
+        "3. تحليل تاريخيّ موجز لمصادر القانون 207 من مجموعة 1983"
+       ],
+       [
+        "",
+        "4. إشكاليّة القانون 207 من مجموعة 1983"
+       ],
+       [
+        "",
+        "5. التقسيم الثلاثيّ القانونيّ: حالات الحياة في الكنيسة"
+       ],
+       [
+        "",
+        "6. اعتبارات ختاميّة"
+       ]
       ]
      },
      "excerpt": {
@@ -1998,7 +2072,8 @@
       "fr": "Ce bref article se propose de relever quelques difficultés que l’on rencontre dans le CIC 1983 au sujet de l’identité des états de vie dans l’Église, en particulier de l’état de vie consacrée. Il semble en effet que le can. 207 du Code actuel laisse transparaître une « certaine ambiguïté » dans la division canonique (et théologique) des états de vie. De fait, la Commission de révision du Code pio-bénédictin – dont le travail ardu a produit le nouveau Code de 1983 – avait rencontré (selon l’expression des Consulteurs eux-mêmes) « non parvam difficultatem » au moment où elle avait dû traduire en normes la doctrine conciliaire sur les états de vie, spécialement en ce qui concernait la nature et l’ecclésialité de l’« état religieux ».",
       "en": "This short article sets out to point out some difficulties found in the CIC 1983 concerning the identity of the states of life in the Church, with particular reference to the state of consecrated life. It seems, in fact, that can. 207 of the present Code allows a “certain ambiguity” to show through in the canonical (and theological) division of the states of life. Indeed, the Commission for the Revision of the Pio-Benedictine Code – whose arduous work produced the new Code of 1983 – had met (in the words of the Consultors themselves) “non parvam difficultatem” when it had to translate into norms the conciliar doctrine on the states of life, especially as regards the nature and the ecclesiality of the “religious state”.",
       "de": "Dieser kurze Beitrag will einige Schwierigkeiten aufzeigen, die sich im CIC 1983 hinsichtlich der Identität der Lebensstände in der Kirche finden, besonders im Hinblick auf den Stand des geweihten Lebens. Es scheint nämlich, dass can. 207 des geltenden Codex eine „gewisse Mehrdeutigkeit“ in der kanonischen (und theologischen) Einteilung der Lebensstände durchscheinen lässt. Tatsächlich war die Kommission zur Revision des Pianisch-Benediktinischen Codex – deren mühevolle Arbeit den neuen Codex von 1983 hervorbrachte – (nach dem Ausdruck der Konsultoren selbst) auf „non parvam difficultatem“ gestoßen, als sie die konziliare Lehre über die Lebensstände in Normen fassen musste, besonders was die Natur und die Kirchlichkeit des „Ordensstandes“ betraf.",
-      "uk": "Ця коротка стаття має на меті вказати на деякі труднощі, які можна виявити в CIC 1983 щодо ідентичності станів життя в Церкві, зокрема стану богопосвяченого життя. Здається, справді, що кан. 207 чинного Кодексу виявляє «певну двозначність» в канонічному (і богословському) поділі станів життя. Адже Комісія з перегляду Піо-Бенедиктинського Кодексу, чия важка праця дала новий Кодекс 1983 року, зустріла (за висловом самих консульторів) «<i>non parvam difficultatem</i>», коли мусила перекласти на норми соборову науку про стани життя, особливо щодо природи й еклезіальності «чернечого стану»."
+      "uk": "Ця коротка стаття має на меті вказати на деякі труднощі, які можна виявити в CIC 1983 щодо ідентичності станів життя в Церкві, зокрема стану богопосвяченого життя. Здається, справді, що кан. 207 чинного Кодексу виявляє «певну двозначність» в канонічному (і богословському) поділі станів життя. Адже Комісія з перегляду Піо-Бенедиктинського Кодексу, чия важка праця дала новий Кодекс 1983 року, зустріла (за висловом самих консульторів) «<i>non parvam difficultatem</i>», коли мусила перекласти на норми соборову науку про стани життя, особливо щодо природи й еклезіальності «чернечого стану».",
+      "ar": "تهدف هذه المقالة القصيرة إلى إبراز بعض الصعوبات التي يمكن ملاحظتها في مجموعة الحقّ القانونيّ لسنة 1983 في ما يخصّ هويّة حالات الحياة في الكنيسة، ولا سيّما حالة الحياة المكرّسة. إذ يبدو أنّ القانون 207 من المجموعة الحاليّة يكشف عن «شيء من الالتباس» في التقسيم القانونيّ (واللاهوتيّ) لحالات الحياة. والواقع أنّ لجنة مراجعة المجموعة البيّو-بندكتيّة، التي أنتج عملُها الشاقّ المجموعةَ الجديدة لسنة 1983، كانت قد واجهت (بحسب تعبير المستشارين أنفسهم) «<bdi><i>non parvam difficultatem</i></bdi>» («صعوبةً غير يسيرة») حين كان عليها أن تترجم إلى قواعد التعليمَ المجمعيّ في حالات الحياة، ولا سيّما في ما يتعلّق بطبيعة “الحالة الرهبانيّة” وكنسيّتها."
      },
      "about": {
       "es": [
@@ -2056,7 +2131,8 @@
       "fr": "Publié pour la première fois dans <i>Commentarium pro Religiosis</i> 102 (2021), p. 75-96 (EDIURCLA).",
       "en": "First published in <i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA).",
       "de": "Erstveröffentlichung: <i>Commentarium pro Religiosis</i> 102 (2021), S. 75-96 (EDIURCLA).",
-      "uk": "Уперше опубліковано: <i>Commentarium pro Religiosis</i> 102 (2021), с. 75-96 (EDIURCLA)."
+      "uk": "Уперше опубліковано: <i>Commentarium pro Religiosis</i> 102 (2021), с. 75-96 (EDIURCLA).",
+      "ar": "نُشر أوّلًا: <bdi><i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA)</bdi>."
      },
      "leaves": {
       "it": {
@@ -2082,6 +2158,10 @@
       "uk": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/uk",
        "n": 33
+      },
+      "ar": {
+       "dir": "opuscula/hojas/la-problematique-du-can-207/ar",
+       "n": 25
       }
      }
     },
@@ -9592,6 +9672,10 @@
        "dir": "sanctis/hojas/l-office-principal/es",
        "n": 44
       },
+      "ar": {
+       "dir": "sanctis/hojas/l-office-principal/ar",
+       "n": 42
+      },
       "it": {
        "dir": "sanctis/hojas/l-office-principal/it",
        "n": 44
@@ -10270,8 +10354,8 @@
       "fr": "37",
       "en": "37",
       "de": "38",
-      "uk": "34",
-      "ar": "30"
+      "uk": "36",
+      "ar": "32"
      },
      "cover": {
       "es": "iure/img/iii-es.jpg",
@@ -10606,18 +10690,6 @@
       "this": "2026"
      },
      "leaves": {
-      "uk": {
-       "dir": "iure/hojas/for-interne-et-for-externe/uk",
-       "n": 32
-      },
-      "ar": {
-       "dir": "iure/hojas/for-interne-et-for-externe/ar",
-       "n": 28
-      },
-      "es": {
-       "dir": "iure/hojas/for-interne-et-for-externe/es",
-       "n": 34
-      },
       "it": {
        "dir": "iure/hojas/for-interne-et-for-externe/it",
        "n": 33
@@ -10633,6 +10705,18 @@
       "de": {
        "dir": "iure/hojas/for-interne-et-for-externe/de",
        "n": 36
+      },
+      "es": {
+       "dir": "iure/hojas/for-interne-et-for-externe/es",
+       "n": 34
+      },
+      "ar": {
+       "dir": "iure/hojas/for-interne-et-for-externe/ar",
+       "n": 30
+      },
+      "uk": {
+       "dir": "iure/hojas/for-interne-et-for-externe/uk",
+       "n": 34
       }
      }
     },
@@ -12708,6 +12792,10 @@
       "es": {
        "dir": "iure/hojas/admissions-et-duree-du-noviciat/es",
        "n": 24
+      },
+      "ar": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/ar",
+       "n": 21
       },
       "it": {
        "dir": "iure/hojas/admissions-et-duree-du-noviciat/it",
