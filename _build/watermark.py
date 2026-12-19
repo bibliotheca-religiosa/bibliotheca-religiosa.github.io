@@ -30,7 +30,7 @@ WM_FOOT = 'bibliotheca-religiosa.github.io'
 WM_ALPHA = 30 / 255      # igual que las hojas del visor
 FOOT_ALPHA = 70 / 255
 ANGLE = 55
-COLORS = {'opuscula': '#6E1F2B', 'sanctis': '#1F3B57', 'iure': '#2F4B3C', 'documenta': '#7E5A1C'}
+COLORS = {'opuscula': '#6E1F2B', 'sanctis': '#1F3B57', 'iure': '#2F4B3C', 'documenta': '#7E5A1C', 'libri': '#4A2F4F'}
 FLAG = '/BRWatermark'
 
 

@@ -245,6 +245,23 @@ T['langs'] = {
  'uk': 'Видання українською, італійською, іспанською, французькою, англійською, німецькою, португальською та арабською мовами.',
  'ar': 'منشورات بالعربية والإيطالية والإسبانية والفرنسية والإنكليزية والألمانية والبرتغالية والأوكرانية.'}
 
+# Sección «Libri» (Maria, 19-12-2026): obras extensas fuera de las series de Opuscula
+T['liber'] = {'es': 'Libro', 'it': 'Libro', 'fr': 'Livre', 'en': 'Book', 'de': 'Buch', 'pt': 'Livro', 'uk': 'Книга', 'ar': 'كتاب'}
+T['n_lib'] = {'es': ('libro', 'libros'), 'it': ('libro', 'libri'), 'fr': ('livre', 'livres'), 'en': ('book', 'books'),
+              'de': ('Buch', 'Bücher'), 'pt': ('livro', 'livros'), 'uk': ('книга', 'книги'), 'ar': ('كتاب', 'كتب')}
+T['opuscula_intro'] = {
+ 'es': 'Los escritos breves de la biblioteca se publican como <i>opuscula</i>, en series temáticas; las obras extensas, en <i>Libri</i>.',
+ 'it': 'Gli scritti brevi della biblioteca sono pubblicati come <i>opuscula</i>, in serie tematiche; le opere più ampie, in <i>Libri</i>.',
+ 'fr': 'Les écrits brefs de la bibliothèque sont publiés sous forme d’<i>opuscula</i>, en séries thématiques ; les ouvrages plus longs, dans <i>Libri</i>.',
+ 'en': 'The shorter writings of the library are published as <i>opuscula</i>, in thematic series; the longer works, in <i>Libri</i>.',
+ 'de': 'Die kürzeren Schriften der Bibliothek erscheinen als <i>Opuscula</i> in thematischen Reihen, die umfangreicheren Werke in <i>Libri</i>.',
+ 'pt': 'Os escritos breves da biblioteca são publicados como <i>opuscula</i>, em séries temáticas; as obras extensas, em <i>Libri</i>.',
+ 'uk': 'Коротші твори бібліотеки виходять друком як <i>opuscula</i>, у тематичних серіях; більші праці — у <i>Libri</i>.',
+ 'ar': 'تُنشر المؤلفات القصيرة في المكتبة بصفة <i>opuscula</i> (كتيّبات)، في سلاسل بحسب الموضوع؛ أما المؤلفات المطوّلة ففي <i>Libri</i>.'}
+
+def numlabel(c, lang):
+    return T['liber' if c.get('kind') == 'libri' else 'opus'][lang]
+
 def e(s):
     return html.escape(s, quote=True)
 
@@ -338,7 +355,10 @@ def logo_img(c, depth, cls='clogo'):
             f'style="--lw:{w / 551:.3f}">')
 
 def opus_colls():
-    return [c for c in DATA['collections'] if c.get('kind') != 'documenta']
+    return [c for c in DATA['collections'] if c.get('kind') not in ('documenta', 'libri')]
+
+def libri_colls():
+    return [c for c in DATA['collections'] if c.get('kind') == 'libri']
 
 def doc_colls():
     return [c for c in DATA['collections'] if c.get('kind') == 'documenta']
@@ -346,7 +366,7 @@ def doc_colls():
 def menu(lang, depth):
     # Inicio · OPUSCULA: De Vita Religiosa · De Sanctis · ... | Documenta SSVM
     series = ''.join(f'<a class="mser" href="{rel(depth, lang + "/" + c["id"] + "/")}">{c["short"]}</a>' for c in opus_colls())
-    docs = ''.join(f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/" + c["id"] + "/")}">{c["short"]}</a></span>' for c in doc_colls())
+    docs = ''.join(f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/" + c["id"] + "/")}">{c["short"]}</a></span>' for c in libri_colls() + doc_colls())
     return (f'<a href="{rel(depth, lang + "/")}">{T["home"][lang]}</a>'
             f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/series/")}">Opuscula</a>{series}</span>{docs}')
 
@@ -374,7 +394,7 @@ def item_path(coll, it, lang):
 
 def n_items(coll, lang):
     n = len(coll['items'])
-    w = T['n_doc' if coll.get('kind') == 'documenta' else 'n_opus'][lang][0 if n == 1 else 1]
+    w = T['n_doc' if coll.get('kind') == 'documenta' else 'n_lib' if coll.get('kind') == 'libri' else 'n_opus'][lang][0 if n == 1 else 1]
     return f'{n} {w}'
 
 def cover(it, lang, depth, cls='cover'):
@@ -650,7 +670,7 @@ def build_collection(lang, c):
         rows.append(f'''<li class="entry">
 <a href="{href}">{cover(it, fl, 2, 'thumb')}</a>
 <div>
-{'' if c.get('kind') == 'documenta' else '<p class="num">' + T['opus'][lang] + ' ' + it['num'] + '</p>'}
+{'' if c.get('kind') == 'documenta' else '<p class="num">' + numlabel(c, lang) + ' ' + it['num'] + '</p>'}
 <h2 class="ititle" lang="{fl}"><a href="{href}">{ti(it['title'][fl])}</a></h2>
 <p class="isub" lang="{fl}">{sub}</p>
 <p class="iauth">{e(it['author'][fl] if isinstance(it['author'],dict) else it['author'])}</p>
@@ -675,7 +695,7 @@ def build_collection(lang, c):
 {''.join(groups)}'''
     else:
         body = f'''<div class="chead">
-<p class="crumb"><a href="../series/" title="{T['all_series'][lang]}">Opuscula</a></p>
+{'' if c.get('kind') == 'libri' else '<p class="crumb"><a href="../series/" title="' + T['all_series'][lang] + '">Opuscula</a></p>'}
 <h1>{logo_img(c, 2, 'clogo big')}</h1>
 <p class="cdesc">{c['desc'][lang]}</p>
 </div>
@@ -736,7 +756,7 @@ def build_item(lang, c, it):
 <article class="book">
 <div class="bcover">{cover(it, lang, d)}</div>
 <div class="binfo">
-{'' if c.get('kind') == 'documenta' else '<p class="num">' + T['opus'][lang] + ' ' + it['num'] + '</p>'}
+{'' if c.get('kind') == 'documenta' else '<p class="num">' + numlabel(c, lang) + ' ' + it['num'] + '</p>'}
 <h1 class="btitle">{ti(it['title'][lang])}</h1>
 <p class="bsub">{ti(it['subtitle'][lang])}</p>
 <p class="bauth">{e(it['author'].get(lang,it['author'][it['orig']]) if isinstance(it['author'],dict) else it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
@@ -810,7 +830,20 @@ import importlib.util as _ilu
 _spec = _ilu.spec_from_file_location('search_index', os.path.join(ROOT, '_build', 'search_index.py'))
 _si = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_si); _si.main()
 
+# ---------- redirecciones de direcciones antiguas (p. ej. obras pasadas a «Libri», 19-12-2026) ----------
+def build_redirects():
+    for r in DATA.get('redirects', []):
+        for suf in ('', 'hojear/'):
+            to = SITE + '/' + r['to'] + suf
+            write(r['from'] + suf + 'index.html', f'''<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Bibliotheca Religiosa</title>
+<meta http-equiv="refresh" content="0; url={to}">
+<link rel="canonical" href="{to}"><meta name="robots" content="noindex">
+</head><body><p><a href="{to}">{to}</a></p></body></html>
+''')
+
 build_root()
+build_redirects()
 for lang in LANGS:
     build_home(lang)
     build_series(lang)
