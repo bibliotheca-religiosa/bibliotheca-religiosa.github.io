@@ -9223,42 +9223,48 @@
       "it": "foro-interno-e-foro-esterno",
       "fr": "for-interne-et-for-externe",
       "en": "internal-forum-and-external-forum",
-      "de": "innerer-und-aeusserer-bereich"
+      "de": "innerer-und-aeusserer-bereich",
+      "uk": "vnutrishnii-i-zovnishnii-forum"
      },
      "title": {
       "es": "Fuero interno y fuero externo en la vida religiosa",
       "it": "Foro interno e foro esterno nella vita religiosa",
       "fr": "For interne et for externe dans la vie religieuse",
       "en": "Internal Forum and External Forum in Religious Life",
-      "de": "Innerer und äußerer Bereich im Ordensleben"
+      "de": "Innerer und äußerer Bereich im Ordensleben",
+      "uk": "Внутрішній і зовнішній форум у чернечому житті"
      },
      "subtitle": {
       "es": "La tutela de la conciencia en el gobierno y en la admisión",
       "it": "La tutela della coscienza nel governo e nell’ammissione",
       "fr": "La protection de la conscience dans le gouvernement et dans l’admission",
       "en": "The Protection of Conscience in Governance and Admission",
-      "de": "Der Schutz des Gewissens in der Leitung und bei der Zulassung"
+      "de": "Der Schutz des Gewissens in der Leitung und bei der Zulassung",
+      "uk": "Захист сумління в управлінні та при допуску"
      },
      "pdf": {
       "es": "iure/pdf/Fuero-interno-y-fuero-externo-ES.pdf",
       "it": "iure/pdf/Foro-interno-e-foro-esterno-IT.pdf",
       "fr": "iure/pdf/For-interne-et-for-externe-FR.pdf",
       "en": "iure/pdf/Internal-Forum-and-External-Forum-EN.pdf",
-      "de": "iure/pdf/Innerer-und-aeusserer-Bereich-DE.pdf"
+      "de": "iure/pdf/Innerer-und-aeusserer-Bereich-DE.pdf",
+      "uk": "iure/pdf/Vnutrishnii-i-zovnishnii-forum-UK.pdf"
      },
      "pages": {
       "es": 33,
       "it": 33,
       "fr": 34,
       "en": 34,
-      "de": 35
+      "de": 35,
+      "uk": "34"
      },
      "cover": {
       "es": "iure/img/iii-es.jpg",
       "it": "iure/img/iii-it.jpg",
       "fr": "iure/img/iii-fr.jpg",
       "en": "iure/img/iii-en.jpg",
-      "de": "iure/img/iii-de.jpg"
+      "de": "iure/img/iii-de.jpg",
+      "uk": "iure/img/iii-uk.jpg"
      },
      "toc": {
       "es": [
@@ -9450,6 +9456,44 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Поняття внутрішнього і зовнішнього форуму"
+       ],
+       [
+        "",
+        "2. Два значення виразу «внутрішній форум»"
+       ],
+       [
+        "",
+        "3. Таємниця, властива кожній царині"
+       ],
+       [
+        "",
+        "4. Чернечі настоятелі і сумління членів"
+       ],
+       [
+        "",
+        "5. Допуск до новіціяту і професії"
+       ],
+       [
+        "",
+        "6. Найчастіші зловживання"
+       ],
+       [
+        "",
+        "7. Засоби захисту"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
       ]
      },
      "excerpt": {
@@ -9457,7 +9501,8 @@
       "it": "La distinzione tra foro interno e foro esterno appartiene al vocabolario di base del diritto canonico, ma nella prassi degli istituti religiosi viene usata spesso senza esattezza. Si identifica il foro interno con la coscienza, si attribuisce alla direzione spirituale il sigillo della confessione o si citano canoni che non dicono ciò che si fa loro dire. Queste confusioni hanno conseguenze. Quando una superiora o una maestra delle novizie non sa dove finisce ciò che può conoscere e usare per governare, la coscienza delle sorelle resta senza protezione e le decisioni di governo perdono la loro legittimità.\n\nQuesto studio intende precisare i termini e raccogliere le norme che si applicano. Espone anzitutto la nozione di foro interno e foro esterno nel Codice del 1983 (§ 1) e i due sensi in cui si usa l’espressione «foro interno» (§ 2); poi il segreto che protegge ciascun ambito (§ 3). Le sezioni seguenti applicano questi principi al rapporto tra superiori e membri (§ 4) e all’ammissione al noviziato e alla professione (§ 5). Infine si descrivono gli abusi più frequenti (§ 6) e i mezzi di tutela che il diritto offre a chi li subisce (§ 7).",
       "fr": "La distinction entre for interne et for externe appartient au vocabulaire de base du droit canonique, mais dans la pratique des instituts religieux on l’emploie souvent sans exactitude. On identifie le for interne à la conscience, on attribue à la direction spirituelle le sceau de la confession, ou l’on cite des canons qui ne disent pas ce qu’on leur fait dire. Ces confusions ont des conséquences. Quand une supérieure ou une maîtresse des novices ne sait pas où s’arrête ce qu’elle peut connaître et utiliser pour gouverner, la conscience des sœurs reste sans protection et les décisions de gouvernement perdent leur légitimité.\n\nCette étude veut préciser les termes et rassembler les normes qui s’appliquent. Elle expose d’abord la notion de for interne et de for externe dans le Code de 1983 (§ 1) et les deux sens dans lesquels on emploie l’expression «for interne» (§ 2), puis le secret qui protège chacun de ces domaines (§ 3). Les sections suivantes appliquent ces principes à la relation entre supérieurs et membres (§ 4) et à l’admission au noviciat et à la profession (§ 5). On décrit enfin les abus les plus fréquents (§ 6) et les moyens de protection que le droit offre à celui qui les subit (§ 7).",
       "en": "The distinction between the internal forum and the external forum belongs to the basic vocabulary of canon law, yet in the practice of religious institutes it is often used without precision. The internal forum is identified with conscience, the seal of confession is attributed to spiritual direction, or canons are cited that do not say what they are made to say. These confusions have consequences. When a superior or a novice director does not know where the limit lies of what she may know and use in governing, the conscience of the sisters is left unprotected and decisions of governance lose their legitimacy.\n\nThis study seeks to define the terms and to bring together the norms that apply. It first sets out the notion of the internal and external forum in the 1983 Code (§ 1) and the two senses in which the expression “internal forum” is used (§ 2), and then the secrecy that protects each sphere (§ 3). The following sections apply these principles to the relationship between superiors and members (§ 4) and to admission to the novitiate and to profession (§ 5). Finally, the most frequent abuses are described (§ 6), together with the means of protection that the law offers to those who suffer them (§ 7).",
-      "de": "Die Unterscheidung zwischen innerem und äußerem Bereich (<i>forum internum</i> und <i>forum externum</i>) gehört zum Grundwortschatz des kanonischen Rechts, wird aber in der Praxis der Ordensinstitute oft ungenau gebraucht. Man setzt den inneren Bereich mit dem Gewissen gleich, schreibt der geistlichen Begleitung das Beichtgeheimnis zu oder zitiert Canones, die nicht sagen, was man sie sagen lässt. Diese Verwechslungen haben Folgen. Wenn eine Oberin oder eine Novizenmeisterin nicht weiß, wo die Grenze dessen liegt, was sie für die Leitung erfahren und verwenden darf, bleibt das Gewissen der Schwestern ohne Schutz, und die Leitungsentscheidungen verlieren ihre Legitimität.\n\nDiese Studie will die Begriffe klären und die einschlägigen Normen zusammenstellen. Sie legt zunächst den Begriff des inneren und des äußeren Bereichs im Codex von 1983 dar (§ 1) sowie die beiden Bedeutungen, in denen der Ausdruck „innerer Bereich“ gebraucht wird (§ 2); sodann das Geheimnis, das jeden der beiden Bereiche schützt (§ 3). Die folgenden Abschnitte wenden diese Grundsätze auf das Verhältnis zwischen Oberen und Mitgliedern (§ 4) und auf die Zulassung zum Noviziat und zur Profess (§ 5) an. Schließlich werden die häufigsten Missbräuche beschrieben (§ 6) und die Rechtsmittel, die das Recht dem Betroffenen bietet (§ 7)."
+      "de": "Die Unterscheidung zwischen innerem und äußerem Bereich (<i>forum internum</i> und <i>forum externum</i>) gehört zum Grundwortschatz des kanonischen Rechts, wird aber in der Praxis der Ordensinstitute oft ungenau gebraucht. Man setzt den inneren Bereich mit dem Gewissen gleich, schreibt der geistlichen Begleitung das Beichtgeheimnis zu oder zitiert Canones, die nicht sagen, was man sie sagen lässt. Diese Verwechslungen haben Folgen. Wenn eine Oberin oder eine Novizenmeisterin nicht weiß, wo die Grenze dessen liegt, was sie für die Leitung erfahren und verwenden darf, bleibt das Gewissen der Schwestern ohne Schutz, und die Leitungsentscheidungen verlieren ihre Legitimität.\n\nDiese Studie will die Begriffe klären und die einschlägigen Normen zusammenstellen. Sie legt zunächst den Begriff des inneren und des äußeren Bereichs im Codex von 1983 dar (§ 1) sowie die beiden Bedeutungen, in denen der Ausdruck „innerer Bereich“ gebraucht wird (§ 2); sodann das Geheimnis, das jeden der beiden Bereiche schützt (§ 3). Die folgenden Abschnitte wenden diese Grundsätze auf das Verhältnis zwischen Oberen und Mitgliedern (§ 4) und auf die Zulassung zum Noviziat und zur Profess (§ 5) an. Schließlich werden die häufigsten Missbräuche beschrieben (§ 6) und die Rechtsmittel, die das Recht dem Betroffenen bietet (§ 7).",
+      "uk": "Розрізнення між внутрішнім і зовнішнім форумом належить до основного словника канонічного права, але в практиці чернечих інститутів його часто вживають неточно. Внутрішній форум ототожнюють із сумлінням, духовному проводові приписують печать сповіді або цитують канони, які не кажуть того, що їм приписують. Ці плутанини мають наслідки. Коли настоятелька чи наставниця новичок не знає, де закінчується те, що вона може знати й використовувати для управління, сумління сестер залишається без захисту, а рішення управління втрачають свою законність.\n\nЦе дослідження має на меті уточнити терміни й зібрати норми, які тут застосовуються. Спершу воно викладає поняття внутрішнього і зовнішнього форуму в Кодексі 1983 року (§ 1) і два значення, в яких уживають вираз «внутрішній форум» (§ 2); далі — таємницю, що захищає кожну з цих царин (§ 3). Наступні розділи застосовують ці засади до стосунків між настоятелями і членами (§ 4) і до допуску до новіціяту та професії (§ 5). Насамкінець описано найчастіші зловживання (§ 6) і засоби захисту, які право дає тому, хто від них потерпає (§ 7)."
      },
      "about": {
       "es": [
@@ -9520,6 +9565,10 @@
       "de": {
        "dir": "iure/hojas/for-interne-et-for-externe/de",
        "n": 33
+      },
+      "uk": {
+       "dir": "iure/hojas/for-interne-et-for-externe/uk",
+       "n": 32
       }
      }
     },
