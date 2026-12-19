@@ -8253,7 +8253,8 @@
       "fr": "sainte-catherine-de-sienne-et-notre-droit-propre",
       "en": "saint-catherine-of-siena-and-our-proper-law",
       "de": "die-heilige-katharina-von-siena-und-unser-eigenrecht",
-      "uk": "sviata-kateryna-siienska-i-nashe-vlasne-pravo"
+      "uk": "sviata-kateryna-siienska-i-nashe-vlasne-pravo",
+      "ar": "al-qiddisa-katarina-wa-haqquna-al-khass"
      },
      "title": {
       "es": "Santa Catalina de Siena y nuestro Derecho Propio",
@@ -8261,7 +8262,8 @@
       "fr": "Sainte Catherine de Sienne et notre Droit propre",
       "en": "Saint Catherine of Siena and Our Proper Law",
       "de": "Die heilige Katharina von Siena und unser Eigenrecht",
-      "uk": "Свята Катерина Сієнська і наше Власне право"
+      "uk": "Свята Катерина Сієнська і наше Власне право",
+      "ar": "القديسة كاترينا السيانيّة وحقّنا الخاصّ"
      },
      "subtitle": {
       "es": "",
@@ -8269,7 +8271,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf",
@@ -8277,7 +8280,8 @@
       "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-et-notre-Droit-propre-FR.pdf",
       "en": "sanctis/pdf/Saint-Catherine-of-Siena-and-Our-Proper-Law-EN.pdf",
       "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-und-unser-Eigenrecht-DE.pdf",
-      "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-i-nashe-Vlasne-pravo-UK.pdf"
+      "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-i-nashe-Vlasne-pravo-UK.pdf",
+      "ar": "sanctis/pdf/Al-qiddisa-Katarina-wa-haqquna-al-khass-AR.pdf"
      },
      "pages": {
       "es": 30,
@@ -8285,7 +8289,8 @@
       "fr": 33,
       "en": 32,
       "de": 34,
-      "uk": 30
+      "uk": 30,
+      "ar": 26
      },
      "cover": {
       "es": "sanctis/img/iii-es.jpg",
@@ -8293,7 +8298,8 @@
       "fr": "sanctis/img/iii-fr.jpg",
       "en": "sanctis/img/iii-en.jpg",
       "de": "sanctis/img/iii-de.jpg",
-      "uk": "sanctis/img/iii-uk.jpg"
+      "uk": "sanctis/img/iii-uk.jpg",
+      "ar": "sanctis/img/iii-ar.jpg"
      },
      "toc": {
       "es": [
@@ -8475,6 +8481,36 @@
         "",
         "Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "تمهيد قانونيّ وموهبيّ"
+       ],
+       [
+        "",
+        "1. القديسة كاترينا في قوانيننا وفي دليل الروحانيّة"
+       ],
+       [
+        "",
+        "2. القديسة كاترينا في دليل الحياة المكرّسة"
+       ],
+       [
+        "",
+        "3. القديسة كاترينا في دليل الإرشاد الروحيّ"
+       ],
+       [
+        "",
+        "4. القديسة كاترينا في دليل التنشئة الدائمة وفي <i>Ratio</i> التنشئة الدائمة"
+       ],
+       [
+        "",
+        "5. القديسة كاترينا في كتابات المؤسّس"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -8483,7 +8519,8 @@
       "fr": "La divine Providence a voulu que notre Droit propre soit enrichi, sur certains points, par la doctrine de sainte Catherine de Sienne. On pourrait dire, d’une certaine manière, que la sainte siennoise fait partie du patrimoine spirituel de notre Famille religieuse.",
       "en": "Divine Providence has willed that our Proper Law be enriched in certain respects by the teaching of Saint Catherine of Siena. In a certain sense, one could say that the saint of Siena is part of the spiritual patrimony of our religious Family.",
       "de": "Die göttliche Vorsehung hat gewollt, dass unser Eigenrecht in bestimmten Punkten durch die Lehre der heiligen Katharina von Siena bereichert wird. In gewisser Weise könnte man sagen, dass die Heilige aus Siena zum geistlichen Erbe unserer Ordensfamilie gehört.",
-      "uk": "Божественне Провидіння захотіло, щоб наше Власне право було збагачене в певних аспектах наукою святої Катерини Сієнської. У певному сенсі можна сказати, що сієнська свята належить до духовної спадщини нашої чернечої Родини."
+      "uk": "Божественне Провидіння захотіло, щоб наше Власне право було збагачене в певних аспектах наукою святої Катерини Сієнської. У певному сенсі можна сказати, що сієнська свята належить до духовної спадщини нашої чернечої Родини.",
+      "ar": "شاءت العناية الإلهيّة أن يغتني حقّنا الخاصّ في جوانب معيّنة بعقيدة القديسة كاترينا السيانيّة. ويمكن القول، بنحو ما، إنّ القدّيسة السيانيّة جزء من التراث الروحيّ لعائلتنا الرهبانيّة."
      },
      "about": {
       "es": [
@@ -8555,6 +8592,10 @@
       "uk": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/uk",
        "n": 28
+      },
+      "ar": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/ar",
+       "n": 24
       }
      }
     },
