@@ -17022,7 +17022,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -17031,42 +17032,48 @@
       "it": "direttorio-formazione-permanente",
       "fr": "directoire-formation-permanente",
       "en": "directory-ongoing-formation",
-      "de": "direktorium-staendige-weiterbildung"
+      "de": "direktorium-staendige-weiterbildung",
+      "uk": "dyrektorii-postiinoi-formatsii"
      },
      "title": {
       "es": "Directorio de Formación permanente",
       "it": "Direttorio di Formazione permanente",
       "fr": "Directoire de Formation permanente",
       "en": "Directory of Ongoing Formation",
-      "de": "Direktorium der ständigen Weiterbildung"
+      "de": "Direktorium der ständigen Weiterbildung",
+      "uk": "Директорій постійної формації"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Formazione-permanente-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-Formation-permanente-FR.pdf",
       "en": "documenta/pdf/Directory-of-Ongoing-Formation-EN.pdf",
-      "de": "documenta/pdf/Direktorium-der-staendigen-Weiterbildung-DE.pdf"
+      "de": "documenta/pdf/Direktorium-der-staendigen-Weiterbildung-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-postiinoi-formatsii-UK.pdf"
      },
      "pages": {
       "es": 41,
       "it": 40,
       "fr": 41,
       "en": 39,
-      "de": 43
+      "de": 43,
+      "uk": 39
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-permanente-es.jpg",
       "it": "documenta/img/directorio-formacion-permanente-it.jpg",
       "fr": "documenta/img/directorio-formacion-permanente-fr.jpg",
       "en": "documenta/img/directorio-formacion-permanente-en.jpg",
-      "de": "documenta/img/directorio-formacion-permanente-de.jpg"
+      "de": "documenta/img/directorio-formacion-permanente-de.jpg",
+      "uk": "documenta/img/directorio-formacion-permanente-uk.jpg"
      },
      "toc": {
       "es": [
@@ -17242,6 +17249,28 @@
         "",
         "5. Verantwortliche der ständigen weiterbildung"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "1. Природа постійної формації"
+       ],
+       [
+        "",
+        "2. Причини постійної формації"
+       ],
+       [
+        "",
+        "3. Виміри і зміст постійної формації"
+       ],
+       [
+        "",
+        "4. Час постійної формації"
+       ],
+       [
+        "",
+        "5. Відповідальні за постійну формацію"
+       ]
       ]
      },
      "excerpt": {
@@ -17249,7 +17278,8 @@
       "it": "“Aspiriamo a formare per la Chiesa Cattolica religiose (…) desiderose della formazione permanente”. Il “desiderio di crescere” deve caratterizzare le nostre religiose, a imitazione di Cristo, che cresceva in sapienza, età e grazia (Lc 2,52), convinte che è possibile donarsi con maggiore pienezza e intensità, sotto l’azione dello Spirito Santo: “Voi non avete solo una storia gloriosa da ricordare e da raccontare, ma una grande storia da costruire! Guardate al futuro, nel quale lo Spirito vi proietta per fare con voi ancora cose grandi”.",
       "fr": "« Nous aspirons à former pour l’Église catholique des religieuses (…) désireuses de la formation permanente ». Le « désir de grandir » doit caractériser nos religieuses, à l’imitation du Christ, qui grandissait en sagesse, en taille et en grâce (Lc 2, 52), convaincues qu’il est possible de se donner avec plus de plénitude et d’intensité, sous l’action de l’Esprit Saint : « Vous n’avez pas seulement une histoire glorieuse à rappeler et à raconter, mais une grande histoire à construire ! Regardez vers l’avenir, vers lequel l’Esprit vous pousse pour faire encore avec vous de grandes choses ».",
       "en": "“We aspire to form for the Catholic Church religious (…) eager for ongoing formation.” The “desire to grow” must characterize our religious, in imitation of Christ, who grew in wisdom, age and grace (Lk 2:52), convinced that it is possible to give oneself with greater fullness and intensity, under the action of the Holy Spirit: “You have not only a glorious history to remember and to recount, but also a great history still to be accomplished! Look to the future, where the Spirit is sending you in order to do even greater things.”",
-      "de": "„Wir streben danach, für die katholische Kirche Ordensfrauen heranzubilden (…), die nach ständiger Weiterbildung verlangen.“ Das „Verlangen zu wachsen“ muss unsere Ordensfrauen kennzeichnen, in Nachahmung Christi, der an Weisheit, Alter und Gnade zunahm (Lk 2,52), in der Überzeugung, dass es möglich ist, sich unter dem Wirken des Heiligen Geistes in größerer Fülle und Intensität hinzugeben: „Ihr habt nicht nur eine glorreiche Geschichte, an die ihr euch erinnern und die ihr erzählen könnt, sondern eine große Geschichte, die noch aufzubauen ist! Blickt in die Zukunft, in die der Geist euch führt, um mit euch noch große Dinge zu vollbringen.“"
+      "de": "„Wir streben danach, für die katholische Kirche Ordensfrauen heranzubilden (…), die nach ständiger Weiterbildung verlangen.“ Das „Verlangen zu wachsen“ muss unsere Ordensfrauen kennzeichnen, in Nachahmung Christi, der an Weisheit, Alter und Gnade zunahm (Lk 2,52), in der Überzeugung, dass es möglich ist, sich unter dem Wirken des Heiligen Geistes in größerer Fülle und Intensität hinzugeben: „Ihr habt nicht nur eine glorreiche Geschichte, an die ihr euch erinnern und die ihr erzählen könnt, sondern eine große Geschichte, die noch aufzubauen ist! Blickt in die Zukunft, in die der Geist euch führt, um mit euch noch große Dinge zu vollbringen.“",
+      "uk": "«Прагнемо формувати для Католицької Церкви черниць (…), які прагнуть постійної формації». «Жага зростання» повинна характеризувати наших черниць, за прикладом Христа, який зростав мудрістю, віком і благодаттю (Лк 2,52), переконаних, що можна віддавати себе щораз повніше й інтенсивніше під дією Святого Духа: «Ви маєте не тільки славну історію, яку треба згадувати й розповідати, а й велику історію, яку треба будувати! Спрямуйте погляд у майбутнє, до якого вас спонукає Дух, щоб і далі чинити з вами великі речі»."
      },
      "year": {
       "first": 2017,
