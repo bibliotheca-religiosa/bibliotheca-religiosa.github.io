@@ -1392,10 +1392,12 @@
 "tema": "var",
 "page": 8,
 "t": {
-"it": "Consacrazione dell’Istituto al Sacro Cuore"
+"it": "Consacrazione dell’Istituto al Sacro Cuore",
+"en": "Consecration of the Institute to the Sacred Heart"
 },
 "pg": {
-"it": 8
+"it": 8,
+"en": 8
 }
 },
 {
@@ -1406,10 +1408,12 @@
 "tema": "var",
 "page": 8,
 "t": {
-"it": "Novena in preparazione al centenario delle apparizioni della Vergine Maria a Fatima"
+"it": "Novena in preparazione al centenario delle apparizioni della Vergine Maria a Fatima",
+"en": "Novena in preparation for the centenary of the apparitions of the Virgin Mary at Fatima"
 },
 "pg": {
-"it": 8
+"it": 8,
+"en": 8
 }
 },
 {
@@ -1420,10 +1424,12 @@
 "tema": "var",
 "page": 9,
 "t": {
-"it": "In occasione della canonizzazione della Beata Madre Teresa di Calcutta"
+"it": "In occasione della canonizzazione della Beata Madre Teresa di Calcutta",
+"en": "On the occasion of the canonization of Blessed Mother Teresa of Calcutta"
 },
 "pg": {
-"it": 9
+"it": 9,
+"en": 9
 }
 },
 {
@@ -1434,10 +1440,12 @@
 "tema": "var",
 "page": 13,
 "t": {
-"it": "In occasione della festa dell’Esaltazione della Croce"
+"it": "In occasione della festa dell’Esaltazione della Croce",
+"en": "On the occasion of the feast of the Exaltation of the Cross"
 },
 "pg": {
-"it": 12
+"it": 12,
+"en": 13
 }
 },
 {
@@ -1448,10 +1456,12 @@
 "tema": "gob",
 "page": 16,
 "t": {
-"it": "Conclusioni del IV Capitolo Generale Ordinario"
+"it": "Conclusioni del IV Capitolo Generale Ordinario",
+"en": "Conclusions of the IV Ordinary General Chapter"
 },
 "pg": {
-"it": 16
+"it": 16,
+"en": 16
 }
 },
 {
@@ -1462,10 +1472,12 @@
 "tema": "gob",
 "page": 17,
 "t": {
-"it": "Valutazione del lavoro con le vocazioni"
+"it": "Valutazione del lavoro con le vocazioni",
+"en": "Evaluation of the work with vocations"
 },
 "pg": {
-"it": 17
+"it": 17,
+"en": 17
 }
 },
 {
@@ -1476,10 +1488,12 @@
 "tema": "var",
 "page": 18,
 "t": {
-"it": "Disponibilità per le missioni in Medio Oriente"
+"it": "Disponibilità per le missioni in Medio Oriente",
+"en": "Volunteers for the missions in the Middle East"
 },
 "pg": {
-"it": 18
+"it": 18,
+"en": 18
 }
 },
 {
@@ -1490,10 +1504,12 @@
 "tema": "vc",
 "page": 19,
 "t": {
-"it": "Saluto alle sorelle contemplative"
+"it": "Saluto alle sorelle contemplative",
+"en": "Greeting to the contemplative sisters"
 },
 "pg": {
-"it": 19
+"it": 19,
+"en": 19
 }
 },
 {
@@ -1504,10 +1520,12 @@
 "tema": "var",
 "page": 21,
 "t": {
-"it": "In occasione della festa di San Giovanni Paolo II"
+"it": "In occasione della festa di San Giovanni Paolo II",
+"en": "On the occasion of the feast of Saint John Paul II"
 },
 "pg": {
-"it": 21
+"it": 21,
+"en": 21
 }
 },
 {
@@ -1518,10 +1536,12 @@
 "tema": "var",
 "page": 23,
 "t": {
-"it": "Commemorazione dei fedeli defunti"
+"it": "Commemorazione dei fedeli defunti",
+"en": "Commemoration of the faithful departed"
 },
 "pg": {
-"it": 23
+"it": 23,
+"en": 23
 }
 },
 {
@@ -1532,10 +1552,12 @@
 "tema": "vc",
 "page": 25,
 "t": {
-"it": "Alle sorelle contemplative: richiesta di preghiere per un’intenzione particolare del Consiglio Generale"
+"it": "Alle sorelle contemplative: richiesta di preghiere per un’intenzione particolare del Consiglio Generale",
+"en": "To the contemplative sisters: request for prayers for a particular intention of the General Council"
 },
 "pg": {
-"it": 24
+"it": 24,
+"en": 25
 }
 },
 {
@@ -1546,10 +1568,12 @@
 "tema": "var",
 "page": 26,
 "t": {
-"it": "Rendimento di grazie 2016"
+"it": "Rendimento di grazie 2016",
+"en": "Thanksgiving 2016"
 },
 "pg": {
-"it": 25
+"it": 25,
+"en": 25
 }
 },
 {
@@ -1560,10 +1584,12 @@
 "tema": "cp",
 "page": 33,
 "t": {
-"it": "Convocazione dei Capitoli provinciali"
+"it": "Convocazione dei Capitoli provinciali",
+"en": "Convocation of the Provincial Chapters"
 },
 "pg": {
-"it": 32
+"it": 32,
+"en": 32
 }
 },
 {
@@ -1574,10 +1600,12 @@
 "tema": "var",
 "page": 34,
 "t": {
-"it": "Novena di adorazione perpetua in occasione della festa della Presentazione di Gesù Bambino"
+"it": "Novena di adorazione perpetua in occasione della festa della Presentazione di Gesù Bambino",
+"en": "Novena of perpetual adoration on the occasion of the feast of the Presentation of the Child Jesus"
 },
 "pg": {
-"it": 33
+"it": 33,
+"en": 33
 }
 },
 {
@@ -1588,10 +1616,12 @@
 "tema": "var",
 "page": 36,
 "t": {
-"it": "La pratica della lectio divina"
+"it": "La pratica della lectio divina",
+"en": "The practice of lectio divina"
 },
 "pg": {
-"it": 35
+"it": 35,
+"en": 35
 }
 },
 {
@@ -1602,10 +1632,12 @@
 "tema": "gob",
 "page": 48,
 "t": {
-"it": "Progetto di educazione umanista per le nostre scuole"
+"it": "Progetto di educazione umanista per le nostre scuole",
+"en": "Project of humanistic education for our schools"
 },
 "pg": {
-"it": 48
+"it": 48,
+"en": 49
 }
 },
 {
@@ -1616,10 +1648,12 @@
 "tema": "var",
 "page": 50,
 "t": {
-"it": "In occasione della solennità di San Giuseppe"
+"it": "In occasione della solennità di San Giuseppe",
+"en": "On the occasion of the solemnity of Saint Joseph"
 },
 "pg": {
-"it": 50
+"it": 50,
+"en": 50
 }
 },
 {
@@ -1630,10 +1664,12 @@
 "tema": "var",
 "page": 54,
 "t": {
-"it": "In occasione della solennità dell’Annunciazione del Signore"
+"it": "In occasione della solennità dell’Annunciazione del Signore",
+"en": "On the occasion of the solemnity of the Annunciation of the Lord"
 },
 "pg": {
-"it": 54
+"it": 54,
+"en": 54
 }
 },
 {
@@ -1644,10 +1680,12 @@
 "tema": "var",
 "page": 56,
 "t": {
-"it": "Novena di adorazione perpetua in occasione della solennità di Nostra Signora di Luján"
+"it": "Novena di adorazione perpetua in occasione della solennità di Nostra Signora di Luján",
+"en": "Novena of perpetual adoration on the occasion of the solemnity of Our Lady of Luján"
 },
 "pg": {
-"it": 56
+"it": 56,
+"en": 56
 }
 },
 {
@@ -1658,10 +1696,12 @@
 "tema": "vc",
 "page": 59,
 "t": {
-"it": "Sulle intenzioni dei monasteri"
+"it": "Sulle intenzioni dei monasteri",
+"en": "On the intentions of the monasteries"
 },
 "pg": {
-"it": 59
+"it": 59,
+"en": 59
 }
 },
 {
@@ -1672,10 +1712,12 @@
 "tema": "var",
 "page": 63,
 "t": {
-"it": "Sulla predicazione degli Esercizi Spirituali"
+"it": "Sulla predicazione degli Esercizi Spirituali",
+"en": "On the preaching of the Spiritual Exercises"
 },
 "pg": {
-"it": 63
+"it": 63,
+"en": 63
 }
 },
 {
@@ -1686,10 +1728,12 @@
 "tema": "gob",
 "page": 68,
 "t": {
-"it": "Sulla rinnovazione dei voti"
+"it": "Sulla rinnovazione dei voti",
+"en": "On the renewal of vows"
 },
 "pg": {
-"it": 68
+"it": 68,
+"en": 68
 }
 },
 {
@@ -1700,10 +1744,12 @@
 "tema": "gob",
 "page": 73,
 "t": {
-"it": "Sulla formazione delle formatrici"
+"it": "Sulla formazione delle formatrici",
+"en": "On the formation of formators"
 },
 "pg": {
-"it": 72
+"it": 72,
+"en": 73
 }
 },
 {
@@ -1714,10 +1760,12 @@
 "tema": "gob",
 "page": 82,
 "t": {
-"it": "Sull’anno canonico e sui tempi di ammissione alla prima professione religiosa e alle rinnovazioni"
+"it": "Sull’anno canonico e sui tempi di ammissione alla prima professione religiosa e alle rinnovazioni",
+"en": "On the canonical year and the times of admission to first religious profession and to renewals"
 },
 "pg": {
-"it": 81
+"it": 81,
+"en": 82
 }
 },
 {
@@ -1728,10 +1776,12 @@
 "tema": "gob",
 "page": 89,
 "t": {
-"it": "Sul lavoro con le vocazioni"
+"it": "Sul lavoro con le vocazioni",
+"en": "On the work with vocations"
 },
 "pg": {
-"it": 87
+"it": 87,
+"en": 88
 }
 },
 {
@@ -1742,10 +1792,12 @@
 "tema": "var",
 "page": 90,
 "t": {
-"it": "Rendimento di grazie 2017"
+"it": "Rendimento di grazie 2017",
+"en": "Thanksgiving 2017"
 },
 "pg": {
-"it": 89
+"it": 89,
+"en": 90
 }
 },
 {
@@ -1756,10 +1808,12 @@
 "tema": "var",
 "page": 100,
 "t": {
-"it": "Trentina di adorazione perpetua in onore di San Giuseppe per i 30 anni di fondazione"
+"it": "Trentina di adorazione perpetua in onore di San Giuseppe per i 30 anni di fondazione",
+"en": "Thirty days of perpetual adoration in honor of Saint Joseph for the 30th anniversary of the foundation"
 },
 "pg": {
-"it": 98
+"it": 98,
+"en": 99
 }
 },
 {
@@ -1770,10 +1824,12 @@
 "tema": "var",
 "page": 102,
 "t": {
-"it": "Ave Crux, spes unica! Festa dell’Esaltazione della Santa Croce"
+"it": "Ave Crux, spes unica! Festa dell’Esaltazione della Santa Croce",
+"en": "Ave Crux, spes unica! Feast of the Exaltation of the Holy Cross"
 },
 "pg": {
-"it": 100
+"it": 100,
+"en": 101
 }
 },
 {
@@ -1784,10 +1840,12 @@
 "tema": "gob",
 "page": 104,
 "t": {
-"it": "Sul progetto delle 40 ore di adorazione"
+"it": "Sul progetto delle 40 ore di adorazione",
+"en": "On the project of the 40 hours of adoration"
 },
 "pg": {
-"it": 102
+"it": 102,
+"en": 103
 }
 },
 {
@@ -1798,10 +1856,12 @@
 "tema": "var",
 "page": 106,
 "t": {
-"it": "Nel 20° anniversario della professione dei voti di María de Todos los Santos Fix"
+"it": "Nel 20° anniversario della professione dei voti di María de Todos los Santos Fix",
+"en": "On the 20th anniversary of the profession of vows of María de Todos los Santos Fix"
 },
 "pg": {
-"it": 104
+"it": 104,
+"en": 106
 }
 },
 {
@@ -1812,10 +1872,12 @@
 "tema": "var",
 "page": 114,
 "t": {
-"it": "Rendimento di grazie 2018: «Ricordate il passato con gratitudine, vivete il presente con entusiasmo e guardate al futuro con fiducia»"
+"it": "Rendimento di grazie 2018: «Ricordate il passato con gratitudine, vivete il presente con entusiasmo e guardate al futuro con fiducia»",
+"en": "Thanksgiving 2018: “Remember the past with gratitude, live the present with enthusiasm and look to the future with confidence”"
 },
 "pg": {
-"it": 111
+"it": 111,
+"en": 113
 }
 },
 {
@@ -1826,10 +1888,12 @@
 "tema": "gob",
 "page": 125,
 "t": {
-"it": "Sulla formazione permanente"
+"it": "Sulla formazione permanente",
+"en": "On ongoing formation"
 },
 "pg": {
-"it": 123
+"it": 123,
+"en": 124
 }
 },
 {
@@ -1840,10 +1904,12 @@
 "tema": "var",
 "page": 129,
 "t": {
-"it": "Solennità di San Giuseppe"
+"it": "Solennità di San Giuseppe",
+"en": "Solemnity of Saint Joseph"
 },
 "pg": {
-"it": 127
+"it": 127,
+"en": 128
 }
 },
 {
@@ -1854,10 +1920,12 @@
 "tema": "var",
 "page": 131,
 "t": {
-"it": "Lettera alle Serve per i sacerdoti dell’IVE"
+"it": "Lettera alle Serve per i sacerdoti dell’IVE",
+"en": "Letter to the Servants for the priests of the IVE"
 },
 "pg": {
-"it": 129
+"it": 129,
+"en": 130
 }
 },
 {
@@ -1868,10 +1936,12 @@
 "tema": "var",
 "page": 136,
 "t": {
-"it": "Lettera alle Serve per santa Caterina da Siena"
+"it": "Lettera alle Serve per santa Caterina da Siena",
+"en": "Letter to the Servants for Saint Catherine of Siena"
 },
 "pg": {
-"it": 134
+"it": 134,
+"en": 135
 }
 },
 {
@@ -1882,10 +1952,12 @@
 "tema": "var",
 "page": 142,
 "t": {
-"it": "Solennità di Nostra Signora di Luján"
+"it": "Solennità di Nostra Signora di Luján",
+"en": "Solemnity of Our Lady of Luján"
 },
 "pg": {
-"it": 140
+"it": 140,
+"en": 141
 }
 },
 {
@@ -1896,10 +1968,12 @@
 "tema": "vc",
 "page": 145,
 "t": {
-"it": "Santi e martiri: nuovi patroni per le comunità contemplative"
+"it": "Santi e martiri: nuovi patroni per le comunità contemplative",
+"en": "Saints and martyrs: new patrons for the contemplative communities"
 },
 "pg": {
-"it": 143
+"it": 143,
+"en": 144
 }
 },
 {
@@ -1910,10 +1984,12 @@
 "tema": "var",
 "page": 154,
 "t": {
-"it": "«La preghiera è l’unica cosa che vince Dio»"
+"it": "«La preghiera è l’unica cosa che vince Dio»",
+"en": "“Prayer is the only thing that conquers God”"
 },
 "pg": {
-"it": 152
+"it": 152,
+"en": 153
 }
 },
 {
@@ -1924,10 +2000,12 @@
 "tema": "gob",
 "page": 157,
 "t": {
-"it": "Sugli Esercizi Spirituali"
+"it": "Sugli Esercizi Spirituali",
+"en": "On the Spiritual Exercises"
 },
 "pg": {
-"it": 154
+"it": 154,
+"en": 155
 }
 },
 {
@@ -1938,10 +2016,12 @@
 "tema": "var",
 "page": 160,
 "t": {
-"it": "Solennità dell’Esaltazione della Santa Croce"
+"it": "Solennità dell’Esaltazione della Santa Croce",
+"en": "Solemnity of the Exaltation of the Holy Cross"
 },
 "pg": {
-"it": 158
+"it": 158,
+"en": 159
 }
 },
 {
@@ -1952,10 +2032,12 @@
 "tema": "gob",
 "page": 164,
 "t": {
-"it": "Inizio dell’anno dedicato alla figura di santa Caterina da Siena"
+"it": "Inizio dell’anno dedicato alla figura di santa Caterina da Siena",
+"en": "Beginning of the year dedicated to the figure of Saint Catherine of Siena"
 },
 "pg": {
-"it": 161
+"it": 161,
+"en": 162
 }
 },
 {
@@ -1966,10 +2048,12 @@
 "tema": "var",
 "page": 172,
 "t": {
-"it": "Rendimento di grazie 2019"
+"it": "Rendimento di grazie 2019",
+"en": "Thanksgiving 2019"
 },
 "pg": {
-"it": 169
+"it": 169,
+"en": 170
 }
 }
 ]

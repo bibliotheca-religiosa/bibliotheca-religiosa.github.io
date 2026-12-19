@@ -25493,27 +25493,33 @@
      "type": "cartas",
      "slug": {
       "es": "cartas-circulares-corredentora",
-      "it": "lettere-circolari-corredentora"
+      "it": "lettere-circolari-corredentora",
+      "en": "circular-letters-corredentora"
      },
      "title": {
       "es": "Cartas circulares de la M. María Corredentora",
-      "it": "Lettere circolari della M. María Corredentora"
+      "it": "Lettere circolari della M. María Corredentora",
+      "en": "Circular Letters of M. María Corredentora"
      },
      "subtitle": {
       "es": "Superiora General · 2016–2019",
-      "it": "Superiora Generale · 2016–2019"
+      "it": "Superiora Generale · 2016–2019",
+      "en": "Superior General · 2016–2019"
      },
      "pdf": {
       "es": "documenta/pdf/Cartas-circulares-M-Maria-Corredentora-2016-2019-ES.pdf",
-      "it": "documenta/pdf/Lettere-circolari-M-Maria-Corredentora-2016-2019-IT.pdf"
+      "it": "documenta/pdf/Lettere-circolari-M-Maria-Corredentora-2016-2019-IT.pdf",
+      "en": "documenta/pdf/Circular-Letters-M-Maria-Corredentora-2016-2019-EN.pdf"
      },
      "pages": {
       "es": 190,
-      "it": 186
+      "it": 186,
+      "en": 187
      },
      "cover": {
       "es": "documenta/img/cartas-circulares-corredentora-es.jpg",
-      "it": "documenta/img/cartas-circulares-corredentora-it.jpg"
+      "it": "documenta/img/cartas-circulares-corredentora-it.jpg",
+      "en": "documenta/img/cartas-circulares-corredentora-en.jpg"
      },
      "toc": {
       "es": [
@@ -25559,11 +25565,30 @@
         "",
         "Tema di spiritualità o simile"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "2016"
+       ],
+       [
+        "",
+        "2017"
+       ],
+       [
+        "",
+        "2018"
+       ],
+       [
+        "",
+        "2019"
+       ]
       ]
      },
      "excerpt": {
       "es": "Durante la celebración del IV Capítulo General, hemos estudiado y aprobado con las Madres Capitules, una hermosa propuesta. Se trata de la consagración al Sagrado Corazón de Jesús de nuestra Familia Religiosa.",
-      "it": "durante la celebrazione del IV Capitolo Generale abbiamo studiato e approvato con le Madri Capitolari una bella proposta: la consacrazione della nostra Famiglia Religiosa al Sacro Cuore di Gesù."
+      "it": "durante la celebrazione del IV Capitolo Generale abbiamo studiato e approvato con le Madri Capitolari una bella proposta: la consacrazione della nostra Famiglia Religiosa al Sacro Cuore di Gesù.",
+      "en": "During the celebration of the IV General Chapter, together with the Chapter Mothers we studied and approved a beautiful proposal: the consecration of our Religious Family to the Sacred Heart of Jesus."
      },
      "year": {
       "first": "2016-2019",
