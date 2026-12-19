@@ -16807,7 +16807,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -16816,42 +16817,48 @@
       "it": "direttorio-formazione-intellettuale",
       "fr": "directoire-formation-intellectuelle",
       "en": "directory-intellectual-formation",
-      "de": "direktorium-intellektuelle-ausbildung"
+      "de": "direktorium-intellektuelle-ausbildung",
+      "uk": "dyrektorii-intelektualnoi-formatsii"
      },
      "title": {
       "es": "Directorio de Formación intelectual",
       "it": "Direttorio di Formazione intellettuale",
       "fr": "Directoire de Formation intellectuelle",
       "en": "Directory of Intellectual Formation",
-      "de": "Direktorium der intellektuellen Ausbildung"
+      "de": "Direktorium der intellektuellen Ausbildung",
+      "uk": "Директорій інтелектуальної формації"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-intelectual-ES.pdf",
       "it": "documenta/pdf/Direttorio-di-Formazione-intellettuale-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-Formation-intellectuelle-FR.pdf",
       "en": "documenta/pdf/Directory-of-Intellectual-Formation-EN.pdf",
-      "de": "documenta/pdf/Direktorium-der-intellektuellen-Ausbildung-DE.pdf"
+      "de": "documenta/pdf/Direktorium-der-intellektuellen-Ausbildung-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-intelektualnoi-formatsii-UK.pdf"
      },
      "pages": {
       "es": 46,
       "it": 44,
       "fr": 46,
       "en": 44,
-      "de": 48
+      "de": 48,
+      "uk": 45
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-intelectual-es.jpg",
       "it": "documenta/img/directorio-formacion-intelectual-it.jpg",
       "fr": "documenta/img/directorio-formacion-intelectual-fr.jpg",
       "en": "documenta/img/directorio-formacion-intelectual-en.jpg",
-      "de": "documenta/img/directorio-formacion-intelectual-de.jpg"
+      "de": "documenta/img/directorio-formacion-intelectual-de.jpg",
+      "uk": "documenta/img/directorio-formacion-intelectual-uk.jpg"
      },
      "toc": {
       "es": [
@@ -17047,6 +17054,32 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Навчання"
+       ],
+       [
+        "",
+        "2. Чесноти для здобуття правди"
+       ],
+       [
+        "",
+        "3. Інтелектуальне завдання"
+       ],
+       [
+        "",
+        "4. План формації"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
       ]
      },
      "excerpt": {
@@ -17054,7 +17087,8 @@
       "it": "Sia il periodo della formazione iniziale della religiosa (noviziato e studentato) sia la formazione permanente (licenza, dottorato e successivi studi personali) comportano un ampio e profondo lavoro di sviluppo intellettuale, che deve stare in perfetto equilibrio con lo sviluppo morale e affettivo (virtù morali ed educazione dell’affettività) e con quello spirituale (vita teologale).",
       "fr": "Aussi bien la période de formation initiale de la religieuse (noviciat et studentat) que la formation permanente (licence, doctorat et études personnelles ultérieures) impliquent un vaste et profond travail de développement intellectuel, qui doit être en parfait équilibre avec le développement moral et affectif (vertus morales et éducation de l’affectivité) et avec le développement spirituel (vie théologale).",
       "en": "Both the period of initial formation of the religious (novitiate and studentate) and ongoing formation (licentiate, doctorate and later personal studies) involve a broad and deep work of intellectual development, which must be in perfect balance with moral and affective development (the moral virtues and the education of affectivity) and with spiritual development (the theological life).",
-      "de": "Sowohl die Zeit der Grundausbildung der Ordensfrau (Noviziat und Studentat) als auch die ständige Weiterbildung (Lizentiat, Doktorat und spätere persönliche Studien) verlangen eine breite und tiefe Arbeit der intellektuellen Entfaltung, die in vollkommenem Gleichgewicht mit der sittlichen und affektiven Entfaltung (sittliche Tugenden und Erziehung der Affektivität) und mit der geistlichen Entfaltung (theologales Leben) stehen muss."
+      "de": "Sowohl die Zeit der Grundausbildung der Ordensfrau (Noviziat und Studentat) als auch die ständige Weiterbildung (Lizentiat, Doktorat und spätere persönliche Studien) verlangen eine breite und tiefe Arbeit der intellektuellen Entfaltung, die in vollkommenem Gleichgewicht mit der sittlichen und affektiven Entfaltung (sittliche Tugenden und Erziehung der Affektivität) und mit der geistlichen Entfaltung (theologales Leben) stehen muss.",
+      "uk": "Як період початкової формації черниці (новіціат і студентат), так і постійна формація (ліценціат, докторат і подальші особисті студії) передбачають широку і глибоку працю інтелектуального розвитку, яка має бути в досконалій рівновазі з моральним і афективним розвитком (моральні чесноти і виховання афективності) та з духовним (теологальне життя)."
      },
      "year": {
       "first": 2015,
