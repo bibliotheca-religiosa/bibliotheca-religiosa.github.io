@@ -14,42 +14,48 @@
       "it": "autorita-e-obbedienza",
       "en": "authority-and-obedience",
       "es": "autoridad-y-obediencia",
-      "de": "autoritaet-und-gehorsam"
+      "de": "autoritaet-und-gehorsam",
+      "uk": "vlada-i-poslukh"
      },
      "title": {
       "es": "Autoridad y obediencia",
       "it": "Autorità e obbedienza",
       "fr": "Autorité et obéissance",
       "en": "Authority and Obedience",
-      "de": "Autorität und Gehorsam"
+      "de": "Autorität und Gehorsam",
+      "uk": "Влада і послух"
      },
      "subtitle": {
       "es": "Fundamentos humanos y cristianos, ejercicio legítimo y abuso de poder",
       "it": "Fondamenti umani e cristiani, esercizio legittimo e abuso di potere",
       "fr": "Fondements humains et chrétiens, exercice légitime et abus de pouvoir",
       "en": "Human and Christian Foundations, Legitimate Exercise and Abuse of Power",
-      "de": "Menschliche und christliche Grundlagen, rechtmäßige Ausübung und Machtmissbrauch"
+      "de": "Menschliche und christliche Grundlagen, rechtmäßige Ausübung und Machtmissbrauch",
+      "uk": "Людські і християнські підвалини, законне здійснення і зловживання владою"
      },
      "pdf": {
       "es": "opuscula/pdf/Autoridad-y-obediencia-ES.pdf",
       "it": "opuscula/pdf/Autorita-e-obbedienza-IT.pdf",
       "fr": "opuscula/pdf/Autorite-et-obeissance-FR.pdf",
       "en": "opuscula/pdf/Authority-and-Obedience-EN.pdf",
-      "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf"
+      "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf",
+      "uk": "opuscula/pdf/Vlada-i-poslukh-UK.pdf"
      },
      "pages": {
       "es": 152,
       "it": 152,
       "fr": 154,
       "en": 150,
-      "de": 166
+      "de": 166,
+      "uk": 146
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
       "it": "opuscula/img/i-it.jpg",
       "fr": "opuscula/img/i-fr.jpg",
       "en": "opuscula/img/i-en.jpg",
-      "de": "opuscula/img/i-de.jpg"
+      "de": "opuscula/img/i-de.jpg",
+      "uk": "opuscula/img/i-uk.jpg"
      },
      "toc": {
       "es": [
@@ -241,6 +247,44 @@
         "Exkurs",
         "Die Zukunft des Ordenslebens: Treue zu Christus, zur Tradition und zur eigenen Identität"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "I",
+        "Людська природа і справжня свобода"
+       ],
+       [
+        "II",
+        "Влада і послух як людські блага"
+       ],
+       [
+        "III",
+        "Послух Христа і християнський послух"
+       ],
+       [
+        "IV",
+        "Послух у чернечому житті"
+       ],
+       [
+        "V",
+        "Законність влади і зловживання владою"
+       ],
+       [
+        "VI",
+        "Відновлення влади і послуху в сім’ї, у школі, у суспільстві і в Церкві"
+       ],
+       [
+        "",
+        "Висновок"
+       ],
+       [
+        "Екскурс",
+        "Майбутнє чернечого життя: вірність Христові, традиції і власній тотожності"
+       ]
       ]
      },
      "excerpt": {
@@ -248,7 +292,8 @@
       "it": "L’autorità e l’obbedienza sono realtà inerenti alla vita umana e sociale. Là dove le persone vivono e agiscono insieme, è necessario stabilire un ordine, ripartire le responsabilità e orientare le decisioni verso un bene comune. L’autorità risponde a questo bisogno di direzione; l’obbedienza permette alle persone di riconoscere e di compiere le disposizioni legittime di coloro che hanno la responsabilità di governare. Entrambe sono così legate alla natura sociale dell’uomo e alla sua vocazione a vivere con gli altri.",
       "fr": "L’autorité et l’obéissance sont des réalités inhérentes à la vie humaine et sociale. Là où les personnes vivent et agissent ensemble, il est nécessaire d’établir un ordre, de répartir les responsabilités et d’orienter les décisions vers un bien commun. L’autorité répond à ce besoin de direction ; l’obéissance permet aux personnes de reconnaître et d’accomplir les dispositions légitimes de ceux qui ont la responsabilité de gouverner. Toutes deux sont ainsi liées à la nature sociale de l’homme et à sa vocation à vivre avec les autres.",
       "en": "Authority and obedience are realities inherent in human and social life. Wherever people live and act together, it is necessary to establish an order, to distribute responsibilities and to direct decisions towards a common good. Authority responds to this need for direction; obedience enables persons to recognise and carry out the legitimate dispositions of those who have the responsibility of governing. Both are thus bound up with the social nature of man and with his vocation to live with others.",
-      "de": "Autorität und Gehorsam sind Wirklichkeiten, die dem menschlichen und gesellschaftlichen Leben innewohnen. Wo Menschen zusammen leben und handeln, ist es notwendig, eine Ordnung herzustellen, die Verantwortung zu verteilen und die Entscheidungen auf ein Gemeinwohl auszurichten. Die Autorität antwortet auf dieses Bedürfnis nach Leitung; der Gehorsam ermöglicht es den Menschen, die rechtmäßigen Anordnungen derer anzuerkennen und zu erfüllen, die die Verantwortung für die Leitung tragen. Beide sind so mit der sozialen Natur des Menschen und mit seiner Berufung verbunden, mit den anderen zu leben."
+      "de": "Autorität und Gehorsam sind Wirklichkeiten, die dem menschlichen und gesellschaftlichen Leben innewohnen. Wo Menschen zusammen leben und handeln, ist es notwendig, eine Ordnung herzustellen, die Verantwortung zu verteilen und die Entscheidungen auf ein Gemeinwohl auszurichten. Die Autorität antwortet auf dieses Bedürfnis nach Leitung; der Gehorsam ermöglicht es den Menschen, die rechtmäßigen Anordnungen derer anzuerkennen und zu erfüllen, die die Verantwortung für die Leitung tragen. Beide sind so mit der sozialen Natur des Menschen und mit seiner Berufung verbunden, mit den anderen zu leben.",
+      "uk": "Влада і послух — дійсності, притаманні людському і суспільному життю. Там, де люди живуть і діють разом, треба встановити порядок, розподілити відповідальність і спрямувати рішення до спільного блага. Влада відповідає на цю потребу в проводі; послух дає людям змогу визнавати й виконувати законні розпорядження тих, хто відповідає за управління. Отже, обидві пов’язані із суспільною природою людини та її покликанням жити з іншими."
      },
      "about": {
       "es": [
@@ -316,6 +361,10 @@
       "de": {
        "dir": "opuscula/hojas/autorite-et-obeissance/de",
        "n": 164
+      },
+      "uk": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/uk",
+       "n": 144
       }
      },
      "year": {
