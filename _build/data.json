@@ -9355,42 +9355,48 @@
       "it": "la-riammissione-nell-istituto-religioso",
       "fr": "la-readmission-dans-l-institut-religieux",
       "en": "readmission-to-the-religious-institute",
-      "de": "die-wiederaufnahme-in-das-ordensinstitut"
+      "de": "die-wiederaufnahme-in-das-ordensinstitut",
+      "uk": "povtorne-pryiniattia-do-chernechoho-instytutu"
      },
      "title": {
       "es": "La readmisión al instituto religioso",
       "it": "La riammissione nell’istituto religioso",
       "fr": "La réadmission dans l’institut religieux",
       "en": "Readmission to the Religious Institute",
-      "de": "Die Wiederaufnahme in das Ordensinstitut"
+      "de": "Die Wiederaufnahme in das Ordensinstitut",
+      "uk": "Повторне прийняття до чернечого інституту"
      },
      "subtitle": {
       "es": "Comentario al can. 690 del Código de Derecho Canónico",
       "it": "Commento al can. 690 del Codice di Diritto Canonico",
       "fr": "Commentaire du can. 690 du Code de droit canonique",
       "en": "A Commentary on Canon 690 of the Code of Canon Law",
-      "de": "Kommentar zu can. 690 des Codex des kanonischen Rechtes"
+      "de": "Kommentar zu can. 690 des Codex des kanonischen Rechtes",
+      "uk": "Коментар до кан. 690 Кодексу канонічного права"
      },
      "pdf": {
       "es": "iure/pdf/La-readmision-al-instituto-religioso-ES.pdf",
       "it": "iure/pdf/La-riammissione-nell-istituto-religioso-IT.pdf",
       "fr": "iure/pdf/La-readmission-dans-l-institut-religieux-FR.pdf",
       "en": "iure/pdf/Readmission-to-the-Religious-Institute-EN.pdf",
-      "de": "iure/pdf/Die-Wiederaufnahme-in-das-Ordensinstitut-DE.pdf"
+      "de": "iure/pdf/Die-Wiederaufnahme-in-das-Ordensinstitut-DE.pdf",
+      "uk": "iure/pdf/Povtorne-pryiniattia-UK.pdf"
      },
      "pages": {
       "es": 27,
       "it": 27,
       "fr": 27,
       "en": 27,
-      "de": 28
+      "de": 28,
+      "uk": "26"
      },
      "cover": {
       "es": "iure/img/iv-es.jpg",
       "it": "iure/img/iv-it.jpg",
       "fr": "iure/img/iv-fr.jpg",
       "en": "iure/img/iv-en.jpg",
-      "de": "iure/img/iv-de.jpg"
+      "de": "iure/img/iv-de.jpg",
+      "uk": "iure/img/iv-uk.jpg"
      },
      "toc": {
       "es": [
@@ -9622,6 +9628,52 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Текст кан. 690"
+       ],
+       [
+        "",
+        "2. Попередники та джерела"
+       ],
+       [
+        "",
+        "3. Юридична природа: право настоятеля, а не право зацікавленого"
+       ],
+       [
+        "",
+        "4. Кого можна знову прийняти"
+       ],
+       [
+        "",
+        "5. Компетентна влада"
+       ],
+       [
+        "",
+        "6. Процедура"
+       ],
+       [
+        "",
+        "7. Випробування і тимчасова професія"
+       ],
+       [
+        "",
+        "8. Повторне прийняття у власному праві SSVM"
+       ],
+       [
+        "",
+        "9. Східна дисципліна"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
       ]
      },
      "excerpt": {
@@ -9629,7 +9681,8 @@
       "it": "Chi ha lasciato legittimamente un istituto religioso può, con il tempo, desiderare di tornarvi. Il Codice del 1983 regola questa situazione nel can. 690, che consente al Moderatore supremo, con il consenso del suo consiglio, di riammettere un antico membro senza obbligarlo a ripetere il noviziato. La norma è breve, ma pone diverse questioni: chi può beneficiarne, quale natura ha la decisione del superiore, come si determina il tempo di prova e se gli anni di professione anteriori all’uscita possano essere presi in considerazione.\n\nQuesto studio espone il testo del canone (§ 1) e i suoi antecedenti (§ 2), la natura giuridica della riammissione (§ 3), i soggetti che possono chiederla (§ 4), l’autorità competente (§ 5), la procedura (§ 6) e il regime della prova e della professione temporanea (§ 7). Si esamina poi come la norma sia recepita nel diritto proprio delle Serve del Signore e della Vergine di Matará (§ 8) e la si confronta con la disciplina del Codice dei Canoni delle Chiese Orientali (§ 9).",
       "fr": "Celui qui a quitté légitimement un institut religieux peut, avec le temps, désirer y revenir. Le Code de 1983 règle cette situation au can. 690, qui permet au Modérateur suprême, avec le consentement de son conseil, de réadmettre un ancien membre sans l’obliger à refaire le noviciat. La norme est brève, mais elle soulève plusieurs questions : qui peut en bénéficier, quelle est la nature de la décision du supérieur, comment se détermine le temps de probation et si les années de profession antérieures à la sortie peuvent être prises en compte.\n\nCette étude présente le texte du canon (§ 1) et ses antécédents (§ 2), la nature juridique de la réadmission (§ 3), les sujets qui peuvent la demander (§ 4), l’autorité compétente (§ 5), la procédure (§ 6) et le régime de la probation et de la profession temporaire (§ 7). On examine ensuite comment le droit propre des Servantes du Seigneur et de la Vierge de Matará reçoit la norme (§ 8), puis on la compare avec la discipline du Code des canons des Églises orientales (§ 9).",
       "en": "A person who has lawfully left a religious institute may, in time, wish to return to it. The 1983 Code regulates this situation in can. 690, which allows the supreme moderator, with the consent of the council, to readmit a former member without requiring the novitiate to be repeated. The norm is brief, but it raises several questions: who may benefit from it, what kind of decision the superior makes, how the period of probation is determined, and whether years of profession before departure may be taken into account.\n\nThis study sets out the text of the canon (§ 1) and its antecedents (§ 2), the juridical nature of readmission (§ 3), the persons who may request it (§ 4), the competent authority (§ 5), the procedure (§ 6), and the rules governing probation and temporary profession (§ 7). It then examines how the proper law of the Servants of the Lord and the Virgin of Matará receives the norm (§ 8) and compares it with the discipline of the Code of Canons of the Eastern Churches (§ 9).",
-      "de": "Wer ein Ordensinstitut rechtmäßig verlassen hat, kann mit der Zeit den Wunsch haben, dorthin zurückzukehren. Der Codex von 1983 regelt diese Lage in can. 690, der dem obersten Leiter erlaubt, mit Zustimmung seines Rates ein früheres Mitglied wieder aufzunehmen, ohne ihm die Wiederholung des Noviziats aufzuerlegen. Die Norm ist kurz, wirft aber mehrere Fragen auf: wer sie in Anspruch nehmen kann, welche Natur die Entscheidung des Oberen hat, wie die Erprobungszeit bestimmt wird und ob die vor dem Austritt verbrachten Professjahre berücksichtigt werden können.\n\nDie vorliegende Studie stellt den Text des Canons (§ 1) und seine Vorgeschichte (§ 2) dar, die rechtliche Natur der Wiederaufnahme (§ 3), die Personen, die sie erbitten können (§ 4), die zuständige Autorität (§ 5), das Verfahren (§ 6) sowie die Regelung der Erprobung und der zeitlichen Profess (§ 7). Anschließend wird untersucht, wie das Eigenrecht der Dienerinnen des Herrn und der Jungfrau von Matará die Norm aufnimmt (§ 8), und sie wird mit der Disziplin des Codex der Kanones der Ostkirchen verglichen (§ 9)."
+      "de": "Wer ein Ordensinstitut rechtmäßig verlassen hat, kann mit der Zeit den Wunsch haben, dorthin zurückzukehren. Der Codex von 1983 regelt diese Lage in can. 690, der dem obersten Leiter erlaubt, mit Zustimmung seines Rates ein früheres Mitglied wieder aufzunehmen, ohne ihm die Wiederholung des Noviziats aufzuerlegen. Die Norm ist kurz, wirft aber mehrere Fragen auf: wer sie in Anspruch nehmen kann, welche Natur die Entscheidung des Oberen hat, wie die Erprobungszeit bestimmt wird und ob die vor dem Austritt verbrachten Professjahre berücksichtigt werden können.\n\nDie vorliegende Studie stellt den Text des Canons (§ 1) und seine Vorgeschichte (§ 2) dar, die rechtliche Natur der Wiederaufnahme (§ 3), die Personen, die sie erbitten können (§ 4), die zuständige Autorität (§ 5), das Verfahren (§ 6) sowie die Regelung der Erprobung und der zeitlichen Profess (§ 7). Anschließend wird untersucht, wie das Eigenrecht der Dienerinnen des Herrn und der Jungfrau von Matará die Norm aufnimmt (§ 8), und sie wird mit der Disziplin des Codex der Kanones der Ostkirchen verglichen (§ 9).",
+      "uk": "Той, хто законно залишив чернечий інститут, може з часом захотіти до нього повернутися. Кодекс 1983 року регулює цю ситуацію в кан. 690, який дозволяє Генеральному настоятелеві за згодою його ради повторно прийняти колишнього члена, не зобов’язуючи його знову проходити новіціат. Норма коротка, але порушує кілька питань: хто може нею скористатися, яку природу має рішення настоятеля, як визначається час випробування і чи можна врахувати роки професії, що передували виходові.\n\nЦе дослідження викладає текст канону (§ 1) та його попередники (§ 2), юридичну природу повторного прийняття (§ 3), осіб, які можуть про нього просити (§ 4), компетентну владу (§ 5), процедуру (§ 6) і режим випробування та тимчасової професії (§ 7). Далі розглянуто, як цю норму сприймає власне право Служебниць Господа і Діви Марії з Матару (§ 8), і її порівняно з дисципліною Кодексу канонів Східних Церков (§ 9)."
      },
      "about": {
       "es": [
@@ -9692,6 +9745,10 @@
       "de": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/de",
        "n": 26
+      },
+      "uk": {
+       "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/uk",
+       "n": 24
       }
      }
     },
