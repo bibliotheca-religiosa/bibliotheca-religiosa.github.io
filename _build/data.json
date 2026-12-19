@@ -23435,7 +23435,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -23444,42 +23445,48 @@
       "it": "regolamento-mezzi-comunicazione",
       "fr": "reglement-moyens-communication",
       "en": "regulations-means-communication",
-      "de": "reglement-kommunikationsmittel"
+      "de": "reglement-kommunikationsmittel",
+      "uk": "rehlament-zasoby-komunikatsii"
      },
      "title": {
       "es": "Reglamento para el uso de los medios de comunicación",
       "it": "Regolamento per l’uso dei mezzi di comunicazione",
       "fr": "Règlement pour l’usage des moyens de communication",
       "en": "Regulations for the Use of the Means of Communication",
-      "de": "Reglement für den Gebrauch der Kommunikationsmittel"
+      "de": "Reglement für den Gebrauch der Kommunikationsmittel",
+      "uk": "Регламент користування засобами комунікації"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf",
       "it": "documenta/pdf/Regolamento-per-l-uso-dei-mezzi-di-comunicazione-IT.pdf",
       "fr": "documenta/pdf/Reglement-pour-l-usage-des-moyens-de-communication-FR.pdf",
       "en": "documenta/pdf/Regulations-for-the-Use-of-the-Means-of-Communication-EN.pdf",
-      "de": "documenta/pdf/Reglement-fuer-den-Gebrauch-der-Kommunikationsmittel-DE.pdf"
+      "de": "documenta/pdf/Reglement-fuer-den-Gebrauch-der-Kommunikationsmittel-DE.pdf",
+      "uk": "documenta/pdf/Rehlament-korystuvannia-zasobamy-komunikatsii-UK.pdf"
      },
      "pages": {
       "es": 20,
       "it": 19,
       "fr": 20,
       "en": 19,
-      "de": 21
+      "de": 21,
+      "uk": 20
      },
      "cover": {
       "es": "documenta/img/reglamento-medios-comunicacion-es.jpg",
       "it": "documenta/img/reglamento-medios-comunicacion-it.jpg",
       "fr": "documenta/img/reglamento-medios-comunicacion-fr.jpg",
       "en": "documenta/img/reglamento-medios-comunicacion-en.jpg",
-      "de": "documenta/img/reglamento-medios-comunicacion-de.jpg"
+      "de": "documenta/img/reglamento-medios-comunicacion-de.jpg",
+      "uk": "documenta/img/reglamento-medios-comunicacion-uk.jpg"
      },
      "toc": {
       "es": [
@@ -23531,6 +23538,16 @@
         "",
         "Normativer teil"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Доктринальна частина"
+       ],
+       [
+        "",
+        "Нормативна частина"
+       ]
       ]
      },
      "excerpt": {
@@ -23538,7 +23555,8 @@
       "it": "Il progresso della tecnologia influisce profondamente sulla società dei nostri giorni, offrendo costantemente nuovi strumenti che a poco a poco vanno modificando il modo di lavorare, la mentalità, i passatempi, in una parola, i costumi. Questo progresso è particolarmente notevole nella tecnologia elettronica, che mette a disposizione della società mezzi di comunicazione sempre più potenti e universali. La vita religiosa non è esente dall’influsso di questi progressi tecnologici, che possono certamente influire sul modo di vivere e sui criteri di pensiero all’interno delle comunità.",
       "fr": "Le progrès de la technologie influe profondément sur la société de notre temps en offrant constamment de nouveaux instruments qui modifient peu à peu la manière de travailler, la mentalité, les loisirs, en un mot, les mœurs. Ce progrès est particulièrement notable dans la technologie électronique, qui met à la disposition de la société des moyens de communication toujours plus puissants et universels. La vie religieuse n’échappe pas à l’influence de ces avancées technologiques, qui peuvent certainement influer sur le mode de vie et sur les critères de pensée à l’intérieur des communautés.",
       "en": "The progress of technology has a profound influence on present-day society, constantly offering new instruments that little by little change the way people work, their mentality, their pastimes, in a word, their customs. This progress is especially notable in electronic technology, which places ever more powerful and universal means of communication at society’s disposal. Religious life is not exempt from the influence of these technological advances, which can certainly affect the way of life and the criteria of thought within communities.",
-      "de": "Der technische Fortschritt beeinflusst die heutige Gesellschaft tiefgreifend, indem er ständig neue Instrumente anbietet, die nach und nach die Arbeitsweise, die Mentalität, die Freizeitgestaltung, mit einem Wort die Sitten verändern. Besonders bemerkenswert ist dieser Fortschritt in der elektronischen Technik, die der Gesellschaft immer leistungsfähigere und umfassendere Kommunikationsmittel zur Verfügung stellt. Das Ordensleben ist vom Einfluss dieser technischen Fortschritte nicht ausgenommen; sie können durchaus die Lebensweise und die Denkmaßstäbe innerhalb der Gemeinschaften beeinflussen."
+      "de": "Der technische Fortschritt beeinflusst die heutige Gesellschaft tiefgreifend, indem er ständig neue Instrumente anbietet, die nach und nach die Arbeitsweise, die Mentalität, die Freizeitgestaltung, mit einem Wort die Sitten verändern. Besonders bemerkenswert ist dieser Fortschritt in der elektronischen Technik, die der Gesellschaft immer leistungsfähigere und umfassendere Kommunikationsmittel zur Verfügung stellt. Das Ordensleben ist vom Einfluss dieser technischen Fortschritte nicht ausgenommen; sie können durchaus die Lebensweise und die Denkmaßstäbe innerhalb der Gemeinschaften beeinflussen.",
+      "uk": "Поступ техніки глибоко впливає на сучасне суспільство, постійно пропонуючи нові знаряддя, які поступово змінюють спосіб праці, мислення, дозвілля, одним словом, звичаї. Цей поступ особливо помітний в електронній техніці, яка надає суспільству дедалі потужніші й універсальніші засоби комунікації. Чернече життя не вільне від впливу цих технічних досягнень, які, безперечно, можуть впливати на спосіб життя і на критерії мислення в спільнотах."
      },
      "year": {
       "first": 2016,
@@ -23715,7 +23733,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "instructivo",
@@ -23724,42 +23743,48 @@
       "it": "istruzioni-segreteria",
       "fr": "instructions-secretariat",
       "en": "secretariat-instructions",
-      "de": "instruktionen-sekretariat"
+      "de": "instruktionen-sekretariat",
+      "uk": "instruktsii-sekretariat"
      },
      "title": {
       "es": "Instructivo de Secretaría Local y Provincial",
       "it": "Istruzioni per la Segreteria locale e provinciale",
       "fr": "Instructions pour le Secrétariat local et provincial",
       "en": "Instructions for the Local and Provincial Secretariat",
-      "de": "Instruktionen für das Lokal- und Provinzsekretariat"
+      "de": "Instruktionen für das Lokal- und Provinzsekretariat",
+      "uk": "Інструкції для місцевого і провінційного секретаріату"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf",
       "it": "documenta/pdf/Istruzioni-per-la-Segreteria-locale-e-provinciale-IT.pdf",
       "fr": "documenta/pdf/Instructions-pour-le-Secretariat-local-et-provincial-FR.pdf",
       "en": "documenta/pdf/Instructions-for-the-Local-and-Provincial-Secretariat-EN.pdf",
-      "de": "documenta/pdf/Instruktionen-fuer-das-Lokal-und-Provinzsekretariat-DE.pdf"
+      "de": "documenta/pdf/Instruktionen-fuer-das-Lokal-und-Provinzsekretariat-DE.pdf",
+      "uk": "documenta/pdf/Instruktsii-dlia-mistsevoho-i-provintsiinoho-sekretariatu-UK.pdf"
      },
      "pages": {
       "es": 25,
       "it": 25,
       "fr": 26,
       "en": 25,
-      "de": 26
+      "de": 26,
+      "uk": 25
      },
      "cover": {
       "es": "documenta/img/instructivo-secretaria-es.jpg",
       "it": "documenta/img/instructivo-secretaria-it.jpg",
       "fr": "documenta/img/instructivo-secretaria-fr.jpg",
       "en": "documenta/img/instructivo-secretaria-en.jpg",
-      "de": "documenta/img/instructivo-secretaria-de.jpg"
+      "de": "documenta/img/instructivo-secretaria-de.jpg",
+      "uk": "documenta/img/instructivo-secretaria-uk.jpg"
      },
      "toc": {
       "es": [
@@ -23851,6 +23876,24 @@
         "",
         "Jahresbericht des provinzsekretariats an das generalsekretariat"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Документація місцевого архіву"
+       ],
+       [
+        "",
+        "Документація провінційного архіву"
+       ],
+       [
+        "",
+        "Дані, які кожна сестра повинна мати у своїй особовій справі"
+       ],
+       [
+        "",
+        "Річний звіт провінційного секретаріату генеральному секретаріатові"
+       ]
       ]
      },
      "excerpt": {
@@ -23858,7 +23901,8 @@
       "it": "a. Di nomina della Superiora locale e accettazione da parte della Superiora.",
       "fr": "a. De nomination de la Supérieure locale et acceptation de la part de la Supérieure.",
       "en": "a. Of appointment of the Local Superior and acceptance by the Superior.",
-      "de": "a. Über die Ernennung der Lokaloberin und die Annahme durch die Oberin."
+      "de": "a. Über die Ernennung der Lokaloberin und die Annahme durch die Oberin.",
+      "uk": "a. Про призначення місцевої Настоятельки і прийняття з боку Настоятельки."
      },
      "year": {
       "first": 2016,
@@ -23872,7 +23916,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "lineamientos",
@@ -23881,42 +23926,48 @@
       "it": "linee-guida-minori",
       "fr": "lignes-directrices-mineurs",
       "en": "guidelines-minors",
-      "de": "leitlinien-minderjaehrige"
+      "de": "leitlinien-minderjaehrige",
+      "uk": "nastanovy-nepovnolitni"
      },
      "title": {
       "es": "Lineamientos para el trabajo con menores y ante acusaciones",
       "it": "Linee guida per il lavoro con i minori e di fronte alle accuse",
       "fr": "Lignes directrices pour le travail avec les mineurs et face aux accusations",
       "en": "Guidelines for Work with Minors and in the Face of Accusations",
-      "de": "Leitlinien für die Arbeit mit Minderjährigen und bei Anschuldigungen"
+      "de": "Leitlinien für die Arbeit mit Minderjährigen und bei Anschuldigungen",
+      "uk": "Настанови щодо праці з неповнолітніми і щодо звинувачень"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf",
       "it": "documenta/pdf/Linee-guida-per-il-lavoro-con-i-minori-IT.pdf",
       "fr": "documenta/pdf/Lignes-directrices-pour-le-travail-avec-les-mineurs-FR.pdf",
       "en": "documenta/pdf/Guidelines-for-Work-with-Minors-EN.pdf",
-      "de": "documenta/pdf/Leitlinien-fuer-die-Arbeit-mit-Minderjaehrigen-DE.pdf"
+      "de": "documenta/pdf/Leitlinien-fuer-die-Arbeit-mit-Minderjaehrigen-DE.pdf",
+      "uk": "documenta/pdf/Nastanovy-dlia-pratsi-z-nepovnolitnimy-UK.pdf"
      },
      "pages": {
       "es": 25,
       "it": 24,
       "fr": 25,
       "en": 24,
-      "de": 26
+      "de": 26,
+      "uk": 25
      },
      "cover": {
       "es": "documenta/img/lineamientos-menores-es.jpg",
       "it": "documenta/img/lineamientos-menores-it.jpg",
       "fr": "documenta/img/lineamientos-menores-fr.jpg",
       "en": "documenta/img/lineamientos-menores-en.jpg",
-      "de": "documenta/img/lineamientos-menores-de.jpg"
+      "de": "documenta/img/lineamientos-menores-de.jpg",
+      "uk": "documenta/img/lineamientos-menores-uk.jpg"
      },
      "toc": {
       "es": [
@@ -24008,6 +24059,24 @@
         "",
         "3. öFfentliches verfahren"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Запобіжні настанови"
+       ],
+       [
+        "",
+        "2. Внутрішня процедура"
+       ],
+       [
+        "",
+        "3. Публічна процедура"
+       ]
       ]
      },
      "excerpt": {
@@ -24015,7 +24084,8 @@
       "it": "“La religiosa soprattutto deve essere madre, poiché genera figli per la croce, per la preghiera, per lo zelo apostolico, per l’esempio, per l’annuncio”.",
       "fr": "« La religieuse doit être avant tout mère, puisqu’elle engendre des enfants par la croix, par la prière, par le zèle apostolique, par l’exemple, par l’annonce ».",
       "en": "“The religious woman must above all be a mother, since she begets children through the cross, through prayer, through apostolic zeal, through example, through proclamation”.",
-      "de": "„Die Ordensfrau muss vor allem Mutter sein, denn sie bringt Kinder hervor durch das Kreuz, durch das Gebet, durch den apostolischen Eifer, durch das Beispiel, durch die Verkündigung“."
+      "de": "„Die Ordensfrau muss vor allem Mutter sein, denn sie bringt Kinder hervor durch das Kreuz, durch das Gebet, durch den apostolischen Eifer, durch das Beispiel, durch die Verkündigung“.",
+      "uk": "«Черниця насамперед повинна бути матір’ю, бо народжує дітей через хрест, через молитву, через апостольську ревність, через приклад, через проповідь»."
      },
      "year": {
       "first": 2016,
@@ -24029,7 +24099,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "ratio",
@@ -24038,42 +24109,48 @@
       "it": "ratio-formazione-permanente",
       "fr": "ratio-formation-permanente",
       "en": "ratio-ongoing-formation",
-      "de": "ratio-staendige-weiterbildung"
+      "de": "ratio-staendige-weiterbildung",
+      "uk": "ratio-postiinoi-formatsii"
      },
      "title": {
       "es": "Ratio de Formación Permanente",
       "it": "Ratio di Formazione permanente",
       "fr": "Ratio de Formation permanente",
       "en": "Ratio of Ongoing Formation",
-      "de": "Ratio der ständigen Weiterbildung"
+      "de": "Ratio der ständigen Weiterbildung",
+      "uk": "Ratio постійної формації"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Ratio-de-Formacion-Permanente-ES.pdf",
       "it": "documenta/pdf/Ratio-di-Formazione-permanente-IT.pdf",
       "fr": "documenta/pdf/Ratio-de-Formation-permanente-FR.pdf",
       "en": "documenta/pdf/Ratio-of-Ongoing-Formation-EN.pdf",
-      "de": "documenta/pdf/Ratio-der-staendigen-Weiterbildung-DE.pdf"
+      "de": "documenta/pdf/Ratio-der-staendigen-Weiterbildung-DE.pdf",
+      "uk": "documenta/pdf/Ratio-postiinoi-formatsii-UK.pdf"
      },
      "pages": {
       "es": 23,
       "it": 22,
       "fr": 22,
       "en": 22,
-      "de": 23
+      "de": 23,
+      "uk": 22
      },
      "cover": {
       "es": "documenta/img/ratio-formacion-permanente-es.jpg",
       "it": "documenta/img/ratio-formacion-permanente-it.jpg",
       "fr": "documenta/img/ratio-formacion-permanente-fr.jpg",
       "en": "documenta/img/ratio-formacion-permanente-en.jpg",
-      "de": "documenta/img/ratio-formacion-permanente-de.jpg"
+      "de": "documenta/img/ratio-formacion-permanente-de.jpg",
+      "uk": "documenta/img/ratio-formacion-permanente-uk.jpg"
      },
      "toc": {
       "es": [
@@ -24145,6 +24222,20 @@
         "",
         "2. Allgemeine normen"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Загальні принципи"
+       ],
+       [
+        "",
+        "2. Загальні норми"
+       ]
       ]
      },
      "excerpt": {
@@ -24152,7 +24243,8 @@
       "it": "Ogni Istituto deve, secondo la prescrizione del diritto universale, definire, stabilire ed elaborare le proprie direttive e il proprio programma di formazione (ratio), Direttive sulla formazione negli istituti religiosi, 4.85.98. In seguito: Direttive sulla formazione…; San Giovanni Paolo II, Discorso ai partecipanti alla Plenaria della Congregazione per i Religiosi e gli Istituti secolari, 01/12/1988, 2; La collaborazione inter-istituti per la formazione, 10.24. per i suoi membri, non solo nelle tappe iniziali della vita religiosa ma anche, e in particolare, per la formazione permanente, Vita consecrata, 69; Discorso ai partecipanti alla Plenaria della Congregazione per i Religiosi e gli Istituti secolari, 01/12/1988, 4..",
       "fr": "Chaque Institut doit, selon la prescription du droit universel, définir, établir et élaborer ses propres directives et son propre programme de formation (ratio), Directives sur la formation dans les instituts religieux, 4.85.98. Ci-après : Directives sur la formation… ; Saint Jean-Paul II, Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 2 ; La collaboration entre instituts pour la formation, 10.24. pour ses membres, non seulement dans les étapes initiales de la vie religieuse, mais aussi, et en particulier, pour la formation permanente, Vita consecrata, 69 ; Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 4..",
       "en": "Each Institute must, according to the prescription of universal law, define, establish and draw up its own directives and program of formation (ratio), Directives on Formation in Religious Institutes, 4.85.98. Hereafter: Directives on Formation…; Saint John Paul II, Address to the Participants in the Plenary Assembly of the Congregation for Religious and Secular Institutes, December 1, 1988, 2; Inter-Institute Collaboration for Formation, 10.24. for its members, not only in the initial stages of religious life but also, and in particular, for ongoing formation, Vita consecrata, 69; Address to the Participants in the Plenary Assembly of the Congregation for Religious and Secular Institutes, December 1, 1988, 4..",
-      "de": "Jedes Institut muss nach der Vorschrift des allgemeinen Rechts die eigenen Richtlinien und das eigene Ausbildungsprogramm (ratio), Richtlinien für die Ausbildung in den Ordensinstituten, 4.85.98. Im Folgenden: Richtlinien für die Ausbildung…; Hl. Johannes Paul II., Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 2; Die Zusammenarbeit zwischen den Instituten in der Ausbildung, 10.24. für seine Mitglieder festlegen, bestimmen und ausarbeiten, nicht nur für die Anfangsstufen des Ordenslebens, sondern auch, und insbesondere, für die ständige Weiterbildung, Vita consecrata, 69; Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 4.."
+      "de": "Jedes Institut muss nach der Vorschrift des allgemeinen Rechts die eigenen Richtlinien und das eigene Ausbildungsprogramm (ratio), Richtlinien für die Ausbildung in den Ordensinstituten, 4.85.98. Im Folgenden: Richtlinien für die Ausbildung…; Hl. Johannes Paul II., Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 2; Die Zusammenarbeit zwischen den Instituten in der Ausbildung, 10.24. für seine Mitglieder festlegen, bestimmen und ausarbeiten, nicht nur für die Anfangsstufen des Ordenslebens, sondern auch, und insbesondere, für die ständige Weiterbildung, Vita consecrata, 69; Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 4..",
+      "uk": "Кожен Інститут повинен, згідно з приписом вселенського права, визначити, встановити й опрацювати власні настанови і програму формації (ratio) для своїх членів не лише на початкових етапах чернечого життя, а й, зокрема, для постійної формації."
      },
      "year": {
       "first": 2016,
