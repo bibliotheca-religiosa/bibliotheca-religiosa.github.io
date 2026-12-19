@@ -27463,33 +27463,40 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "cartas",
      "slug": {
       "es": "cartas-circulares-anima-christi",
-      "it": "lettere-circolari-anima-christi"
+      "it": "lettere-circolari-anima-christi",
+      "fr": "lettres-circulaires-anima-christi"
      },
      "title": {
       "es": "Cartas circulares de la M. María de Anima Christi",
-      "it": "Lettere circolari della M. María de Anima Christi"
+      "it": "Lettere circolari della M. María de Anima Christi",
+      "fr": "Lettres circulaires de la M. María de Anima Christi"
      },
      "subtitle": {
       "es": "Superiora General · 1998–2014",
-      "it": "Superiora Generale · 1998–2014"
+      "it": "Superiora Generale · 1998–2014",
+      "fr": "Supérieure générale · 1998–2014"
      },
      "pdf": {
       "es": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-ES.pdf",
-      "it": "documenta/pdf/Lettere-circolari-M-Maria-de-Anima-Christi-1998-2014-IT.pdf"
+      "it": "documenta/pdf/Lettere-circolari-M-Maria-de-Anima-Christi-1998-2014-IT.pdf",
+      "fr": "documenta/pdf/Lettres-circulaires-M-Maria-de-Anima-Christi-1998-2014-FR.pdf"
      },
      "pages": {
       "es": 483,
-      "it": 470
+      "it": 470,
+      "fr": 497
      },
      "cover": {
       "es": "documenta/img/cartas-circulares-anima-christi-es.jpg",
-      "it": "documenta/img/cartas-circulares-anima-christi-it.jpg"
+      "it": "documenta/img/cartas-circulares-anima-christi-it.jpg",
+      "fr": "documenta/img/cartas-circulares-anima-christi-fr.jpg"
      },
      "toc": {
       "es": [
@@ -27631,11 +27638,82 @@
         "",
         "2014"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "1998"
+       ],
+       [
+        "",
+        "1999"
+       ],
+       [
+        "",
+        "2000"
+       ],
+       [
+        "",
+        "2001"
+       ],
+       [
+        "",
+        "2002"
+       ],
+       [
+        "",
+        "2003"
+       ],
+       [
+        "",
+        "2004"
+       ],
+       [
+        "",
+        "2005"
+       ],
+       [
+        "",
+        "2006"
+       ],
+       [
+        "",
+        "2007"
+       ],
+       [
+        "",
+        "2008"
+       ],
+       [
+        "",
+        "2009"
+       ],
+       [
+        "",
+        "2010"
+       ],
+       [
+        "",
+        "2011"
+       ],
+       [
+        "",
+        "2012"
+       ],
+       [
+        "",
+        "2013"
+       ],
+       [
+        "",
+        "2014"
+       ]
       ]
      },
      "excerpt": {
       "es": "En base a una consulta que me hicieran, me pareció importante clarificar un punto sobre el traslado de una hermana de un monasterio a otro, como también dar algunos criterios acerca de los pedidos de permiso para salir de la clausura.",
-      "it": "in seguito a una consultazione che mi è stata fatta, mi è parso importante chiarire un punto sul trasferimento di una sorella da un monastero all’altro, come pure dare alcuni criteri circa le richieste di permesso per uscire dalla clausura."
+      "it": "in seguito a una consultazione che mi è stata fatta, mi è parso importante chiarire un punto sul trasferimento di una sorella da un monastero all’altro, come pure dare alcuni criteri circa le richieste di permesso per uscire dalla clausura.",
+      "fr": "À la suite d’une consultation qui m’a été faite, il m’a paru important de clarifier un point concernant le transfert d’une sœur d’un monastère à un autre, et aussi de donner quelques critères au sujet des demandes de permission pour sortir de la clôture."
      },
      "year": {
       "first": "1998-2014",

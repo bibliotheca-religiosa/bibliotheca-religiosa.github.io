@@ -14,10 +14,12 @@
 "tema": "vc",
 "page": 12,
 "t": {
-"it": "Trasferimenti e permessi nei monasteri"
+"it": "Trasferimenti e permessi nei monasteri",
+"fr": "Transferts et permissions dans les monastères"
 },
 "pg": {
-"it": 10
+"it": 10,
+"fr": 10
 }
 },
 {
@@ -28,10 +30,12 @@
 "tema": "gob",
 "page": 13,
 "t": {
-"it": "Colore dell’abito in Ucraina"
+"it": "Colore dell’abito in Ucraina",
+"fr": "Couleur de l’habit en Ukraine"
 },
 "pg": {
-"it": 11
+"it": 11,
+"fr": 11
 }
 },
 {
@@ -42,10 +46,12 @@
 "tema": "ref",
 "page": 14,
 "t": {
-"it": "María Fix"
+"it": "María Fix",
+"fr": "María Fix"
 },
 "pg": {
-"it": 12
+"it": 12,
+"fr": 12
 }
 },
 {
@@ -56,10 +62,12 @@
 "tema": "sec",
 "page": 16,
 "t": {
-"it": "Invio dei verbali delle riunioni del Consiglio provinciale"
+"it": "Invio dei verbali delle riunioni del Consiglio provinciale",
+"fr": "Envoi des procès-verbaux des réunions du Conseil provincial"
 },
 "pg": {
-"it": 14
+"it": 14,
+"fr": 14
 }
 },
 {
@@ -70,10 +78,12 @@
 "tema": "vc",
 "page": 17,
 "t": {
-"it": "Tempo di Avvento nei monasteri"
+"it": "Tempo di Avvento nei monasteri",
+"fr": "Temps de l’Avent dans les monastères"
 },
 "pg": {
-"it": 14
+"it": 14,
+"fr": 15
 }
 },
 {
@@ -84,10 +94,12 @@
 "tema": "ref",
 "page": 18,
 "t": {
-"it": "Cronaca del viaggio a Taiwan"
+"it": "Cronaca del viaggio a Taiwan",
+"fr": "Chronique du voyage à Taïwan"
 },
 "pg": {
-"it": 16
+"it": 16,
+"fr": 16
 }
 },
 {
@@ -98,10 +110,12 @@
 "tema": "cg",
 "page": 24,
 "t": {
-"it": "Applicazione delle norme del Capitolo Generale per tutte le Serve"
+"it": "Applicazione delle norme del Capitolo Generale per tutte le Serve",
+"fr": "Application des normes du Chapitre général pour toutes les Servantes"
 },
 "pg": {
-"it": 22
+"it": 22,
+"fr": 22
 }
 },
 {
@@ -112,10 +126,12 @@
 "tema": "gob",
 "page": 27,
 "t": {
-"it": "Voti perpetui (sei anni)"
+"it": "Voti perpetui (sei anni)",
+"fr": "Vœux perpétuels (six ans)"
 },
 "pg": {
-"it": 25
+"it": 25,
+"fr": 25
 }
 },
 {
@@ -126,10 +142,12 @@
 "tema": "ref",
 "page": 28,
 "t": {
-"it": "Devozione a Maria"
+"it": "Devozione a Maria",
+"fr": "Dévotion à Marie"
 },
 "pg": {
-"it": 25
+"it": 25,
+"fr": 26
 }
 },
 {
@@ -140,10 +158,12 @@
 "tema": "gob",
 "page": 32,
 "t": {
-"it": "Nuovi patroni delle case"
+"it": "Nuovi patroni delle case",
+"fr": "Nouveaux patrons des maisons"
 },
 "pg": {
-"it": 29
+"it": 29,
+"fr": 30
 }
 },
 {
@@ -154,10 +174,12 @@
 "tema": "gob",
 "page": 35,
 "t": {
-"it": "Funzionamento del Consiglio locale"
+"it": "Funzionamento del Consiglio locale",
+"fr": "Fonctionnement du Conseil local"
 },
 "pg": {
-"it": 33
+"it": 33,
+"fr": 33
 }
 },
 {
@@ -168,10 +190,12 @@
 "tema": "sec",
 "page": 41,
 "t": {
-"it": "Relazioni personali"
+"it": "Relazioni personali",
+"fr": "Rapports personnels"
 },
 "pg": {
-"it": 39
+"it": 39,
+"fr": 39
 }
 },
 {
@@ -182,10 +206,12 @@
 "tema": "cp",
 "page": 45,
 "t": {
-"it": "Natura, convocazione ed elezioni dei Capitoli provinciali"
+"it": "Natura, convocazione ed elezioni dei Capitoli provinciali",
+"fr": "Nature, convocation et élections des Chapitres provinciaux"
 },
 "pg": {
-"it": 43
+"it": 43,
+"fr": 44
 }
 },
 {
@@ -196,10 +222,12 @@
 "tema": "cg",
 "page": 49,
 "t": {
-"it": "Anniversario del Capitolo"
+"it": "Anniversario del Capitolo",
+"fr": "Anniversaire du Chapitre"
 },
 "pg": {
-"it": 44
+"it": 44,
+"fr": 45
 }
 },
 {
@@ -210,10 +238,12 @@
 "tema": "ref",
 "page": 54,
 "t": {
-"it": "Saluti dall’Africa. Cronaca del viaggio in Sudan"
+"it": "Saluti dall’Africa. Cronaca del viaggio in Sudan",
+"fr": "Salutations d’Afrique. Chronique du voyage au Soudan"
 },
 "pg": {
-"it": 48
+"it": 48,
+"fr": 49
 }
 },
 {
@@ -224,10 +254,12 @@
 "tema": "cp",
 "page": 64,
 "t": {
-"it": "Temi dei Capitoli provinciali"
+"it": "Temi dei Capitoli provinciali",
+"fr": "Thèmes des Chapitres provinciaux"
 },
 "pg": {
-"it": 58
+"it": 58,
+"fr": 59
 }
 },
 {
@@ -238,10 +270,12 @@
 "tema": "ref",
 "page": 66,
 "t": {
-"it": "Anno Giubilare Eucaristico"
+"it": "Anno Giubilare Eucaristico",
+"fr": "Année jubilaire eucharistique"
 },
 "pg": {
-"it": 60
+"it": 60,
+"fr": 61
 }
 },
 {
@@ -252,10 +286,12 @@
 "tema": "cp",
 "page": 69,
 "t": {
-"it": "Natura, convocazione, rappresentanza, temi e svolgimento del Capitolo provinciale"
+"it": "Natura, convocazione, rappresentanza, temi e svolgimento del Capitolo provinciale",
+"fr": "Nature, convocation, représentation, thèmes et déroulement du Chapitre provincial"
 },
 "pg": {
-"it": 62
+"it": 62,
+"fr": 64
 }
 },
 {
@@ -266,10 +302,12 @@
 "tema": "gob",
 "page": 71,
 "t": {
-"it": "Nomi delle nuove comunità"
+"it": "Nomi delle nuove comunità",
+"fr": "Noms des nouvelles communautés"
 },
 "pg": {
-"it": 64
+"it": 64,
+"fr": 66
 }
 },
 {
@@ -280,10 +318,12 @@
 "tema": "ref",
 "page": 74,
 "t": {
-"it": "Chiesa pellegrina. Duemila anni dell’Incarnazione del Verbo"
+"it": "Chiesa pellegrina. Duemila anni dell’Incarnazione del Verbo",
+"fr": "Église pèlerine. Deux mille ans de l’Incarnation du Verbe"
 },
 "pg": {
-"it": 67
+"it": 67,
+"fr": 69
 }
 },
 {
@@ -294,10 +334,12 @@
 "tema": "ref",
 "page": 77,
 "t": {
-"it": "Congresso Eucaristico Internazionale"
+"it": "Congresso Eucaristico Internazionale",
+"fr": "Congrès eucharistique international"
 },
 "pg": {
-"it": 70
+"it": 70,
+"fr": 72
 }
 },
 {
@@ -308,10 +350,12 @@
 "tema": "gob",
 "page": 79,
 "t": {
-"it": "Anticipo dei voti"
+"it": "Anticipo dei voti",
+"fr": "Anticipation des vœux"
 },
 "pg": {
-"it": 72
+"it": 72,
+"fr": 74
 }
 },
 {
@@ -322,10 +366,12 @@
 "tema": "conf",
 "page": 80,
 "t": {
-"it": "Data della Conferenza Generale e della Riunione delle formatrici"
+"it": "Data della Conferenza Generale e della Riunione delle formatrici",
+"fr": "Date de la Conférence générale et de la réunion des formatrices"
 },
 "pg": {
-"it": 72
+"it": 72,
+"fr": 75
 }
 },
 {
@@ -336,10 +382,12 @@
 "tema": "gob",
 "page": 80,
 "t": {
-"it": "Relazioni ai vescovi"
+"it": "Relazioni ai vescovi",
+"fr": "Rapports aux évêques"
 },
 "pg": {
-"it": 73
+"it": 73,
+"fr": 75
 }
 },
 {
@@ -350,10 +398,12 @@
 "tema": "cp",
 "page": 81,
 "t": {
-"it": "Preparazione dei monasteri al Capitolo provinciale"
+"it": "Preparazione dei monasteri al Capitolo provinciale",
+"fr": "Préparation des monastères pour le Chapitre provincial"
 },
 "pg": {
-"it": 74
+"it": 74,
+"fr": 76
 }
 },
 {
@@ -364,10 +414,12 @@
 "tema": "cp",
 "page": 82,
 "t": {
-"it": "Preparazione dei monasteri al Capitolo provinciale (II)"
+"it": "Preparazione dei monasteri al Capitolo provinciale (II)",
+"fr": "Préparation des monastères pour le Chapitre provincial (II)"
 },
 "pg": {
-"it": 75
+"it": 75,
+"fr": 77
 }
 },
 {
@@ -378,10 +430,12 @@
 "tema": "cp",
 "page": 86,
 "t": {
-"it": "Delegate ai Capitoli provinciali"
+"it": "Delegate ai Capitoli provinciali",
+"fr": "Déléguées aux Chapitres provinciaux"
 },
 "pg": {
-"it": 79
+"it": 79,
+"fr": 81
 }
 },
 {
@@ -392,10 +446,12 @@
 "tema": "cp",
 "page": 86,
 "t": {
-"it": "Riflessione per l’inaugurazione dei Capitoli provinciali"
+"it": "Riflessione per l’inaugurazione dei Capitoli provinciali",
+"fr": "Réflexion pour l’ouverture des Chapitres provinciaux"
 },
 "pg": {
-"it": 79
+"it": 79,
+"fr": 81
 }
 },
 {
@@ -406,10 +462,12 @@
 "tema": "cp",
 "page": 89,
 "t": {
-"it": "Natura e finalità del Capitolo provinciale"
+"it": "Natura e finalità del Capitolo provinciale",
+"fr": "Nature et finalité du Chapitre provincial"
 },
 "pg": {
-"it": 82
+"it": 82,
+"fr": 84
 }
 },
 {
@@ -420,10 +478,12 @@
 "tema": "ref",
 "page": 91,
 "t": {
-"it": "Cronaca del viaggio in Perù, Ecuador e Brasile"
+"it": "Cronaca del viaggio in Perù, Ecuador e Brasile",
+"fr": "Chronique du voyage au Pérou, en Équateur et au Brésil"
 },
 "pg": {
-"it": 84
+"it": 84,
+"fr": 86
 }
 },
 {
@@ -434,10 +494,12 @@
 "tema": "conf",
 "page": 96,
 "t": {
-"it": "Convocazione della Conferenza Generale"
+"it": "Convocazione della Conferenza Generale",
+"fr": "Convocation de la Conférence générale"
 },
 "pg": {
-"it": 89
+"it": 89,
+"fr": 91
 }
 },
 {
@@ -448,10 +510,12 @@
 "tema": "vc",
 "page": 98,
 "t": {
-"it": "Anniversario del ramo contemplativo"
+"it": "Anniversario del ramo contemplativo",
+"fr": "Anniversaire de la branche contemplative"
 },
 "pg": {
-"it": 90
+"it": 90,
+"fr": 93
 }
 },
 {
@@ -462,10 +526,12 @@
 "tema": "ref",
 "page": 99,
 "t": {
-"it": "Messaggio quaresimale"
+"it": "Messaggio quaresimale",
+"fr": "Message de Carême"
 },
 "pg": {
-"it": 92
+"it": 92,
+"fr": 94
 }
 },
 {
@@ -476,10 +542,12 @@
 "tema": "vc",
 "page": 102,
 "t": {
-"it": "Dieci anni del ramo contemplativo"
+"it": "Dieci anni del ramo contemplativo",
+"fr": "Dix ans de la branche contemplative"
 },
 "pg": {
-"it": 94
+"it": 94,
+"fr": 97
 }
 },
 {
@@ -490,10 +558,12 @@
 "tema": "conf",
 "page": 105,
 "t": {
-"it": "Partecipazione delle contemplative alla Conferenza Generale"
+"it": "Partecipazione delle contemplative alla Conferenza Generale",
+"fr": "Participation des contemplatives à la Conférence générale"
 },
 "pg": {
-"it": 98
+"it": 98,
+"fr": 100
 }
 },
 {
@@ -504,10 +574,12 @@
 "tema": "conf",
 "page": 106,
 "t": {
-"it": "Tematica della Conferenza Generale"
+"it": "Tematica della Conferenza Generale",
+"fr": "Thèmes de la Conférence générale"
 },
 "pg": {
-"it": 98
+"it": 98,
+"fr": 101
 }
 },
 {
@@ -518,10 +590,12 @@
 "tema": "ref",
 "page": 108,
 "t": {
-"it": "Riflessioni sulla missione in Russia"
+"it": "Riflessioni sulla missione in Russia",
+"fr": "Réflexions sur la mission en Russie"
 },
 "pg": {
-"it": 100
+"it": 100,
+"fr": 103
 }
 },
 {
@@ -532,10 +606,12 @@
 "tema": "gob",
 "page": 111,
 "t": {
-"it": "Anticipo dei voti perpetui per le missionarie"
+"it": "Anticipo dei voti perpetui per le missionarie",
+"fr": "Anticipation des vœux perpétuels pour les missionnaires"
 },
 "pg": {
-"it": 104
+"it": 104,
+"fr": 107
 }
 },
 {
@@ -546,10 +622,12 @@
 "tema": "ref",
 "page": 112,
 "t": {
-"it": "Cronaca del viaggio in Ucraina. Prima parte"
+"it": "Cronaca del viaggio in Ucraina. Prima parte",
+"fr": "Chronique du voyage en Ukraine. Première partie"
 },
 "pg": {
-"it": 104
+"it": 104,
+"fr": 107
 }
 },
 {
@@ -560,10 +638,12 @@
 "tema": "ref",
 "page": 116,
 "t": {
-"it": "Cronaca del viaggio in Ucraina. Seconda parte"
+"it": "Cronaca del viaggio in Ucraina. Seconda parte",
+"fr": "Chronique du voyage en Ukraine. Deuxième partie"
 },
 "pg": {
-"it": 108
+"it": 108,
+"fr": 111
 }
 },
 {
@@ -574,10 +654,12 @@
 "tema": "ref",
 "page": 120,
 "t": {
-"it": "Cronaca del viaggio in Ucraina. Terza parte: Polonia"
+"it": "Cronaca del viaggio in Ucraina. Terza parte: Polonia",
+"fr": "Chronique du voyage en Ukraine. Troisième partie : la Pologne"
 },
 "pg": {
-"it": 112
+"it": 112,
+"fr": 116
 }
 },
 {
@@ -588,10 +670,12 @@
 "tema": "gob",
 "page": 125,
 "t": {
-"it": "Ammissione ai voti perpetui"
+"it": "Ammissione ai voti perpetui",
+"fr": "Admission aux vœux perpétuels"
 },
 "pg": {
-"it": 117
+"it": 117,
+"fr": 120
 }
 },
 {
@@ -602,10 +686,12 @@
 "tema": "sec",
 "page": 126,
 "t": {
-"it": "Documentazione per gli archivi provinciali e locali"
+"it": "Documentazione per gli archivi provinciali e locali",
+"fr": "Documentation pour les archives provinciales et locales"
 },
 "pg": {
-"it": 118
+"it": 118,
+"fr": 122
 }
 },
 {
@@ -616,10 +702,12 @@
 "tema": "com",
 "page": 136,
 "t": {
-"it": "Collaborazione al sito web"
+"it": "Collaborazione al sito web",
+"fr": "Collaboration au site web"
 },
 "pg": {
-"it": 128
+"it": 128,
+"fr": 132
 }
 },
 {
@@ -630,10 +718,12 @@
 "tema": "gob",
 "page": 136,
 "t": {
-"it": "Giunta Coordinatrice Centrale"
+"it": "Giunta Coordinatrice Centrale",
+"fr": "Comité central de coordination"
 },
 "pg": {
-"it": 128
+"it": 128,
+"fr": 132
 }
 },
 {
@@ -644,10 +734,12 @@
 "tema": "ref",
 "page": 137,
 "t": {
-"it": "Tempo di Avvento. Costruttori di pace"
+"it": "Tempo di Avvento. Costruttori di pace",
+"fr": "Temps de l’Avent. Artisans de paix"
 },
 "pg": {
-"it": 129
+"it": 129,
+"fr": 133
 }
 },
 {
@@ -658,10 +750,12 @@
 "tema": "vc",
 "page": 143,
 "t": {
-"it": "Saluto alle contemplative prima dell’Avvento"
+"it": "Saluto alle contemplative prima dell’Avvento",
+"fr": "Salut aux contemplatives avant l’Avent"
 },
 "pg": {
-"it": 135
+"it": 135,
+"fr": 140
 }
 },
 {
@@ -672,10 +766,12 @@
 "tema": "com",
 "page": 144,
 "t": {
-"it": "Servizio di inoltro"
+"it": "Servizio di inoltro",
+"fr": "Service de réexpédition"
 },
 "pg": {
-"it": 136
+"it": 136,
+"fr": 140
 }
 },
 {
@@ -686,10 +782,12 @@
 "tema": "est",
 "page": 145,
 "t": {
-"it": "Sugli studi"
+"it": "Sugli studi",
+"fr": "Sur les études"
 },
 "pg": {
-"it": 137
+"it": 137,
+"fr": 142
 }
 },
 {
@@ -700,10 +798,12 @@
 "tema": "sec",
 "page": 149,
 "t": {
-"it": "Schede di ammissione"
+"it": "Schede di ammissione",
+"fr": "Fiches d’admission"
 },
 "pg": {
-"it": 141
+"it": 141,
+"fr": 146
 }
 },
 {
@@ -714,10 +814,12 @@
 "tema": "gob",
 "page": 161,
 "t": {
-"it": "Regolamento dei consiglieri"
+"it": "Regolamento dei consiglieri",
+"fr": "Règlement des conseillers"
 },
 "pg": {
-"it": 153
+"it": 153,
+"fr": 158
 }
 },
 {
@@ -728,10 +830,12 @@
 "tema": "cg",
 "page": 172,
 "t": {
-"it": "Data e luogo del II Capitolo Generale"
+"it": "Data e luogo del II Capitolo Generale",
+"fr": "Date et lieu du IIe Chapitre général"
 },
 "pg": {
-"it": 163
+"it": 163,
+"fr": 169
 }
 },
 {
@@ -742,10 +846,12 @@
 "tema": "com",
 "page": 172,
 "t": {
-"it": "Il bollettino «Annuntiavit nobis»"
+"it": "Il bollettino «Annuntiavit nobis»",
+"fr": "Le bulletin « Annuntiavit nobis »"
 },
 "pg": {
-"it": 164
+"it": 164,
+"fr": 170
 }
 },
 {
@@ -756,10 +862,12 @@
 "tema": "vc",
 "page": 173,
 "t": {
-"it": "Sui monasteri"
+"it": "Sui monasteri",
+"fr": "Sur les monastères"
 },
 "pg": {
-"it": 165
+"it": 165,
+"fr": 171
 }
 },
 {
@@ -770,10 +878,12 @@
 "tema": "ref",
 "page": 177,
 "t": {
-"it": "Riflessioni sulla missione in Egitto"
+"it": "Riflessioni sulla missione in Egitto",
+"fr": "Réflexions sur la mission en Égypte"
 },
 "pg": {
-"it": 168
+"it": 168,
+"fr": 174
 }
 },
 {
@@ -784,10 +894,12 @@
 "tema": "vc",
 "page": 184,
 "t": {
-"it": "Chiarimento sulla circolare riguardante i monasteri"
+"it": "Chiarimento sulla circolare riguardante i monasteri",
+"fr": "Précision sur la circulaire relative aux monastères"
 },
 "pg": {
-"it": 175
+"it": 175,
+"fr": 181
 }
 },
 {
@@ -798,10 +910,12 @@
 "tema": "com",
 "page": 184,
 "t": {
-"it": "Regolamento per l’uso di Internet"
+"it": "Regolamento per l’uso di Internet",
+"fr": "Règlement pour l’usage d’Internet"
 },
 "pg": {
-"it": 175
+"it": 175,
+"fr": 182
 }
 },
 {
@@ -812,10 +926,12 @@
 "tema": "com",
 "page": 194,
 "t": {
-"it": "Scritti delle Serve e servizio di inoltro"
+"it": "Scritti delle Serve e servizio di inoltro",
+"fr": "Écrits des Servantes et service de réexpédition"
 },
 "pg": {
-"it": 185
+"it": 185,
+"fr": 191
 }
 },
 {
@@ -826,10 +942,12 @@
 "tema": "ref",
 "page": 195,
 "t": {
-"it": "Cronaca del viaggio nella Cina continentale"
+"it": "Cronaca del viaggio nella Cina continentale",
+"fr": "Chronique du voyage en Chine continentale"
 },
 "pg": {
-"it": 185
+"it": 185,
+"fr": 192
 }
 },
 {
@@ -840,10 +958,12 @@
 "tema": "ref",
 "page": 199,
 "t": {
-"it": "La recita del Rosario"
+"it": "La recita del Rosario",
+"fr": "La récitation du Rosaire"
 },
 "pg": {
-"it": 190
+"it": 190,
+"fr": 197
 }
 },
 {
@@ -854,10 +974,12 @@
 "tema": "gob",
 "page": 202,
 "t": {
-"it": "Proroga dei voti perpetui"
+"it": "Proroga dei voti perpetui",
+"fr": "Prorogation des vœux perpétuels"
 },
 "pg": {
-"it": 193
+"it": 193,
+"fr": 200
 }
 },
 {
@@ -868,10 +990,12 @@
 "tema": "ref",
 "page": 204,
 "t": {
-"it": "Alla scuola della Madonna. Pellegrinaggio a Fatima"
+"it": "Alla scuola della Madonna. Pellegrinaggio a Fatima",
+"fr": "À l’école de Notre-Dame. Pèlerinage à Fatima"
 },
 "pg": {
-"it": 195
+"it": 195,
+"fr": 201
 }
 },
 {
@@ -882,10 +1006,12 @@
 "tema": "gob",
 "page": 209,
 "t": {
-"it": "Visite canoniche"
+"it": "Visite canoniche",
+"fr": "Visites canoniques"
 },
 "pg": {
-"it": 200
+"it": 200,
+"fr": 206
 }
 },
 {
@@ -896,10 +1022,12 @@
 "tema": "cg",
 "page": 215,
 "t": {
-"it": "II Capitolo Generale Ordinario (circolare n. 2)"
+"it": "II Capitolo Generale Ordinario (circolare n. 2)",
+"fr": "IIe Chapitre général ordinaire (circulaire n. 2)"
 },
 "pg": {
-"it": 206
+"it": 206,
+"fr": 212
 }
 },
 {
@@ -910,10 +1038,12 @@
 "tema": "cg",
 "page": 217,
 "t": {
-"it": "II Capitolo Generale Ordinario: le sorelle contemplative (circolare n. 3)"
+"it": "II Capitolo Generale Ordinario: le sorelle contemplative (circolare n. 3)",
+"fr": "IIe Chapitre général ordinaire : les sœurs contemplatives (circulaire n. 3)"
 },
 "pg": {
-"it": 208
+"it": 208,
+"fr": 214
 }
 },
 {
@@ -924,10 +1054,12 @@
 "tema": "cg",
 "page": 219,
 "t": {
-"it": "II Capitolo Generale Ordinario (circolare n. 4)"
+"it": "II Capitolo Generale Ordinario (circolare n. 4)",
+"fr": "IIe Chapitre général ordinaire (circulaire n. 4)"
 },
 "pg": {
-"it": 209
+"it": 209,
+"fr": 216
 }
 },
 {
@@ -938,10 +1070,12 @@
 "tema": "cg",
 "page": 222,
 "t": {
-"it": "II Capitolo Generale Ordinario: elezione delle priore (circolare n. 5)"
+"it": "II Capitolo Generale Ordinario: elezione delle priore (circolare n. 5)",
+"fr": "IIe Chapitre général ordinaire : élection des prieures (circulaire n. 5)"
 },
 "pg": {
-"it": 213
+"it": 213,
+"fr": 219
 }
 },
 {
@@ -952,10 +1086,12 @@
 "tema": "ref",
 "page": 226,
 "t": {
-"it": "«Spinto dalla giustizia e animato dall’amore». Le opere di misericordia"
+"it": "«Spinto dalla giustizia e animato dall’amore». Le opere di misericordia",
+"fr": "« Pressé par la justice et animé par l’amour ». Les œuvres de miséricorde"
 },
 "pg": {
-"it": 216
+"it": 216,
+"fr": 223
 }
 },
 {
@@ -966,10 +1102,12 @@
 "tema": "cg",
 "page": 231,
 "t": {
-"it": "II Capitolo Generale Ordinario: Madri capitolari (circolare n. 6)"
+"it": "II Capitolo Generale Ordinario: Madri capitolari (circolare n. 6)",
+"fr": "IIe Chapitre général ordinaire : Mères capitulaires (circulaire n. 6)"
 },
 "pg": {
-"it": 222
+"it": 222,
+"fr": 229
 }
 },
 {
@@ -980,10 +1118,12 @@
 "tema": "ref",
 "page": 233,
 "t": {
-"it": "La speranza del mondo è nata a Betlemme"
+"it": "La speranza del mondo è nata a Betlemme",
+"fr": "L’espérance du monde est née à Bethléem"
 },
 "pg": {
-"it": 223
+"it": 223,
+"fr": 230
 }
 },
 {
@@ -994,10 +1134,12 @@
 "tema": "est",
 "page": 236,
 "t": {
-"it": "Attualità e importanza dello studio di san Tommaso"
+"it": "Attualità e importanza dello studio di san Tommaso",
+"fr": "L’actualité et l’importance de l’étude de saint Thomas"
 },
 "pg": {
-"it": 226
+"it": 226,
+"fr": 234
 }
 },
 {
@@ -1008,10 +1150,12 @@
 "tema": "ref",
 "page": 241,
 "t": {
-"it": "«Maria sarà il legame che unirà le due Chiese». Unità dei cristiani"
+"it": "«Maria sarà il legame che unirà le due Chiese». Unità dei cristiani",
+"fr": "« Marie sera le lien qui unira les deux Églises ». Unité des chrétiens"
 },
 "pg": {
-"it": 231
+"it": 231,
+"fr": 239
 }
 },
 {
@@ -1022,10 +1166,12 @@
 "tema": "cg",
 "page": 244,
 "t": {
-"it": "II Capitolo Generale Ordinario: nomina delle capitolari (circolare n. 7)"
+"it": "II Capitolo Generale Ordinario: nomina delle capitolari (circolare n. 7)",
+"fr": "IIe Chapitre général ordinaire : nomination des capitulaires (circulaire n. 7)"
 },
 "pg": {
-"it": 234
+"it": 234,
+"fr": 242
 }
 },
 {
@@ -1036,10 +1182,12 @@
 "tema": "gob",
 "page": 248,
 "t": {
-"it": "Consultazione sulle Superiore provinciali"
+"it": "Consultazione sulle Superiore provinciali",
+"fr": "Consultation sur les Supérieures provinciales"
 },
 "pg": {
-"it": 238
+"it": 238,
+"fr": 246
 }
 },
 {
@@ -1050,10 +1198,12 @@
 "tema": "cg",
 "page": 251,
 "t": {
-"it": "II Capitolo Generale Ordinario: relazioni (circolare n. 8)"
+"it": "II Capitolo Generale Ordinario: relazioni (circolare n. 8)",
+"fr": "IIe Chapitre général ordinaire : rapports (circulaire n. 8)"
 },
 "pg": {
-"it": 241
+"it": 241,
+"fr": 249
 }
 },
 {
@@ -1064,10 +1214,12 @@
 "tema": "cg",
 "page": 254,
 "t": {
-"it": "Proiezione di governo. Periodo 2004-2010"
+"it": "Proiezione di governo. Periodo 2004-2010",
+"fr": "Projection de gouvernement. Période 2004-2010"
 },
 "pg": {
-"it": 244
+"it": 244,
+"fr": 253
 }
 },
 {
@@ -1078,10 +1230,12 @@
 "tema": "var",
 "page": 277,
 "t": {
-"it": "Ringraziamento al Terz’Ordine"
+"it": "Ringraziamento al Terz’Ordine",
+"fr": "Remerciement au Tiers Ordre"
 },
 "pg": {
-"it": 266
+"it": 266,
+"fr": 275
 }
 },
 {
@@ -1092,10 +1246,12 @@
 "tema": "cg",
 "page": 281,
 "t": {
-"it": "Sulle conclusioni del II Capitolo Generale Ordinario"
+"it": "Sulle conclusioni del II Capitolo Generale Ordinario",
+"fr": "Sur les conclusions du IIe Chapitre général ordinaire"
 },
 "pg": {
-"it": 270
+"it": 270,
+"fr": 279
 }
 },
 {
@@ -1106,10 +1262,12 @@
 "tema": "cp",
 "page": 285,
 "t": {
-"it": "Capitoli provinciali 2005"
+"it": "Capitoli provinciali 2005",
+"fr": "Chapitres provinciaux 2005"
 },
 "pg": {
-"it": 273
+"it": 273,
+"fr": 283
 }
 },
 {
@@ -1120,10 +1278,12 @@
 "tema": "var",
 "page": 288,
 "t": {
-"it": "Anno Eucaristico delle Serve"
+"it": "Anno Eucaristico delle Serve",
+"fr": "Année eucharistique des Servantes"
 },
 "pg": {
-"it": 277
+"it": 277,
+"fr": 286
 }
 },
 {
@@ -1134,10 +1294,12 @@
 "tema": "ref",
 "page": 291,
 "t": {
-"it": "La Vergine di Luján ha fondato in Olanda e in Islanda"
+"it": "La Vergine di Luján ha fondato in Olanda e in Islanda",
+"fr": "La Vierge de Luján a fondé aux Pays-Bas et en Islande"
 },
 "pg": {
-"it": 279
+"it": 279,
+"fr": 289
 }
 },
 {
@@ -1148,10 +1310,12 @@
 "tema": "ref",
 "page": 294,
 "t": {
-"it": "Le preghiere di Mutter María de Todos los Santos"
+"it": "Le preghiere di Mutter María de Todos los Santos",
+"fr": "Les prières de Mutter María de Todos los Santos"
 },
 "pg": {
-"it": 282
+"it": 282,
+"fr": 292
 }
 },
 {
@@ -1162,10 +1326,12 @@
 "tema": "vc",
 "page": 299,
 "t": {
-"it": "Sulla clausura nei monasteri"
+"it": "Sulla clausura nei monasteri",
+"fr": "Sur la clôture dans les monastères"
 },
 "pg": {
-"it": 287
+"it": 287,
+"fr": 298
 }
 },
 {
@@ -1176,10 +1342,12 @@
 "tema": "var",
 "page": 305,
 "t": {
-"it": "Anno canonico del noviziato"
+"it": "Anno canonico del noviziato",
+"fr": "Année canonique du noviciat"
 },
 "pg": {
-"it": 292
+"it": 292,
+"fr": 304
 }
 },
 {
@@ -1190,10 +1358,12 @@
 "tema": "gob",
 "page": 308,
 "t": {
-"it": "Data limite per l’ammissione al noviziato"
+"it": "Data limite per l’ammissione al noviziato",
+"fr": "Date limite pour l’admission au noviciat"
 },
 "pg": {
-"it": 296
+"it": 296,
+"fr": 308
 }
 },
 {
@@ -1204,10 +1374,12 @@
 "tema": "vc",
 "page": 309,
 "t": {
-"it": "Feste dei monasteri"
+"it": "Feste dei monasteri",
+"fr": "Fêtes des monastères"
 },
 "pg": {
-"it": 297
+"it": 297,
+"fr": 309
 }
 },
 {
@@ -1218,10 +1390,12 @@
 "tema": "gob",
 "page": 315,
 "t": {
-"it": "Per il XX anniversario di fondazione delle Serve"
+"it": "Per il XX anniversario di fondazione delle Serve",
+"fr": "Pour le XXe anniversaire de fondation des Servantes"
 },
 "pg": {
-"it": 303
+"it": 303,
+"fr": 315
 }
 },
 {
@@ -1232,10 +1406,12 @@
 "tema": "cp",
 "page": 316,
 "t": {
-"it": "Sui Capitoli provinciali"
+"it": "Sui Capitoli provinciali",
+"fr": "Sur les Chapitres provinciaux"
 },
 "pg": {
-"it": 304
+"it": 304,
+"fr": 316
 }
 },
 {
@@ -1246,10 +1422,12 @@
 "tema": "conf",
 "page": 320,
 "t": {
-"it": "Riflessioni sulle conclusioni della Conferenza Generale 2007"
+"it": "Riflessioni sulle conclusioni della Conferenza Generale 2007",
+"fr": "Réflexions sur les conclusions de la Conférence générale 2007"
 },
 "pg": {
-"it": 308
+"it": 308,
+"fr": 320
 }
 },
 {
@@ -1260,10 +1438,12 @@
 "tema": "conf",
 "page": 327,
 "t": {
-"it": "Per le superiore"
+"it": "Per le superiore",
+"fr": "Pour les supérieures"
 },
 "pg": {
-"it": 315
+"it": 315,
+"fr": 328
 }
 },
 {
@@ -1274,10 +1454,12 @@
 "tema": "gob",
 "page": 328,
 "t": {
-"it": "Adorazione eucaristica per i sacerdoti"
+"it": "Adorazione eucaristica per i sacerdoti",
+"fr": "Adoration eucharistique pour les prêtres"
 },
 "pg": {
-"it": 316
+"it": 316,
+"fr": 329
 }
 },
 {
@@ -1288,10 +1470,12 @@
 "tema": "var",
 "page": 330,
 "t": {
-"it": "Festeggiamenti per il XX anniversario di fondazione. Novena di «Buonanotte»"
+"it": "Festeggiamenti per il XX anniversario di fondazione. Novena di «Buonanotte»",
+"fr": "Festivités pour le XXe anniversaire de fondation. Neuvaine de « Bonne nuit »"
 },
 "pg": {
-"it": 318
+"it": 318,
+"fr": 331
 }
 },
 {
@@ -1302,10 +1486,12 @@
 "tema": "est",
 "page": 331,
 "t": {
-"it": "Modifica del piano di studi"
+"it": "Modifica del piano di studi",
+"fr": "Modification du plan d’études"
 },
 "pg": {
-"it": 319
+"it": 319,
+"fr": 332
 }
 },
 {
@@ -1316,10 +1502,12 @@
 "tema": "sec",
 "page": 334,
 "t": {
-"it": "Ammissione e separazione dall’Istituto"
+"it": "Ammissione e separazione dall’Istituto",
+"fr": "Admission et séparation de l’Institut"
 },
 "pg": {
-"it": 321
+"it": 321,
+"fr": 335
 }
 },
 {
@@ -1330,10 +1518,12 @@
 "tema": "var",
 "page": 365,
 "t": {
-"it": "Titoli della Vergine"
+"it": "Titoli della Vergine",
+"fr": "Vocables de la Vierge"
 },
 "pg": {
-"it": 353
+"it": 353,
+"fr": 367
 }
 },
 {
@@ -1344,10 +1534,12 @@
 "tema": "var",
 "page": 366,
 "t": {
-"it": "Per l’inizio dell’Anno Sacerdotale"
+"it": "Per l’inizio dell’Anno Sacerdotale",
+"fr": "Pour le début de l’Année sacerdotale"
 },
 "pg": {
-"it": 354
+"it": 354,
+"fr": 368
 }
 },
 {
@@ -1358,10 +1550,12 @@
 "tema": "vc",
 "page": 368,
 "t": {
-"it": "Indicazioni per le relazioni personali"
+"it": "Indicazioni per le relazioni personali",
+"fr": "Orientations pour les rapports personnels"
 },
 "pg": {
-"it": 357
+"it": 357,
+"fr": 371
 }
 },
 {
@@ -1372,10 +1566,12 @@
 "tema": "com",
 "page": 370,
 "t": {
-"it": "Sull’uso di Facebook e di altre «reti sociali» di internet"
+"it": "Sull’uso di Facebook e di altre «reti sociali» di internet",
+"fr": "Sur l’usage de Facebook et d’autres « réseaux sociaux internétiques »"
 },
 "pg": {
-"it": 358
+"it": 358,
+"fr": 373
 }
 },
 {
@@ -1386,10 +1582,12 @@
 "tema": "gob",
 "page": 376,
 "t": {
-"it": "Rinnovazione della formula di professione"
+"it": "Rinnovazione della formula di professione",
+"fr": "Renouvellement de la formule de profession"
 },
 "pg": {
-"it": 364
+"it": 364,
+"fr": 379
 }
 },
 {
@@ -1400,10 +1598,12 @@
 "tema": "cp",
 "page": 376,
 "t": {
-"it": "Sui Capitoli provinciali"
+"it": "Sui Capitoli provinciali",
+"fr": "Sur les Chapitres provinciaux"
 },
 "pg": {
-"it": 364
+"it": 364,
+"fr": 380
 }
 },
 {
@@ -1414,10 +1614,12 @@
 "tema": "var",
 "page": 381,
 "t": {
-"it": "Nel XX anniversario di fondazione della casa Divina Provvidenza"
+"it": "Nel XX anniversario di fondazione della casa Divina Provvidenza",
+"fr": "Pour le XXe anniversaire de la fondation du foyer Divine Providence"
 },
 "pg": {
-"it": 368
+"it": 368,
+"fr": 384
 }
 },
 {
@@ -1428,10 +1630,12 @@
 "tema": "vc",
 "page": 384,
 "t": {
-"it": "Nel XX anniversario di fondazione del primo monastero dell’Istituto"
+"it": "Nel XX anniversario di fondazione del primo monastero dell’Istituto",
+"fr": "Pour le XXe anniversaire de la fondation du premier monastère de l’Institut"
 },
 "pg": {
-"it": 371
+"it": 371,
+"fr": 387
 }
 },
 {
@@ -1442,10 +1646,12 @@
 "tema": "gob",
 "page": 387,
 "t": {
-"it": "Proposta di nominare la Vergine di Luján patrona dell’Istituto"
+"it": "Proposta di nominare la Vergine di Luján patrona dell’Istituto",
+"fr": "Proposition de nommer la Vierge de Luján patronne de l’Institut"
 },
 "pg": {
-"it": 373
+"it": 373,
+"fr": 390
 }
 },
 {
@@ -1456,10 +1662,12 @@
 "tema": "var",
 "page": 396,
 "t": {
-"it": "Trasferimento dello Studentato internazionale a Tuscania"
+"it": "Trasferimento dello Studentato internazionale a Tuscania",
+"fr": "Transfert du Studentat international à Tuscania"
 },
 "pg": {
-"it": 383
+"it": 383,
+"fr": 401
 }
 },
 {
@@ -1470,10 +1678,12 @@
 "tema": "vc",
 "page": 399,
 "t": {
-"it": "Per le intenzioni di preghiera dei monasteri"
+"it": "Per le intenzioni di preghiera dei monasteri",
+"fr": "Pour les intentions de prière des monastères"
 },
 "pg": {
-"it": 386
+"it": 386,
+"fr": 404
 }
 },
 {
@@ -1484,10 +1694,12 @@
 "tema": "vc",
 "page": 410,
 "t": {
-"it": "Sullo scritto del P. Buela circa l’allusione a santa Teresa nella Regola monastica"
+"it": "Sullo scritto del P. Buela circa l’allusione a santa Teresa nella Regola monastica",
+"fr": "Sur l’écrit du P. Buela concernant l’allusion à sainte Thérèse dans la Règle monastique"
 },
 "pg": {
-"it": 395
+"it": 395,
+"fr": 414
 }
 },
 {
@@ -1498,10 +1710,12 @@
 "tema": "gob",
 "page": 411,
 "t": {
-"it": "La Vergine di Luján, patrona dell’Istituto: approvazione e decreto"
+"it": "La Vergine di Luján, patrona dell’Istituto: approvazione e decreto",
+"fr": "La Vierge de Luján, patronne de l’Institut : approbation et décret"
 },
 "pg": {
-"it": 396
+"it": 396,
+"fr": 415
 }
 },
 {
@@ -1512,10 +1726,12 @@
 "tema": "var",
 "page": 417,
 "t": {
-"it": "Collaborazione con il Progetto culturale «Cornelio Fabro»"
+"it": "Collaborazione con il Progetto culturale «Cornelio Fabro»",
+"fr": "Collaboration au Projet culturel « Cornelio Fabro »"
 },
 "pg": {
-"it": 402
+"it": 402,
+"fr": 421
 }
 },
 {
@@ -1526,10 +1742,12 @@
 "tema": "gob",
 "page": 418,
 "t": {
-"it": "Istruzione per i Consigli provinciali"
+"it": "Istruzione per i Consigli provinciali",
+"fr": "Instruction pour les Conseils provinciaux"
 },
 "pg": {
-"it": 403
+"it": 403,
+"fr": 422
 }
 },
 {
@@ -1540,10 +1758,12 @@
 "tema": "gob",
 "page": 420,
 "t": {
-"it": "Giovanni Paolo II, patrono secondario principale dell’Istituto"
+"it": "Giovanni Paolo II, patrono secondario principale dell’Istituto",
+"fr": "Jean-Paul II, patron secondaire principal de l’Institut"
 },
 "pg": {
-"it": 405
+"it": 405,
+"fr": 424
 }
 },
 {
@@ -1554,10 +1774,12 @@
 "tema": "var",
 "page": 426,
 "t": {
-"it": "Festa di san Giuseppe"
+"it": "Festa di san Giuseppe",
+"fr": "Fête de saint Joseph"
 },
 "pg": {
-"it": 410
+"it": 410,
+"fr": 431
 }
 },
 {
@@ -1568,10 +1790,12 @@
 "tema": "vc",
 "page": 427,
 "t": {
-"it": "Vita eremitica «ad experimentum»"
+"it": "Vita eremitica «ad experimentum»",
+"fr": "Vie érémitique « ad experimentum »"
 },
 "pg": {
-"it": 412
+"it": 412,
+"fr": 433
 }
 },
 {
@@ -1582,10 +1806,12 @@
 "tema": "var",
 "page": 428,
 "t": {
-"it": "Per la solennità della Vergine di Luján"
+"it": "Per la solennità della Vergine di Luján",
+"fr": "Pour la solennité de la Vierge de Luján"
 },
 "pg": {
-"it": 413
+"it": 413,
+"fr": 434
 }
 },
 {
@@ -1596,10 +1822,12 @@
 "tema": "var",
 "page": 430,
 "t": {
-"it": "Per l’Anno della fede"
+"it": "Per l’Anno della fede",
+"fr": "Pour l’Année de la foi"
 },
 "pg": {
-"it": 415
+"it": 415,
+"fr": 436
 }
 },
 {
@@ -1610,10 +1838,12 @@
 "tema": "var",
 "page": 433,
 "t": {
-"it": "Progetto educativo del Liceo umanistico"
+"it": "Progetto educativo del Liceo umanistico",
+"fr": "Projet éducatif du Baccalauréat humaniste"
 },
 "pg": {
-"it": 417
+"it": 417,
+"fr": 439
 }
 },
 {
@@ -1624,10 +1854,12 @@
 "tema": "var",
 "page": 434,
 "t": {
-"it": "Spirito di famiglia"
+"it": "Spirito di famiglia",
+"fr": "Esprit de famille"
 },
 "pg": {
-"it": 419
+"it": 419,
+"fr": 440
 }
 },
 {
@@ -1638,10 +1870,12 @@
 "tema": "var",
 "page": 436,
 "t": {
-"it": "Proposte per l’Anno della fede"
+"it": "Proposte per l’Anno della fede",
+"fr": "Propositions pour l’Année de la foi"
 },
 "pg": {
-"it": 420
+"it": 420,
+"fr": 442
 }
 },
 {
@@ -1652,10 +1886,12 @@
 "tema": "var",
 "page": 438,
 "t": {
-"it": "Giornata di preghiera per la pace"
+"it": "Giornata di preghiera per la pace",
+"fr": "Journée de prière pour la paix"
 },
 "pg": {
-"it": 422
+"it": 422,
+"fr": 444
 }
 },
 {
@@ -1666,10 +1902,12 @@
 "tema": "gob",
 "page": 439,
 "t": {
-"it": "Direttorio del Terz’Ordine"
+"it": "Direttorio del Terz’Ordine",
+"fr": "Directoire du Tiers Ordre"
 },
 "pg": {
-"it": 423
+"it": 423,
+"fr": 445
 }
 },
 {
@@ -1680,10 +1918,12 @@
 "tema": "gob",
 "page": 441,
 "t": {
-"it": "Progetto «Sedes Sapientiae»"
+"it": "Progetto «Sedes Sapientiae»",
+"fr": "Projet « Sedes Sapientiae »"
 },
 "pg": {
-"it": 425
+"it": 425,
+"fr": 447
 }
 },
 {
@@ -1694,10 +1934,12 @@
 "tema": "gob",
 "page": 441,
 "t": {
-"it": "Linee guida per il lavoro con i minori"
+"it": "Linee guida per il lavoro con i minori",
+"fr": "Lignes directrices pour le travail avec les mineurs"
 },
 "pg": {
-"it": 425
+"it": 425,
+"fr": 447
 }
 },
 {
@@ -1708,10 +1950,12 @@
 "tema": "var",
 "page": 442,
 "t": {
-"it": "XXV anniversario di fondazione dell’Istituto"
+"it": "XXV anniversario di fondazione dell’Istituto",
+"fr": "XXVe anniversaire de la fondation de l’Institut"
 },
 "pg": {
-"it": 426
+"it": 426,
+"fr": 448
 }
 },
 {
@@ -1722,10 +1966,12 @@
 "tema": "var",
 "page": 445,
 "t": {
-"it": "Il libro «San Giuseppe e le Serve»"
+"it": "Il libro «San Giuseppe e le Serve»",
+"fr": "Le livre « Saint Joseph et les Servantes »"
 },
 "pg": {
-"it": 429
+"it": 429,
+"fr": 451
 }
 },
 {
@@ -1736,10 +1982,12 @@
 "tema": "var",
 "page": 446,
 "t": {
-"it": "Lettera di Sua Santità Francesco"
+"it": "Lettera di Sua Santità Francesco",
+"fr": "Lettre de Sa Sainteté François"
 },
 "pg": {
-"it": 430
+"it": 430,
+"fr": 452
 }
 },
 {
@@ -1750,10 +1998,12 @@
 "tema": "vc",
 "page": 448,
 "t": {
-"it": "Permessi di uscita dai monasteri"
+"it": "Permessi di uscita dai monasteri",
+"fr": "Permissions de sortie des monastères"
 },
 "pg": {
-"it": 432
+"it": 432,
+"fr": 454
 }
 },
 {
@@ -1764,10 +2014,12 @@
 "tema": "var",
 "page": 451,
 "t": {
-"it": "Adorazione eucaristica in unione con il Santo Padre"
+"it": "Adorazione eucaristica in unione con il Santo Padre",
+"fr": "Adoration eucharistique en union avec le Saint-Père"
 },
 "pg": {
-"it": 435
+"it": 435,
+"fr": 458
 }
 },
 {
@@ -1778,10 +2030,12 @@
 "tema": "var",
 "page": 452,
 "t": {
-"it": "I Cantici evangelici in latino secondo la Neovolgata"
+"it": "I Cantici evangelici in latino secondo la Neovolgata",
+"fr": "Les Cantiques évangéliques en latin selon la Néo-Vulgate"
 },
 "pg": {
-"it": 436
+"it": 436,
+"fr": 459
 }
 },
 {
@@ -1792,10 +2046,12 @@
 "tema": "var",
 "page": 453,
 "t": {
-"it": "Giornata di preghiera per la pace in Siria ed Egitto"
+"it": "Giornata di preghiera per la pace in Siria ed Egitto",
+"fr": "Journée de prière pour la paix en Syrie et en Égypte"
 },
 "pg": {
-"it": 437
+"it": 437,
+"fr": 460
 }
 },
 {
@@ -1806,10 +2062,12 @@
 "tema": "var",
 "page": 455,
 "t": {
-"it": "Voto di perenne gratitudine a san Giuseppe"
+"it": "Voto di perenne gratitudine a san Giuseppe",
+"fr": "Vœu de gratitude perpétuelle à saint Joseph"
 },
 "pg": {
-"it": 438
+"it": 438,
+"fr": 462
 }
 },
 {
@@ -1820,10 +2078,12 @@
 "tema": "gob",
 "page": 458,
 "t": {
-"it": "Riunione delle formatrici del giugno 2014"
+"it": "Riunione delle formatrici del giugno 2014",
+"fr": "Réunion des formatrices de juin 2014"
 },
 "pg": {
-"it": 442
+"it": 442,
+"fr": 466
 }
 },
 {
@@ -1834,10 +2094,12 @@
 "tema": "var",
 "page": 461,
 "t": {
-"it": "Anniversario di Mons. Erba"
+"it": "Anniversario di Mons. Erba",
+"fr": "Anniversaire de Mgr Erba"
 },
 "pg": {
-"it": 444
+"it": 444,
+"fr": 468
 }
 },
 {
@@ -1848,10 +2110,12 @@
 "tema": "var",
 "page": 463,
 "t": {
-"it": "Volontariato"
+"it": "Volontariato",
+"fr": "Bénévolat"
 },
 "pg": {
-"it": 446
+"it": 446,
+"fr": 470
 }
 },
 {
@@ -1862,10 +2126,12 @@
 "tema": "var",
 "page": 478,
 "t": {
-"it": "Il «convivium»"
+"it": "Il «convivium»",
+"fr": "Le « convivium »"
 },
 "pg": {
-"it": 460
+"it": 460,
+"fr": 486
 }
 },
 {
@@ -1876,10 +2142,12 @@
 "tema": "var",
 "page": 479,
 "t": {
-"it": "Festa di san Giuseppe e trasferimento della Procura"
+"it": "Festa di san Giuseppe e trasferimento della Procura",
+"fr": "Fête de saint Joseph et transfert de la Procure"
 },
 "pg": {
-"it": 462
+"it": 462,
+"fr": 488
 }
 },
 {
@@ -1890,10 +2158,12 @@
 "tema": "gob",
 "page": 481,
 "t": {
-"it": "Riunione delle formatrici"
+"it": "Riunione delle formatrici",
+"fr": "Réunion des formatrices"
 },
 "pg": {
-"it": 464
+"it": 464,
+"fr": 490
 }
 },
 {
@@ -1904,10 +2174,12 @@
 "tema": "var",
 "page": 482,
 "t": {
-"it": "Per le Opere di misericordia"
+"it": "Per le Opere di misericordia",
+"fr": "Pour les Œuvres de miséricorde"
 },
 "pg": {
-"it": 465
+"it": 465,
+"fr": 491
 }
 },
 {
@@ -1918,10 +2190,12 @@
 "tema": "var",
 "page": 483,
 "t": {
-"it": "Indulgenza plenaria per l’Istituto"
+"it": "Indulgenza plenaria per l’Istituto",
+"fr": "Indulgence plénière pour l’Institut"
 },
 "pg": {
-"it": 466
+"it": 466,
+"fr": 492
 }
 }
 ]
