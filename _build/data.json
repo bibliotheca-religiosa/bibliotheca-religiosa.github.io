@@ -1864,42 +1864,48 @@
       "it": "la-proprieta-di-organicita-del-corpo-della-chiesa",
       "es": "la-propiedad-de-organicidad-del-cuerpo-de-la-iglesia",
       "en": "the-property-of-organicity-of-the-body-of-the-church",
-      "de": "die-organizitaet-des-leibes-der-kirche"
+      "de": "die-organizitaet-des-leibes-der-kirche",
+      "uk": "vlastyvist-orhanichnosti-tila-tserkvy"
      },
      "title": {
       "fr": "La propriété d’organicité du Corps de l’Église",
       "it": "La proprietà di organicità del Corpo della Chiesa",
       "es": "La propiedad de organicidad del Cuerpo de la Iglesia",
       "en": "The Property of Organicity of the Body of the Church",
-      "de": "Die Organizität des Leibes der Kirche"
+      "de": "Die Organizität des Leibes der Kirche",
+      "uk": "Властивість органічності Тіла Церкви"
      },
      "subtitle": {
       "fr": "Les états de vie selon Charles Journet",
       "it": "Gli stati di vita secondo Charles Journet",
       "es": "Los estados de vida según Charles Journet",
       "en": "The States of Life according to Charles Journet",
-      "de": "Die Lebensstände nach Charles Journet"
+      "de": "Die Lebensstände nach Charles Journet",
+      "uk": "Стани життя за Шарлем Журне"
      },
      "pdf": {
       "fr": "opuscula/pdf/La-propriete-d-organicite-du-Corps-de-l-Eglise-FR.pdf",
       "it": "opuscula/pdf/La-proprieta-di-organicita-del-Corpo-della-Chiesa-IT.pdf",
       "es": "opuscula/pdf/La-propiedad-de-organicidad-del-Cuerpo-de-la-Iglesia-ES.pdf",
       "en": "opuscula/pdf/The-Property-of-Organicity-of-the-Body-of-the-Church-EN.pdf",
-      "de": "opuscula/pdf/Die-Organizitaet-des-Leibes-der-Kirche-DE.pdf"
+      "de": "opuscula/pdf/Die-Organizitaet-des-Leibes-der-Kirche-DE.pdf",
+      "uk": "opuscula/pdf/Vlastyvist-orhanichnosti-Tila-Tserkvy-UK.pdf"
      },
      "pages": {
       "fr": 33,
       "it": 33,
       "es": 33,
       "en": 33,
-      "de": 37
+      "de": 37,
+      "uk": 33
      },
      "cover": {
       "fr": "opuscula/img/vii-fr.jpg",
       "it": "opuscula/img/vii-it.jpg",
       "es": "opuscula/img/vii-es.jpg",
       "en": "opuscula/img/vii-en.jpg",
-      "de": "opuscula/img/vii-de.jpg"
+      "de": "opuscula/img/vii-de.jpg",
+      "uk": "opuscula/img/vii-uk.jpg"
      },
      "toc": {
       "fr": [
@@ -2131,6 +2137,52 @@
         "",
         "Bibliographie"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "Частина перша",
+        "Церква як жива істота"
+       ],
+       [
+        "",
+        "a) Субстанційна єдність: матерія і форма та чотири причини"
+       ],
+       [
+        "",
+        "b) Душа Церкви"
+       ],
+       [
+        "",
+        "c) Тіло Церкви"
+       ],
+       [
+        "Частина друга",
+        "Церква як органічне і диференційоване тіло: стани життя"
+       ],
+       [
+        "",
+        "a) Богословська основа станів життя"
+       ],
+       [
+        "",
+        "b) Огляд головних станів життя"
+       ],
+       [
+        "",
+        "c) «Суспільна необхідність»: роль «досконалого» життя в сучасному суспільстві"
+       ],
+       [
+        "",
+        "Висновок"
+       ],
+       [
+        "",
+        "Бібліографія"
+       ]
       ]
      },
      "excerpt": {
@@ -2138,7 +2190,8 @@
       "it": "L’opera di Charles Journet, <i>L’Église du Verbe incarné</i>, che costituisce il fondamento principale del nostro seminario sull’ecclesiologia di questo teologo, occupa un posto eminente nella teologia del XX secolo. Frutto di diversi decenni di ricerca e di preghiera del cardinale svizzero, questo trattato monumentale si propone di contemplare ed esporre il mistero della Chiesa alla luce del Verbo fatto carne. Journet vi propone un’ecclesiologia solidamente strutturata, radicata nel pensiero tomista, in cui la Chiesa appare come una realtà al tempo stesso umana e divina, visibile e invisibile, organismo vivente e mistero spirituale. Suddivisa in più volumi — nell’edizione delle <i>Œuvres complètes</i> pubblicata dalle Éditions Saint-Augustin — l’opera affronta in modo sistematico la costituzione interna della Chiesa, le sue dimensioni gerarchiche, sacramentali e carismatiche, e dedica un’attenzione particolare al posto dei diversi stati di vita in questo organismo vivente. Tale prospettiva ci permette di illuminare la diversità delle vocazioni cristiane all’interno dell’unità organica del Corpo di Cristo.",
       "es": "La obra de Charles Journet, <i>L’Église du Verbe incarné</i>, que constituye el fundamento principal de nuestro seminario sobre la eclesiología de este teólogo, ocupa un lugar eminente en la teología del siglo XX. Fruto de varias décadas de investigación y de oración del cardenal suizo, este tratado monumental se propone contemplar y exponer el misterio de la Iglesia a la luz del Verbo hecho carne. Journet propone en él una eclesiología sólidamente estructurada, arraigada en el pensamiento tomista, en la que la Iglesia aparece como una realidad a la vez humana y divina, visible e invisible, organismo vivo y misterio espiritual. Distribuida en varios volúmenes —en la edición de las <i>Œuvres complètes</i> publicada por las Éditions Saint-Augustin—, la obra aborda de manera sistemática la constitución interna de la Iglesia, sus dimensiones jerárquicas, sacramentales y carismáticas, y presta una atención particular al lugar de los diversos estados de vida en este organismo vivo. Esta perspectiva nos permite iluminar la diversidad de las vocaciones cristianas dentro de la unidad orgánica del Cuerpo de Cristo.",
       "en": "Charles Journet’s work <i>L’Église du Verbe incarné</i>, which is the main foundation of our seminar on this theologian’s ecclesiology, holds an eminent place in twentieth-century theology. The fruit of several decades of research and prayer by the Swiss cardinal, this monumental treatise sets out to contemplate and expound the mystery of the Church in the light of the Word made flesh. In it Journet offers a solidly structured ecclesiology, rooted in Thomist thought, in which the Church appears as a reality at once human and divine, visible and invisible, a living organism and a spiritual mystery. Divided into several volumes — in the edition of the <i>Œuvres complètes</i> published by Éditions Saint-Augustin — the work deals systematically with the internal constitution of the Church and its hierarchical, sacramental and charismatic dimensions, and pays particular attention to the place of the various states of life within this living organism. This perspective allows us to shed light on the diversity of Christian vocations within the organic unity of the Body of Christ.",
-      "de": "Das Werk von Charles Journet, <i>L’Église du Verbe incarné</i>, das die hauptsächliche Grundlage unseres Seminars über die Ekklesiologie dieses Theologen bildet, nimmt in der Theologie des 20. Jahrhunderts einen herausragenden Platz ein. Als Frucht jahrzehntelanger Forschung und jahrzehntelangen Gebets des Schweizer Kardinals will dieser monumentale Traktat das Geheimnis der Kirche im Licht des fleischgewordenen Wortes betrachten und darlegen. Journet entwirft darin eine fest gefügte, im thomistischen Denken verwurzelte Ekklesiologie, in der die Kirche als eine zugleich menschliche und göttliche, sichtbare und unsichtbare Wirklichkeit erscheint, als lebendiger Organismus und geistliches Mysterium. Auf mehrere Bände verteilt — in der Ausgabe der <i>Œuvres complètes</i> bei den Éditions Saint-Augustin — behandelt das Werk systematisch die innere Verfassung der Kirche, ihre hierarchischen, sakramentalen und charismatischen Dimensionen und widmet dem Ort der verschiedenen Lebensstände in diesem lebendigen Organismus besondere Aufmerksamkeit. Diese Sicht erlaubt es uns, die Vielfalt der christlichen Berufungen innerhalb der organischen Einheit des Leibes Christi zu erhellen."
+      "de": "Das Werk von Charles Journet, <i>L’Église du Verbe incarné</i>, das die hauptsächliche Grundlage unseres Seminars über die Ekklesiologie dieses Theologen bildet, nimmt in der Theologie des 20. Jahrhunderts einen herausragenden Platz ein. Als Frucht jahrzehntelanger Forschung und jahrzehntelangen Gebets des Schweizer Kardinals will dieser monumentale Traktat das Geheimnis der Kirche im Licht des fleischgewordenen Wortes betrachten und darlegen. Journet entwirft darin eine fest gefügte, im thomistischen Denken verwurzelte Ekklesiologie, in der die Kirche als eine zugleich menschliche und göttliche, sichtbare und unsichtbare Wirklichkeit erscheint, als lebendiger Organismus und geistliches Mysterium. Auf mehrere Bände verteilt — in der Ausgabe der <i>Œuvres complètes</i> bei den Éditions Saint-Augustin — behandelt das Werk systematisch die innere Verfassung der Kirche, ihre hierarchischen, sakramentalen und charismatischen Dimensionen und widmet dem Ort der verschiedenen Lebensstände in diesem lebendigen Organismus besondere Aufmerksamkeit. Diese Sicht erlaubt es uns, die Vielfalt der christlichen Berufungen innerhalb der organischen Einheit des Leibes Christi zu erhellen.",
+      "uk": "Праця Шарля Журне <i>Церква втіленого Слова</i> (<i>L’Église du Verbe incarné</i>), яка є головною основою нашого семінару з еклезіології цього богослова, посідає визначне місце в богослов’ї XX століття. Цей монументальний трактат, плід кількох десятиліть досліджень і молитви швейцарського кардинала, споглядає і викладає таїнство Церкви у світлі Слова, що стало тілом. Журне пропонує тут міцно збудовану еклезіологію, вкорінену в томістичній думці, де Церква постає як реальність водночас людська і божественна, видима і невидима, живий організм і духовне таїнство. Поділена на кілька томів — у виданні <i>Повного зібрання творів</i> (<i>Œuvres complètes</i>), що вийшло у видавництві Saint-Augustin, — праця систематично розглядає внутрішній устрій Церкви, її ієрархічний, сакраментальний і харизматичний виміри і приділяє особливу увагу місцю різних станів життя в цьому живому організмі. Такий погляд дає змогу висвітлити розмаїття християнських покликань усередині органічної єдності Тіла Христового.\n"
      },
      "about": {
       "es": [
@@ -2190,7 +2243,8 @@
       "it": "Lavoro presentato nel seminario di teologia dogmatica «L’ecclesiologia di Charles Journet», Università di Friburgo (Svizzera), 2025.",
       "es": "Trabajo presentado en el seminario de teología dogmática «La eclesiología de Charles Journet», Universidad de Friburgo (Suiza), 2025.",
       "en": "Paper presented in the seminar in dogmatic theology “The Ecclesiology of Charles Journet”, University of Fribourg (Switzerland), 2025.",
-      "de": "Arbeit im Seminar für Dogmatik „Die Ekklesiologie von Charles Journet“, Universität Freiburg (Schweiz), 2025."
+      "de": "Arbeit im Seminar für Dogmatik „Die Ekklesiologie von Charles Journet“, Universität Freiburg (Schweiz), 2025.",
+      "uk": "Робота, представлена на семінарі з догматичного богослов’я «Еклезіологія Шарля Журне», Фрібурзький університет (Швейцарія), 2025."
      },
      "leaves": {
       "fr": {
@@ -2212,6 +2266,10 @@
       "de": {
        "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/de",
        "n": 35
+      },
+      "uk": {
+       "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/uk",
+       "n": 31
       }
      }
     },
