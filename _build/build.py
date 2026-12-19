@@ -788,7 +788,7 @@ def build_viewer(lang, c, it):
         if it.get('pdfview'): src += f' data-wm="{c.get("color", "#6E1F2B")}"'
     body = f'''<div class="viewer" {src}>
 <div class="vbar">
-<a class="vback" href="../">← {T['back'][lang]}</a>
+<a class="vback" href="../">{'→' if lang in RTL else '←'} {T['back'][lang]}</a>
 <span class="vtitle"><i>{e(plain(it['title'][lang]))}</i></span>
 <span class="vzoom"><button class="vzout" aria-label="{T['zout'][lang]}" title="{T['zout'][lang]}">−</button><button class="vzin" aria-label="{T['zin'][lang]}" title="{T['zin'][lang]}">+</button></span>
 <span class="vcount" aria-live="polite"></span>
