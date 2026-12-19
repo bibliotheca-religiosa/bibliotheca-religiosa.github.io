@@ -23673,22 +23673,28 @@
      "orig": "es",
      "type": "conclusiones",
      "slug": {
-      "es": "conclusiones-ii-cgo"
+      "es": "conclusiones-ii-cgo",
+      "it": "conclusioni-ii-capitolo-generale"
      },
      "title": {
-      "es": "Conclusiones del II Capítulo General Ordinario"
+      "es": "Conclusiones del II Capítulo General Ordinario",
+      "it": "Conclusioni del II Capitolo Generale Ordinario"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf"
+      "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf",
+      "it": "documenta/pdf/Conclusioni-del-II-Capitolo-Generale-Ordinario-IT.pdf"
      },
      "pages": {
-      "es": 41
+      "es": 41,
+      "it": 40
      },
      "cover": {
-      "es": "documenta/img/conclusiones-ii-cgo-es.jpg"
+      "es": "documenta/img/conclusiones-ii-cgo-es.jpg",
+      "it": "documenta/img/conclusiones-ii-cgo-it.jpg"
      },
      "toc": {
       "es": [
@@ -23736,10 +23742,57 @@
         "",
         "J. economía"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Conclusioni del II Capitolo Generale Ordinario"
+       ],
+       [
+        "",
+        "A. vita religiosa"
+       ],
+       [
+        "",
+        "B. costituzioni"
+       ],
+       [
+        "",
+        "C. formazione"
+       ],
+       [
+        "",
+        "D. formazione intellettuale"
+       ],
+       [
+        "",
+        "E. liturgia"
+       ],
+       [
+        "",
+        "F. vita contemplativa"
+       ],
+       [
+        "",
+        "G. missione e apostolato"
+       ],
+       [
+        "",
+        "H. comunicazioni"
+       ],
+       [
+        "",
+        "I. governo"
+       ],
+       [
+        "",
+        "J. economia"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El fin al cual tiende la vida religiosa es la unión con Dios. La búsqueda incesante de esta unión es, en cierto sentido, nuestro “oficio” más propio. Todo lo demás está subordinado a ello: los votos, la vida comunitaria, la vida de oración y de penitencia, el apostolado, el trabajo cotidiano, las funciones de gobierno. Todo debe llevarnos a la perfecta unión con Dios, a la perfección de la caridad."
+      "es": "El fin al cual tiende la vida religiosa es la unión con Dios. La búsqueda incesante de esta unión es, en cierto sentido, nuestro “oficio” más propio. Todo lo demás está subordinado a ello: los votos, la vida comunitaria, la vida de oración y de penitencia, el apostolado, el trabajo cotidiano, las funciones de gobierno. Todo debe llevarnos a la perfecta unión con Dios, a la perfección de la caridad.",
+      "it": "Il fine al quale tende la vita religiosa è l’unione con Dio. La ricerca incessante di questa unione è, in un certo senso, il nostro «ufficio» più proprio. Tutto il resto è subordinato ad essa: i voti, la vita comunitaria, la vita di preghiera e di penitenza, l’apostolato, il lavoro quotidiano, le funzioni di governo. Tutto deve condurci alla perfetta unione con Dio, alla perfezione della carità."
      },
      "year": {
       "first": 2004,
