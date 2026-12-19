@@ -23122,6 +23122,91 @@
      }
     },
     {
+     "num": "XXXIX-II",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "conclusiones",
+     "slug": {
+      "es": "conclusiones-ii-cgo"
+     },
+     "title": {
+      "es": "Conclusiones del II Capítulo General Ordinario"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf"
+     },
+     "pages": {
+      "es": 41
+     },
+     "cover": {
+      "es": "documenta/img/conclusiones-ii-cgo-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Conclusiones del II Capítulo General Ordinario"
+       ],
+       [
+        "",
+        "A. vida religiosa"
+       ],
+       [
+        "",
+        "B. constituciones"
+       ],
+       [
+        "",
+        "C. formación"
+       ],
+       [
+        "",
+        "D. formación intelectual"
+       ],
+       [
+        "",
+        "E. liturgia"
+       ],
+       [
+        "",
+        "F. vida contemplativa"
+       ],
+       [
+        "",
+        "G. misión y apostolado"
+       ],
+       [
+        "",
+        "H. comunicaciones"
+       ],
+       [
+        "",
+        "I. gobierno"
+       ],
+       [
+        "",
+        "J. economía"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El fin al cual tiende la vida religiosa es la unión con Dios. La búsqueda incesante de esta unión es, en cierto sentido, nuestro “oficio” más propio. Todo lo demás está subordinado a ello: los votos, la vida comunitaria, la vida de oración y de penitencia, el apostolado, el trabajo cotidiano, las funciones de gobierno. Todo debe llevarnos a la perfecta unión con Dios, a la perfección de la caridad."
+     },
+     "year": {
+      "first": 2004,
+      "this": 2026
+     }
+    },
+    {
      "num": "XXXIX-III",
      "author": {
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
