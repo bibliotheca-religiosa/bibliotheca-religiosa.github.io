@@ -86,7 +86,8 @@
   if (zout) zout.onclick = function () { setZoom(zi - 1); };
   range.oninput = function () { page = +range.value; show(); };
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
+    var fw = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight', bw = fw === 'ArrowLeft' ? 'ArrowRight' : 'ArrowLeft';
+    if (e.key === fw) step(1); else if (e.key === bw) step(-1);
     else if (e.key === '+' || e.key === '=') setZoom(zi + 1); else if (e.key === '-') setZoom(zi - 1);
   });
   // gesto: deslizar para pasar página (sin zoom); arrastrar para mover la página ampliada
