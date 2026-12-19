@@ -26340,6 +26340,123 @@
       "first": "2016-2019",
       "this": 2026
      }
+    },
+    {
+     "num": "XLII",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "boletin",
+     "slug": {
+      "es": "boletin-oficial"
+     },
+     "title": {
+      "es": "Boletín Oficial del Gobierno General"
+     },
+     "subtitle": {
+      "es": "2002–2021 · Edición pública"
+     },
+     "pdf": {
+      "es": "documenta/pdf/Boletin-Oficial-SSVM-2002-2021-ES.pdf"
+     },
+     "pages": {
+      "es": 302
+     },
+     "cover": {
+      "es": "documenta/img/boletin-oficial-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Boletín Oficial 2002"
+       ],
+       [
+        "",
+        "Boletín Oficial 2003"
+       ],
+       [
+        "",
+        "Boletín Oficial 2004–2005"
+       ],
+       [
+        "",
+        "Boletín Oficial 2005–2006"
+       ],
+       [
+        "",
+        "Boletín Oficial 2006–2007"
+       ],
+       [
+        "",
+        "Boletín Oficial 2007–2008"
+       ],
+       [
+        "",
+        "Boletín Oficial 2008–2009"
+       ],
+       [
+        "",
+        "Boletín Oficial 2009–2010"
+       ],
+       [
+        "",
+        "Boletín Oficial 2010–2011"
+       ],
+       [
+        "",
+        "Boletín Oficial 2011–2012"
+       ],
+       [
+        "",
+        "Boletín Oficial 2012–2013"
+       ],
+       [
+        "",
+        "Boletín Oficial 2013–2014"
+       ],
+       [
+        "",
+        "Boletín Oficial 2014–2015"
+       ],
+       [
+        "",
+        "Boletín Oficial 2015–2016"
+       ],
+       [
+        "",
+        "Boletín Oficial 2016–2017"
+       ],
+       [
+        "",
+        "Boletín Oficial 2017–2018"
+       ],
+       [
+        "",
+        "Boletín Oficial 2018–2019"
+       ],
+       [
+        "",
+        "Boletín Oficial 2019–2020"
+       ],
+       [
+        "",
+        "Boletín Oficial 2020–2021"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "- Estudiantado “Santa Gemma Galgani” en la Diócesis de Santo Amaro (Brasil)"
+     },
+     "year": {
+      "first": "2002–2021",
+      "this": 2026
+     }
     }
    ]
   }
