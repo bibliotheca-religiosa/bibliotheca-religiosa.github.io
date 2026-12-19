@@ -7812,6 +7812,81 @@
        "n": 117
       }
      }
+    },
+    {
+     "num": "XIV",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
+      "es": "recuerdos-de-mis-preguntas-al-padre-gumpel"
+     },
+     "title": {
+      "es": "Recuerdos de mis preguntas al padre Gumpel"
+     },
+     "subtitle": {
+      "es": "Notas de una entrevista con el P. Peter Gumpel, S.J. (Roma, 14 de diciembre de 2018)"
+     },
+     "pdf": {
+      "es": "opuscula/pdf/Recuerdos-de-mis-preguntas-al-padre-Gumpel-ES.pdf"
+     },
+     "pages": {
+      "es": 26
+     },
+     "cover": {
+      "es": "opuscula/img/gumpel-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Presentación"
+       ],
+       [
+        "",
+        "1. El padre Gumpel y el padre Molinari"
+       ],
+       [
+        "",
+        "2. Al servicio de los papas durante el Concilio"
+       ],
+       [
+        "",
+        "3. Cómo se salvó el capítulo sobre los religiosos"
+       ],
+       [
+        "",
+        "4. Mis preguntas sobre la vida religiosa en el Código"
+       ],
+       [
+        "",
+        "5. Dos misiones"
+       ],
+       [
+        "",
+        "6. La causa de Pío XII"
+       ],
+       [
+        "",
+        "Despedida"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El 14 de diciembre de 2018 fui a ver al padre Peter Gumpel, de la Compañía de Jesús, a la casa de Roma donde vivía con otros jesuitas ancianos y enfermos. Yo estaba escribiendo mi tesis doctoral en derecho canónico sobre la eclesialidad de la vida religiosa, bajo la dirección del P. Andrea D’Auria, en la Pontificia Universidad Urbaniana. Había leído el libro que el padre Gumpel escribió con el padre Paolo Molinari sobre el capítulo VI de la constitución <i>Lumen gentium</i>, «De religiosis», y quería preguntarle cómo se había llegado a ese texto. Fue el postulador general de la Compañía, el P. Pascual Cebollada, quien me sugirió que hablara con él.\n\nEl padre había cumplido noventa y cinco años un mes antes. Oía poco, y tuve que hablarle despacio y en voz alta, pero su memoria estaba intacta. Me recibió con mucha amabilidad. La conversación duró algo más de dos horas y se interrumpió dos veces: primero vino un sacerdote a confesarse; después, las personas que cuidaban la casa, que tenían a su cargo una veintena de enfermos, a arreglarle la habitación. Él las trataba con mucha delicadeza."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2026",
+      "this": "2026"
+     },
+     "leaves": {}
     }
    ],
    "desc": {
