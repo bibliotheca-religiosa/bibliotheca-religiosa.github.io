@@ -11,12 +11,13 @@ import json, os, html, hashlib, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
 SITE = 'https://bibliotheca-religiosa.github.io'
-LANGS = ['es', 'it', 'fr', 'en', 'de', 'pt', 'uk']
+LANGS = ['es', 'it', 'fr', 'en', 'de', 'pt', 'uk', 'ar']
+RTL = {'ar'}  # lenguas que se escriben de derecha a izquierda
 
 def ver(path):
     # sufijo ?v=… para que el navegador no use una hoja de estilo vieja
     return hashlib.md5(open(os.path.join(ROOT, path), 'rb').read()).hexdigest()[:8]
-LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English', 'de': 'Deutsch', 'pt': 'Português', 'uk': 'Українська'}
+LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English', 'de': 'Deutsch', 'pt': 'Português', 'uk': 'Українська', 'ar': 'العربية'}
 
 T = {
  'tagline': {'de': 'Studien zum Ordensleben und zum Kirchenrecht', 'es': 'Estudios sobre la vida religiosa y el derecho canónico',
@@ -180,6 +181,70 @@ T['langs'] = {
  'pt': 'Publicações em português, italiano, espanhol, francês, inglês, alemão e ucraniano.',
  'uk': 'Видання українською, італійською, іспанською, французькою, англійською, німецькою та португальською мовами.'}
 
+# Árabe (ar), añadido el 19-12-2026 (Maria). Árabe estándar moderno, terminología católica
+# (Biblia: abreviaturas de la traducción jesuita; «vida religiosa» = الحياة الرهبانية).
+T_AR = {
+ 'tagline': 'دراسات في الحياة الرهبانية والقانون الكنسي',
+ 'tr_pending': 'الترجمات قيد الإعداد',
+ 'pending': 'الطبعة العربية قيد الإعداد',
+ 'collections': 'Opuscula · السلاسل',
+ 'opuscula_intro': 'تُنشر جميع مؤلفات المكتبة بصفة <i>opuscula</i> (كتيّبات)، في سلاسل بحسب الموضوع.',
+ 'all_series': 'جميع السلاسل',
+ 'opus': 'Opusculum',
+ 'n_opus': ('opusculum', 'opuscula'),
+ 'download': 'تنزيل ملف PDF',
+ 'ed1': 'الطبعة الأولى',
+ 'ed2': 'هذه الطبعة',
+ 'pages': 'صفحة',
+ 'other': 'بلغات أخرى',
+ 'toc': 'المحتويات',
+ 'part': 'القسم',
+ 'chapter': 'الفصل',
+ 'excerpt': 'مطلع المقدّمة',
+ 'about': 'عن المؤلّفة',
+ 'orig': 'النصّ الأصلي',
+ 'transl': {'fr': 'مترجم عن الفرنسية', 'it': 'مترجم عن الإيطالية', 'es': 'مترجم عن الإسبانية'},
+ 'browse': 'تصفّح الكتاب',
+ 'search': 'البحث في الوثائق',
+ 'search_ph': 'كلمات أو «عبارة بعينها»',
+ 'search_btn': 'بحث',
+ 'search_lang': 'الوثائق باللغة',
+ 'search_help': 'يجري البحث في النصّ الكامل للوثائق، ولا تُحتسب الحروف الكبيرة ولا علامات التشكيل.',
+ 'search_js': {'loading': 'جارٍ تحميل الفهرس…', 'none': 'لا نتائج.', 'n1': 'نتيجة', 'nn': 'نتيجة', 'in': 'في', 'docs1': 'وثيقة', 'docsn': 'وثائق', 'para': 'رقم', 'page': 'ص.', 'open': 'فتح', 'more': 'مزيد من النتائج'},
+ 'browse_doc': 'تصفّح الوثيقة',
+ 'zin': 'تكبير',
+ 'zout': 'تصغير',
+ 'prev': 'السابقة',
+ 'next': 'التالية',
+ 'back': 'العودة إلى البطاقة',
+ 'home': 'الرئيسية',
+ 'motto_ref': 'أف 1: 10',
+ 'see_coll': 'عرض السلسلة',
+ 'read': 'عرض البطاقة',
+ 'excerpt_doc': 'مطلع النصّ',
+ 'doc': 'وثيقة',
+ 'n_doc': ('وثيقة', 'وثائق'),
+ 'cover': 'غلاف',
+}
+DOCTYPES_AR = {
+ 'constituciones': 'الدستور', 'directorios': 'الأدلّة', 'reglamentos': 'الأنظمة', 'instructivo': 'التعليمات العملية',
+ 'lineamientos': 'الخطوط التوجيهية', 'ratio': 'Ratio', 'praxis': 'Praxis', 'otros': 'وثائق أخرى',
+ 'conclusiones': 'مقرّرات المجامع العامة', 'cartas': 'الرسائل الدورية',
+}
+for k, v in T_AR.items():
+    T[k]['ar'] = v
+for k, v in DOCTYPES_AR.items():
+    T['doctypes'][k]['ar'] = v
+T['langs'] = {
+ 'es': 'Publicaciones en español, italiano, francés, inglés, alemán, portugués, ucraniano y árabe.',
+ 'it': 'Pubblicazioni in italiano, spagnolo, francese, inglese, tedesco, portoghese, ucraino e arabo.',
+ 'fr': 'Publications en français, italien, espagnol, anglais, allemand, portugais, ukrainien et arabe.',
+ 'en': 'Publications in English, Italian, Spanish, French, German, Portuguese, Ukrainian and Arabic.',
+ 'de': 'Veröffentlichungen auf Deutsch, Italienisch, Spanisch, Französisch, Englisch, Portugiesisch, Ukrainisch und Arabisch.',
+ 'pt': 'Publicações em português, italiano, espanhol, francês, inglês, alemão, ucraniano e árabe.',
+ 'uk': 'Видання українською, італійською, іспанською, французькою, англійською, німецькою, португальською та арабською мовами.',
+ 'ar': 'منشورات بالعربية والإيطالية والإسبانية والفرنسية والإنكليزية والألمانية والبرتغالية والأوكرانية.'}
+
 def e(s):
     return html.escape(s, quote=True)
 
@@ -202,7 +267,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
     hreflang = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}/{alts[l]}">' for l in alts)
     og = f'<meta property="og:image" content="{SITE}/{ogimg}">' if ogimg else ''
     return f'''<!DOCTYPE html>
-<html lang="{lang}">
+<html lang="{lang}"{' dir="rtl"' if lang in RTL else ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -224,7 +289,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
 <header class="top">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
 <nav class="menu">{menu(lang, depth)}</nav>
-<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language','de':'Sprache','pt':'Idioma','uk':'Мова'}[lang] }">{switch}</nav>
+<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language','de':'Sprache','pt':'Idioma','uk':'Мова','ar':'اللغة'}[lang] }">{switch}</nav>
 </header>
 <main>
 {body}
@@ -250,7 +315,7 @@ COPY_ITEM_YEAR = '2027'
 SHORT = 'M. Simmermacher'  # Maria, 16-12: nombre abreviado en las líneas ©
 RIGHTS = {'es': 'Todos los derechos reservados.', 'it': 'Tutti i diritti riservati.',
           'fr': 'Tous droits réservés.', 'en': 'All rights reserved.', 'de': 'Alle Rechte vorbehalten.',
-          'pt': 'Todos os direitos reservados.', 'uk': 'Усі права застережено.'}
+          'pt': 'Todos os direitos reservados.', 'uk': 'Усі права застережено.', 'ar': 'جميع الحقوق محفوظة.'}
 
 def copyright_line(lang, year, who=AUTHOR):
     return f'© {year} {e(who.replace(AUTHOR, SHORT))}. {RIGHTS[lang]}'
@@ -353,6 +418,19 @@ CC = {
   'ref': {'es': 'Reflexiones y crónicas', 'it': 'Riflessioni e cronache', 'fr': 'Réflexions et chroniques', 'en': 'Reflections and chronicles', 'de': 'Betrachtungen und Chroniken', 'pt': 'Reflexões e crônicas', 'uk': 'Роздуми і хроніки'},
   'var': {'es': 'Varios', 'it': 'Varie', 'fr': 'Divers', 'en': 'Miscellaneous', 'de': 'Verschiedenes', 'pt': 'Diversos', 'uk': 'Різне'}},
 }
+
+CC_AR = {
+ 'intro': 'رسائل دورية للرئيسات العامّات في المعهد، مجمّعة بحسب فترات الحكم ومرتّبة بحسب السنة. اختر موضوعًا لعرض رسائل هذا الموضوع وحدها؛ وتُفتح كلّ رسالة في أداة العرض، في صفحتها من المجلّد.',
+ 'all': 'الكلّ', 'sg': 'الرئيسة العامّة', 'n': 'رسالة', 'vol': 'بطاقة المجلّد وملف PDF', 'p': 'ص.',
+ 'orig': 'الرسائل بلغتها الإسبانية الأصلية؛ والترجمة قيد الإعداد.',
+ 'link': 'عرض الرسائل بحسب السنة والموضوع',
+ 'month': 'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر',
+}
+for k, v in CC_AR.items():
+    CC[k]['ar'] = v
+for k, v in {'gob': 'الحكم', 'cg': 'المجمع العام', 'cp': 'المجامع الإقليمية', 'conf': 'المؤتمر العام', 'vc': 'الحياة التأمّلية',
+             'com': 'الاتصالات', 'est': 'الدراسات', 'sec': 'الأمانة العامة', 'ref': 'تأمّلات وأخبار', 'var': 'متفرّقات'}.items():
+    CC['temas'][k]['ar'] = v
 
 def cc_date(x, lang):
     y, m, d = x['iso'].split('-')

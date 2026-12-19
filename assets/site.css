@@ -321,3 +321,23 @@ body.series .top { background: #fff; border-bottom: 1px solid var(--line); }
 .cp { font-size: .8rem; color: var(--muted, #888); margin-left: .3rem; white-space: nowrap; }
 .clink { margin: 1.2rem 0 0; }
 @media (max-width: 640px) { .cd { display: block; min-width: 0; } }
+
+/* Edición árabe (19-12-2026): de derecha a izquierda, Amiri para la letra árabe */
+html[dir="rtl"] body { font-size: 20px; line-height: 1.8; }
+html[dir="rtl"] .label, html[dir="rtl"] .num, html[dir="rtl"] .langs, html[dir="rtl"] .flangs a,
+html[dir="rtl"] .ct, html[dir="rtl"] .fcopy { letter-spacing: 0; }
+html[dir="rtl"] .langs a { margin-left: 0; margin-right: .7em; }
+html[dir="rtl"] .mgroup { padding-left: 0; border-left: 0; padding-right: 1.2rem; border-right: 1px solid var(--line); }
+html[dir="rtl"] .dl .button.ghost { margin-left: 0; margin-right: .5rem; }
+html[dir="rtl"] .dl.extra .button.ghost { margin-right: 0; }
+html[dir="rtl"] .ct { margin-left: 0; margin-right: .4rem; }
+html[dir="rtl"] .cp { margin-left: 0; margin-right: .3rem; }
+html[dir="rtl"] .others { text-align: right; }
+html[dir="rtl"] .vcount { text-align: left; }
+html[dir="rtl"] .vprev { left: auto; right: 0; } html[dir="rtl"] .vnext { right: auto; left: 0; }
+html[dir="rtl"] .excerpt p::first-letter { float: none; font-family: inherit; font-size: inherit; color: inherit; padding: 0; }
+html[dir="rtl"] .excerpt p, html[dir="rtl"] .about p { hyphens: none; -webkit-hyphens: none; }
+@media (max-width: 720px) { html[dir="rtl"] .mgroup { padding-right: 0; border-right: 0; } }
+/* títulos y nombres en letra latina dentro de la página árabe: dirección según su propio texto */
+html[dir="rtl"] [lang]:not([lang="ar"]) { unicode-bidi: plaintext; }
+html[dir="rtl"] .entry [lang]:not([lang="ar"]), html[dir="rtl"] .binfo [lang]:not([lang="ar"]) { text-align: right; }
