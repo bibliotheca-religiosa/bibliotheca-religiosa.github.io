@@ -1103,6 +1103,350 @@
 "page": 483
 }
 ]
+},
+{
+"id": "corredentora",
+"name": "M. María Corredentora",
+"years": "2016–2019",
+"item": "cartas-circulares-corredentora",
+"letters": [
+{
+"iso": "2016-07-22",
+"prec": "d",
+"approx": false,
+"title": "Consagración del Instituto al Sagrado Corazón",
+"tema": "var",
+"page": 8
+},
+{
+"iso": "2016-08-02",
+"prec": "d",
+"approx": false,
+"title": "Novena en preparación para el centenario de las apariciones de la Virgen María en Fátima",
+"tema": "var",
+"page": 8
+},
+{
+"iso": "2016-09-01",
+"prec": "d",
+"approx": false,
+"title": "Con ocasión de la canonización de la Beata Madre Teresa de Calcuta",
+"tema": "var",
+"page": 9
+},
+{
+"iso": "2016-09-14",
+"prec": "d",
+"approx": false,
+"title": "Con ocasión de la fiesta de la Exaltación de la Cruz",
+"tema": "var",
+"page": 13
+},
+{
+"iso": "2016-09-21",
+"prec": "d",
+"approx": false,
+"title": "Conclusiones del IV Capítulo General Ordinario",
+"tema": "gob",
+"page": 16
+},
+{
+"iso": "2016-09-21",
+"prec": "d",
+"approx": false,
+"title": "Evaluación sobre el trabajo con las vocaciones",
+"tema": "gob",
+"page": 17
+},
+{
+"iso": "2016-09-21",
+"prec": "d",
+"approx": false,
+"title": "Ofrecimiento para las misiones en Medio Oriente",
+"tema": "var",
+"page": 18
+},
+{
+"iso": "2016-10-15",
+"prec": "d",
+"approx": false,
+"title": "Saludos a las hermanas contemplativas",
+"tema": "vc",
+"page": 19
+},
+{
+"iso": "2016-10-22",
+"prec": "d",
+"approx": false,
+"title": "Con ocasión de la fiesta de San Juan Pablo II",
+"tema": "var",
+"page": 21
+},
+{
+"iso": "2016-11-02",
+"prec": "d",
+"approx": false,
+"title": "Conmemoración de los fieles difuntos",
+"tema": "var",
+"page": 23
+},
+{
+"iso": "2016-11-27",
+"prec": "d",
+"approx": false,
+"title": "A las hermanas contemplativas: pedido de oraciones por una intención particular del Consejo General",
+"tema": "vc",
+"page": 25
+},
+{
+"iso": "2016-12-31",
+"prec": "d",
+"approx": false,
+"title": "Acción de gracias 2016",
+"tema": "var",
+"page": 26
+},
+{
+"iso": "2017-01-11",
+"prec": "d",
+"approx": false,
+"title": "Convocatoria a los Capítulos provinciales",
+"tema": "cp",
+"page": 33
+},
+{
+"iso": "2017-01-21",
+"prec": "d",
+"approx": false,
+"title": "Novena de adoración perpetua con ocasión de la fiesta de la Presentación del Niño Jesús",
+"tema": "var",
+"page": 34
+},
+{
+"iso": "2017-02-02",
+"prec": "d",
+"approx": false,
+"title": "Práctica de la lectio divina",
+"tema": "var",
+"page": 36
+},
+{
+"iso": "2017-03-02",
+"prec": "d",
+"approx": false,
+"title": "Proyecto de educación humanista para nuestros colegios",
+"tema": "gob",
+"page": 48
+},
+{
+"iso": "2017-03-19",
+"prec": "d",
+"approx": false,
+"title": "Con ocasión de la solemnidad de San José",
+"tema": "var",
+"page": 50
+},
+{
+"iso": "2017-03-25",
+"prec": "d",
+"approx": false,
+"title": "Con ocasión de la solemnidad de la Anunciación del Señor",
+"tema": "var",
+"page": 54
+},
+{
+"iso": "2017-04-28",
+"prec": "d",
+"approx": false,
+"title": "Novena de adoración perpetua con ocasión de la solemnidad de Nuestra Señora de Luján",
+"tema": "var",
+"page": 56
+},
+{
+"iso": "2017-06-03",
+"prec": "d",
+"approx": false,
+"title": "Sobre las intenciones de los monasterios",
+"tema": "vc",
+"page": 59
+},
+{
+"iso": "2017-07-31",
+"prec": "d",
+"approx": false,
+"title": "Sobre la predicación de Ejercicios Espirituales",
+"tema": "var",
+"page": 63
+},
+{
+"iso": "2017-09-14",
+"prec": "d",
+"approx": false,
+"title": "Sobre la renovación de votos",
+"tema": "gob",
+"page": 68
+},
+{
+"iso": "2017-09-25",
+"prec": "d",
+"approx": false,
+"title": "Sobre la formación de formadoras",
+"tema": "gob",
+"page": 73
+},
+{
+"iso": "2017-10-12",
+"prec": "d",
+"approx": false,
+"title": "Sobre el año canónico y el tiempo de admisión para la primera profesión religiosa y las renovaciones",
+"tema": "gob",
+"page": 82
+},
+{
+"iso": "2017-11-28",
+"prec": "d",
+"approx": false,
+"title": "Sobre el trabajo con las vocaciones",
+"tema": "gob",
+"page": 89
+},
+{
+"iso": "2017-12-31",
+"prec": "d",
+"approx": false,
+"title": "Acción de gracias 2017",
+"tema": "var",
+"page": 90
+},
+{
+"iso": "2018-02-16",
+"prec": "d",
+"approx": false,
+"title": "Treintena de adoración perpetua en honor de San José por los 30 años de fundación",
+"tema": "var",
+"page": 100
+},
+{
+"iso": "2018-09-13",
+"prec": "d",
+"approx": false,
+"title": "¡Ave Crux, spes unica! Fiesta de la Exaltación de la Santa Cruz",
+"tema": "var",
+"page": 102
+},
+{
+"iso": "2018-10-22",
+"prec": "d",
+"approx": false,
+"title": "Sobre el proyecto de las 40 horas de adoración",
+"tema": "gob",
+"page": 104
+},
+{
+"iso": "2018-11-01",
+"prec": "d",
+"approx": false,
+"title": "En el 20.º aniversario de la profesión de votos de María de Todos los Santos Fix",
+"tema": "var",
+"page": 106
+},
+{
+"iso": "2018-12-31",
+"prec": "d",
+"approx": false,
+"title": "Acción de gracias 2018: «Recordad el pasado con gratitud, vivid el presente con entusiasmo y mirad hacia el futuro con confianza»",
+"tema": "var",
+"page": 114
+},
+{
+"iso": "2019-01-28",
+"prec": "d",
+"approx": false,
+"title": "Sobre la formación permanente",
+"tema": "gob",
+"page": 125
+},
+{
+"iso": "2019-03-19",
+"prec": "d",
+"approx": false,
+"title": "Solemnidad de San José",
+"tema": "var",
+"page": 129
+},
+{
+"iso": "2019-04-18",
+"prec": "d",
+"approx": false,
+"title": "Carta a las Servidoras por los sacerdotes del IVE",
+"tema": "var",
+"page": 131
+},
+{
+"iso": "2019-04-22",
+"prec": "d",
+"approx": false,
+"title": "Carta a las Servidoras por santa Catalina de Siena",
+"tema": "var",
+"page": 136
+},
+{
+"iso": "2019-05-08",
+"prec": "d",
+"approx": false,
+"title": "Solemnidad de Nuestra Señora de Luján",
+"tema": "var",
+"page": 142
+},
+{
+"iso": "2019-06-16",
+"prec": "d",
+"approx": false,
+"title": "Santos y mártires: nuevos patronos para las comunidades contemplativas",
+"tema": "vc",
+"page": 145
+},
+{
+"iso": "2019-07-12",
+"prec": "d",
+"approx": false,
+"title": "«La oración es lo único que vence a Dios»",
+"tema": "var",
+"page": 154
+},
+{
+"iso": "2019-07-27",
+"prec": "d",
+"approx": false,
+"title": "Sobre los Ejercicios Espirituales",
+"tema": "gob",
+"page": 157
+},
+{
+"iso": "2019-09-14",
+"prec": "d",
+"approx": false,
+"title": "Solemnidad de la Exaltación de la Santa Cruz",
+"tema": "var",
+"page": 160
+},
+{
+"iso": "2019-12-21",
+"prec": "d",
+"approx": false,
+"title": "Inicio del año dedicado a la figura de santa Catalina de Siena",
+"tema": "gob",
+"page": 164
+},
+{
+"iso": "2019-12-31",
+"prec": "d",
+"approx": false,
+"title": "Acción de gracias 2019",
+"tema": "var",
+"page": 172
+}
+]
 }
 ]
 }
