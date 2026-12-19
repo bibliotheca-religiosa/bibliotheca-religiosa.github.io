@@ -7746,42 +7746,48 @@
       "it": "sancta-catharina-senensis-doctor-ecclesiae",
       "fr": "sancta-catharina-senensis-doctor-ecclesiae",
       "en": "sancta-catharina-senensis-doctor-ecclesiae",
-      "de": "sancta-catharina-senensis-doctor-ecclesiae"
+      "de": "sancta-catharina-senensis-doctor-ecclesiae",
+      "uk": "sancta-catharina-senensis-doctor-ecclesiae"
      },
      "title": {
       "es": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "it": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "fr": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "en": "Sancta Catharina Senensis, Doctor Ecclesiae",
-      "de": "Sancta Catharina Senensis, Doctor Ecclesiae"
+      "de": "Sancta Catharina Senensis, Doctor Ecclesiae",
+      "uk": "Sancta Catharina Senensis, Doctor Ecclesiae"
      },
      "subtitle": {
       "es": "1970–2020",
       "it": "1970–2020",
       "fr": "1970–2020",
       "en": "1970–2020",
-      "de": "1970–2020"
+      "de": "1970–2020",
+      "uk": "1970–2020"
      },
      "pdf": {
       "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf",
       "it": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-IT.pdf",
       "fr": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-FR.pdf",
       "en": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-EN.pdf",
-      "de": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-DE.pdf"
+      "de": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-DE.pdf",
+      "uk": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-UK.pdf"
      },
      "pages": {
       "es": 29,
       "it": 29,
       "fr": 29,
       "en": 30,
-      "de": 31
+      "de": 31,
+      "uk": 28
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
       "it": "sanctis/img/iv-es.jpg",
       "fr": "sanctis/img/iv-es.jpg",
       "en": "sanctis/img/iv-es.jpg",
-      "de": "sanctis/img/iv-es.jpg"
+      "de": "sanctis/img/iv-es.jpg",
+      "uk": "sanctis/img/iv-es.jpg"
      },
      "toc": {
       "es": [
@@ -7953,6 +7959,40 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "1. Вступ"
+       ],
+       [
+        "",
+        "2. Яких умов вимагає Церква, щоб надати титул Учителя Церкви?"
+       ],
+       [
+        "",
+        "3. Звідки походить поняття «Учитель Церкви»?"
+       ],
+       [
+        "",
+        "4. Що означає умова «<i>doctrina eminens</i>»?"
+       ],
+       [
+        "",
+        "5. Кому належить остаточне проголошення титулу Учителя Церкви?"
+       ],
+       [
+        "",
+        "6. Коротко: які етапи канонічного процесу?"
+       ],
+       [
+        "",
+        "7. <i>Positio super Ecclesiae Doctoratu</i> святої Катерини Сієнської"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
       ]
      },
      "excerpt": {
@@ -7960,7 +8000,8 @@
       "it": "Siamo giunti al culmine dell’anno cateriniano, nel cinquantesimo anniversario della proclamazione di santa Caterina da Siena a Dottore della Chiesa. In queste pagine trattiamo brevemente il significato canonico di questo titolo: i requisiti, la sua origine, la procedura e le ragioni della <i>Positio</i>.",
       "fr": "Nous voici parvenus au sommet de l’année catherinienne, cinquante ans après la proclamation de sainte Catherine de Sienne comme Docteur de l’Église. Ces pages exposent brièvement la signification canonique de ce titre : les conditions requises, son origine, la procédure et les raisons de la <i>Positio</i>.",
       "en": "We have reached the high point of the Catherinian year, fifty years after the proclamation of Saint Catherine of Siena as Doctor of the Church. These pages briefly explain the canonical meaning of that title: the requirements, its origin, the procedure and the reasons given in the <i>Positio</i>.",
-      "de": "Wir sind am Höhepunkt des Katharinenjahres angelangt, fünfzig Jahre nach der Erhebung der heiligen Katharina von Siena zur Kirchenlehrerin. Diese Seiten erläutern kurz die kanonistische Bedeutung dieses Titels: die Voraussetzungen, seinen Ursprung, das Verfahren und die Gründe der <i>Positio</i>."
+      "de": "Wir sind am Höhepunkt des Katharinenjahres angelangt, fünfzig Jahre nach der Erhebung der heiligen Katharina von Siena zur Kirchenlehrerin. Diese Seiten erläutern kurz die kanonistische Bedeutung dieses Titels: die Voraussetzungen, seinen Ursprung, das Verfahren und die Gründe der <i>Positio</i>.",
+      "uk": "Ми дійшли до вершини катерининського року: минуло п’ятдесят років від проголошення святої Катерини Сієнської Учителем Церкви. Ці сторінки коротко пояснюють канонічне значення цього титулу: умови, походження, процедуру і причини, наведені в <i>Positio</i>."
      },
      "about": {
       "es": [
@@ -8022,6 +8063,10 @@
       "de": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/de",
        "n": 29
+      },
+      "uk": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/uk",
+       "n": 26
       }
      }
     },
