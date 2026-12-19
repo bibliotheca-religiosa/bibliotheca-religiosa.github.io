@@ -709,7 +709,8 @@
       "fr": "la-vie-consacree-trace-de-la-trinite",
       "en": "consecrated-life-trace-of-the-trinity",
       "de": "das-geweihte-leben-spur-der-dreifaltigkeit",
-      "uk": "bohoposviachene-zhyttia-slid-triitsi"
+      "uk": "bohoposviachene-zhyttia-slid-triitsi",
+      "ar": "al-hayat-al-mukarrasa-atharan-lil-thaluth"
      },
      "title": {
       "es": "La vida consagrada como huella de la Trinidad en la historia",
@@ -717,7 +718,8 @@
       "fr": "La vie consacrée, trace de la Trinité dans l’histoire",
       "en": "Consecrated Life as a Trace of the Trinity in History",
       "de": "Das geweihte Leben als Spur der Dreifaltigkeit in der Geschichte",
-      "uk": "Богопосвячене життя як слід Трійці в історії"
+      "uk": "Богопосвячене життя як слід Трійці в історії",
+      "ar": "الحياة المكرّسة أثرًا للثالوث في التاريخ"
      },
      "subtitle": {
       "es": "Versión provisional (diciembre de 2026)",
@@ -725,7 +727,8 @@
       "fr": "Version provisoire (décembre 2026)",
       "en": "Provisional version (December 2026)",
       "de": "Vorläufige Fassung (Dezember 2026)",
-      "uk": "Попередня версія (грудень 2026)"
+      "uk": "Попередня версія (грудень 2026)",
+      "ar": "نسخة مؤقّتة، كانون الأوّل/ديسمبر 2026"
      },
      "pdf": {
       "es": "opuscula/pdf/La-vida-consagrada-huella-de-la-Trinidad-ES-provisional.pdf",
@@ -733,7 +736,8 @@
       "fr": "opuscula/pdf/La-vie-consacree-trace-de-la-Trinite-FR-provisoire.pdf",
       "en": "opuscula/pdf/Consecrated-Life-Trace-of-the-Trinity-EN-provisional.pdf",
       "de": "opuscula/pdf/Das-geweihte-Leben-Spur-der-Dreifaltigkeit-DE-vorlaeufig.pdf",
-      "uk": "opuscula/pdf/Bohoposviachene-zhyttia-slid-Triitsi-UK-poperednia.pdf"
+      "uk": "opuscula/pdf/Bohoposviachene-zhyttia-slid-Triitsi-UK-poperednia.pdf",
+      "ar": "opuscula/pdf/Al-hayat-al-mukarrasa-athar-al-thaluth-AR-muaqqata.pdf"
      },
      "pages": {
       "es": 111,
@@ -741,7 +745,8 @@
       "fr": 111,
       "en": 111,
       "de": 115,
-      "uk": 111
+      "uk": 111,
+      "ar": 97
      },
      "cover": {
       "es": "opuscula/img/iii-es.jpg",
@@ -749,7 +754,8 @@
       "fr": "opuscula/img/iii-fr.jpg",
       "en": "opuscula/img/iii-en.jpg",
       "de": "opuscula/img/iii-de.jpg",
-      "uk": "opuscula/img/iii-uk.jpg"
+      "uk": "opuscula/img/iii-uk.jpg",
+      "ar": "opuscula/img/iii-ar.jpg"
      },
      "toc": {
       "es": [
@@ -1219,6 +1225,84 @@
         "",
         "Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "1",
+        "معطيات التناقص"
+       ],
+       [
+        "2",
+        "الأسباب بحسب دي باوليس"
+       ],
+       [
+        "3",
+        "ما كانت Vita consecrata قد نبّهت إليه"
+       ],
+       [
+        "4",
+        "الأصل الإلهيّ ومنطق التجسّد"
+       ],
+       [
+        "5",
+        "البعد الثالوثيّ للمشورات"
+       ],
+       [
+        "6",
+        "ألفا سنة من الآثار"
+       ],
+       [
+        "7",
+        "التجديد عودةٌ إلى الينابيع"
+       ],
+       [
+        "8",
+        "الأمانة والخصب"
+       ],
+       [
+        "9",
+        "الطبيعة والكنسيّة والرسالة"
+       ],
+       [
+        "10",
+        "حالة الكمال بحسب القدّيس توما"
+       ],
+       [
+        "11",
+        "تعزيز الدعوات"
+       ],
+       [
+        "12",
+        "مراحل الحياة الرهبانيّة"
+       ],
+       [
+        "13",
+        "تمييز علامات الأزمنة"
+       ],
+       [
+        "14",
+        "العفّة أمام مذهب اللذّة"
+       ],
+       [
+        "15",
+        "الفقر أمام المادّيّة والغنى"
+       ],
+       [
+        "16",
+        "الطاعة أمام أزمة السلطة والحرّيّة"
+       ],
+       [
+        "17",
+        "عيش كلّ نذر في كلّ مرحلة"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -1227,7 +1311,8 @@
       "fr": "En 1996, Jean-Paul II écrivait que la vie consacrée « devient l’une des traces perceptibles laissées par la Trinité dans l’histoire, pour que les hommes puissent découvrir l’attrait et la nostalgie de la beauté divine » (VC 20). Trente ans plus tard, celui qui regarde la vie religieuse en Europe constate avant tout qu’elle diminue. Ce livre se demande comment une forme de vie qui semble disparaître peut rester une trace de la Trinité, et ce qu’elle doit faire pour l’être.",
       "en": "In 1996 John Paul II wrote that consecrated life “becomes one of the tangible seals which the Trinity impresses upon history, so that people can discover the attraction of divine beauty and long for it” (VC 20). Thirty years later, anyone who looks at religious life in Europe sees, above all, that it is declining. This book asks how a form of life that seems to be disappearing can remain a trace of the Trinity, and what it must do to be one.",
       "de": "1996 schrieb Johannes Paul II., das geweihte Leben werde „zu einer der greifbaren Spuren, welche die Dreifaltigkeit in der Geschichte hinterlässt, damit die Menschen die Anziehungskraft der göttlichen Schönheit und die Sehnsucht nach ihr entdecken können“ (VC 20). Dreißig Jahre später sieht, wer auf das Ordensleben in Europa blickt, vor allem, dass es abnimmt. Dieses Buch fragt, wie eine Lebensform, die zu verschwinden scheint, Spur der Dreifaltigkeit bleiben kann und was sie tun muss, um es zu sein.",
-      "uk": "1996 року Іван Павло II писав, що богопосвячене життя «стає одним із конкретних слідів, які Трійця залишає в історії, щоб люди могли відкрити принадність Божественної краси і тугу за нею» (VC 20). Через тридцять років той, хто дивиться на чернече життя в Європі, бачить передусім, що воно зменшується. Ця книжка ставить питання, як може й далі бути слідом Трійці форма життя, що, здається, зникає, і що вона має робити, щоб ним бути."
+      "uk": "1996 року Іван Павло II писав, що богопосвячене життя «стає одним із конкретних слідів, які Трійця залишає в історії, щоб люди могли відкрити принадність Божественної краси і тугу за нею» (VC 20). Через тридцять років той, хто дивиться на чернече життя в Європі, бачить передусім, що воно зменшується. Ця книжка ставить питання, як може й далі бути слідом Трійці форма життя, що, здається, зникає, і що вона має робити, щоб ним бути.",
+      "ar": "في سنة 1996 كتب يوحنّا بولس الثاني أنّ الحياة المكرّسة «تصير أحد الآثار الملموسة التي يتركها الثالوث في التاريخ، لكي يستطيع البشر أن يكتشفوا جاذبيّة الجمال الإلهيّ والحنين إليه» (VC 20؛ ترجمتنا). وبعد ثلاثين سنة، من ينظر إلى الحياة الرهبانيّة في أوروبا يرى قبل كلّ شيء أنّها تتناقص. يتساءل هذا الكتاب كيف يمكن لشكل من الحياة يبدو أنّه يزول أن يبقى أثرًا للثالوث، وماذا عليه أن يفعل ليكون كذلك."
      },
      "motto": {
       "x": "Instaurare omnia in Christo",
@@ -1257,6 +1342,10 @@
       "uk": {
        "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/uk",
        "n": 109
+      },
+      "ar": {
+       "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/ar",
+       "n": 95
       }
      },
      "year": {
