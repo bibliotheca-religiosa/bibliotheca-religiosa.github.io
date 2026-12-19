@@ -7932,7 +7932,8 @@
       "fr": "saint-jean-de-la-croix-doctor-mysticus",
       "en": "saint-john-of-the-cross-doctor-mysticus",
       "de": "johannes-vom-kreuz-doctor-mysticus",
-      "uk": "ivan-vid-khresta-doctor-mysticus"
+      "uk": "ivan-vid-khresta-doctor-mysticus",
+      "ar": "yuhanna-al-salib-doctor-mysticus"
      },
      "title": {
       "es": "San Juan de la Cruz, <i>doctor mysticus</i>",
@@ -7940,7 +7941,8 @@
       "fr": "Saint Jean de la Croix, <i>doctor mysticus</i>",
       "en": "Saint John of the Cross, <i>Doctor Mysticus</i>",
       "de": "Johannes vom Kreuz, <i>doctor mysticus</i>",
-      "uk": "Іван від Хреста, <i>doctor mysticus</i>"
+      "uk": "Іван від Хреста, <i>doctor mysticus</i>",
+      "ar": "يوحنّا الصليب، <i>doctor mysticus</i>"
      },
      "subtitle": {
       "es": "Fundamentos canónicos y teológicos del doctorado eclesial (1926–2026)",
@@ -7948,7 +7950,8 @@
       "fr": "Fondements canoniques et théologiques du doctorat ecclésial (1926–2026)",
       "en": "Canonical and Theological Foundations of the Ecclesial Doctorate (1926–2026)",
       "de": "Kanonische und theologische Grundlagen der Erhebung zum Kirchenlehrer (1926–2026)",
-      "uk": "Канонічні й богословські підстави проголошення Учителем Церкви (1926–2026)"
+      "uk": "Канонічні й богословські підстави проголошення Учителем Церкви (1926–2026)",
+      "ar": "الأسس القانونيّة واللاهوتيّة لإعلانه ملفانًا للكنيسة (1926–2026)"
      },
      "pdf": {
       "es": "sanctis/pdf/San-Juan-de-la-Cruz-doctor-mysticus-ES.pdf",
@@ -7956,7 +7959,8 @@
       "fr": "sanctis/pdf/Saint-Jean-de-la-Croix-doctor-mysticus-FR.pdf",
       "en": "sanctis/pdf/Saint-John-of-the-Cross-Doctor-Mysticus-EN.pdf",
       "de": "sanctis/pdf/Johannes-vom-Kreuz-doctor-mysticus-DE.pdf",
-      "uk": "sanctis/pdf/Ivan-vid-Khresta-doctor-mysticus-UK.pdf"
+      "uk": "sanctis/pdf/Ivan-vid-Khresta-doctor-mysticus-UK.pdf",
+      "ar": "sanctis/pdf/Yuhanna-al-Salib-doctor-mysticus-AR.pdf"
      },
      "pages": {
       "es": 73,
@@ -7964,7 +7968,8 @@
       "fr": 71,
       "en": 73,
       "de": 77,
-      "uk": 68
+      "uk": 68,
+      "ar": 60
      },
      "cover": {
       "es": "sanctis/img/i-es.jpg",
@@ -7972,7 +7977,8 @@
       "fr": "sanctis/img/i-fr.jpg",
       "en": "sanctis/img/i-en.jpg",
       "de": "sanctis/img/i-de.jpg",
-      "uk": "sanctis/img/i-uk.jpg"
+      "uk": "sanctis/img/i-uk.jpg",
+      "ar": "sanctis/img/i-ar.jpg"
      },
      "toc": {
       "es": [
@@ -8130,6 +8136,32 @@
         "",
         "6. Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. مقدّمة"
+       ],
+       [
+        "",
+        "2. المقدّمات التاريخيّة والقانونيّة لملفنة القدّيس يوحنّا"
+       ],
+       [
+        "",
+        "3. الإطار القانونيّ الساري للملفنة الكنسيّة"
+       ],
+       [
+        "",
+        "4. الإجراء القانونيّ لإعلان ملفان الكنيسة"
+       ],
+       [
+        "",
+        "5. المسار التاريخيّ في إعلان القدّيس يوحنّا الصليب"
+       ],
+       [
+        "",
+        "6. خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -8138,7 +8170,8 @@
       "fr": "Nous célébrons le centenaire de la proclamation de saint Jean de la Croix comme docteur de l’Église universelle par le pape Pie XI, le 24 août 1926. Cent ans après cet acte, il convient de revenir sur ses fondements canoniques et théologiques, en examinant le sens juridique du titre de <i>doctor Ecclesiae universalis</i> et, en particulier, la connotation singulière de <i>doctor mysticus</i> que la déclaration pontificale est venue confirmer, en continuité avec une tradition doctrinale déjà consolidée.",
       "en": "We are celebrating the centenary of the proclamation of Saint John of the Cross as Doctor of the universal Church by Pope Pius XI, which took place on 24 August 1926. A hundred years after that act, it is fitting to return to its canonical and theological foundations, examining the juridical meaning of the title <i>doctor Ecclesiae universalis</i> and, in particular, the distinctive connotation of <i>doctor mysticus</i> which the papal declaration confirmed, in continuity with an already consolidated doctrinal tradition.",
       "de": "Wir begehen den hundertsten Jahrestag der Erhebung des heiligen Johannes vom Kreuz zum Kirchenlehrer der universalen Kirche durch Papst Pius XI. am 24. August 1926. Hundert Jahre nach diesem Akt ist es angebracht, sich seinen kanonischen und theologischen Grundlagen erneut zuzuwenden und dabei den rechtlichen Sinn des Titels <i>doctor Ecclesiae universalis</i> zu untersuchen, insbesondere die besondere Prägung als <i>doctor mysticus</i>, die durch die päpstliche Erklärung in Kontinuität mit einer bereits gefestigten Lehrtradition bestätigt wurde.",
-      "uk": "Ми відзначаємо сторіччя проголошення святого Івана від Хреста Учителем вселенської Церкви, яке здійснив папа Пій XI 24 серпня 1926 року."
+      "uk": "Ми відзначаємо сторіччя проголошення святого Івана від Хреста Учителем вселенської Церкви, яке здійснив папа Пій XI 24 серпня 1926 року.",
+      "ar": "نحتفل بالمئويّة الأولى لإعلان القدّيس يوحنّا الصليب ملفانًا للكنيسة الجامعة، الذي أصدره البابا بيوس الحادي عشر في 24 آب/أغسطس 1926."
      },
      "about": {
       "es": [
@@ -8188,7 +8221,9 @@
        "it": "Voz Católica Ediciones, 2026 (capitolo 8 di E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
        "fr": "Voz Católica Ediciones, 2026 (chapitre 8 de E. C. Fontana Schonfeld [éd.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
        "en": "Voz Católica Ediciones, 2026 (chapter 8 of E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
-       "de": "Voz Católica Ediciones, 2026 (Kapitel 8 von E. C. Fontana Schonfeld [Hg.], <i>Juan de la Cruz, nuestro místico doctor</i>)"
+       "de": "Voz Católica Ediciones, 2026 (Kapitel 8 von E. C. Fontana Schonfeld [Hg.], <i>Juan de la Cruz, nuestro místico doctor</i>)",
+       "ar": "<bdi>Voz Católica Ediciones, 2026</bdi> (الفصل 8 من <bdi>E. C. Fontana Schonfeld [ed.], <i>Juan de la Cruz, nuestro místico doctor</i></bdi>)",
+       "uk": "Voz Católica Ediciones, 2026 (розділ 8 у виданні E. C. Fontana Schonfeld [ред.], <i>Juan de la Cruz, nuestro místico doctor</i>)"
       },
       "this": 2026
      },
@@ -8216,6 +8251,10 @@
       "uk": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/uk",
        "n": 66
+      },
+      "ar": {
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/ar",
+       "n": 58
       }
      }
     },
