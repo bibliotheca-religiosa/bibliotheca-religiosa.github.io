@@ -23411,6 +23411,115 @@
       "first": 2016,
       "this": 2026
      }
+    },
+    {
+     "num": "XL",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+     },
+     "orig": "es",
+     "type": "cartas",
+     "slug": {
+      "es": "cartas-circulares-anima-christi"
+     },
+     "title": {
+      "es": "Cartas circulares de la M. María de Anima Christi"
+     },
+     "subtitle": {
+      "es": "Superiora General · 1998–2014"
+     },
+     "pdf": {
+      "es": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-ES.pdf"
+     },
+     "pages": {
+      "es": 488
+     },
+     "cover": {
+      "es": "documenta/img/cartas-circulares-anima-christi-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "1998"
+       ],
+       [
+        "",
+        "1999"
+       ],
+       [
+        "",
+        "2000"
+       ],
+       [
+        "",
+        "2001"
+       ],
+       [
+        "",
+        "2002"
+       ],
+       [
+        "",
+        "2003"
+       ],
+       [
+        "",
+        "2004"
+       ],
+       [
+        "",
+        "2005"
+       ],
+       [
+        "",
+        "2006"
+       ],
+       [
+        "",
+        "2007"
+       ],
+       [
+        "",
+        "2008"
+       ],
+       [
+        "",
+        "2009"
+       ],
+       [
+        "",
+        "2010"
+       ],
+       [
+        "",
+        "2011"
+       ],
+       [
+        "",
+        "2012"
+       ],
+       [
+        "",
+        "2013"
+       ],
+       [
+        "",
+        "2014"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En base a una consulta que me hicieran, me pareció importante clarificar un punto sobre el traslado de una hermana de un monasterio a otro, como también dar algunos criterios acerca de los pedidos de permiso para salir de la clausura."
+     },
+     "year": {
+      "first": "1998-2014",
+      "this": 2026
+     }
     }
    ]
   }

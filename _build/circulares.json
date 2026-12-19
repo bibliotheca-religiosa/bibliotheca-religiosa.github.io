@@ -1,0 +1,1108 @@
+{
+"govs": [
+{
+"id": "anima-christi",
+"name": "M. María de Anima Christi",
+"years": "1998–2014",
+"item": "cartas-circulares-anima-christi",
+"letters": [
+{
+"iso": "1998-09-15",
+"prec": "d",
+"approx": false,
+"title": "Traslados y permisos en los monasterios",
+"tema": "vc",
+"page": 12
+},
+{
+"iso": "1998-10-09",
+"prec": "d",
+"approx": false,
+"title": "Color del hábito en Ucrania",
+"tema": "gob",
+"page": 13
+},
+{
+"iso": "1998-10-21",
+"prec": "d",
+"approx": false,
+"title": "María Fix",
+"tema": "ref",
+"page": 14
+},
+{
+"iso": "1998-10-22",
+"prec": "d",
+"approx": true,
+"title": "Envío de las actas de las reuniones de Consejo provincial",
+"tema": "sec",
+"page": 16
+},
+{
+"iso": "1998-11-22",
+"prec": "d",
+"approx": false,
+"title": "Tiempo de Adviento en los monasterios",
+"tema": "vc",
+"page": 17
+},
+{
+"iso": "1998-12-03",
+"prec": "d",
+"approx": false,
+"title": "Crónica del viaje a Taiwán",
+"tema": "ref",
+"page": 18
+},
+{
+"iso": "1999-02-27",
+"prec": "d",
+"approx": false,
+"title": "Aplicación de las normas del Capítulo General para todas las Servidoras",
+"tema": "cg",
+"page": 24
+},
+{
+"iso": "1999-04-19",
+"prec": "d",
+"approx": false,
+"title": "Votos perpetuos (seis años)",
+"tema": "gob",
+"page": 27
+},
+{
+"iso": "1999-04-24",
+"prec": "d",
+"approx": false,
+"title": "Devoción a María",
+"tema": "ref",
+"page": 28
+},
+{
+"iso": "1999-05-06",
+"prec": "d",
+"approx": false,
+"title": "Nuevos patronos de casas",
+"tema": "gob",
+"page": 32
+},
+{
+"iso": "1999-05-22",
+"prec": "d",
+"approx": false,
+"title": "Funcionamiento del Consejo local",
+"tema": "gob",
+"page": 35
+},
+{
+"iso": "1999-06-17",
+"prec": "d",
+"approx": false,
+"title": "Informes personales",
+"tema": "sec",
+"page": 41
+},
+{
+"iso": "1999-07-02",
+"prec": "d",
+"approx": false,
+"title": "Naturaleza, convocatoria y elecciones de los Capítulos provinciales",
+"tema": "cp",
+"page": 45
+},
+{
+"iso": "1999-07-03",
+"prec": "d",
+"approx": false,
+"title": "Aniversario del Capítulo",
+"tema": "cg",
+"page": 49
+},
+{
+"iso": "1999-07-04",
+"prec": "m",
+"approx": true,
+"title": "Saludos de África. Crónica del viaje a Sudán",
+"tema": "ref",
+"page": 54
+},
+{
+"iso": "1999-11-23",
+"prec": "d",
+"approx": false,
+"title": "Temas de los Capítulos provinciales",
+"tema": "cp",
+"page": 64
+},
+{
+"iso": "1999-12-31",
+"prec": "d",
+"approx": false,
+"title": "Año Jubilar Eucarístico",
+"tema": "ref",
+"page": 66
+},
+{
+"iso": "2000-01-19",
+"prec": "d",
+"approx": false,
+"title": "Naturaleza, convocatoria, representación, temas y marcha del Capítulo provincial",
+"tema": "cp",
+"page": 69
+},
+{
+"iso": "2000-02-28",
+"prec": "d",
+"approx": false,
+"title": "Nombres de las nuevas comunidades",
+"tema": "gob",
+"page": 71
+},
+{
+"iso": "2000-03-27",
+"prec": "d",
+"approx": true,
+"title": "Iglesia peregrina. Dos mil años de la Encarnación del Verbo",
+"tema": "ref",
+"page": 74
+},
+{
+"iso": "2000-06-22",
+"prec": "d",
+"approx": false,
+"title": "Congreso Eucarístico Internacional",
+"tema": "ref",
+"page": 77
+},
+{
+"iso": "2000-06-23",
+"prec": "d",
+"approx": false,
+"title": "Adelantamiento de votos",
+"tema": "gob",
+"page": 79
+},
+{
+"iso": "2000-10-25",
+"prec": "d",
+"approx": false,
+"title": "Fecha de la Conferencia General y de la Reunión de formadoras",
+"tema": "conf",
+"page": 80
+},
+{
+"iso": "2000-11-11",
+"prec": "d",
+"approx": false,
+"title": "Informes a los obispos",
+"tema": "gob",
+"page": 80
+},
+{
+"iso": "2000-11-15",
+"prec": "d",
+"approx": false,
+"title": "Preparación de los monasterios para el Capítulo provincial",
+"tema": "cp",
+"page": 81
+},
+{
+"iso": "2000-11-29",
+"prec": "d",
+"approx": false,
+"title": "Preparación de los monasterios para el Capítulo provincial (II)",
+"tema": "cp",
+"page": 82
+},
+{
+"iso": "2001-01-11",
+"prec": "d",
+"approx": false,
+"title": "Delegadas a los Capítulos provinciales",
+"tema": "cp",
+"page": 86
+},
+{
+"iso": "2001-01-11",
+"prec": "d",
+"approx": false,
+"title": "Reflexión para la inauguración de los Capítulos provinciales",
+"tema": "cp",
+"page": 86
+},
+{
+"iso": "2001-01-27",
+"prec": "d",
+"approx": false,
+"title": "Naturaleza y finalidad del Capítulo provincial",
+"tema": "cp",
+"page": 89
+},
+{
+"iso": "2001-02-01",
+"prec": "m",
+"approx": true,
+"title": "Crónica del viaje a Perú, Ecuador y Brasil",
+"tema": "ref",
+"page": 91
+},
+{
+"iso": "2001-02-12",
+"prec": "d",
+"approx": false,
+"title": "Convocatoria de la Conferencia General",
+"tema": "conf",
+"page": 96
+},
+{
+"iso": "2001-02-13",
+"prec": "d",
+"approx": false,
+"title": "Aniversario de la rama contemplativa",
+"tema": "vc",
+"page": 98
+},
+{
+"iso": "2001-03-07",
+"prec": "d",
+"approx": false,
+"title": "Mensaje cuaresmal",
+"tema": "ref",
+"page": 99
+},
+{
+"iso": "2001-03-12",
+"prec": "d",
+"approx": false,
+"title": "Diez años de la rama contemplativa",
+"tema": "vc",
+"page": 102
+},
+{
+"iso": "2001-04-17",
+"prec": "d",
+"approx": false,
+"title": "Participación de las contemplativas en la Conferencia General",
+"tema": "conf",
+"page": 105
+},
+{
+"iso": "2001-04-17",
+"prec": "d",
+"approx": false,
+"title": "Temática de la Conferencia General",
+"tema": "conf",
+"page": 106
+},
+{
+"iso": "2001-04-19",
+"prec": "m",
+"approx": true,
+"title": "Reflexiones sobre la misión en Rusia",
+"tema": "ref",
+"page": 108
+},
+{
+"iso": "2001-07-10",
+"prec": "d",
+"approx": false,
+"title": "Adelanto de los votos perpetuos a las misioneras",
+"tema": "gob",
+"page": 111
+},
+{
+"iso": "2001-07-13",
+"prec": "m",
+"approx": true,
+"title": "Crónica del viaje a Ucrania. Primera parte",
+"tema": "ref",
+"page": 112
+},
+{
+"iso": "2001-07-16",
+"prec": "d",
+"approx": true,
+"title": "Crónica del viaje a Ucrania. Segunda parte",
+"tema": "ref",
+"page": 116
+},
+{
+"iso": "2001-07-16",
+"prec": "d",
+"approx": true,
+"title": "Crónica del viaje a Ucrania. Tercera parte: Polonia",
+"tema": "ref",
+"page": 120
+},
+{
+"iso": "2001-09-28",
+"prec": "d",
+"approx": false,
+"title": "Admisión a los votos perpetuos",
+"tema": "gob",
+"page": 125
+},
+{
+"iso": "2001-10-17",
+"prec": "d",
+"approx": false,
+"title": "Documentación para los archivos provinciales y locales",
+"tema": "sec",
+"page": 126
+},
+{
+"iso": "2001-11-05",
+"prec": "d",
+"approx": false,
+"title": "Colaboración en la página web",
+"tema": "com",
+"page": 136
+},
+{
+"iso": "2001-11-29",
+"prec": "d",
+"approx": false,
+"title": "Junta Coordinadora Central",
+"tema": "gob",
+"page": 136
+},
+{
+"iso": "2001-12-01",
+"prec": "d",
+"approx": false,
+"title": "Tiempo de Adviento. Constructores de paz",
+"tema": "ref",
+"page": 137
+},
+{
+"iso": "2001-12-01",
+"prec": "d",
+"approx": false,
+"title": "Saludo a las contemplativas antes del Adviento",
+"tema": "vc",
+"page": 143
+},
+{
+"iso": "2001-12-15",
+"prec": "d",
+"approx": false,
+"title": "Servicio de reenvíos",
+"tema": "com",
+"page": 144
+},
+{
+"iso": "2002-01-10",
+"prec": "d",
+"approx": false,
+"title": "Sobre los estudios",
+"tema": "est",
+"page": 145
+},
+{
+"iso": "2002-02-07",
+"prec": "d",
+"approx": false,
+"title": "Cartillas de admisión",
+"tema": "sec",
+"page": 149
+},
+{
+"iso": "2002-06-15",
+"prec": "d",
+"approx": false,
+"title": "Reglamento de consejeras",
+"tema": "gob",
+"page": 161
+},
+{
+"iso": "2002-07-01",
+"prec": "d",
+"approx": false,
+"title": "Fecha y lugar del II Capítulo General",
+"tema": "cg",
+"page": 172
+},
+{
+"iso": "2002-07-02",
+"prec": "d",
+"approx": false,
+"title": "El boletín «Annuntiavit nobis»",
+"tema": "com",
+"page": 172
+},
+{
+"iso": "2002-07-18",
+"prec": "d",
+"approx": false,
+"title": "Sobre los monasterios",
+"tema": "vc",
+"page": 173
+},
+{
+"iso": "2002-07-23",
+"prec": "d",
+"approx": false,
+"title": "Reflexiones sobre la misión en Egipto",
+"tema": "ref",
+"page": 177
+},
+{
+"iso": "2002-07-25",
+"prec": "d",
+"approx": false,
+"title": "Aclaración de la circular sobre los monasterios",
+"tema": "vc",
+"page": 184
+},
+{
+"iso": "2002-09-07",
+"prec": "d",
+"approx": false,
+"title": "Reglamento para el uso de Internet",
+"tema": "com",
+"page": 184
+},
+{
+"iso": "2002-09-17",
+"prec": "d",
+"approx": false,
+"title": "Escritos de las Servidoras y servicio de reenvíos",
+"tema": "com",
+"page": 194
+},
+{
+"iso": "2002-11-04",
+"prec": "d",
+"approx": false,
+"title": "Crónica del viaje a China continental",
+"tema": "ref",
+"page": 195
+},
+{
+"iso": "2002-11-07",
+"prec": "d",
+"approx": false,
+"title": "El rezo del Rosario",
+"tema": "ref",
+"page": 199
+},
+{
+"iso": "2002-12-12",
+"prec": "d",
+"approx": false,
+"title": "Prórroga de los votos perpetuos",
+"tema": "gob",
+"page": 202
+},
+{
+"iso": "2003-02-08",
+"prec": "d",
+"approx": false,
+"title": "En la escuela de Nuestra Señora. Peregrinación a Fátima",
+"tema": "ref",
+"page": 204
+},
+{
+"iso": "2003-05-20",
+"prec": "d",
+"approx": false,
+"title": "Visitas canónicas",
+"tema": "gob",
+"page": 209
+},
+{
+"iso": "2003-07-13",
+"prec": "d",
+"approx": false,
+"title": "II Capítulo General Ordinario (circular n. 2)",
+"tema": "cg",
+"page": 215
+},
+{
+"iso": "2003-09-11",
+"prec": "d",
+"approx": false,
+"title": "II Capítulo General Ordinario: las hermanas contemplativas (circular n. 3)",
+"tema": "cg",
+"page": 217
+},
+{
+"iso": "2003-10-12",
+"prec": "d",
+"approx": false,
+"title": "II Capítulo General Ordinario (circular n. 4)",
+"tema": "cg",
+"page": 219
+},
+{
+"iso": "2003-10-16",
+"prec": "d",
+"approx": false,
+"title": "II Capítulo General Ordinario: elección de las prioras (circular n. 5)",
+"tema": "cg",
+"page": 222
+},
+{
+"iso": "2003-11-07",
+"prec": "d",
+"approx": true,
+"title": "«Urgido por la justicia y animado por el amor». Las obras de misericordia",
+"tema": "ref",
+"page": 226
+},
+{
+"iso": "2003-12-24",
+"prec": "d",
+"approx": false,
+"title": "II Capítulo General Ordinario: Madres capitulares (circular n. 6)",
+"tema": "cg",
+"page": 231
+},
+{
+"iso": "2003-12-24",
+"prec": "d",
+"approx": true,
+"title": "La esperanza del mundo nació en Belén",
+"tema": "ref",
+"page": 233
+},
+{
+"iso": "2004-01-08",
+"prec": "d",
+"approx": true,
+"title": "La actualidad y la importancia del estudio de santo Tomás",
+"tema": "est",
+"page": 236
+},
+{
+"iso": "2004-01-18",
+"prec": "d",
+"approx": false,
+"title": "«María será el lazo que unirá las dos Iglesias». Unidad de los cristianos",
+"tema": "ref",
+"page": 241
+},
+{
+"iso": "2004-01-23",
+"prec": "d",
+"approx": false,
+"title": "II Capítulo General Ordinario: nombramiento de las capitulares (circular n. 7)",
+"tema": "cg",
+"page": 244
+},
+{
+"iso": "2004-01-31",
+"prec": "d",
+"approx": false,
+"title": "Consulta sobre las Superioras provinciales",
+"tema": "gob",
+"page": 248
+},
+{
+"iso": "2004-02-14",
+"prec": "d",
+"approx": false,
+"title": "II Capítulo General Ordinario: informes (circular n. 8)",
+"tema": "cg",
+"page": 251
+},
+{
+"iso": "2004-03-24",
+"prec": "y",
+"approx": true,
+"title": "Proyección de gobierno. Período 2004-2010",
+"tema": "cg",
+"page": 254
+},
+{
+"iso": "2004-06-26",
+"prec": "d",
+"approx": false,
+"title": "Agradecimiento a la Tercera Orden",
+"tema": "var",
+"page": 277
+},
+{
+"iso": "2004-11-21",
+"prec": "d",
+"approx": false,
+"title": "Sobre las conclusiones del II Capítulo General Ordinario",
+"tema": "cg",
+"page": 281
+},
+{
+"iso": "2004-11-27",
+"prec": "d",
+"approx": false,
+"title": "Capítulos provinciales 2005",
+"tema": "cp",
+"page": 285
+},
+{
+"iso": "2004-12-11",
+"prec": "d",
+"approx": false,
+"title": "Año Eucarístico de las Servidoras",
+"tema": "var",
+"page": 288
+},
+{
+"iso": "2005-03-31",
+"prec": "y",
+"approx": true,
+"title": "La Virgen de Luján fundó en Holanda e Islandia",
+"tema": "ref",
+"page": 291
+},
+{
+"iso": "2005-07-11",
+"prec": "d",
+"approx": false,
+"title": "Las oraciones de Mutter María de Todos los Santos",
+"tema": "ref",
+"page": 294
+},
+{
+"iso": "2005-08-06",
+"prec": "d",
+"approx": false,
+"title": "Sobre la clausura en los monasterios",
+"tema": "vc",
+"page": 299
+},
+{
+"iso": "2005-11-07",
+"prec": "d",
+"approx": false,
+"title": "Año canónico del noviciado",
+"tema": "var",
+"page": 305
+},
+{
+"iso": "2006-06-22",
+"prec": "d",
+"approx": false,
+"title": "Fecha límite para la admisión al noviciado",
+"tema": "gob",
+"page": 308
+},
+{
+"iso": "2006-08-02",
+"prec": "d",
+"approx": false,
+"title": "Fiestas de los monasterios",
+"tema": "vc",
+"page": 309
+},
+{
+"iso": "2007-11-09",
+"prec": "d",
+"approx": false,
+"title": "Por el XX aniversario de fundación de las Servidoras",
+"tema": "gob",
+"page": 315
+},
+{
+"iso": "2007-11-21",
+"prec": "d",
+"approx": false,
+"title": "Sobre los Capítulos provinciales",
+"tema": "cp",
+"page": 316
+},
+{
+"iso": "2008-01-25",
+"prec": "d",
+"approx": false,
+"title": "Reflexiones sobre las conclusiones de la Conferencia General 2007",
+"tema": "conf",
+"page": 320
+},
+{
+"iso": "2008-01-29",
+"prec": "d",
+"approx": false,
+"title": "Para las superioras",
+"tema": "conf",
+"page": 327
+},
+{
+"iso": "2008-02-02",
+"prec": "d",
+"approx": false,
+"title": "Adoración eucarística por los sacerdotes",
+"tema": "gob",
+"page": 328
+},
+{
+"iso": "2008-02-28",
+"prec": "d",
+"approx": false,
+"title": "Festejos por el XX aniversario de fundación. Novena de «Buenas noches»",
+"tema": "var",
+"page": 330
+},
+{
+"iso": "2008-06-27",
+"prec": "d",
+"approx": false,
+"title": "Modificación del plan de estudios",
+"tema": "est",
+"page": 331
+},
+{
+"iso": "2008-09-22",
+"prec": "d",
+"approx": true,
+"title": "Admisión y separación del Instituto",
+"tema": "sec",
+"page": 334
+},
+{
+"iso": "2009-05-07",
+"prec": "d",
+"approx": false,
+"title": "Advocaciones de la Virgen",
+"tema": "var",
+"page": 365
+},
+{
+"iso": "2009-06-09",
+"prec": "d",
+"approx": false,
+"title": "Por el inicio del Año Sacerdotal",
+"tema": "var",
+"page": 366
+},
+{
+"iso": "2009-08-01",
+"prec": "d",
+"approx": false,
+"title": "Pautas para los informes personales",
+"tema": "vc",
+"page": 368
+},
+{
+"iso": "2009-10-09",
+"prec": "d",
+"approx": false,
+"title": "Sobre el uso de Facebook y otras «redes sociales interneticas»",
+"tema": "com",
+"page": 370
+},
+{
+"iso": "2010-01-27",
+"prec": "d",
+"approx": false,
+"title": "Renovación de la fórmula de profesión",
+"tema": "gob",
+"page": 376
+},
+{
+"iso": "2010-11-01",
+"prec": "d",
+"approx": false,
+"title": "Sobre los Capítulos provinciales",
+"tema": "cp",
+"page": 376
+},
+{
+"iso": "2011-03-12",
+"prec": "d",
+"approx": false,
+"title": "En el XX aniversario de fundación del hogar Divina Providencia",
+"tema": "var",
+"page": 381
+},
+{
+"iso": "2011-03-14",
+"prec": "d",
+"approx": false,
+"title": "En el XX aniversario de fundación del primer monasterio del Instituto",
+"tema": "vc",
+"page": 384
+},
+{
+"iso": "2011-05-03",
+"prec": "d",
+"approx": false,
+"title": "Propuesta de nombrar a la Virgen de Luján patrona del Instituto",
+"tema": "gob",
+"page": 387
+},
+{
+"iso": "2011-08-26",
+"prec": "d",
+"approx": false,
+"title": "Traslado del Estudiantado internacional a Tuscania",
+"tema": "var",
+"page": 396
+},
+{
+"iso": "2011-09-15",
+"prec": "d",
+"approx": false,
+"title": "Por las intenciones de oración de los monasterios",
+"tema": "vc",
+"page": 399
+},
+{
+"iso": "2011-10-15",
+"prec": "d",
+"approx": false,
+"title": "Sobre el escrito del P. Buela acerca de la alusión a santa Teresa en la Regla monástica",
+"tema": "vc",
+"page": 410
+},
+{
+"iso": "2011-12-19",
+"prec": "d",
+"approx": false,
+"title": "La Virgen de Luján, patrona del Instituto: aprobación y decreto",
+"tema": "gob",
+"page": 411
+},
+{
+"iso": "2012-01-20",
+"prec": "d",
+"approx": false,
+"title": "Colaboración con el Proyecto cultural «Cornelio Fabro»",
+"tema": "var",
+"page": 417
+},
+{
+"iso": "2012-01-28",
+"prec": "d",
+"approx": false,
+"title": "Instructivo para los Consejos provinciales",
+"tema": "gob",
+"page": 418
+},
+{
+"iso": "2012-02-20",
+"prec": "d",
+"approx": false,
+"title": "Juan Pablo II, patrono secundario principal del Instituto",
+"tema": "gob",
+"page": 420
+},
+{
+"iso": "2012-03-19",
+"prec": "d",
+"approx": false,
+"title": "Fiesta de san José",
+"tema": "var",
+"page": 426
+},
+{
+"iso": "2012-04-09",
+"prec": "d",
+"approx": false,
+"title": "Vida eremítica «ad experimentum»",
+"tema": "vc",
+"page": 427
+},
+{
+"iso": "2012-05-08",
+"prec": "d",
+"approx": false,
+"title": "Por la solemnidad de la Virgen de Luján",
+"tema": "var",
+"page": 428
+},
+{
+"iso": "2012-05-31",
+"prec": "d",
+"approx": false,
+"title": "Por el Año de la fe",
+"tema": "var",
+"page": 430
+},
+{
+"iso": "2012-06-01",
+"prec": "d",
+"approx": false,
+"title": "Proyecto educativo del Bachillerato humanista",
+"tema": "var",
+"page": 433
+},
+{
+"iso": "2012-06-30",
+"prec": "d",
+"approx": false,
+"title": "Espíritu de familia",
+"tema": "var",
+"page": 434
+},
+{
+"iso": "2012-09-21",
+"prec": "d",
+"approx": false,
+"title": "Propuestas para el Año de la fe",
+"tema": "var",
+"page": 436
+},
+{
+"iso": "2012-12-12",
+"prec": "d",
+"approx": false,
+"title": "Día de oración por la paz",
+"tema": "var",
+"page": 438
+},
+{
+"iso": "2012-12-26",
+"prec": "d",
+"approx": false,
+"title": "Directorio de Tercera Orden",
+"tema": "gob",
+"page": 439
+},
+{
+"iso": "2013-02-04",
+"prec": "d",
+"approx": false,
+"title": "Proyecto «Sedes Sapientiae»",
+"tema": "gob",
+"page": 441
+},
+{
+"iso": "2013-02-11",
+"prec": "d",
+"approx": false,
+"title": "Lineamientos para el trabajo con menores",
+"tema": "gob",
+"page": 441
+},
+{
+"iso": "2013-03-18",
+"prec": "d",
+"approx": false,
+"title": "XXV aniversario de fundación del Instituto",
+"tema": "var",
+"page": 442
+},
+{
+"iso": "2013-03-18",
+"prec": "d",
+"approx": false,
+"title": "El libro «San José y las Servidoras»",
+"tema": "var",
+"page": 445
+},
+{
+"iso": "2013-03-21",
+"prec": "d",
+"approx": false,
+"title": "Carta de Su Santidad Francisco",
+"tema": "var",
+"page": 446
+},
+{
+"iso": "2013-04-26",
+"prec": "d",
+"approx": false,
+"title": "Permisos de salida de los monasterios",
+"tema": "vc",
+"page": 448
+},
+{
+"iso": "2013-05-21",
+"prec": "d",
+"approx": false,
+"title": "Adoración eucarística en unión con el Santo Padre",
+"tema": "var",
+"page": 451
+},
+{
+"iso": "2013-05-28",
+"prec": "d",
+"approx": false,
+"title": "Los Cánticos evangélicos en latín según la Neovulgata",
+"tema": "var",
+"page": 452
+},
+{
+"iso": "2013-08-26",
+"prec": "d",
+"approx": false,
+"title": "Día de oración por la paz en Siria y Egipto",
+"tema": "var",
+"page": 453
+},
+{
+"iso": "2013-10-11",
+"prec": "d",
+"approx": false,
+"title": "Voto de perenne gratitud a san José",
+"tema": "var",
+"page": 455
+},
+{
+"iso": "2013-10-23",
+"prec": "d",
+"approx": false,
+"title": "Reunión de formadoras de junio de 2014",
+"tema": "gob",
+"page": 458
+},
+{
+"iso": "2014-01-20",
+"prec": "d",
+"approx": false,
+"title": "Aniversario de Mons. Erba",
+"tema": "var",
+"page": 461
+},
+{
+"iso": "2014-01-29",
+"prec": "d",
+"approx": false,
+"title": "Voluntariado",
+"tema": "var",
+"page": 463
+},
+{
+"iso": "2014-02-08",
+"prec": "d",
+"approx": false,
+"title": "El «convivium»",
+"tema": "var",
+"page": 478
+},
+{
+"iso": "2014-03-10",
+"prec": "d",
+"approx": false,
+"title": "Fiesta de san José y traslado de la Procura",
+"tema": "var",
+"page": 479
+},
+{
+"iso": "2014-03-12",
+"prec": "d",
+"approx": false,
+"title": "Reunión de formadoras",
+"tema": "gob",
+"page": 481
+},
+{
+"iso": "2014-04-10",
+"prec": "d",
+"approx": false,
+"title": "Para las Obras de misericordia",
+"tema": "var",
+"page": 482
+},
+{
+"iso": "2014-05-31",
+"prec": "d",
+"approx": false,
+"title": "Indulgencia plenaria para el Instituto",
+"tema": "var",
+"page": 483
+}
+]
+}
+]
+}

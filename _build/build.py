@@ -316,6 +316,98 @@ def cover(it, lang, depth, cls='cover'):
     return (f'<img class="{cls}" src="{rel(depth, it["cover"][lang])}" '
             f'alt="{e(T["cover"][lang] + " " + plain(it["title"][lang]))}" width="825" height="1275" loading="lazy">')
 
+# ---------- subsección «Cartas circulares» de Documenta (Maria, 19-12-2026) ----------
+_CF = os.path.join(ROOT, '_build', 'circulares.json')
+CIRC = json.load(open(_CF)) if os.path.exists(_CF) else {'govs': []}
+CC = {
+ 'intro': {'es': 'Cartas circulares de las Superioras Generales del Instituto, agrupadas por gobierno y ordenadas por año. Elija un tema para ver solo las cartas de ese tema; cada carta se abre en el visor, en su página del volumen.',
+           'it': 'Lettere circolari delle Superiore Generali dell’Istituto, raggruppate per governo e ordinate per anno. Scegliete un tema per vedere solo le lettere di quel tema; ogni lettera si apre nel visore, alla sua pagina del volume.',
+           'fr': 'Lettres circulaires des Supérieures générales de l’Institut, groupées par gouvernement et classées par année. Choisissez un thème pour ne voir que les lettres de ce thème ; chaque lettre s’ouvre dans la visionneuse, à sa page du volume.',
+           'en': 'Circular letters of the Superiors General of the Institute, grouped by term of government and arranged by year. Choose a theme to see only the letters on that theme; each letter opens in the viewer at its page in the volume.',
+           'de': 'Rundschreiben der Generaloberinnen des Instituts, nach Amtszeit gruppiert und nach Jahren geordnet. Wählen Sie ein Thema, um nur die Briefe zu diesem Thema zu sehen; jeder Brief öffnet sich im Betrachter auf seiner Seite des Bandes.',
+           'pt': 'Cartas circulares das Superioras Gerais do Instituto, agrupadas por governo e ordenadas por ano. Escolha um tema para ver só as cartas desse tema; cada carta se abre no visualizador, na sua página do volume.',
+           'uk': 'Циркулярні листи генеральних настоятельок Інституту, згруповані за періодами правління та впорядковані за роками. Оберіть тему, щоб бачити лише листи з цієї теми; кожен лист відкривається у переглядачі на своїй сторінці тому.'},
+ 'all': {'es': 'Todas', 'it': 'Tutte', 'fr': 'Toutes', 'en': 'All', 'de': 'Alle', 'pt': 'Todas', 'uk': 'Усі'},
+ 'sg': {'es': 'Superiora General', 'it': 'Superiora Generale', 'fr': 'Supérieure générale', 'en': 'Superior General', 'de': 'Generaloberin', 'pt': 'Superiora Geral', 'uk': 'Генеральна настоятелька'},
+ 'n': {'es': 'cartas', 'it': 'lettere', 'fr': 'lettres', 'en': 'letters', 'de': 'Briefe', 'pt': 'cartas', 'uk': 'листів'},
+ 'vol': {'es': 'Ficha y PDF del volumen', 'it': 'Scheda e PDF del volume', 'fr': 'Fiche et PDF du volume', 'en': 'Volume details and PDF', 'de': 'Beschreibung und PDF des Bandes', 'pt': 'Ficha e PDF do volume', 'uk': 'Опис і PDF тому'},
+ 'p': {'es': 'p.', 'it': 'p.', 'fr': 'p.', 'en': 'p.', 'de': 'S.', 'pt': 'p.', 'uk': 'с.'},
+ 'orig': {'it': 'Le lettere sono nel loro originale spagnolo; la traduzione è in preparazione.', 'fr': 'Les lettres sont dans leur original espagnol ; la traduction est en préparation.',
+          'en': 'The letters are in their original Spanish; the translation is in preparation.', 'de': 'Die Briefe liegen im spanischen Original vor; die Übersetzung ist in Vorbereitung.',
+          'pt': 'As cartas estão no original espanhol; a tradução está em preparação.', 'uk': 'Листи подано в іспанському оригіналі; переклад готується.'},
+ 'link': {'es': 'Ver las cartas por año y por tema', 'it': 'Vedi le lettere per anno e per tema', 'fr': 'Voir les lettres par année et par thème', 'en': 'Browse the letters by year and theme',
+          'de': 'Briefe nach Jahr und Thema ansehen', 'pt': 'Ver as cartas por ano e por tema', 'uk': 'Переглянути листи за роками й темами'},
+ 'month': {'es': 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre', 'it': 'gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre',
+           'fr': 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre', 'en': 'January February March April May June July August September October November December',
+           'de': 'Januar Februar März April Mai Juni Juli August September Oktober November Dezember', 'pt': 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro',
+           'uk': 'січня лютого березня квітня травня червня липня серпня вересня жовтня листопада грудня'},
+ 'temas': {
+  'gob': {'es': 'Gobierno', 'it': 'Governo', 'fr': 'Gouvernement', 'en': 'Government', 'de': 'Leitung', 'pt': 'Governo', 'uk': 'Управління'},
+  'cg': {'es': 'Capítulo General', 'it': 'Capitolo Generale', 'fr': 'Chapitre général', 'en': 'General Chapter', 'de': 'Generalkapitel', 'pt': 'Capítulo Geral', 'uk': 'Генеральна капітула'},
+  'cp': {'es': 'Capítulos provinciales', 'it': 'Capitoli provinciali', 'fr': 'Chapitres provinciaux', 'en': 'Provincial Chapters', 'de': 'Provinzkapitel', 'pt': 'Capítulos provinciais', 'uk': 'Провінційні капітули'},
+  'conf': {'es': 'Conferencia General', 'it': 'Conferenza Generale', 'fr': 'Conférence générale', 'en': 'General Conference', 'de': 'Generalkonferenz', 'pt': 'Conferência Geral', 'uk': 'Генеральна конференція'},
+  'vc': {'es': 'Vida contemplativa', 'it': 'Vita contemplativa', 'fr': 'Vie contemplative', 'en': 'Contemplative life', 'de': 'Kontemplatives Leben', 'pt': 'Vida contemplativa', 'uk': 'Споглядальне життя'},
+  'com': {'es': 'Comunicaciones', 'it': 'Comunicazioni', 'fr': 'Communications', 'en': 'Communications', 'de': 'Kommunikation', 'pt': 'Comunicações', 'uk': 'Комунікації'},
+  'est': {'es': 'Estudios', 'it': 'Studi', 'fr': 'Études', 'en': 'Studies', 'de': 'Studium', 'pt': 'Estudos', 'uk': 'Навчання'},
+  'sec': {'es': 'Secretaría', 'it': 'Segreteria', 'fr': 'Secrétariat', 'en': 'Secretariat', 'de': 'Sekretariat', 'pt': 'Secretaria', 'uk': 'Секретаріат'},
+  'ref': {'es': 'Reflexiones y crónicas', 'it': 'Riflessioni e cronache', 'fr': 'Réflexions et chroniques', 'en': 'Reflections and chronicles', 'de': 'Betrachtungen und Chroniken', 'pt': 'Reflexões e crônicas', 'uk': 'Роздуми і хроніки'},
+  'var': {'es': 'Varios', 'it': 'Varie', 'fr': 'Divers', 'en': 'Miscellaneous', 'de': 'Verschiedenes', 'pt': 'Diversos', 'uk': 'Різне'}},
+}
+
+def cc_date(x, lang):
+    y, m, d = x['iso'].split('-')
+    mo = CC['month'][lang].split()[int(m) - 1]
+    if x['prec'] == 'y':
+        s = y
+    elif x['prec'] == 'm':
+        s = f'{mo} de {y}' if lang in ('es', 'pt') else (y if lang == 'uk' else f'{mo} {y}')
+    else:
+        dd = str(int(d))
+        s = {'es': f'{dd} de {mo} de {y}', 'pt': f'{dd} de {mo} de {y}', 'en': f'{mo} {dd}, {y}', 'de': f'{dd}. {mo} {y}'}.get(lang, f'{dd} {mo} {y}')
+    return f'[{s}]' if x['approx'] else s
+
+CC_JS = ("(function(){var bs=document.querySelectorAll('.cchip');bs.forEach(function(b){b.addEventListener('click',function(){"
+         "var t=b.dataset.t;bs.forEach(function(x){x.classList.toggle('on',x===b)});"
+         "document.querySelectorAll('.cl').forEach(function(l){l.hidden=!!t&&l.dataset.t!==t});"
+         "document.querySelectorAll('.cy').forEach(function(s){s.hidden=!s.querySelector('.cl:not([hidden])')});})})})();")
+
+def build_circulares(lang):
+    c = next(iter(doc_colls()), None)
+    if not c or not CIRC['govs']:
+        return
+    d = 3
+    temas = CC['temas']
+    used = [t for t in temas if any(x['tema'] == t for g in CIRC['govs'] for x in g['letters'])]
+    chips = f'<button class="cchip on" data-t="">{CC["all"][lang]}</button>' + ''.join(
+        f'<button class="cchip" data-t="{t}">{temas[t][lang]}</button>' for t in used)
+    govs = []
+    for g in CIRC['govs']:
+        it = next(i for i in c['items'] if i['cover'].get('es', '').endswith(g['item'] + '-es.jpg'))
+        fl = lang if has(it, lang) else it['orig']
+        base = rel(d, item_path(c, it, fl))
+        years = {}
+        for x in g['letters']:
+            years.setdefault(x['iso'][:4], []).append(x)
+        ys = []
+        for y, xs in years.items():
+            li = ''.join(
+                f'<li class="cl" data-t="{x["tema"]}"><span class="cd">{e(cc_date(x, lang))}</span> '
+                f'<a href="{base}hojear/#{x["page"]}" lang="{fl}">{e(x["title"])}</a> '
+                f'<span class="ct">{temas[x["tema"]][lang]}</span> <span class="cp">{CC["p"][lang]} {x["page"]}</span></li>'
+                for x in xs)
+            ys.append(f'<section class="cy"><h3>{y}</h3><ol class="cletters">{li}</ol></section>')
+        head = f'{e(g["name"])} <span class="cgy">\u00b7 {CC["sg"][lang]} \u00b7 {g["years"]}</span>'
+        govs.append(f'<section class="cgov">\n<h2 class="dtype">{head}</h2>\n'
+                    f'<p class="cvol"><a href="{base}">{CC["vol"][lang]}</a> \u00b7 {len(g["letters"])} {CC["n"][lang]}</p>\n'
+                    + ''.join(ys) + '\n</section>')
+    note = '' if lang == 'es' else f'<p class="cnote">{CC["orig"][lang]}</p>'
+    body = (f'<div class="chead">\n<p class="crumb"><a href="../">{c["name"]}</a></p>\n'
+            f'<h1 class="ctitle">{T["doctypes"]["cartas"][lang]}</h1>\n<p class="cdesc">{CC["intro"][lang]}</p>\n{note}\n'
+            f'<p class="cchips">{chips}</p>\n</div>\n' + ''.join(govs) + f'\n<script>{CC_JS}</script>')
+    write(f'{lang}/{c["id"]}/cartas-circulares/index.html',
+          page(lang, d, f'{T["doctypes"]["cartas"][lang]} \u00b7 {c["name"]} \u00b7 Bibliotheca Religiosa', CC['intro'][lang], body,
+               {l: f'{l}/{c["id"]}/cartas-circulares/' for l in LANGS}, canon=f'{lang}/{c["id"]}/cartas-circulares/', accent=c.get('color')))
+
 # ---------- raíz: elección de lengua ----------
 def build_root():
     rows = '\n'.join(
@@ -492,7 +584,8 @@ def build_collection(lang, c):
         for ty in T['doctypes']:
             rr = [r for r, it in zip(rows, c['items']) if it.get('type') == ty]
             if rr:
-                groups.append(f'<h2 class="dtype">{T["doctypes"][ty][lang]}</h2>\n<ol class="entries">\n' + ''.join(rr) + '\n</ol>')
+                extra = f'<p class="clink"><a class="button ghost" href="cartas-circulares/">{CC["link"][lang]} \u2192</a></p>\n' if ty == 'cartas' and CIRC['govs'] else ''
+                groups.append(f'<h2 class="dtype">{T["doctypes"][ty][lang]}</h2>\n' + extra + '<ol class="entries">\n' + ''.join(rr) + '\n</ol>')
         nav = ' · '.join(f'<a href="#t-{ty}">{T["doctypes"][ty][lang]}</a>' for ty in T['doctypes'] if any(it.get('type') == ty for it in c['items']))
         groups = [g.replace('<h2 class="dtype">', f'<h2 class="dtype" id="t-{ty}">', 1) for g, ty in zip(groups, [t for t in T['doctypes'] if any(it.get('type') == t for it in c['items'])])]
         body = f'''<div class="chead">
@@ -644,6 +737,7 @@ for lang in LANGS:
     build_home(lang)
     build_series(lang)
     build_search(lang)
+    build_circulares(lang)
     for c in DATA['collections']:
         build_collection(lang, c)
         for it in c['items']:

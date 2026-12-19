@@ -305,3 +305,19 @@ body.series .top { background: #fff; border-bottom: 1px solid var(--line); }
 @media (max-width: 1100px) { .top { flex-wrap: wrap; } .menu { order: 3; flex-basis: 100%; flex-wrap: wrap; } }
 
 .dl.extra .button.ghost { margin-left: 0; }
+/* Cartas circulares (subsección de Documenta) */
+.ctitle { font-weight: 400; font-size: 2rem; margin: .5rem 0 1rem; }
+.cnote { font-style: italic; color: var(--muted, #666); }
+.cchips { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.4rem 0 0; }
+.cchip { font: inherit; font-size: .88rem; padding: .3rem .75rem; border: 1px solid var(--line); border-radius: 2rem; background: #fff; color: inherit; cursor: pointer; }
+.cchip.on { background: var(--red); border-color: var(--red); color: #fff; }
+.cgy { font-size: .78rem; letter-spacing: .08em; }
+.cvol { margin: .8rem 0 0; font-size: .95rem; }
+.cy h3 { font-weight: 400; font-size: 1.25rem; color: var(--red); margin: 2rem 0 .4rem; }
+.cletters { list-style: none; padding: 0; margin: 0; }
+.cl { padding: .45rem 0; border-bottom: 1px solid var(--line); line-height: 1.45; }
+.cd { display: inline-block; min-width: 11.5rem; color: var(--muted, #666); font-size: .9rem; }
+.ct { font-size: .78rem; letter-spacing: .04em; color: var(--red); margin-left: .4rem; white-space: nowrap; }
+.cp { font-size: .8rem; color: var(--muted, #888); margin-left: .3rem; white-space: nowrap; }
+.clink { margin: 1.2rem 0 0; }
+@media (max-width: 640px) { .cd { display: block; min-width: 0; } }
