@@ -23218,22 +23218,28 @@
      "orig": "es",
      "type": "conclusiones",
      "slug": {
-      "es": "conclusiones-iii-cgo"
+      "es": "conclusiones-iii-cgo",
+      "it": "conclusioni-iii-capitolo-generale"
      },
      "title": {
-      "es": "Conclusiones del III Capítulo General Ordinario"
+      "es": "Conclusiones del III Capítulo General Ordinario",
+      "it": "Conclusioni del III Capitolo Generale Ordinario"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Conclusiones-del-III-Capitulo-General-Ordinario-ES.pdf"
+      "es": "documenta/pdf/Conclusiones-del-III-Capitulo-General-Ordinario-ES.pdf",
+      "it": "documenta/pdf/Conclusioni-del-III-Capitolo-Generale-Ordinario-IT.pdf"
      },
      "pages": {
-      "es": 45
+      "es": 45,
+      "it": 45
      },
      "cover": {
-      "es": "documenta/img/conclusiones-iii-cgo-es.jpg"
+      "es": "documenta/img/conclusiones-iii-cgo-es.jpg",
+      "it": "documenta/img/conclusiones-iii-cgo-it.jpg"
      },
      "toc": {
       "es": [
@@ -23313,10 +23319,89 @@
         "",
         "Secretaría y archivos"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Conclusioni del III Capitolo Generale Ordinario 2010"
+       ],
+       [
+        "",
+        "dell’Istituto Serve del Signore e della Vergine di Matará"
+       ],
+       [
+        "",
+        "Vita religiosa"
+       ],
+       [
+        "",
+        "Vita religiosa nella missione"
+       ],
+       [
+        "",
+        "Patrimonio dell’istituto"
+       ],
+       [
+        "",
+        "Costituzioni e direttori"
+       ],
+       [
+        "",
+        "Governo"
+       ],
+       [
+        "",
+        "Formazione"
+       ],
+       [
+        "",
+        "Formazione intellettuale"
+       ],
+       [
+        "",
+        "Liturgia"
+       ],
+       [
+        "",
+        "Vita contemplativa"
+       ],
+       [
+        "",
+        "Riti orientali"
+       ],
+       [
+        "",
+        "Terz’ordine"
+       ],
+       [
+        "",
+        "Missione e apostolato"
+       ],
+       [
+        "",
+        "Opere di misericordia"
+       ],
+       [
+        "",
+        "Missione ad gentes"
+       ],
+       [
+        "",
+        "Comunicazioni"
+       ],
+       [
+        "",
+        "Economia e amministrazione"
+       ],
+       [
+        "",
+        "Segreteria e archivi"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Dios quiso que nuestro Instituto fuese un Instituto Religioso y no una sociedad de vida apostólica o Instituto secular, es por esto que es nuestro deseo vivir los consejos evangélicos y la vida comunitaria. El modo en que debemos vivir los consejos evangélicos no es de libre interpretación, sino que está descrito en nuestras Constituciones y es según el carisma, el cual colorea toda la realidad de una congregación y también los votos."
+      "es": "Dios quiso que nuestro Instituto fuese un Instituto Religioso y no una sociedad de vida apostólica o Instituto secular, es por esto que es nuestro deseo vivir los consejos evangélicos y la vida comunitaria. El modo en que debemos vivir los consejos evangélicos no es de libre interpretación, sino que está descrito en nuestras Constituciones y es según el carisma, el cual colorea toda la realidad de una congregación y también los votos.",
+      "it": "Dio ha voluto che il nostro Istituto fosse un Istituto Religioso e non una società di vita apostolica o un Istituto secolare; per questo è nostro desiderio vivere i consigli evangelici e la vita comunitaria. Il modo in cui dobbiamo vivere i consigli evangelici non è di libera interpretazione, ma è descritto nelle nostre Costituzioni ed è secondo il carisma, il quale colora tutta la realtà di una congregazione e anche i voti."
      },
      "year": {
       "first": 2010,
