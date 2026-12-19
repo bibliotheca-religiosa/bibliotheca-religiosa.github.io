@@ -1274,7 +1274,8 @@
       "fr": "la-liberte-du-fidele",
       "en": "the-freedom-of-the-faithful",
       "de": "die-freiheit-des-glaeubigen",
-      "uk": "svoboda-virnoho"
+      "uk": "svoboda-virnoho",
+      "ar": "hurriyyat-al-mumin"
      },
      "title": {
       "it": "La libertà del fedele nella scelta della vocazione (can. 219)",
@@ -1282,7 +1283,8 @@
       "fr": "La liberté du fidèle dans le choix de la vocation (can. 219)",
       "en": "The Freedom of the Faithful in the Choice of Vocation (can. 219)",
       "de": "Die Freiheit des Gläubigen bei der Wahl der Berufung (can. 219)",
-      "uk": "Свобода вірного у виборі покликання (кан. 219)"
+      "uk": "Свобода вірного у виборі покликання (кан. 219)",
+      "ar": "حرّيّة المؤمن في اختيار الدعوة (ق. 219)"
      },
      "subtitle": {
       "it": "e l’ammissione al Noviziato (cann. 597, 641-645)",
@@ -1290,7 +1292,8 @@
       "fr": "et l’admission au noviciat (cann. 597, 641-645)",
       "en": "and Admission to the Novitiate (cann. 597, 641-645)",
       "de": "und die Zulassung zum Noviziat (cann. 597, 641-645)",
-      "uk": "і допуск до новіціату (кан. 597, 641–645)"
+      "uk": "і допуск до новіціату (кан. 597, 641–645)",
+      "ar": "والقبول في الابتداء (ق. 597، 641–645)"
      },
      "pdf": {
       "it": "opuscula/pdf/La-liberta-del-fedele-IT.pdf",
@@ -1298,7 +1301,8 @@
       "fr": "opuscula/pdf/La-liberte-du-fidele-FR.pdf",
       "en": "opuscula/pdf/The-freedom-of-the-faithful-EN.pdf",
       "de": "opuscula/pdf/Die-Freiheit-des-Glaeubigen-DE.pdf",
-      "uk": "opuscula/pdf/Svoboda-virnoho-UK.pdf"
+      "uk": "opuscula/pdf/Svoboda-virnoho-UK.pdf",
+      "ar": "opuscula/pdf/Hurriyyat-al-mumin-AR.pdf"
      },
      "pages": {
       "it": 58,
@@ -1306,7 +1310,8 @@
       "fr": 58,
       "en": 58,
       "de": 63,
-      "uk": 58
+      "uk": 58,
+      "ar": 50
      },
      "cover": {
       "it": "opuscula/img/iv-it.jpg",
@@ -1314,7 +1319,8 @@
       "fr": "opuscula/img/iv-fr.jpg",
       "en": "opuscula/img/iv-en.jpg",
       "de": "opuscula/img/iv-de.jpg",
-      "uk": "opuscula/img/iv-uk.jpg"
+      "uk": "opuscula/img/iv-uk.jpg",
+      "ar": "opuscula/img/iv-ar.jpg"
      },
      "toc": {
       "it": [
@@ -1424,6 +1430,24 @@
         "",
         "Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "I",
+        "صون الحقوق والواجبات في القبول"
+       ],
+       [
+        "II",
+        "تفسير القوانين المتعلّقة بالقبول"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -1432,7 +1456,8 @@
       "fr": "Cette étude se propose d’examiner la protection de la liberté du fidèle dans le choix de l’état de vie, dont traite le can. 219, en particulier au moment précis de l’admission au noviciat (selon les cann. 597, 641-645). Nous nous référerons avant tout aux instituts religieux, puisque c’est la forme juridique la plus complète dans le Code, sans exclure pour autant la référence analogue que l’on pourrait faire à d’autres formes de vie consacrée.",
       "en": "This study sets out to examine the protection of the freedom of the faithful in the choice of a state of life, dealt with in can. 219, particularly at the specific moment of admission to the novitiate (according to cann. 597, 641-645). We shall refer above all to religious institutes, since this is the most complete juridical type in the Code, without excluding the analogous reference that could be made to other forms of consecrated life.",
       "de": "Die vorliegende Studie will den Schutz der Freiheit des Gläubigen bei der Wahl des Lebensstandes untersuchen, von dem can. 219 handelt, insbesondere im besonderen Augenblick der Zulassung zum Noviziat (gemäß cann. 597, 641-645). Wir beziehen uns vor allem auf die Ordensinstitute, da dies der vollständigste rechtliche Typus im Codex ist, ohne jedoch den analogen Bezug auszuschließen, der sich auf andere Formen des geweihten Lebens herstellen ließe.",
-      "uk": "Це дослідження має на меті розглянути охорону свободи вірного у виборі стану життя, про яку говорить кан. 219, зокрема в окремий момент допуску до новіціату (згідно з кан. 597, 641–645). Ми говоритимемо насамперед про чернечі інститути, бо це найповніший юридичний тип у Кодексі, не виключаючи, однак, аналогічного застосування до інших форм богопосвяченого життя."
+      "uk": "Це дослідження має на меті розглянути охорону свободи вірного у виборі стану життя, про яку говорить кан. 219, зокрема в окремий момент допуску до новіціату (згідно з кан. 597, 641–645). Ми говоритимемо насамперед про чернечі інститути, бо це найповніший юридичний тип у Кодексі, не виключаючи, однак, аналогічного застосування до інших форм богопосвяченого життя.",
+      "ar": "تهدف هذه الدراسة إلى بحث صون حرّيّة المؤمن في اختيار حالة الحياة، التي يتناولها ق. 219، ولا سيّما في اللحظة الخاصّة بالقبول في الابتداء (بحسب ق. 597، 641-645). وسنشير أوّلًا إلى المؤسّسات الرهبانيّة، لأنّها النمط القانونيّ الأكمل في المجموعة، من غير أن نستبعد الإشارة المماثلة التي يمكن أن تُطبَّق على أشكال أخرى من الحياة المكرّسة."
      },
      "about": {
       "es": [
@@ -1504,6 +1529,10 @@
       "uk": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/uk",
        "n": 56
+      },
+      "ar": {
+       "dir": "opuscula/hojas/la-liberte-du-fidele/ar",
+       "n": 48
       }
      },
      "toclabel": "part",
