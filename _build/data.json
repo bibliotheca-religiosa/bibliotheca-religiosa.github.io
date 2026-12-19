@@ -8014,7 +8014,8 @@
       "fr": "sainte-catherine-de-sienne-epouse-de-sang",
       "en": "saint-catherine-of-siena-bride-of-blood",
       "de": "die-heilige-katharina-von-siena-braut-des-blutes",
-      "uk": "sviata-kateryna-siienska-narechena-krovi"
+      "uk": "sviata-kateryna-siienska-narechena-krovi",
+      "ar": "al-qiddisa-katarina-al-siyiniyya-arus-al-dam"
      },
      "title": {
       "es": "Santa Catalina de Siena, Esposa de Sangre",
@@ -8022,7 +8023,8 @@
       "fr": "Sainte Catherine de Sienne, Épouse de Sang",
       "en": "Saint Catherine of Siena, Bride of Blood",
       "de": "Die heilige Katharina von Siena, Braut des Blutes",
-      "uk": "Свята Катерина Сієнська, Наречена Крові"
+      "uk": "Свята Катерина Сієнська, Наречена Крові",
+      "ar": "القدّيسة كاترينا السيينيّة، عروس الدم"
      },
      "subtitle": {
       "es": "",
@@ -8030,7 +8032,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-Esposa-de-Sangre-ES.pdf",
@@ -8038,7 +8041,8 @@
       "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-Epouse-de-Sang-FR.pdf",
       "en": "sanctis/pdf/Saint-Catherine-of-Siena-Bride-of-Blood-EN.pdf",
       "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-Braut-des-Blutes-DE.pdf",
-      "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-Narechena-Krovi-UK.pdf"
+      "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-Narechena-Krovi-UK.pdf",
+      "ar": "sanctis/pdf/Al-qiddisa-Katarina-al-Siyiniyya-Arus-al-dam-AR.pdf"
      },
      "pages": {
       "es": 74,
@@ -8046,7 +8050,8 @@
       "fr": 75,
       "en": 75,
       "de": 84,
-      "uk": 70
+      "uk": 70,
+      "ar": 58
      },
      "cover": {
       "es": "sanctis/img/ii-es.jpg",
@@ -8054,7 +8059,8 @@
       "fr": "sanctis/img/ii-fr.jpg",
       "en": "sanctis/img/ii-en.jpg",
       "de": "sanctis/img/ii-de.jpg",
-      "uk": "sanctis/img/ii-uk.jpg"
+      "uk": "sanctis/img/ii-uk.jpg",
+      "ar": "sanctis/img/ii-ar.jpg"
      },
      "toc": {
       "es": [
@@ -8212,6 +8218,32 @@
         "",
         "Додаток: «Кров» у Старому і Новому Завіті"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. المسيح: ”عريس الدم“"
+       ],
+       [
+        "",
+        "2. الكنيسة: ”عروس الدم“"
+       ],
+       [
+        "",
+        "3. كاترينا: ”عروس الدم“"
+       ],
+       [
+        "",
+        "4. كاترينا والكنيسة: ”عرائس الدم“"
+       ],
+       [
+        "",
+        "هتاف أخير"
+       ],
+       [
+        "",
+        "ملحق: ”الدم“ في العهدين القديم والجديد"
+       ]
       ]
      },
      "excerpt": {
@@ -8220,7 +8252,8 @@
       "fr": "Dieu a voulu, pour notre bien, par une grâce tout à fait spéciale et mystérieuse, faire aussi de Catherine une “Épouse de Sang” de l’Agneau qui, « comme ivre d’amour […] le corps déchiré, lui a préparé un bain avec le sang qu’il répand de toutes parts ».",
       "en": "God willed, for our good, by a wholly special and mysterious grace, to make Catherine too a “Bride of Blood” of the Lamb who, “as if drunk with love […] his body torn apart, prepared for her a bath with the blood he pours out on every side”.",
       "de": "Gott wollte zu unserem Wohl, durch eine ganz besondere und geheimnisvolle Gnade, auch Katharina zu einer „Braut des Blutes“ des Lammes machen, das ihr, „wie trunken vor Liebe […] mit zerrissenem Leib, ein Bad bereitete mit dem Blut, das es nach allen Seiten vergießt“.",
-      "uk": "Бог захотів для нашого добра, з цілком особливої і таємничої благодаті, зробити й Катерину «Нареченою Крові» Агнця, який, «ніби сп’янілий від любові […], з роздертим тілом, приготував їй купіль з крові, що ллється звідусіль»."
+      "uk": "Бог захотів для нашого добра, з цілком особливої і таємничої благодаті, зробити й Катерину «Нареченою Крові» Агнця, який, «ніби сп’янілий від любові […], з роздертим тілом, приготував їй купіль з крові, що ллється звідусіль».",
+      "ar": "شاء الله لخيرنا، بنعمة خاصّة جدًّا وسرّيّة، أن يجعل كاترينا أيضًا ”عروس دم“ للحمل الذي «كأنّه سكران بالحبّ […] وقد تمزّق جسده، أعدّ لها حمّامًا بالدم الذي يسكبه من كلّ جهة»؛ ورفع هذه ”العذراء السيرافيّة الناصعة“ إلى مجد عظيم إذ أشركها في آلامه إلى درجة سامية. ويتساءل يورغنسن، مندهشًا أمام السرّ الذي تعيشه القدّيسة كاترينا: «أيمكن أن يكون في النفس البشريّة مكان لغير هذا الصليب الدامي الهائل؟ إن كان الأمر كذلك، وجب أن يتحوّل كلّ قلب إلى جلجلة، وألّا تسحر العينَ زهرةٌ غير الورود الحمراء الخمس المتفتّحة في بستان جسد المسيح. وعندئذ لا يحلّ حبّ غير حبّ عريس الدم هذا». إنّ الحياة الصوفيّة عند القدّيسين تجعلنا نتنهّد ونعلن «قساوة القلب البشريّ الطائش أمام حبّ بهذا القدر من العظمة والتطلّب والكمال. وكأنّ أعمق اعتراف للخبرة المسيحيّة ينبعث في هذا الأنين اليائس: ”لا نستطيع. إنّه يفوق قوانا“»."
      },
      "about": {
       "es": [
@@ -8292,6 +8325,10 @@
       "uk": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/uk",
        "n": 68
+      },
+      "ar": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/ar",
+       "n": 56
       }
      }
     },
