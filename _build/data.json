@@ -23869,27 +23869,33 @@
      "type": "conclusiones",
      "slug": {
       "es": "conclusiones-ii-cgo",
-      "it": "conclusioni-ii-capitolo-generale"
+      "it": "conclusioni-ii-capitolo-generale",
+      "fr": "conclusions-iie-chapitre-general"
      },
      "title": {
       "es": "Conclusiones del II Capítulo General Ordinario",
-      "it": "Conclusioni del II Capitolo Generale Ordinario"
+      "it": "Conclusioni del II Capitolo Generale Ordinario",
+      "fr": "Conclusions du IIe Chapitre général ordinaire"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf",
-      "it": "documenta/pdf/Conclusioni-del-II-Capitolo-Generale-Ordinario-IT.pdf"
+      "it": "documenta/pdf/Conclusioni-del-II-Capitolo-Generale-Ordinario-IT.pdf",
+      "fr": "documenta/pdf/Conclusions-du-IIe-Chapitre-general-ordinaire-FR.pdf"
      },
      "pages": {
       "es": 41,
-      "it": 40
+      "it": 40,
+      "fr": 41
      },
      "cover": {
       "es": "documenta/img/conclusiones-ii-cgo-es.jpg",
-      "it": "documenta/img/conclusiones-ii-cgo-it.jpg"
+      "it": "documenta/img/conclusiones-ii-cgo-it.jpg",
+      "fr": "documenta/img/conclusiones-ii-cgo-fr.jpg"
      },
      "toc": {
       "es": [
@@ -23983,11 +23989,58 @@
         "",
         "J. economia"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Conclusions du IIe Chapitre général ordinaire"
+       ],
+       [
+        "",
+        "A. vie religieuse"
+       ],
+       [
+        "",
+        "B. constitutions"
+       ],
+       [
+        "",
+        "C. formation"
+       ],
+       [
+        "",
+        "D. formation intellectuelle"
+       ],
+       [
+        "",
+        "E. liturgie"
+       ],
+       [
+        "",
+        "F. vie contemplative"
+       ],
+       [
+        "",
+        "G. mission et apostolat"
+       ],
+       [
+        "",
+        "H. communications"
+       ],
+       [
+        "",
+        "I. gouvernement"
+       ],
+       [
+        "",
+        "J. économie"
+       ]
       ]
      },
      "excerpt": {
       "es": "El fin al cual tiende la vida religiosa es la unión con Dios. La búsqueda incesante de esta unión es, en cierto sentido, nuestro “oficio” más propio. Todo lo demás está subordinado a ello: los votos, la vida comunitaria, la vida de oración y de penitencia, el apostolado, el trabajo cotidiano, las funciones de gobierno. Todo debe llevarnos a la perfecta unión con Dios, a la perfección de la caridad.",
-      "it": "Il fine al quale tende la vita religiosa è l’unione con Dio. La ricerca incessante di questa unione è, in un certo senso, il nostro «ufficio» più proprio. Tutto il resto è subordinato ad essa: i voti, la vita comunitaria, la vita di preghiera e di penitenza, l’apostolato, il lavoro quotidiano, le funzioni di governo. Tutto deve condurci alla perfetta unione con Dio, alla perfezione della carità."
+      "it": "Il fine al quale tende la vita religiosa è l’unione con Dio. La ricerca incessante di questa unione è, in un certo senso, il nostro «ufficio» più proprio. Tutto il resto è subordinato ad essa: i voti, la vita comunitaria, la vita di preghiera e di penitenza, l’apostolato, il lavoro quotidiano, le funzioni di governo. Tutto deve condurci alla perfetta unione con Dio, alla perfezione della carità.",
+      "fr": "La fin à laquelle tend la vie religieuse est l’union à Dieu. La recherche incessante de cette union est, en un certain sens, notre « office » le plus propre. Tout le reste lui est subordonné : les vœux, la vie communautaire, la vie de prière et de pénitence, l’apostolat, le travail quotidien, les fonctions de gouvernement. Tout doit nous conduire à la parfaite union à Dieu, à la perfection de la charité."
      },
      "year": {
       "first": 2004,
