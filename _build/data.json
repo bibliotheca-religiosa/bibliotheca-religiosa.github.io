@@ -7452,42 +7452,48 @@
       "it": "santa-caterina-da-siena-sposa-di-sangue",
       "fr": "sainte-catherine-de-sienne-epouse-de-sang",
       "en": "saint-catherine-of-siena-bride-of-blood",
-      "de": "die-heilige-katharina-von-siena-braut-des-blutes"
+      "de": "die-heilige-katharina-von-siena-braut-des-blutes",
+      "uk": "sviata-kateryna-siienska-narechena-krovi"
      },
      "title": {
       "es": "Santa Catalina de Siena, Esposa de Sangre",
       "it": "Santa Caterina da Siena, Sposa di Sangue",
       "fr": "Sainte Catherine de Sienne, Épouse de Sang",
       "en": "Saint Catherine of Siena, Bride of Blood",
-      "de": "Die heilige Katharina von Siena, Braut des Blutes"
+      "de": "Die heilige Katharina von Siena, Braut des Blutes",
+      "uk": "Свята Катерина Сієнська, Наречена Крові"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-Esposa-de-Sangre-ES.pdf",
       "it": "sanctis/pdf/Santa-Caterina-da-Siena-Sposa-di-Sangue-IT.pdf",
       "fr": "sanctis/pdf/Sainte-Catherine-de-Sienne-Epouse-de-Sang-FR.pdf",
       "en": "sanctis/pdf/Saint-Catherine-of-Siena-Bride-of-Blood-EN.pdf",
-      "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-Braut-des-Blutes-DE.pdf"
+      "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-Braut-des-Blutes-DE.pdf",
+      "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-Narechena-Krovi-UK.pdf"
      },
      "pages": {
       "es": 74,
       "it": 76,
       "fr": 75,
       "en": 75,
-      "de": 84
+      "de": 84,
+      "uk": 70
      },
      "cover": {
       "es": "sanctis/img/ii-es.jpg",
       "it": "sanctis/img/ii-it.jpg",
       "fr": "sanctis/img/ii-fr.jpg",
       "en": "sanctis/img/ii-en.jpg",
-      "de": "sanctis/img/ii-de.jpg"
+      "de": "sanctis/img/ii-de.jpg",
+      "uk": "sanctis/img/ii-uk.jpg"
      },
      "toc": {
       "es": [
@@ -7619,6 +7625,32 @@
         "",
         "Anhang: Das „Blut“ im Alten und im Neuen Testament"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "1. Христос: «Наречений Крові»"
+       ],
+       [
+        "",
+        "2. Церква: «Наречена Крові»"
+       ],
+       [
+        "",
+        "3. Катерина: «Наречена Крові»"
+       ],
+       [
+        "",
+        "4. Катерина і Церква: «Наречені Крові»"
+       ],
+       [
+        "",
+        "Завершальний вигук"
+       ],
+       [
+        "",
+        "Додаток: «Кров» у Старому і Новому Завіті"
+       ]
       ]
      },
      "excerpt": {
@@ -7626,7 +7658,8 @@
       "it": "Dio volle per il nostro bene, per una grazia del tutto speciale e misteriosa, fare anche di Caterina una “Sposa di Sangue” dell’Agnello che «come ebbro d’amore […] col corpo straziato, le preparò un bagno col sangue che versa da ogni parte».",
       "fr": "Dieu a voulu, pour notre bien, par une grâce tout à fait spéciale et mystérieuse, faire aussi de Catherine une “Épouse de Sang” de l’Agneau qui, « comme ivre d’amour […] le corps déchiré, lui a préparé un bain avec le sang qu’il répand de toutes parts ».",
       "en": "God willed, for our good, by a wholly special and mysterious grace, to make Catherine too a “Bride of Blood” of the Lamb who, “as if drunk with love […] his body torn apart, prepared for her a bath with the blood he pours out on every side”.",
-      "de": "Gott wollte zu unserem Wohl, durch eine ganz besondere und geheimnisvolle Gnade, auch Katharina zu einer „Braut des Blutes“ des Lammes machen, das ihr, „wie trunken vor Liebe […] mit zerrissenem Leib, ein Bad bereitete mit dem Blut, das es nach allen Seiten vergießt“."
+      "de": "Gott wollte zu unserem Wohl, durch eine ganz besondere und geheimnisvolle Gnade, auch Katharina zu einer „Braut des Blutes“ des Lammes machen, das ihr, „wie trunken vor Liebe […] mit zerrissenem Leib, ein Bad bereitete mit dem Blut, das es nach allen Seiten vergießt“.",
+      "uk": "Бог захотів для нашого добра, з цілком особливої і таємничої благодаті, зробити й Катерину «Нареченою Крові» Агнця, який, «ніби сп’янілий від любові […], з роздертим тілом, приготував їй купіль з крові, що ллється звідусіль»."
      },
      "about": {
       "es": [
@@ -7689,6 +7722,10 @@
       "de": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/de",
        "n": 82
+      },
+      "uk": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/uk",
+       "n": 68
       }
      }
     },
