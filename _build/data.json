@@ -11023,7 +11023,8 @@
       "fr": "le-chapitre-des-coulpes",
       "en": "the-chapter-of-faults",
       "de": "das-schuldkapitel",
-      "uk": "kapitula-provyn"
+      "uk": "kapitula-provyn",
+      "ar": "fasl-al-akhta"
      },
      "title": {
       "es": "El capítulo de culpas",
@@ -11031,7 +11032,8 @@
       "fr": "Le chapitre des coulpes",
       "en": "The Chapter of Faults",
       "de": "Das Schuldkapitel",
-      "uk": "Капітула провин"
+      "uk": "Капітула провин",
+      "ar": "فصل الأخطاء"
      },
      "subtitle": {
       "es": "Un instrumento de comunión y de misericordia en la vida religiosa",
@@ -11039,7 +11041,8 @@
       "fr": "Un instrument de communion et de miséricorde dans la vie religieuse",
       "en": "An Instrument of Communion and Mercy in Religious Life",
       "de": "Ein Werkzeug der Gemeinschaft und der Barmherzigkeit im Ordensleben",
-      "uk": "Знаряддя сопричастя і милосердя в чернечому житті"
+      "uk": "Знаряддя сопричастя і милосердя в чернечому житті",
+      "ar": "أداة شركة ورحمة في الحياة الرهبانيّة"
      },
      "pdf": {
       "es": "iure/pdf/El-capitulo-de-culpas-ES.pdf",
@@ -11047,7 +11050,8 @@
       "fr": "iure/pdf/Le-chapitre-des-coulpes-FR.pdf",
       "en": "iure/pdf/The-Chapter-of-Faults-EN.pdf",
       "de": "iure/pdf/Das-Schuldkapitel-DE.pdf",
-      "uk": "iure/pdf/Kapitula-provyn-UK.pdf"
+      "uk": "iure/pdf/Kapitula-provyn-UK.pdf",
+      "ar": "iure/pdf/Fasl-al-akhta-AR.pdf"
      },
      "pages": {
       "es": 35,
@@ -11055,7 +11059,8 @@
       "fr": 36,
       "en": "35",
       "de": 36,
-      "uk": 35
+      "uk": 35,
+      "ar": 32
      },
      "cover": {
       "es": "iure/img/v-es.jpg",
@@ -11063,7 +11068,8 @@
       "fr": "iure/img/v-fr.jpg",
       "en": "iure/img/v-en.jpg",
       "de": "iure/img/v-de.jpg",
-      "uk": "iure/img/v-uk.jpg"
+      "uk": "iure/img/v-uk.jpg",
+      "ar": "iure/img/v-ar.jpg"
      },
      "toc": {
       "es": [
@@ -11317,6 +11323,48 @@
         "",
         "Додатки"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. المفهوم"
+       ],
+       [
+        "",
+        "2. التاريخ"
+       ],
+       [
+        "",
+        "3. الأساس الكتابيّ والروحيّ"
+       ],
+       [
+        "",
+        "4. الطبيعة القانونيّة"
+       ],
+       [
+        "",
+        "5. فصل الأخطاء في دساتير خادمات الربّ وعذراء ماتارا"
+       ],
+       [
+        "",
+        "6. فصل الأخطاء والتجديد المجمعيّ"
+       ],
+       [
+        "",
+        "7. الاعتراضات وأسباب التخلّي"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "",
+        "ملاحق"
+       ]
       ]
      },
      "excerpt": {
@@ -11325,7 +11373,8 @@
       "fr": "Le chapitre des coulpes est l’une des plus anciennes pratiques communautaires de la vie religieuse. Les membres d’une communauté, réunis sous la présidence de la supérieure, y reconnaissent publiquement les fautes extérieures commises contre la règle et la vie commune et en demandent pardon. Pendant des siècles, il fut un élément ordinaire de la discipline des monastères, des ordres et des congrégations. Après le concile Vatican II, beaucoup d’instituts l’ont abandonné ou transformé ; d’autres le conservent dans leur droit propre, parfois sous un autre nom.",
       "en": "The chapter of faults is one of the oldest community practices of religious life. The members of a community, gathered under the presidency of the superior, publicly acknowledge the external faults they have committed against the rule and the common life and ask forgiveness for them. For centuries it was an ordinary element of the discipline of monasteries, orders and congregations. After the Second Vatican Council many institutes abandoned or transformed it; others, on the contrary, keep it in their proper law, sometimes under another name.",
       "de": "Das Schuldkapitel gehört zu den ältesten gemeinschaftlichen Übungen des Ordenslebens. Die Mitglieder einer Gemeinschaft, unter dem Vorsitz der Oberin versammelt, bekennen öffentlich die äußeren Verfehlungen, die sie gegen die Regel und das gemeinsame Leben begangen haben, und bitten dafür um Verzeihung. Jahrhundertelang war es ein gewöhnlicher Bestandteil der Disziplin der Klöster, Orden und Kongregationen. Nach dem Zweiten Vatikanischen Konzil haben viele Institute es aufgegeben oder umgestaltet; andere bewahren es dagegen in ihrem Eigenrecht, bisweilen unter einem anderen Namen.",
-      "uk": "Капітула провин — одна з найдавніших спільнотних практик чернечого життя. Члени спільноти, зібрані під головуванням настоятельки, публічно визнають зовнішні провини, вчинені проти уставу і спільного життя, і просять за них прощення. Упродовж століть це була звичайна частина дисципліни монастирів, орденів і згромаджень. Після Другого Ватиканського Собору багато інститутів її покинули або змінили; інші, навпаки, зберігають її у власному праві, іноді під іншою назвою."
+      "uk": "Капітула провин — одна з найдавніших спільнотних практик чернечого життя. Члени спільноти, зібрані під головуванням настоятельки, публічно визнають зовнішні провини, вчинені проти уставу і спільного життя, і просять за них прощення. Упродовж століть це була звичайна частина дисципліни монастирів, орденів і згромаджень. Після Другого Ватиканського Собору багато інститутів її покинули або змінили; інші, навпаки, зберігають її у власному праві, іноді під іншою назвою.",
+      "ar": "فصل الأخطاء من أقدم الممارسات الجماعيّة في الحياة الرهبانيّة. وهو أن يجتمع أعضاء الجماعة برئاسة الرئيسة، فيعترفوا علنًا بالأخطاء الخارجيّة التي ارتكبوها ضدّ القانون والحياة المشتركة، ويطلبوا المغفرة عنها. وقد ظلّ قرونًا طويلة عنصرًا عاديًّا من نظام الأديرة والرهبانيّات والجمعيّات الرهبانيّة. وبعد المجمع الفاتيكانيّ الثاني تخلّت عنه معاهد كثيرة أو غيّرت شكله؛ أمّا معاهد أخرى فتحافظ عليه في حقّها الخاصّ، أحيانًا تحت اسم آخر."
      },
      "about": {
       "es": [
@@ -11397,6 +11446,10 @@
       "uk": {
        "dir": "iure/hojas/le-chapitre-des-coulpes/uk",
        "n": 33
+      },
+      "ar": {
+       "dir": "iure/hojas/le-chapitre-des-coulpes/ar",
+       "n": 30
       }
      }
     },
