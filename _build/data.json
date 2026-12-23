@@ -24396,7 +24396,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -24406,7 +24407,8 @@
       "fr": "reglement-administration",
       "en": "regulations-administration",
       "de": "reglement-verwaltung",
-      "uk": "rehlament-administruvannia"
+      "uk": "rehlament-administruvannia",
+      "ar": "nizam-al-idara"
      },
      "title": {
       "es": "Reglamento de Administración",
@@ -24414,7 +24416,8 @@
       "fr": "Règlement d’Administration",
       "en": "Regulations for Administration",
       "de": "Reglement für die Verwaltung",
-      "uk": "Регламент адміністрування"
+      "uk": "Регламент адміністрування",
+      "ar": "نظام الإدارة"
      },
      "subtitle": {
       "es": "",
@@ -24422,7 +24425,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Administracion-ES.pdf",
@@ -24430,7 +24434,8 @@
       "fr": "documenta/pdf/Reglement-d-Administration-FR.pdf",
       "en": "documenta/pdf/Regulations-for-Administration-EN.pdf",
       "de": "documenta/pdf/Reglement-fuer-die-Verwaltung-DE.pdf",
-      "uk": "documenta/pdf/Rehlament-administruvannia-UK.pdf"
+      "uk": "documenta/pdf/Rehlament-administruvannia-UK.pdf",
+      "ar": "documenta/pdf/Nizam-al-idara-AR.pdf"
      },
      "pages": {
       "es": 28,
@@ -24438,7 +24443,8 @@
       "fr": 29,
       "en": 27,
       "de": 29,
-      "uk": 28
+      "uk": 28,
+      "ar": 23
      },
      "cover": {
       "es": "documenta/img/reglamento-administracion-es.jpg",
@@ -24446,7 +24452,8 @@
       "fr": "documenta/img/reglamento-administracion-fr.jpg",
       "en": "documenta/img/reglamento-administracion-en.jpg",
       "de": "documenta/img/reglamento-administracion-de.jpg",
-      "uk": "documenta/img/reglamento-administracion-uk.jpg"
+      "uk": "documenta/img/reglamento-administracion-uk.jpg",
+      "ar": "documenta/img/reglamento-administracion-ar.jpg"
      },
      "toc": {
       "es": [
@@ -24700,6 +24707,48 @@
         "",
         "Додаток 2. протокол для будівництва"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. طريقة عيش الفقر"
+       ],
+       [
+        "",
+        "2. إدارة الأموال"
+       ],
+       [
+        "",
+        "3. التقارير الاقتصاديّة"
+       ],
+       [
+        "",
+        "4. الأعمال الإداريّة"
+       ],
+       [
+        "",
+        "5. الوثائق"
+       ],
+       [
+        "",
+        "6. العُشر"
+       ],
+       [
+        "",
+        "7. المحسنون"
+       ],
+       [
+        "",
+        "ملاحق: نماذج ممكنة للتخلّي عن الأموال، والوصيّة، والتنازل عن الإدارة، والتصريح"
+       ],
+       [
+        "",
+        "الملحق 2. بروتوكول للأبنية"
+       ]
       ]
      },
      "excerpt": {
@@ -24708,7 +24757,8 @@
       "fr": "Au numéro 68 de nos Constitutions, il est dit que nous aspirons à vivre plus intensément le quatrième degré de pauvreté, c’est-à-dire en nous détachant de tout, non seulement des biens matériels, mais de tout ce qui n’est pas Dieu lui-même. Nous voulons donc vivre la pauvreté parfaite, chacune et toutes ensemble comme Congrégation. Il est important de souligner la manière dont, de fait, nous vivons la pauvreté. Autrefois, les abbayes et les monastères possédaient de grands domaines et des propriétés dont ils vivaient du revenu. Les ordres mendiants révolutionnèrent cet aspect et, abandonnant ces propriétés, vivaient de l’aumône des fidèles. Ce genre de vie éveilla la sympathie des chrétiens, gagnant au Christ de nombreuses âmes et suscitant une grande admiration. Mais, comme toujours, il éveilla aussi l’envie de beaucoup d’autres, si bien que ces ordres naissants furent attaqués surtout […]",
       "en": "Number 68 of our Constitutions states that we aspire to live more intensely the fourth degree of poverty, that is, detaching ourselves from everything, not only from material goods but from all that is not God himself. Thus we wish to live perfect poverty, each one of us and all of us together as a Congregation. It is important to point out the way in which we actually live poverty. In former times abbeys and monasteries held large lands and properties and lived from their income. The mendicant orders revolutionized this aspect: abandoning such properties, they lived from the alms of the faithful. This way of life won the sympathy of Christians, gaining many souls for Christ and arousing great admiration. But, as always happens, it also aroused the envy of many others, so that these newborn orders were attacked above all in the way they lived poverty. One of the objections was that […]",
       "de": "In Nummer 68 unserer Konstitutionen heißt es, dass wir danach streben, den vierten Grad der Armut intensiver zu leben, das heißt, uns von allem loszulösen, nicht nur von den materiellen Gütern, sondern von allem, was nicht Gott selbst ist. So wollen wir die vollkommene Armut leben, jede Einzelne und alle zusammen als Kongregation. Es ist wichtig hervorzuheben, wie wir die Armut tatsächlich leben. Früher besaßen die Abteien und Klöster große Ländereien und Besitzungen, von deren Ertrag sie lebten. Die Bettelorden brachten in diesem Punkt eine Umwälzung: Sie gaben solche Besitzungen auf und lebten von den Almosen der Gläubigen. Diese Lebensweise weckte die Zuneigung der Christen, gewann viele Seelen für Christus und rief große Bewunderung hervor. Doch wie immer weckte sie auch den Neid vieler anderer, sodass diese neu entstehenden Orden vor allem wegen der Art, wie sie die Armut lebten, […]",
-      "uk": "У пункті 68 наших Конституцій сказано, що ми прагнемо інтенсивніше жити четвертим ступенем убогості, тобто відрікаючись від усього, не лише від матеріальних благ, а й від усього, що не є самим Богом. Отже, ми хочемо жити досконалою убогістю, кожна і всі разом як Конгрегація. Важливо підкреслити, як ми фактично живемо убогістю. Колись абатства і монастирі мали у своєму володінні великі поля й маєтки, з доходу яких жили. Жебрущі ордени здійснили в цьому переворот і, покинувши ці маєтки, жили з милостині вірних. Такий спосіб життя збудив симпатію християн, здобуваючи для Христа багато душ і викликаючи велике захоплення. Але, як завжди буває, він збудив і заздрість багатьох інших, тож ці новонароджені ордени зазнавали нападів передусім через те, як вони жили убогістю. Одне із заперечень полягало в тому, що ті, хто нічого не має, мали б набагато більше турбот у пошуках щоденного прожитку, […]"
+      "uk": "У пункті 68 наших Конституцій сказано, що ми прагнемо інтенсивніше жити четвертим ступенем убогості, тобто відрікаючись від усього, не лише від матеріальних благ, а й від усього, що не є самим Богом. Отже, ми хочемо жити досконалою убогістю, кожна і всі разом як Конгрегація. Важливо підкреслити, як ми фактично живемо убогістю. Колись абатства і монастирі мали у своєму володінні великі поля й маєтки, з доходу яких жили. Жебрущі ордени здійснили в цьому переворот і, покинувши ці маєтки, жили з милостині вірних. Такий спосіб життя збудив симпатію християн, здобуваючи для Христа багато душ і викликаючи велике захоплення. Але, як завжди буває, він збудив і заздрість багатьох інших, тож ці новонароджені ордени зазнавали нападів передусім через те, як вони жили убогістю. Одне із заперечень полягало в тому, що ті, хто нічого не має, мали б набагато більше турбот у пошуках щоденного прожитку, […]",
+      "ar": "يُقال في الرقم 68 من دساتيرنا إنّنا نتوق إلى أن نعيش بشدّة أكبر الدرجة الرابعة من الفقر، أي بالتجرّد من كلّ شيء، لا من الخيرات المادّيّة فقط بل من كلّ ما ليس الله نفسه. فنحن نريد أن نعيش الفقر الكامل، كلّ واحد منّا وجميعنا كجمعيّة. ومن المهمّ إبراز الطريقة التي نعيش بها الفقر فعلًا. قديمًا كانت للأديرة حقول وأملاك واسعة تعيش من ريعها. والرهبانيّات المتسوّلة أحدثت ثورة في هذا الجانب، فتخلّت عن هذه الأملاك وعاشت من صدقات المؤمنين. وأيقظ هذا النمط من الحياة مودّة المسيحيّين، فربح للمسيح نفوسًا كثيرة وأثار إعجابًا كبيرًا. لكنّه، كما يحصل دائمًا، أيقظ أيضًا حسد كثيرين آخرين، فهوجمت هذه الرهبانيّات الناشئة خصوصًا في طريقة عيشها الفقر. ومن الاعتراضات أنّ الذين لا يملكون شيئًا يكون لهم من الهموم في طلب القوت اليوميّ أكثر كثيرًا ممّا للذين أمّنوه بريع ملك ما، للدلالة على أنّ هذا الأخير يخالف ما في الإنجيل: «لا تهتمّوا لحياتكم بما تأكلون، ولا لجسدكم بما تلبسون» (لو 12: 22). ويجيب القدّيس توما عن […]"
      },
      "year": {
       "first": 2016,
