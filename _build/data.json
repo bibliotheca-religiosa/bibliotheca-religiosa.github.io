@@ -23650,7 +23650,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -23661,7 +23662,8 @@
       "en": "directory-parishes",
       "de": "direktorium-pfarreien",
       "uk": "dyrektorii-parafii",
-      "ar": "dalil-al-raaya"
+      "ar": "dalil-al-raaya",
+      "pt": "diretorio-paroquias"
      },
      "title": {
       "es": "Directorio de Parroquias",
@@ -23670,7 +23672,8 @@
       "en": "Directory of Parishes",
       "de": "Direktorium der Pfarreien",
       "uk": "Директорій парафій",
-      "ar": "دليل الرعايا"
+      "ar": "دليل الرعايا",
+      "pt": "Diretório de Paróquias"
      },
      "subtitle": {
       "es": "",
@@ -23679,7 +23682,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
@@ -23688,7 +23692,8 @@
       "en": "documenta/pdf/Directory-of-Parishes-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Pfarreien-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-parafii-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-raaya-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-raaya-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Paroquias-PT.pdf"
      },
      "pages": {
       "es": 55,
@@ -23697,7 +23702,8 @@
       "en": 53,
       "de": 58,
       "uk": 54,
-      "ar": 42
+      "ar": 42,
+      "pt": 53
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
@@ -23706,7 +23712,8 @@
       "en": "documenta/img/directorio-parroquias-en.jpg",
       "de": "documenta/img/directorio-parroquias-de.jpg",
       "uk": "documenta/img/directorio-parroquias-uk.jpg",
-      "ar": "documenta/img/directorio-parroquias-ar.jpg"
+      "ar": "documenta/img/directorio-parroquias-ar.jpg",
+      "pt": "documenta/img/directorio-parroquias-pt.jpg"
      },
      "toc": {
       "es": [
@@ -24602,6 +24609,132 @@
         "",
         "الملحق 2. دليل ممكن يُراعى في عمل SSVM في رعيّة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. A vida religiosa na paróquia"
+       ],
+       [
+        "",
+        "A. governo"
+       ],
+       [
+        "",
+        "B. as súditas"
+       ],
+       [
+        "",
+        "Construir a comunidade"
+       ],
+       [
+        "",
+        "2. A vida pastoral"
+       ],
+       [
+        "",
+        "Todo trabalho paroquial deve estar informado pelo espírito religioso"
+       ],
+       [
+        "",
+        "Deve brotar da união com deus e conduzir a ela"
+       ],
+       [
+        "",
+        "Deve realizar-se em união com a igreja"
+       ],
+       [
+        "",
+        "A prática pastoral"
+       ],
+       [
+        "",
+        "3. As almas a nós confiadas"
+       ],
+       [
+        "",
+        "A criança"
+       ],
+       [
+        "",
+        "O jovem"
+       ],
+       [
+        "",
+        "Os adultos"
+       ],
+       [
+        "",
+        "Os idosos"
+       ],
+       [
+        "",
+        "As vocações à vida consagrada"
+       ],
+       [
+        "",
+        "Os esposos"
+       ],
+       [
+        "",
+        "Os ricos e os pobres"
+       ],
+       [
+        "",
+        "Os doutos e os ignorantes"
+       ],
+       [
+        "",
+        "Os profissionais"
+       ],
+       [
+        "",
+        "Os trabalhadores em geral"
+       ],
+       [
+        "",
+        "Os presos"
+       ],
+       [
+        "",
+        "Os doentes"
+       ],
+       [
+        "",
+        "Os pecadores"
+       ],
+       [
+        "",
+        "Os inocentes"
+       ],
+       [
+        "",
+        "Conclusão"
+       ],
+       [
+        "",
+        "Anexo 1. a paróquia religiosa"
+       ],
+       [
+        "",
+        "Entendimento entre os bispos e os superiores na organização do apostolado dos religiosos"
+       ],
+       [
+        "",
+        "Cooperação na ação apostólica sob a guia do bispo (CIC, cân. 680)"
+       ],
+       [
+        "",
+        "Encargo de obras e conferimento de ofícios (CIC, cânn. 681 e 682)"
+       ],
+       [
+        "",
+        "Anexo 2. possível guia a ter em conta sobre o trabalho das SSVM numa paróquia"
+       ]
       ]
      },
      "excerpt": {
@@ -24611,7 +24744,8 @@
       "en": "Number 173 of the Constitutions reads: “In response to the requests of Bishops, help in parishes may be accepted, preferably in missionary areas or those in greater need.”",
       "de": "In Nummer 173 der Konstitutionen heißt es: „Auf Bitten der Bischöfe kann die Hilfe in Pfarreien angenommen werden, vorzugsweise in Missionsgebieten oder in bedürftigeren Gebieten.“",
       "uk": "У числі 173 Конституцій читаємо: «Відповідаючи на прохання Єпископів, можна приймати допомогу в парафіях, переважно в місіонерських або найбільш нужденних районах».",
-      "ar": "في العدد 173 من الدساتير يُقرأ: «تلبيةً لطلبات الأساقفة، يمكن قبول المعاونة في الرعايا، بالأفضليّة في المناطق الإرساليّة أو الأشدّ حاجة»."
+      "ar": "في العدد 173 من الدساتير يُقرأ: «تلبيةً لطلبات الأساقفة، يمكن قبول المعاونة في الرعايا، بالأفضليّة في المناطق الإرساليّة أو الأشدّ حاجة».",
+      "pt": "No número 173 das Constituições lê-se: “Atendendo aos pedidos dos Bispos, poder-se-á aceitar a ajuda em paróquias, preferentemente em zonas missionárias ou mais necessitadas”."
      },
      "year": {
       "first": 2016,
