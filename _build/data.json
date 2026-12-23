@@ -23287,7 +23287,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -23298,7 +23299,8 @@
       "en": "directory-oratory",
       "de": "direktorium-oratorium",
       "uk": "dyrektorii-oratoriiu",
-      "ar": "dalil-al-uraturiyu"
+      "ar": "dalil-al-uraturiyu",
+      "pt": "diretorio-oratorio"
      },
      "title": {
       "es": "Directorio de Oratorio",
@@ -23307,7 +23309,8 @@
       "en": "Directory of the Oratory",
       "de": "Direktorium des Oratoriums",
       "uk": "Директорій Ораторію",
-      "ar": "دليل الأوراتوريو"
+      "ar": "دليل الأوراتوريو",
+      "pt": "Diretório do Oratório"
      },
      "subtitle": {
       "es": "",
@@ -23316,7 +23319,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Oratorio-ES.pdf",
@@ -23325,7 +23329,8 @@
       "en": "documenta/pdf/Directory-of-the-Oratory-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-Oratoriums-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-oratoriiu-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-uraturiyu-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-uraturiyu-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-do-Oratorio-PT.pdf"
      },
      "pages": {
       "es": 61,
@@ -23334,7 +23339,8 @@
       "en": 60,
       "de": 65,
       "uk": 60,
-      "ar": 47
+      "ar": 47,
+      "pt": 60
      },
      "cover": {
       "es": "documenta/img/directorio-oratorio-es.jpg",
@@ -23343,7 +23349,8 @@
       "en": "documenta/img/directorio-oratorio-en.jpg",
       "de": "documenta/img/directorio-oratorio-de.jpg",
       "uk": "documenta/img/directorio-oratorio-uk.jpg",
-      "ar": "documenta/img/directorio-oratorio-ar.jpg"
+      "ar": "documenta/img/directorio-oratorio-ar.jpg",
+      "pt": "documenta/img/directorio-oratorio-pt.jpg"
      },
      "toc": {
       "es": [
@@ -23751,6 +23758,64 @@
         "",
         "مراجع يوصى بها الذين يمارسون رسالة الأوراتوريوهات"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "O Oratório"
+       ],
+       [
+        "",
+        "1. Natureza"
+       ],
+       [
+        "",
+        "2. Importância"
+       ],
+       [
+        "",
+        "3. Fins do oratório"
+       ],
+       [
+        "",
+        "4. Ambiente do oratório"
+       ],
+       [
+        "",
+        "O fundamento: os valores eternos"
+       ],
+       [
+        "",
+        "A pedagogia dos novíssimos"
+       ],
+       [
+        "",
+        "5. O jogo no sistema de dom bosco"
+       ],
+       [
+        "",
+        "6. Qualidades de quem trabalha no oratório"
+       ],
+       [
+        "",
+        "O espírito oratoriano"
+       ],
+       [
+        "",
+        "1. Lugares e tempos"
+       ],
+       [
+        "",
+        "2. Aplicações do espírito oratoriano"
+       ],
+       [
+        "",
+        "Bibliografia recomendada para quem exerce o apostolado dos oratórios"
+       ]
       ]
      },
      "excerpt": {
@@ -23760,7 +23825,8 @@
       "en": "Our Constitutions state that “the Oratory remains very timely”; from what is said immediately before, it is understood that this refers to the Oratory “according to the spirit of St. Philip Neri and St. John Bosco”. It was the latter’s first educational institution and the one of greatest apostolic importance.",
       "de": "Unsere Konstitutionen sagen, dass „das Oratorium sehr aktuell bleibt“; aus dem unmittelbar Vorhergehenden versteht man, dass es sich um das Oratorium „nach dem Geist des hl. Philipp Neri und des hl. Johannes Bosco“ handelt. Es war die erste Erziehungseinrichtung des Letzteren und die von größter apostolischer Bedeutung.",
       "uk": "Наші Конституції стверджують, що «Ораторій і далі дуже актуальний»; з того, що сказано безпосередньо перед тим, зрозуміло, що йдеться про Ораторій «за духом святого Філіпа Нері і святого Івана Боско». Це була перша виховна установа останнього і найважливіша з апостольського погляду.",
-      "ar": "تؤكّد دساتيرنا أنّ «الأوراتوريو ما زال راهنًا جدًّا»؛ ويُفهَم ممّا قيل قبل ذلك مباشرة أنّ المقصود هو الأوراتوريو «بحسب روح القدّيس فيليبّس نيري والقدّيس يوحنّا بوسكو». كان أوّل مؤسّسة تربويّة لهذا الأخير وأعظمها أهمّيّة رسوليّة؛ ويمكن مقابلة هذه النصوص مع: القدّيس يوحنّا بوسكو، Memorias del Oratorio de S. Francisco de Sales. ووثيقة مهمّة عن أوراتوريو الأعياد في التقليد السالزيانيّ هي مجلّد DON PEDRO RICALDONE, Oratorio Festivo, Catechismo, formazione religiosa, Torino 1940. وله أهمّيّة معتبَرة أيضًا Manuale Direttivo degli Oratori Festivi e delle Scuole di Religione. Appunti, S. Benigno 1903، وهو خلاصة مؤتمر هذه المؤسّسات المنعقد في تورينو يومَي 21 و22 أيّار/مايو 1902، وGli Oratori festivi e le Scuole di Religione. Relazione, proposte e studi, Torino 1911، خلاصة المؤتمر الخامس المنعقد في تورينو يومَي 17-18 أيّار/مايو 1911.."
+      "ar": "تؤكّد دساتيرنا أنّ «الأوراتوريو ما زال راهنًا جدًّا»؛ ويُفهَم ممّا قيل قبل ذلك مباشرة أنّ المقصود هو الأوراتوريو «بحسب روح القدّيس فيليبّس نيري والقدّيس يوحنّا بوسكو». كان أوّل مؤسّسة تربويّة لهذا الأخير وأعظمها أهمّيّة رسوليّة؛ ويمكن مقابلة هذه النصوص مع: القدّيس يوحنّا بوسكو، Memorias del Oratorio de S. Francisco de Sales. ووثيقة مهمّة عن أوراتوريو الأعياد في التقليد السالزيانيّ هي مجلّد DON PEDRO RICALDONE, Oratorio Festivo, Catechismo, formazione religiosa, Torino 1940. وله أهمّيّة معتبَرة أيضًا Manuale Direttivo degli Oratori Festivi e delle Scuole di Religione. Appunti, S. Benigno 1903، وهو خلاصة مؤتمر هذه المؤسّسات المنعقد في تورينو يومَي 21 و22 أيّار/مايو 1902، وGli Oratori festivi e le Scuole di Religione. Relazione, proposte e studi, Torino 1911، خلاصة المؤتمر الخامس المنعقد في تورينو يومَي 17-18 أيّار/مايو 1911..",
+      "pt": "Afirmam as nossas Constituições que “continua a ser muito atual o Oratório”; entende-se, pelo que foi dito imediatamente antes, que se trata do Oratório “segundo o espírito de São Filipe Néri e de São João Bosco”. Foi a primeira instituição educativa deste último e a de maior importância apostólica."
      },
      "year": {
       "first": 2016,
