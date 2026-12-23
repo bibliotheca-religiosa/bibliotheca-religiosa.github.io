@@ -19594,7 +19594,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -19605,7 +19606,8 @@
       "en": "directory-spiritual-direction",
       "de": "direktorium-geistliche-begleitung",
       "uk": "dyrektorii-dukhovnoho-provodu",
-      "ar": "dalil-al-irshad-al-ruhi"
+      "ar": "dalil-al-irshad-al-ruhi",
+      "pt": "diretorio-direcao-espiritual"
      },
      "title": {
       "es": "Directorio de Dirección Espiritual",
@@ -19614,7 +19616,8 @@
       "en": "Directory of Spiritual Direction",
       "de": "Direktorium der geistlichen Begleitung",
       "uk": "Директорій духовного проводу",
-      "ar": "دليل الإرشاد الروحيّ"
+      "ar": "دليل الإرشاد الروحيّ",
+      "pt": "Diretório de Direção Espiritual"
      },
      "subtitle": {
       "es": "",
@@ -19623,7 +19626,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Direccion-Espiritual-ES.pdf",
@@ -19632,7 +19636,8 @@
       "en": "documenta/pdf/Directory-of-Spiritual-Direction-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-geistlichen-Begleitung-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-dukhovnoho-provodu-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-irshad-al-ruhi-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-irshad-al-ruhi-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Direcao-Espiritual-PT.pdf"
      },
      "pages": {
       "es": 30,
@@ -19641,7 +19646,8 @@
       "en": 30,
       "de": 33,
       "uk": 30,
-      "ar": 24
+      "ar": 24,
+      "pt": 30
      },
      "cover": {
       "es": "documenta/img/directorio-direccion-espiritual-es.jpg",
@@ -19650,7 +19656,8 @@
       "en": "documenta/img/directorio-direccion-espiritual-en.jpg",
       "de": "documenta/img/directorio-direccion-espiritual-de.jpg",
       "uk": "documenta/img/directorio-direccion-espiritual-uk.jpg",
-      "ar": "documenta/img/directorio-direccion-espiritual-ar.jpg"
+      "ar": "documenta/img/directorio-direccion-espiritual-ar.jpg",
+      "pt": "documenta/img/directorio-direccion-espiritual-pt.jpg"
      },
      "toc": {
       "es": [
@@ -19806,6 +19813,28 @@
         "",
         "خاتمة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Fundamento e natureza teológica da direção espiritual"
+       ],
+       [
+        "",
+        "2. Modo de fazer direção espiritual"
+       ],
+       [
+        "",
+        "3. Objeto da direção espiritual"
+       ],
+       [
+        "",
+        "Conclusão"
+       ]
       ]
      },
      "excerpt": {
@@ -19815,7 +19844,8 @@
       "en": "It has always been the custom in the Church to grow in the shadow of the Apostles, of the Desert Fathers, of the saints, of spiritual men. In our time no less, the Church recommends the practice of spiritual direction.",
       "de": "Es war in der Kirche immer Brauch, im Schatten der Apostel, der Wüstenväter, der Heiligen, der geistlichen Menschen heranzuwachsen. Nicht weniger empfiehlt die Kirche in unserer Zeit die Übung der geistlichen Begleitung.",
       "uk": "У Церкві завжди був звичай зростати в тіні Апостолів, отців пустелі, святих, духовних мужів. Не менше і в наш час Церква рекомендує практику духовного проводу.",
-      "ar": "جرت العادة دائمًا في الكنيسة أن ينمو المرء في ظلّ الرسل وآباء البرّيّة والقدّيسين والرجال الروحيّين. وليست الكنيسة في زماننا أقلّ توصيةً بممارسة الإرشاد الروحيّ."
+      "ar": "جرت العادة دائمًا في الكنيسة أن ينمو المرء في ظلّ الرسل وآباء البرّيّة والقدّيسين والرجال الروحيّين. وليست الكنيسة في زماننا أقلّ توصيةً بممارسة الإرشاد الروحيّ.",
+      "pt": "Sempre foi costume na Igreja crescer à sombra dos Apóstolos, dos padres do deserto, dos santos, dos homens espirituais. Não menos no nosso tempo a Igreja recomenda a prática da direção espiritual."
      },
      "year": {
       "first": 2016,
@@ -32404,7 +32434,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "otros",
@@ -32415,7 +32446,8 @@
       "en": "instruction-provincial-councils",
       "de": "instruktion-provinzraete",
       "uk": "instruktsiia-provintsiini-rady",
-      "ar": "talimat-fi-al-majalis-al-iqlimiyya"
+      "ar": "talimat-fi-al-majalis-al-iqlimiyya",
+      "pt": "instrucao-conselhos-provinciais"
      },
      "title": {
       "es": "Instrucción sobre los Consejos Provinciales",
@@ -32424,7 +32456,8 @@
       "en": "Instruction on the Provincial Councils",
       "de": "Instruktion über die Provinzräte",
       "uk": "Інструкція про Провінційні ради",
-      "ar": "تعليمات في المجالس الإقليميّة"
+      "ar": "تعليمات في المجالس الإقليميّة",
+      "pt": "Instrução sobre os Conselhos Provinciais"
      },
      "subtitle": {
       "es": "",
@@ -32433,7 +32466,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-los-Consejos-Provinciales-ES.pdf",
@@ -32442,7 +32476,8 @@
       "en": "documenta/pdf/Instruction-on-the-Provincial-Councils-EN.pdf",
       "de": "documenta/pdf/Instruktion-ueber-die-Provinzraete-DE.pdf",
       "uk": "documenta/pdf/Instruktsiia-pro-provintsiini-rady-UK.pdf",
-      "ar": "documenta/pdf/Talimat-fi-al-majalis-al-iqlimiyya-AR.pdf"
+      "ar": "documenta/pdf/Talimat-fi-al-majalis-al-iqlimiyya-AR.pdf",
+      "pt": "documenta/pdf/Instrucao-sobre-os-Conselhos-Provinciais-PT.pdf"
      },
      "pages": {
       "es": 34,
@@ -32451,7 +32486,8 @@
       "en": 34,
       "de": 34,
       "uk": 32,
-      "ar": 26
+      "ar": 26,
+      "pt": 33
      },
      "cover": {
       "es": "documenta/img/instruccion-consejos-provinciales-es.jpg",
@@ -32460,7 +32496,8 @@
       "en": "documenta/img/instruccion-consejos-provinciales-en.jpg",
       "de": "documenta/img/instruccion-consejos-provinciales-de.jpg",
       "uk": "documenta/img/instruccion-consejos-provinciales-uk.jpg",
-      "ar": "documenta/img/instruccion-consejos-provinciales-ar.jpg"
+      "ar": "documenta/img/instruccion-consejos-provinciales-ar.jpg",
+      "pt": "documenta/img/instruccion-consejos-provinciales-pt.jpg"
      },
      "toc": {
       "es": [
@@ -32648,6 +32685,32 @@
         "",
         "ملحق: صعوبات خاصّة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. O conselho provincial no CIC"
+       ],
+       [
+        "",
+        "2. O conselho provincial nas constituições e diretórios das SSVM"
+       ],
+       [
+        "",
+        "3. As conselheiras provinciais"
+       ],
+       [
+        "",
+        "4. A reunião do conselho provincial"
+       ],
+       [
+        "",
+        "Apêndice: dificuldades particulares"
+       ]
       ]
      },
      "excerpt": {
@@ -32657,7 +32720,8 @@
       "en": "The exercise of government in religious life is a sacred office, because it is ordered principally and eminently to the sanctification of the religious who make up a community. It belongs in a particular way to the religious Superior, through the exercise of his government – with the collaboration of his subjects –, to ensure that religious life is lived according to the charism and the proper way of the institute in which the religious have given their lives for the sublime purpose of attaining the perfection of charity. For this reason the government of an institute has transcendent dimensions, since the vitality of the institute itself, whose main end is the sanctification of its members, depends to a great extent on the good, correct and effective exercise of government by the superiors.",
       "de": "Die Ausübung der Leitung im Ordensleben ist ein heiliges Amt, denn sie ist hauptsächlich und vorzüglich auf die Heiligung der Ordensleute hingeordnet, die eine Gemeinschaft bilden. In besonderer Weise kommt es dem Ordensoberen zu, durch die Ausübung seiner Leitung – unter Mitwirkung seiner Untergebenen – zu gewährleisten, dass das Ordensleben gemäß dem Charisma und der eigenen Art des Instituts gelebt wird, in dem die Ordensleute ihr Leben hingegeben haben mit dem erhabenen Ziel, die Vollkommenheit der Liebe zu erlangen. Deshalb hat die Leitung eines Instituts transzendente Dimensionen, denn von der guten, richtigen und wirksamen Ausübung der Leitung durch die Oberen hängt in hohem Maß die Lebenskraft des Instituts selbst ab, dessen Hauptzweck die Heiligung seiner Mitglieder ist.",
       "uk": "Здійснення управління в чернечому житті — священний уряд, бо воно спрямоване головним чином і передусім на освячення ченців, які складають спільноту. Саме чернечому Настоятелеві особливим чином належить через здійснення свого управління — за співпраці своїх підлеглих — забезпечувати, щоб чернечим життям жили згідно з харизмою і власним способом інституту, в якому ченці віддали своє життя з високою метою досягти досконалості любові. Тому управління інститутом має трансцендентні виміри, бо від доброго, правильного і дієвого здійснення управління настоятелями значною мірою залежить життєвість самого інституту, головна мета якого — освячення його членів.",
-      "ar": "ممارسة الحكم في الحياة الرهبانيّة وظيفة مقدّسة، لأنّها تتوجّه في الدرجة الأولى وبامتياز إلى تقديس الرهبان الذين تتألّف منهم الجماعة. وإلى الرئيس الرهبانيّ يعود على نحو خاصّ، بممارسة حكمه، وبمعاونة مرؤوسيه، أن يضمن أن تُعاش الحياة الرهبانيّة وفق الموهبة والنمط الخاصّ بالمعهد الذي بذل فيه الرهبان حياتهم لغاية سامية هي بلوغ كمال المحبّة. لذلك كان لحكم المعهد أبعاد خطيرة الشأن، إذ على حسن تنفيذ الرؤساء للحكم وصحّته وفاعليّته تتوقّف، إلى حدّ كبير، حيويّة المعهد نفسه، وغايته الرئيسيّة تقديس أعضائه."
+      "ar": "ممارسة الحكم في الحياة الرهبانيّة وظيفة مقدّسة، لأنّها تتوجّه في الدرجة الأولى وبامتياز إلى تقديس الرهبان الذين تتألّف منهم الجماعة. وإلى الرئيس الرهبانيّ يعود على نحو خاصّ، بممارسة حكمه، وبمعاونة مرؤوسيه، أن يضمن أن تُعاش الحياة الرهبانيّة وفق الموهبة والنمط الخاصّ بالمعهد الذي بذل فيه الرهبان حياتهم لغاية سامية هي بلوغ كمال المحبّة. لذلك كان لحكم المعهد أبعاد خطيرة الشأن، إذ على حسن تنفيذ الرؤساء للحكم وصحّته وفاعليّته تتوقّف، إلى حدّ كبير، حيويّة المعهد نفسه، وغايته الرئيسيّة تقديس أعضائه.",
+      "pt": "O exercício do governo na vida religiosa é um ofício sagrado, já que se dirige principal e eminentemente à santificação dos religiosos que compõem uma comunidade. É ao Superior religioso que compete, de maneira particular, mediante o exercício do seu governo – contando com a colaboração dos seus súditos –, garantir que se viva a vida religiosa de acordo com o carisma e a modalidade própria do instituto no qual os religiosos entregaram as suas vidas com o sublime fim de alcançar a perfeição da caridade. É por isso que o governo de um instituto tem dimensões transcendentes, já que de uma boa, correta e eficaz execução do governo por parte dos superiores depende em grande medida a vitalidade do próprio instituto, cujo fim principal é a santificação dos seus membros."
      },
      "year": {
       "first": 2016,
