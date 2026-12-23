@@ -5792,7 +5792,8 @@
       "fr": "Saint Jean-Paul II",
       "en": "Saint John Paul II",
       "de": "Heiliger Johannes Paul II.",
-      "uk": "Святий Іван Павло II"
+      "uk": "Святий Іван Павло II",
+      "ar": "القدّيس يوحنّا بولس الثاني"
      },
      "orig": "es",
      "slug": {
@@ -5801,7 +5802,8 @@
       "es": "catequesis-sobre-la-vida-consagrada",
       "fr": "catecheses-sur-la-vie-consacree",
       "en": "catecheses-on-the-consecrated-life",
-      "uk": "katekhyzy-pro-bohoposviachene-zhyttia"
+      "uk": "katekhyzy-pro-bohoposviachene-zhyttia",
+      "ar": "taalim-fi-al-hayat-al-mukarrasa"
      },
      "title": {
       "it": "Catechesi sulla vita consacrata",
@@ -5809,7 +5811,8 @@
       "es": "Catequesis sobre la vida consagrada",
       "fr": "Catéchèses sur la vie consacrée",
       "en": "Catecheses on the Consecrated Life",
-      "uk": "Катехизи про богопосвячене життя"
+      "uk": "Катехизи про богопосвячене життя",
+      "ar": "تعاليم في الحياة المكرّسة"
      },
      "subtitle": {
       "it": "Settembre 1994 – marzo 1995, con le omelie e gli Angelus del Sinodo dei Vescovi. Edizione e presentazione di María Vergine dei Tramonti Simmermacher, SSVM",
@@ -5817,7 +5820,8 @@
       "es": "Septiembre de 1994 – marzo de 1995, con las homilías y los Angelus del Sínodo de los Obispos. Edición y presentación de María Vergine dei Tramonti Simmermacher, SSVM",
       "fr": "Septembre 1994 – mars 1995, avec les homélies et les Angélus du Synode des évêques. Édition et présentation de María Vergine dei Tramonti Simmermacher, SSVM",
       "en": "September 1994 – March 1995, with the homilies and Angelus addresses of the Synod of Bishops. Edited and introduced by María Vergine dei Tramonti Simmermacher, SSVM",
-      "uk": "Вересень 1994 – березень 1995, з проповідями і молитвами «Angelus» Синоду єпископів. Видання і передмова: María Vergine dei Tramonti Simmermacher, SSVM"
+      "uk": "Вересень 1994 – березень 1995, з проповідями і молитвами «Angelus» Синоду єпископів. Видання і передмова: María Vergine dei Tramonti Simmermacher, SSVM",
+      "ar": "أيلول/سبتمبر 1994 – آذار/مارس 1995، مع عظات سينودس الأساقفة وصلوات التبشير الملائكيّ فيه. إعداد وتقديم: María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
       "it": "opuscula/pdf/Catechesi-sulla-vita-consacrata-IT.pdf",
@@ -5825,7 +5829,8 @@
       "es": "opuscula/pdf/Catequesis-sobre-la-vida-consagrada-ES.pdf",
       "fr": "opuscula/pdf/Catecheses-sur-la-vie-consacree-FR.pdf",
       "en": "opuscula/pdf/Catecheses-on-the-Consecrated-Life-EN.pdf",
-      "uk": "opuscula/pdf/Katekhyzy-pro-bohoposviachene-zhyttia-UK.pdf"
+      "uk": "opuscula/pdf/Katekhyzy-pro-bohoposviachene-zhyttia-UK.pdf",
+      "ar": "opuscula/pdf/Taalim-fi-al-hayat-al-mukarrasa-AR.pdf"
      },
      "pages": {
       "it": "125",
@@ -5833,7 +5838,8 @@
       "es": "129",
       "fr": "127",
       "en": "127",
-      "uk": "122"
+      "uk": "122",
+      "ar": "92"
      },
      "cover": {
       "it": "opuscula/img/x-it.jpg",
@@ -5841,7 +5847,8 @@
       "es": "opuscula/img/x-es.jpg",
       "fr": "opuscula/img/x-fr.jpg",
       "en": "opuscula/img/x-en.jpg",
-      "uk": "opuscula/img/x-uk.jpg"
+      "uk": "opuscula/img/x-uk.jpg",
+      "ar": "opuscula/img/x-ar.jpg"
      },
      "toc": {
       "it": [
@@ -6479,6 +6486,112 @@
         "Angelus",
         "Наприкінці Синоду єпископів, присвяченого богопосвяченому життю"
        ]
+      ],
+      "ar": [
+       [
+        "التعليم 1",
+        "الحياة المكرّسة في الكنيسة"
+       ],
+       [
+        "التعليم 2",
+        "أشكال الحياة المكرّسة: تطوّر الحياة المكرّسة واتّجاهاتها في الأزمنة الأخيرة"
+       ],
+       [
+        "التعليم 3",
+        "إرادة المسيح المؤسِّسة"
+       ],
+       [
+        "التعليم 4",
+        "تشجيع الدعوات إلى الحياة المكرّسة"
+       ],
+       [
+        "التعليم 5",
+        "القيمة الجوهريّة للحياة المكرّسة: النذور"
+       ],
+       [
+        "التعليم 6",
+        "طريق الكمال: طريق المشورات الإنجيليّة، حالة الكمال أو كمال المحبّة"
+       ],
+       [
+        "التعليم 7",
+        "العفّة المكرّسة: عطيّة البتوليّة والعزوبة"
+       ],
+       [
+        "التعليم 8",
+        "المسيح العريس: العفّة المكرّسة في الاتّحاد العرسيّ بين المسيح والكنيسة"
+       ],
+       [
+        "التعليم 9",
+        "نذر الفقر: الفقر الإنجيليّ، شرط جوهريّ للحياة المكرّسة"
+       ],
+       [
+        "التعليم 10",
+        "الطاعة الإنجيليّة في الحياة المكرّسة"
+       ],
+       [
+        "التعليم 11",
+        "الحياة المشتركة على ضوء الإنجيل"
+       ],
+       [
+        "التعليم 12",
+        "الحياة التأمّليّة: التزام الصلاة في الحياة المكرّسة"
+       ],
+       [
+        "التعليم 13",
+        "الحياة الرسوليّة: الحياة المكرّسة في خدمة الكنيسة"
+       ],
+       [
+        "التعليم 14",
+        "الحياة المكرّسة علامة وشهادة لملكوت المسيح"
+       ],
+       [
+        "التعليم 15",
+        "الرهبان الكهنة"
+       ],
+       [
+        "التعليم 16",
+        "الحياة المكرّسة عند الإخوة غير الكهنة"
+       ],
+       [
+        "التعليم 17",
+        "الحياة المكرّسة عند النساء"
+       ],
+       [
+        "التعليم 18",
+        "تأثير الروح القدس في الحياة المكرّسة"
+       ],
+       [
+        "التعليم 19",
+        "مريم العذراء الكلّيّة القداسة والحياة المكرّسة"
+       ],
+       [
+        "عظة",
+        "الافتتاح الاحتفاليّ للجمعيّة العامّة العاديّة التاسعة لسينودس الأساقفة"
+       ],
+       [
+        "التبشير الملائكيّ",
+        "بعد القدّاس الإلهيّ في افتتاح سينودس الأساقفة"
+       ],
+       [
+        "عظة",
+        "تطويب خمسة رهبان وراهبات في أثناء سينودس الأساقفة"
+       ],
+       [
+        "التبشير الملائكيّ",
+        "بعد قدّاس تطويب خمسة رهبان وراهبات، في أثناء سينودس الأساقفة"
+       ],
+       [
+        "التبشير الملائكيّ",
+        "في اليوم الإرساليّ العالميّ، في أثناء سينودس الأساقفة"
+       ],
+       [
+        "عظة",
+        "القدّاس الاحتفاليّ المشترك في ختام الجمعيّة العامّة العاديّة التاسعة لسينودس الأساقفة"
+       ],
+       [
+        "التبشير الملائكيّ",
+        "في ختام سينودس الأساقفة المخصّص للحياة المكرّسة"
+       ]
       ]
      },
      "excerpt": {
@@ -6487,7 +6600,8 @@
       "es": "La Asamblea General Ordinaria del Sínodo de los Obispos, reunida en Roma en el mes de octubre de 1994 y presidida por el Santo Padre Juan Pablo II para reflexionar sobre el tema “La vida consagrada y su misión en la Iglesia y en el mundo”, tuvo como precioso fruto la Exhortación apostólica post-sinodal Vita consecrata (VC). En ocasión del 25 aniversario de publicación de este extraordinario documento, presentamos aquí en español, otros valiosos textos en materia doctrinal sobre la vida consagrada, los cuales constituyen una de las fuentes principales de la Exhortación: sus Catequesis sobre la vida consagrada.",
       "fr": "L’Assemblée générale ordinaire du Synode des évêques, réunie à Rome au mois d’octobre 1994 et présidée par le Saint-Père Jean-Paul II pour réfléchir sur le thème « La vie consacrée et sa mission dans l’Église et dans le monde », eut pour fruit précieux l’exhortation apostolique post-synodale Vita consecrata (VC). À l’occasion du 25ᵉ anniversaire de la publication de ce document extraordinaire, nous présentons ici d’autres textes doctrinaux précieux sur la vie consacrée, qui constituent l’une des sources principales de l’Exhortation : ses Catéchèses sur la vie consacrée.",
       "en": "The Ordinary General Assembly of the Synod of Bishops, which met in Rome in October 1994 under the presidency of the Holy Father John Paul II to reflect on the theme “The consecrated life and its mission in the Church and in the world”, bore precious fruit in the Post-Synodal Apostolic Exhortation Vita consecrata (VC). On the occasion of the 25th anniversary of the publication of this extraordinary document, we present here other valuable doctrinal texts on the consecrated life, which are one of the principal sources of the Exhortation: his Catecheses on the consecrated life.",
-      "uk": "Звичайна Генеральна асамблея Синоду єпископів, що зібралася в Римі в жовтні 1994 року під головуванням Святішого Отця Івана Павла II, щоб роздумувати над темою «Богопосвячене життя та його місія в Церкві і у світі», принесла дорогоцінний плід — посинодальний апостольський адгортацій Vita consecrata (VC). З нагоди 25-ї річниці публікації цього надзвичайного документа ми подаємо тут інші цінні доктринальні тексти про богопосвячене життя, що становлять одне з головних джерел Адгортації: його Катехизи про богопосвячене…"
+      "uk": "Звичайна Генеральна асамблея Синоду єпископів, що зібралася в Римі в жовтні 1994 року під головуванням Святішого Отця Івана Павла II, щоб роздумувати над темою «Богопосвячене життя та його місія в Церкві і у світі», принесла дорогоцінний плід — посинодальний апостольський адгортацій Vita consecrata (VC). З нагоди 25-ї річниці публікації цього надзвичайного документа ми подаємо тут інші цінні доктринальні тексти про богопосвячене життя, що становлять одне з головних джерел Адгортації: його Катехизи про богопосвячене…",
+      "ar": "الجمعيّة العامّة العاديّة لسينودس الأساقفة، التي انعقدت في روما في شهر تشرين الأوّل/أكتوبر 1994 برئاسة الأب الأقدس يوحنّا بولس الثاني للتأمّل في موضوع «الحياة المكرّسة ورسالتها في الكنيسة وفي العالم»، كان من ثمارها الثمينة الإرشاد الرسوليّ ما بعد السينودس Vita consecrata (VC). وبمناسبة الذكرى الخامسة والعشرين لصدور هذه الوثيقة الفريدة، نقدّم هنا نصوصًا قيّمة أخرى في تعليم الحياة المكرّسة، هي من أهمّ مصادر الإرشاد: تعاليمه في الحياة…"
      },
      "about": {},
      "motto": {},
@@ -6501,7 +6615,8 @@
       "es": "Primera edición: 2021. Textos de Juan Pablo II © Libreria Editrice Vaticana; originales y traducciones oficiales en www.vatican.va. Las homilías del 2 y del 29 de octubre de 1994, sin versión española oficial, se tradujeron del italiano para esta edición.",
       "fr": "Première édition du recueil (en espagnol) : 2021. Textes de Jean-Paul II © Libreria Editrice Vaticana ; originaux sur www.vatican.va. Les catéchèses, homélies et Angélus ont été traduits de l’italien pour cette édition, la présentation de l’espagnol.",
       "en": "First edition of the collection (in Spanish): 2021. Texts of John Paul II © Libreria Editrice Vaticana; originals at www.vatican.va. The catecheses, homilies and Angelus addresses were translated from the Italian for this edition, the introduction from the Spanish.",
-      "uk": "Перше видання збірки (іспанською мовою): 2021. Тексти Івана Павла II © Libreria Editrice Vaticana; оригінали на www.vatican.va. Для цього видання їх перекладено з італійського оригіналу."
+      "uk": "Перше видання збірки (іспанською мовою): 2021. Тексти Івана Павла II © Libreria Editrice Vaticana; оригінали на www.vatican.va. Для цього видання їх перекладено з італійського оригіналу.",
+      "ar": "الطبعة الأولى للمجموعة (بالإسبانيّة): 2021. نصوص يوحنّا بولس الثاني © <bdi>Libreria Editrice Vaticana</bdi>؛ الأصول في <bdi>www.vatican.va</bdi>. تُرجمت لهذه الطبعة عن الأصل الإيطاليّ."
      },
      "leaves": {
       "it": {
@@ -6527,6 +6642,10 @@
       "uk": {
        "dir": "opuscula/hojas/catecheses-sur-la-vie-consacree/uk",
        "n": 120
+      },
+      "ar": {
+       "dir": "opuscula/hojas/catecheses-sur-la-vie-consacree/ar",
+       "n": 90
       }
      }
     },
