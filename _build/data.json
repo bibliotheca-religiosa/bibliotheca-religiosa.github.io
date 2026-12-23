@@ -17390,7 +17390,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -17401,7 +17402,8 @@
       "en": "directory-announcing-word",
       "de": "direktorium-verkuendigung-wort",
       "uk": "dyrektorii-proholoshennia-slova",
-      "ar": "dalil-ilan-kalimat-allah"
+      "ar": "dalil-ilan-kalimat-allah",
+      "pt": "diretorio-anuncio-palavra"
      },
      "title": {
       "es": "Directorio de Anuncio de la Palabra de Dios",
@@ -17410,7 +17412,8 @@
       "en": "Directory of the Announcing of the Word of God",
       "de": "Direktorium der Verkündigung des Wortes Gottes",
       "uk": "Директорій проголошення Божого Слова",
-      "ar": "دليل إعلان كلمة الله"
+      "ar": "دليل إعلان كلمة الله",
+      "pt": "Diretório de Anúncio da Palavra de Deus"
      },
      "subtitle": {
       "es": "",
@@ -17419,7 +17422,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
@@ -17428,7 +17432,8 @@
       "en": "documenta/pdf/Directory-of-the-Announcing-of-the-Word-of-God-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Verkuendigung-des-Wortes-Gottes-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-proholoshennia-Slova-Bozhoho-UK.pdf",
-      "ar": "documenta/pdf/Dalil-ilan-kalimat-Allah-AR.pdf"
+      "ar": "documenta/pdf/Dalil-ilan-kalimat-Allah-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Anuncio-da-Palavra-de-Deus-PT.pdf"
      },
      "pages": {
       "es": 48,
@@ -17437,7 +17442,8 @@
       "en": 48,
       "de": 51,
       "uk": 47,
-      "ar": 38
+      "ar": 38,
+      "pt": 47
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
@@ -17446,7 +17452,8 @@
       "en": "documenta/img/directorio-anuncio-palabra-en.jpg",
       "de": "documenta/img/directorio-anuncio-palabra-de.jpg",
       "uk": "documenta/img/directorio-anuncio-palabra-uk.jpg",
-      "ar": "documenta/img/directorio-anuncio-palabra-ar.jpg"
+      "ar": "documenta/img/directorio-anuncio-palabra-ar.jpg",
+      "pt": "documenta/img/directorio-anuncio-palabra-pt.jpg"
      },
      "toc": {
       "es": [
@@ -17970,6 +17977,84 @@
         "",
         "9. الأزمنة والوسائل"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. A pregação cristã"
+       ],
+       [
+        "",
+        "2. A palavra de deus"
+       ],
+       [
+        "",
+        "A verdade da sagrada escritura"
+       ],
+       [
+        "",
+        "A autoridade da sagrada escritura"
+       ],
+       [
+        "",
+        "A utilidade da sagrada escritura"
+       ],
+       [
+        "",
+        "Ilumina o entendimento"
+       ],
+       [
+        "",
+        "Inflama o coração"
+       ],
+       [
+        "",
+        "Dá vigor à alma"
+       ],
+       [
+        "",
+        "3. Os fins do anúncio"
+       ],
+       [
+        "",
+        "4. Valor do anúncio"
+       ],
+       [
+        "",
+        "5. Matéria do anúncio"
+       ],
+       [
+        "",
+        "6. Quem anuncia"
+       ],
+       [
+        "",
+        "São gregório magno"
+       ],
+       [
+        "",
+        "São luís maria grignion de montfort"
+       ],
+       [
+        "",
+        "Santo antônio maria claret"
+       ],
+       [
+        "",
+        "São pio x"
+       ],
+       [
+        "",
+        "7. Características do anúncio"
+       ],
+       [
+        "",
+        "8. Obstáculos ao anúncio"
+       ],
+       [
+        "",
+        "9. Tempos e meios"
+       ]
       ]
      },
      "excerpt": {
@@ -17979,7 +18064,8 @@
       "en": "Benedict XV, in the encyclical Humani Generis Redemptionem, sets forth four fundamental ideas on which the genuine concept of sacred preaching rests:",
       "de": "Benedikt XV. legt in der Enzyklika Humani Generis Redemptionem vier grundlegende Gedanken dar, auf denen der echte Begriff der heiligen Predigt beruht:",
       "uk": "Бенедикт XV в енцикліці Humani Generis Redemptionem викладає чотири основні думки, на яких спирається справжнє поняття священної проповіді:",
-      "ar": "بندكتس الخامس عشر في الرسالة العامّة Humani Generis Redemptionem، 15/06/1917. يعرض أربع أفكار أساسيّة، يقوم عليها المفهوم الأصيل للوعظ المقدّس:"
+      "ar": "بندكتس الخامس عشر في الرسالة العامّة Humani Generis Redemptionem، 15/06/1917. يعرض أربع أفكار أساسيّة، يقوم عليها المفهوم الأصيل للوعظ المقدّس:",
+      "pt": "Bento XV, na encíclica Humani Generis Redemptionem, expõe quatro ideias fundamentais, sobre as quais repousa o conceito genuíno da pregação sagrada:"
      },
      "year": {
       "first": 2015,
