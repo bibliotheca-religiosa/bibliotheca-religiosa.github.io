@@ -32522,7 +32522,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "cartas",
@@ -32532,7 +32533,8 @@
       "fr": "lettres-circulaires-corredentora",
       "en": "circular-letters-corredentora",
       "de": "rundschreiben-corredentora",
-      "uk": "tsyrkuliarni-lysty-corredentora"
+      "uk": "tsyrkuliarni-lysty-corredentora",
+      "ar": "al-rasail-al-tamimiyya-corredentora"
      },
      "title": {
       "es": "Cartas circulares de la M. María Corredentora",
@@ -32540,7 +32542,8 @@
       "fr": "Lettres circulaires de la M. María Corredentora",
       "en": "Circular Letters of M. María Corredentora",
       "de": "Rundschreiben der M. María Corredentora",
-      "uk": "Циркулярні листи М. María Corredentora"
+      "uk": "Циркулярні листи М. María Corredentora",
+      "ar": "الرسائل التعميميّة للأمّ María Corredentora"
      },
      "subtitle": {
       "es": "Superiora General · 2016–2019",
@@ -32548,7 +32551,8 @@
       "fr": "Supérieure générale · 2016–2019",
       "en": "Superior General · 2016–2019",
       "de": "Generaloberin · 2016–2019",
-      "uk": "Генеральна Настоятелька · 2016–2019"
+      "uk": "Генеральна Настоятелька · 2016–2019",
+      "ar": "الرئيسة العامّة · 2016–2019"
      },
      "pdf": {
       "es": "documenta/pdf/Cartas-circulares-M-Maria-Corredentora-2016-2019-ES.pdf",
@@ -32556,7 +32560,8 @@
       "fr": "documenta/pdf/Lettres-circulaires-M-Maria-Corredentora-2016-2019-FR.pdf",
       "en": "documenta/pdf/Circular-Letters-M-Maria-Corredentora-2016-2019-EN.pdf",
       "de": "documenta/pdf/Rundschreiben-M-Maria-Corredentora-2016-2019-DE.pdf",
-      "uk": "documenta/pdf/Tsyrkuliarni-lysty-M-Maria-Corredentora-2016-2019-UK.pdf"
+      "uk": "documenta/pdf/Tsyrkuliarni-lysty-M-Maria-Corredentora-2016-2019-UK.pdf",
+      "ar": "documenta/pdf/Al-rasail-al-tamimiyya-M-Maria-Corredentora-2016-2019-AR.pdf"
      },
      "pages": {
       "es": 190,
@@ -32564,7 +32569,8 @@
       "fr": 191,
       "en": 187,
       "de": 199,
-      "uk": 183
+      "uk": 183,
+      "ar": 144
      },
      "cover": {
       "es": "documenta/img/cartas-circulares-corredentora-es.jpg",
@@ -32572,7 +32578,8 @@
       "fr": "documenta/img/cartas-circulares-corredentora-fr.jpg",
       "en": "documenta/img/cartas-circulares-corredentora-en.jpg",
       "de": "documenta/img/cartas-circulares-corredentora-de.jpg",
-      "uk": "documenta/img/cartas-circulares-corredentora-uk.jpg"
+      "uk": "documenta/img/cartas-circulares-corredentora-uk.jpg",
+      "ar": "documenta/img/cartas-circulares-corredentora-ar.jpg"
      },
      "toc": {
       "es": [
@@ -32690,6 +32697,24 @@
         "",
         "2019"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "2016"
+       ],
+       [
+        "",
+        "2017"
+       ],
+       [
+        "",
+        "2018"
+       ],
+       [
+        "",
+        "2019"
+       ]
       ]
      },
      "excerpt": {
@@ -32698,7 +32723,8 @@
       "fr": "Durant la célébration du IVe Chapitre général, nous avons étudié et approuvé avec les Mères capitulaires une belle proposition : la consécration de notre Famille religieuse au Sacré-Cœur de Jésus.",
       "en": "During the celebration of the IV General Chapter, together with the Chapter Mothers we studied and approved a beautiful proposal: the consecration of our Religious Family to the Sacred Heart of Jesus.",
       "de": "während der Feier des IV. Generalkapitels haben wir mit den Kapitelmüttern einen schönen Vorschlag beraten und angenommen: die Weihe unserer Ordensfamilie an das Heiligste Herz Jesu.",
-      "uk": "Під час звершення IV Генеральної Капітули ми разом з Матерями капітули розглянули і прийняли гарну пропозицію: посвяту нашої Чернечої родини Пресвятому Серцю Ісуса."
+      "uk": "Під час звершення IV Генеральної Капітули ми разом з Матерями капітули розглянули і прийняли гарну пропозицію: посвяту нашої Чернечої родини Пресвятому Серцю Ісуса.",
+      "ar": "في أثناء الاحتفال بالمجمع العامّ الرابع تداولنا مع الأمّهات المجمعيّات في اقتراح جميل وقبلناه: تكريس عائلتنا الرهبانيّة لقلب يسوع الأقدس."
      },
      "year": {
       "first": "2016-2019",
