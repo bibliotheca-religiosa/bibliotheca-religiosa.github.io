@@ -18081,7 +18081,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -18092,7 +18093,8 @@
       "en": "directory-aspirancy",
       "de": "direktorium-aspirantat",
       "uk": "dyrektorii-aspirantatu",
-      "ar": "dalil-bayt-al-mutatalliat"
+      "ar": "dalil-bayt-al-mutatalliat",
+      "pt": "diretorio-aspirantado"
      },
      "title": {
       "es": "Directorio de Aspirantado",
@@ -18101,7 +18103,8 @@
       "en": "Directory of the Aspirancy",
       "de": "Direktorium des Aspirantats",
       "uk": "Директорій Аспірантату",
-      "ar": "دليل بيت المتطلّعات"
+      "ar": "دليل بيت المتطلّعات",
+      "pt": "Diretório do Aspirantado"
      },
      "subtitle": {
       "es": "",
@@ -18110,7 +18113,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Aspirantado-ES.pdf",
@@ -18119,7 +18123,8 @@
       "en": "documenta/pdf/Directory-of-the-Aspirancy-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-Aspirantats-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-aspirantatu-UK.pdf",
-      "ar": "documenta/pdf/Dalil-bayt-al-mutatalliat-AR.pdf"
+      "ar": "documenta/pdf/Dalil-bayt-al-mutatalliat-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-do-Aspirantado-PT.pdf"
      },
      "pages": {
       "es": 65,
@@ -18128,7 +18133,8 @@
       "en": 64,
       "de": 70,
       "uk": 64,
-      "ar": 50
+      "ar": 50,
+      "pt": 64
      },
      "cover": {
       "es": "documenta/img/directorio-aspirantado-es.jpg",
@@ -18137,7 +18143,8 @@
       "en": "documenta/img/directorio-aspirantado-en.jpg",
       "de": "documenta/img/directorio-aspirantado-de.jpg",
       "uk": "documenta/img/directorio-aspirantado-uk.jpg",
-      "ar": "documenta/img/directorio-aspirantado-ar.jpg"
+      "ar": "documenta/img/directorio-aspirantado-ar.jpg",
+      "pt": "documenta/img/directorio-aspirantado-pt.jpg"
      },
      "toc": {
       "es": [
@@ -18845,6 +18852,108 @@
         "",
         "6. بعض مبادئ الطريقة الوقائيّة النافعة للمنشّئات والمعاوِنات"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Necessidade e natureza do aspirantado"
+       ],
+       [
+        "",
+        "A formação no aspirantado"
+       ],
+       [
+        "",
+        "1. Vida espiritual e litúrgica"
+       ],
+       [
+        "",
+        "2. Formação na virtude"
+       ],
+       [
+        "",
+        "Os meios"
+       ],
+       [
+        "",
+        "O colégio"
+       ],
+       [
+        "",
+        "Outras atividades intelectuais e culturais"
+       ],
+       [
+        "",
+        "A música"
+       ],
+       [
+        "",
+        "O teatro"
+       ],
+       [
+        "",
+        "Consequência do descuido da formação da"
+       ],
+       [
+        "",
+        "Vontade"
+       ],
+       [
+        "",
+        "Os meios"
+       ],
+       [
+        "",
+        "Algumas virtudes para destacar"
+       ],
+       [
+        "",
+        "3. Vida comunitária"
+       ],
+       [
+        "",
+        "4. O apostolado"
+       ],
+       [
+        "",
+        "A comunidade do aspirantado"
+       ],
+       [
+        "",
+        "1. Os formadores"
+       ],
+       [
+        "",
+        "Ofícios da superiora"
+       ],
+       [
+        "",
+        "2. As bedéis"
+       ],
+       [
+        "",
+        "Alguns ofícios das bedéis"
+       ],
+       [
+        "",
+        "3. O conselheiro espiritual"
+       ],
+       [
+        "",
+        "4. O diretor espiritual"
+       ],
+       [
+        "",
+        "5. As aspirantes"
+       ],
+       [
+        "",
+        "6. Alguns princípios do método"
+       ],
+       [
+        "",
+        "Preventivo úteis para as formadoras e colaboradoras"
+       ]
       ]
      },
      "excerpt": {
@@ -18854,7 +18963,8 @@
       "en": "The Church has always watched over vocations. She has prayed for them, fostered them, and helped to discern and strengthen them.",
       "de": "Die Kirche hat stets über die Berufungen gewacht. Sie hat um sie gebetet, sie gefördert und geholfen, sie zu unterscheiden und zu stärken.",
       "uk": "Церква завжди пильнувала за покликаннями. Вона молилася, просячи їх, підтримувала їх і допомагала їх розпізнавати і зміцнювати.",
-      "ar": "لقد سهرت الكنيسة دائمًا على الدعوات. صلّت طالبةً إيّاها، وشجّعتها وساعدت على تمييزها وتقويتها."
+      "ar": "لقد سهرت الكنيسة دائمًا على الدعوات. صلّت طالبةً إيّاها، وشجّعتها وساعدت على تمييزها وتقويتها.",
+      "pt": "A Igreja sempre zelou pelas vocações. Rezou pedindo-as, fomentou-as e ajudou a discerni-las e a fortalecê-las."
      },
      "year": {
       "first": 2016,
