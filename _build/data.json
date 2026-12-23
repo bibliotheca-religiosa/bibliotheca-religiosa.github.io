@@ -19503,7 +19503,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -19512,42 +19513,48 @@
       "it": "direttorio-parrocchie",
       "fr": "directoire-paroisses",
       "en": "directory-parishes",
-      "de": "direktorium-pfarreien"
+      "de": "direktorium-pfarreien",
+      "uk": "dyrektorii-parafii"
      },
      "title": {
       "es": "Directorio de Parroquias",
       "it": "Direttorio delle Parrocchie",
       "fr": "Directoire des Paroisses",
       "en": "Directory of Parishes",
-      "de": "Direktorium der Pfarreien"
+      "de": "Direktorium der Pfarreien",
+      "uk": "Директорій парафій"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Parrocchie-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Paroisses-FR.pdf",
       "en": "documenta/pdf/Directory-of-Parishes-EN.pdf",
-      "de": "documenta/pdf/Direktorium-der-Pfarreien-DE.pdf"
+      "de": "documenta/pdf/Direktorium-der-Pfarreien-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-parafii-UK.pdf"
      },
      "pages": {
       "es": 55,
       "it": 53,
       "fr": 55,
       "en": 53,
-      "de": 58
+      "de": 58,
+      "uk": 54
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
       "it": "documenta/img/directorio-parroquias-it.jpg",
       "fr": "documenta/img/directorio-parroquias-fr.jpg",
       "en": "documenta/img/directorio-parroquias-en.jpg",
-      "de": "documenta/img/directorio-parroquias-de.jpg"
+      "de": "documenta/img/directorio-parroquias-de.jpg",
+      "uk": "documenta/img/directorio-parroquias-uk.jpg"
      },
      "toc": {
       "es": [
@@ -20191,6 +20198,132 @@
         "",
         "Anhang 2. möglicher leitfaden für die arbeit der SSVM in einer pfarrei"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Чернече життя в парафії"
+       ],
+       [
+        "",
+        "A. управління"
+       ],
+       [
+        "",
+        "B. підлеглі"
+       ],
+       [
+        "",
+        "Будувати спільноту"
+       ],
+       [
+        "",
+        "2. Душпастирське життя"
+       ],
+       [
+        "",
+        "Уся парафіяльна праця має бути пройнята чернечим духом"
+       ],
+       [
+        "",
+        "Вона має випливати з єдності з богом і вести до неї"
+       ],
+       [
+        "",
+        "Вона має здійснюватися в єдності з церквою"
+       ],
+       [
+        "",
+        "Душпастирська практика"
+       ],
+       [
+        "",
+        "3. Довірені нам душі"
+       ],
+       [
+        "",
+        "Дитина"
+       ],
+       [
+        "",
+        "Молода людина"
+       ],
+       [
+        "",
+        "Дорослі"
+       ],
+       [
+        "",
+        "Старші люди"
+       ],
+       [
+        "",
+        "Покликання до богопосвяченого життя"
+       ],
+       [
+        "",
+        "Подружжя"
+       ],
+       [
+        "",
+        "Багаті і бідні"
+       ],
+       [
+        "",
+        "Освічені і неосвічені"
+       ],
+       [
+        "",
+        "Фахівці"
+       ],
+       [
+        "",
+        "Працівники загалом"
+       ],
+       [
+        "",
+        "В’язні"
+       ],
+       [
+        "",
+        "Хворі"
+       ],
+       [
+        "",
+        "Грішники"
+       ],
+       [
+        "",
+        "Невинні"
+       ],
+       [
+        "",
+        "Завершення"
+       ],
+       [
+        "",
+        "Додаток 1. чернеча парафія"
+       ],
+       [
+        "",
+        "Порозуміння між єпископами і настоятелями в організації апостольства ченців"
+       ],
+       [
+        "",
+        "Співпраця в апостольській дії під проводом єпископа (ккп, кан. 680)"
+       ],
+       [
+        "",
+        "Доручення діл і надання урядів (ккп, кан. 681 і 682)"
+       ],
+       [
+        "",
+        "Додаток 2. можливий орієнтир щодо праці SSVM у парафії"
+       ]
       ]
      },
      "excerpt": {
@@ -20198,7 +20331,8 @@
       "it": "Al numero 173 delle Costituzioni si legge: “Rispondendo alle richieste dei Vescovi, si potrà accettare l’aiuto nelle parrocchie, preferibilmente in zone missionarie o più bisognose”.",
       "fr": "Au numéro 173 des Constitutions, on lit : « Pour répondre aux demandes des Évêques, on pourra accepter l’aide dans des paroisses, de préférence dans des zones missionnaires ou plus nécessiteuses ».",
       "en": "Number 173 of the Constitutions reads: “In response to the requests of Bishops, help in parishes may be accepted, preferably in missionary areas or those in greater need.”",
-      "de": "In Nummer 173 der Konstitutionen heißt es: „Auf Bitten der Bischöfe kann die Hilfe in Pfarreien angenommen werden, vorzugsweise in Missionsgebieten oder in bedürftigeren Gebieten.“"
+      "de": "In Nummer 173 der Konstitutionen heißt es: „Auf Bitten der Bischöfe kann die Hilfe in Pfarreien angenommen werden, vorzugsweise in Missionsgebieten oder in bedürftigeren Gebieten.“",
+      "uk": "У числі 173 Конституцій читаємо: «Відповідаючи на прохання Єпископів, можна приймати допомогу в парафіях, переважно в місіонерських або найбільш нужденних районах»."
      },
      "year": {
       "first": 2016,
