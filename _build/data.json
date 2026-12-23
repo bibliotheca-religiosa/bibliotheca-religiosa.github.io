@@ -16222,7 +16222,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -16231,42 +16232,48 @@
       "it": "direttorio-collegi",
       "fr": "directoire-colleges",
       "en": "directory-schools",
-      "de": "direktorium-schulen"
+      "de": "direktorium-schulen",
+      "uk": "dyrektorii-shkil"
      },
      "title": {
       "es": "Directorio de Colegios",
       "it": "Direttorio dei Collegi",
       "fr": "Directoire des Collèges",
       "en": "Directory of Schools",
-      "de": "Direktorium der Schulen"
+      "de": "Direktorium der Schulen",
+      "uk": "Директорій шкіл"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf",
       "it": "documenta/pdf/Direttorio-dei-Collegi-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Colleges-FR.pdf",
       "en": "documenta/pdf/Directory-of-Schools-EN.pdf",
-      "de": "documenta/pdf/Direktorium-der-Schulen-DE.pdf"
+      "de": "documenta/pdf/Direktorium-der-Schulen-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-shkil-UK.pdf"
      },
      "pages": {
       "es": 62,
       "it": 60,
       "fr": 63,
       "en": 61,
-      "de": 67
+      "de": 67,
+      "uk": 60
      },
      "cover": {
       "es": "documenta/img/directorio-colegios-es.jpg",
       "it": "documenta/img/directorio-colegios-it.jpg",
       "fr": "documenta/img/directorio-colegios-fr.jpg",
       "en": "documenta/img/directorio-colegios-en.jpg",
-      "de": "documenta/img/directorio-colegios-de.jpg"
+      "de": "documenta/img/directorio-colegios-de.jpg",
+      "uk": "documenta/img/directorio-colegios-uk.jpg"
      },
      "toc": {
       "es": [
@@ -16538,6 +16545,60 @@
         "",
         "Anhang über die leitung"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Спасенна місія церкви"
+       ],
+       [
+        "",
+        "Цілісне виховання"
+       ],
+       [
+        "",
+        "Надприродне виховання"
+       ],
+       [
+        "",
+        "Природне виховання"
+       ],
+       [
+        "",
+        "Сім’я (щодо її природи і викликів сьогодення)"
+       ],
+       [
+        "",
+        "Громадянське суспільство (сучасні проблеми)"
+       ],
+       [
+        "",
+        "Католицька школа"
+       ],
+       [
+        "",
+        "Природа католицької школи"
+       ],
+       [
+        "",
+        "2. Виховання в нашому інституті"
+       ],
+       [
+        "",
+        "Персонал школи та його функції"
+       ],
+       [
+        "",
+        "Висновок"
+       ],
+       [
+        "",
+        "Додаток про управління"
+       ]
       ]
      },
      "excerpt": {
@@ -16545,7 +16606,8 @@
       "it": "Dicono le nostre Costituzioni: «Vogliamo, come fine specifico e singolare, dedicarci all’evangelizzazione della cultura, cioè lavorare per ‘trasformare con la forza del Vangelo i criteri di giudizio, i valori determinanti, i punti di interesse, le linee di pensiero, le fonti ispiratrici e i modelli di vita dell’umanità’; ‘perché siano impregnati della forza del Vangelo i modi di pensare, i criteri di giudizio, le norme di azione’».",
       "fr": "Nos Constitutions disent : « Nous voulons, comme fin spécifique et singulière, nous consacrer à l’évangélisation de la culture, c’est-à-dire travailler à ‘bouleverser par la force de l’Évangile les critères de jugement, les valeurs déterminantes, les points d’intérêt, les lignes de pensée, les sources inspiratrices et les modèles de vie de l’humanité’ ; ‘afin que les manières de penser, les critères de jugement, les normes d’action soient imprégnés de la force de l’Évangile’ ».",
       "en": "Our Constitutions say: “As our specific and singular end, we want to dedicate ourselves to the evangelization of culture, that is, to work to ‘transform by the power of the Gospel humanity’s criteria of judgment, determining values, points of interest, lines of thought, sources of inspiration and models of life’; ‘so that the ways of thinking, the criteria of judgment, the norms of action may be imbued with the power of the Gospel.’”",
-      "de": "Unsere Konstitutionen sagen: „Als spezifisches und besonderes Ziel wollen wir uns der Evangelisierung der Kultur widmen, das heißt, daran arbeiten, ‚die Urteilskriterien, die bestimmenden Werte, die Interessenpunkte, die Denkweisen, die Quellen der Inspiration und die Lebensmodelle der Menschheit mit der Kraft des Evangeliums umzuwandeln‘; ‚damit die Denkweisen, die Urteilskriterien und die Handlungsnormen von der Kraft des Evangeliums durchdrungen werden‘“."
+      "de": "Unsere Konstitutionen sagen: „Als spezifisches und besonderes Ziel wollen wir uns der Evangelisierung der Kultur widmen, das heißt, daran arbeiten, ‚die Urteilskriterien, die bestimmenden Werte, die Interessenpunkte, die Denkweisen, die Quellen der Inspiration und die Lebensmodelle der Menschheit mit der Kraft des Evangeliums umzuwandeln‘; ‚damit die Denkweisen, die Urteilskriterien und die Handlungsnormen von der Kraft des Evangeliums durchdrungen werden‘“.",
+      "uk": "Наші Конституції кажуть: «Ми хочемо як специфічну і особливу мету присвятити себе євангелізації культури, тобто працювати, щоб „перетворювати силою Євангелія критерії судження, визначальні цінності, точки зацікавлення, напрями думки, джерела натхнення, моделі життя людства“; „щоб способи мислення, критерії судження, норми дії були пройняті силою Євангелія“»."
      },
      "year": {
       "first": 2015,
