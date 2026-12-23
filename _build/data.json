@@ -21089,7 +21089,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -21098,42 +21099,48 @@
       "it": "direttorio-ramo-orientale",
       "fr": "directoire-branche-orientale",
       "en": "directory-eastern-branch",
-      "de": "direktorium-oestlicher-zweig"
+      "de": "direktorium-oestlicher-zweig",
+      "uk": "dyrektorii-skhidnoi-hilky"
      },
      "title": {
       "es": "Directorio de la Rama oriental",
       "it": "Direttorio del Ramo orientale",
       "fr": "Directoire de la Branche orientale",
       "en": "Directory of the Eastern Branch",
-      "de": "Direktorium des östlichen Zweiges"
+      "de": "Direktorium des östlichen Zweiges",
+      "uk": "Директорій Східної гілки"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-la-Rama-oriental-ES.pdf",
       "it": "documenta/pdf/Direttorio-del-Ramo-orientale-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-la-Branche-orientale-FR.pdf",
       "en": "documenta/pdf/Directory-of-the-Eastern-Branch-EN.pdf",
-      "de": "documenta/pdf/Direktorium-des-oestlichen-Zweiges-DE.pdf"
+      "de": "documenta/pdf/Direktorium-des-oestlichen-Zweiges-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-skhidnoi-hilky-UK.pdf"
      },
      "pages": {
       "es": 84,
       "it": 82,
       "fr": 84,
       "en": 85,
-      "de": 89
+      "de": 89,
+      "uk": 83
      },
      "cover": {
       "es": "documenta/img/directorio-rama-oriental-es.jpg",
       "it": "documenta/img/directorio-rama-oriental-it.jpg",
       "fr": "documenta/img/directorio-rama-oriental-fr.jpg",
       "en": "documenta/img/directorio-rama-oriental-en.jpg",
-      "de": "documenta/img/directorio-rama-oriental-de.jpg"
+      "de": "documenta/img/directorio-rama-oriental-de.jpg",
+      "uk": "documenta/img/directorio-rama-oriental-uk.jpg"
      },
      "toc": {
       "es": [
@@ -22473,6 +22480,276 @@
         "",
         "Beziehungen zu den exarchen"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Примітка"
+       ],
+       [
+        "",
+        "Устрій східних католицьких церков"
+       ],
+       [
+        "",
+        "Патріарші Церкви"
+       ],
+       [
+        "",
+        "Верховно-архиєпископські Церкви"
+       ],
+       [
+        "",
+        "Митрополичі Церкви sui iuris"
+       ],
+       [
+        "",
+        "Інші Східні Церкви sui iuris"
+       ],
+       [
+        "",
+        "Церкви з власною ієрархією"
+       ],
+       [
+        "",
+        "Церкви без власної ієрархії"
+       ],
+       [
+        "",
+        "Історичний огляд деяких уній з Римським Архиєреєм"
+       ],
+       [
+        "",
+        "Ліонський собор"
+       ],
+       [
+        "",
+        "Флорентійський собор"
+       ],
+       [
+        "",
+        "Берестейська унія"
+       ],
+       [
+        "",
+        "Ужгородська унія"
+       ],
+       [
+        "",
+        "Унія коптської церкви"
+       ],
+       [
+        "",
+        "Літургія, обряди і Церкви"
+       ],
+       [
+        "",
+        "Походження обрядів"
+       ],
+       [
+        "",
+        "Походження Церков"
+       ],
+       [
+        "",
+        "Різні обряди і східні католицькі Церкви"
+       ],
+       [
+        "",
+        "Антіохійські обряди"
+       ],
+       [
+        "",
+        "Західносирійський обряд"
+       ],
+       [
+        "",
+        "Східносирійський обряд"
+       ],
+       [
+        "",
+        "Візантійські обряди"
+       ],
+       [
+        "",
+        "Вірменський обряд"
+       ],
+       [
+        "",
+        "Візантійський обряд"
+       ],
+       [
+        "",
+        "Александрійські обряди"
+       ],
+       [
+        "",
+        "Коптська Літургія"
+       ],
+       [
+        "",
+        "Візантійська Літургія"
+       ],
+       [
+        "",
+        "Велетенська євангелізація святих Кирила і Методія"
+       ],
+       [
+        "",
+        "Маронітська Літургія"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Богословські принципи"
+       ],
+       [
+        "",
+        "2. Канонічна дисципліна і літургійний культ"
+       ],
+       [
+        "",
+        "Приписання"
+       ],
+       [
+        "",
+        "Дотримання обрядів"
+       ],
+       [
+        "",
+        "Збереження і шанування власного обряду"
+       ],
+       [
+        "",
+        "Правове становище"
+       ],
+       [
+        "",
+        "Заснування і скасування"
+       ],
+       [
+        "",
+        "Вищі настоятелі і місцеві ієрархи"
+       ],
+       [
+        "",
+        "Доми споглядального життя"
+       ],
+       [
+        "",
+        "Доми формації"
+       ],
+       [
+        "",
+        "Аспірантати"
+       ],
+       [
+        "",
+        "Постулат"
+       ],
+       [
+        "",
+        "Новіціати"
+       ],
+       [
+        "",
+        "Студентат"
+       ],
+       [
+        "",
+        "Значення вивчення святого Томи для формації за кардиналом Сліпим"
+       ],
+       [
+        "",
+        "Постійна формація черниць Східної Церкви"
+       ],
+       [
+        "",
+        "Чернеча професія"
+       ],
+       [
+        "",
+        "Публічні обіти"
+       ],
+       [
+        "",
+        "Тимчасова професія"
+       ],
+       [
+        "",
+        "Довічна професія"
+       ],
+       [
+        "",
+        "Клаузура"
+       ],
+       [
+        "",
+        "Чернечий габіт"
+       ],
+       [
+        "",
+        "Перехід"
+       ],
+       [
+        "",
+        "Ексклаустрація і вихід"
+       ],
+       [
+        "",
+        "Звільнення з інституту"
+       ],
+       [
+        "",
+        "3. Пастирські аспекти і сакраментальна дисципліна"
+       ],
+       [
+        "",
+        "Угоди"
+       ],
+       [
+        "",
+        "Власна харизма"
+       ],
+       [
+        "",
+        "Вибір служінь"
+       ],
+       [
+        "",
+        "Про некатолицьких охрещених, які доходять до повного сопричастя з католицькою церквою"
+       ],
+       [
+        "",
+        "Великі міграції: східні вірні, довірені пастирській опіці латинських парохів"
+       ],
+       [
+        "",
+        "Апостольства з латинськими вірними на східних територіях"
+       ],
+       [
+        "",
+        "Апостольства зі східними вірними на латинських територіях"
+       ],
+       [
+        "",
+        "Стосунки з патріархами і верховними архиєпископами"
+       ],
+       [
+        "",
+        "Стосунки з митрополитами sui iuris"
+       ],
+       [
+        "",
+        "Стосунки з єпархіальними єпископами"
+       ],
+       [
+        "",
+        "Стосунки з екзархами"
+       ]
       ]
      },
      "excerpt": {
@@ -22480,7 +22757,8 @@
       "it": "Questo Direttorio comprende un lungo preambolo che non fa parte propriamente della normativa, ma che è importante per comprendere il mondo orientale.",
       "fr": "Ce Directoire comprend un long préambule qui ne fait pas proprement partie de la normative, mais qui est important pour comprendre le monde oriental.",
       "en": "This Directory contains a long preamble that is not properly part of the normative text, but which is important for understanding the Eastern world.",
-      "de": "Dieses Direktorium enthält eine lange Präambel, die nicht im eigentlichen Sinn zum normativen Teil gehört, die aber wichtig ist, um die östliche Welt zu verstehen."
+      "de": "Dieses Direktorium enthält eine lange Präambel, die nicht im eigentlichen Sinn zum normativen Teil gehört, die aber wichtig ist, um die östliche Welt zu verstehen.",
+      "uk": "Цей Директорій містить довгу преамбулу, яка власне не належить до нормативної частини, але важлива, щоб зрозуміти східний світ."
      },
      "year": {
       "first": 2016,
