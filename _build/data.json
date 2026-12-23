@@ -18727,7 +18727,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -18737,7 +18738,8 @@
       "fr": "directoire-liturgie",
       "en": "directory-liturgy",
       "de": "direktorium-liturgie",
-      "uk": "dyrektorii-liturhii"
+      "uk": "dyrektorii-liturhii",
+      "ar": "dalil-al-liturjiya"
      },
      "title": {
       "es": "Directorio de Liturgia",
@@ -18745,7 +18747,8 @@
       "fr": "Directoire de Liturgie",
       "en": "Directory of Liturgy",
       "de": "Direktorium der Liturgie",
-      "uk": "Директорій літургії"
+      "uk": "Директорій літургії",
+      "ar": "دليل الليتورجيا"
      },
      "subtitle": {
       "es": "",
@@ -18753,7 +18756,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Liturgia-ES.pdf",
@@ -18761,7 +18765,8 @@
       "fr": "documenta/pdf/Directoire-de-Liturgie-FR.pdf",
       "en": "documenta/pdf/Directory-of-Liturgy-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Liturgie-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-liturhii-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-liturhii-UK.pdf",
+      "ar": "documenta/pdf/Dalil-al-liturjiya-AR.pdf"
      },
      "pages": {
       "es": 45,
@@ -18769,7 +18774,8 @@
       "fr": 46,
       "en": 45,
       "de": 48,
-      "uk": 44
+      "uk": 44,
+      "ar": 35
      },
      "cover": {
       "es": "documenta/img/directorio-liturgia-es.jpg",
@@ -18777,7 +18783,8 @@
       "fr": "documenta/img/directorio-liturgia-fr.jpg",
       "en": "documenta/img/directorio-liturgia-en.jpg",
       "de": "documenta/img/directorio-liturgia-de.jpg",
-      "uk": "documenta/img/directorio-liturgia-uk.jpg"
+      "uk": "documenta/img/directorio-liturgia-uk.jpg",
+      "ar": "documenta/img/directorio-liturgia-ar.jpg"
      },
      "toc": {
       "es": [
@@ -18939,6 +18946,36 @@
         "",
         "Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. المشاركة الليتورجيّة"
+       ],
+       [
+        "",
+        "2. الكلمات والحركات"
+       ],
+       [
+        "",
+        "3. احتفالات ليتورجيّة أخرى"
+       ],
+       [
+        "",
+        "4. طقوس وثقافات متنوّعة"
+       ],
+       [
+        "",
+        "5. التنشئة الدائمة"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -18947,7 +18984,8 @@
       "fr": "La finalité de ce Directoire n’est pas de faire de la théologie liturgique, ni de remplacer aucune rubrique approuvée, mais, dans la mesure du possible, de marquer un « style » de célébrations sacrées dignes, sobres, solennelles, avec un rythme liturgique, festives, vivantes, fidèles et créatives… Ni banales ni superficiellement bruyantes, ni sécularisées ni désacralisées, ni vulgaires ni puériles, ni pompeuses ni guindées. En outre, par ce Directoire nous voulons souligner l’importance, non seulement cultuelle mais aussi éducative, que doit avoir la Sainte Liturgie dans notre Famille Religieuse.",
       "en": "The purpose of this Directory is not to do liturgical theology, nor to replace any approved rubric, but, as far as possible, to set forth a “style” of sacred celebrations that are worthy, sober, solemn, with liturgical rhythm, festive, living, faithful and creative… Not trivial nor superficially noisy, not secularized nor desacralized, not vulgar nor childish, not ostentatious nor stiff. Furthermore, by this Directory we wish to emphasize the importance, not only cultic but also educational, that the Sacred Liturgy must have in our Religious Family.",
       "de": "Der Zweck dieses Direktoriums ist es nicht, liturgische Theologie zu betreiben oder irgendeine approbierte Rubrik zu ersetzen, sondern, soweit möglich, einen „Stil“ sakraler Feiern vorzugeben, die würdig, schlicht, feierlich, von liturgischem Rhythmus getragen, festlich, lebendig, treu und schöpferisch sind… Weder banal noch oberflächlich lärmend, weder säkularisiert noch entsakralisiert, weder geschmacklos noch kindisch, weder prunkvoll noch steif. Außerdem wollen wir mit diesem Direktorium die nicht nur kultische, sondern auch erzieherische Bedeutung hervorheben, die die heilige Liturgie in unserer Ordensfamilie haben muss.",
-      "uk": "Мета цього Директорію полягає не в тому, щоб займатися літургійним богослов’ям чи замінювати якусь затверджену рубрику, а в тому, щоб, наскільки можливо, позначити «стиль» священних звершень — гідних, стриманих, урочистих, з літургійним ритмом, святкових, живих, вірних і творчих… Не банальних і не поверхово галасливих, не секуляризованих і не десакралізованих, не вульгарних і не дитячих, не показних і не задерев’янілих. І, крім того, цим Директорієм ми хочемо наголосити на важливості, не лише культовій, а й виховній, яку повинна мати Священна Літургія в нашій Чернечій родині."
+      "uk": "Мета цього Директорію полягає не в тому, щоб займатися літургійним богослов’ям чи замінювати якусь затверджену рубрику, а в тому, щоб, наскільки можливо, позначити «стиль» священних звершень — гідних, стриманих, урочистих, з літургійним ритмом, святкових, живих, вірних і творчих… Не банальних і не поверхово галасливих, не секуляризованих і не десакралізованих, не вульгарних і не дитячих, не показних і не задерев’янілих. І, крім того, цим Директорієм ми хочемо наголосити на важливості, не лише культовій, а й виховній, яку повинна мати Священна Літургія в нашій Чернечій родині.",
+      "ar": "ليست غاية هذا الدليل صنع لاهوت ليتورجيّ، ولا استبدال أيّ رتبة مصدَّقة؛ بل، بقدر الممكن، رسم «أسلوب» احتفالات قدسيّة كريمة، بسيطة، احتفاليّة، ذات إيقاع ليتورجيّ، بهيّة، حيّة، أمينة وخلّاقة… لا مبتذلة ولا صاخبة سطحيًّا، لا معلمَنة ولا منزوعة القدسيّة، لا سوقيّة ولا صبيانيّة، لا متكلّفة ولا جامدة. وفوق ذلك، بهذا الدليل نريد أن نشدّد على الأهمّيّة، لا العباديّة فقط بل التربويّة أيضًا، التي يجب أن تكون لليتورجيا المقدّسة في عائلتنا الرهبانيّة."
      },
      "year": {
       "first": 2016,
