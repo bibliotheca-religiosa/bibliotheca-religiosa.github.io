@@ -28925,7 +28925,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -28935,7 +28936,8 @@
       "fr": "conclusions-iiie-chapitre-general",
       "en": "conclusions-3rd-general-chapter",
       "de": "schlussfolgerungen-iii-generalkapitel",
-      "uk": "vysnovky-iii-heneralnoi-kapituly"
+      "uk": "vysnovky-iii-heneralnoi-kapituly",
+      "ar": "khulasat-al-majma-al-amm-al-thalith"
      },
      "title": {
       "es": "Conclusiones del III Capítulo General Ordinario",
@@ -28943,7 +28945,8 @@
       "fr": "Conclusions du IIIe Chapitre général ordinaire",
       "en": "Conclusions of the 3rd Ordinary General Chapter",
       "de": "Schlussfolgerungen des III. Ordentlichen Generalkapitels",
-      "uk": "Висновки III Звичайної Генеральної Капітули"
+      "uk": "Висновки III Звичайної Генеральної Капітули",
+      "ar": "خلاصات المجمع العامّ العاديّ الثالث"
      },
      "subtitle": {
       "es": "",
@@ -28951,7 +28954,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-III-Capitulo-General-Ordinario-ES.pdf",
@@ -28959,7 +28963,8 @@
       "fr": "documenta/pdf/Conclusions-du-IIIe-Chapitre-general-ordinaire-FR.pdf",
       "en": "documenta/pdf/Conclusions-of-the-3rd-Ordinary-General-Chapter-EN.pdf",
       "de": "documenta/pdf/Schlussfolgerungen-des-III-Ordentlichen-Generalkapitels-DE.pdf",
-      "uk": "documenta/pdf/Vysnovky-III-Zvychainoi-Heneralnoi-Kapituly-UK.pdf"
+      "uk": "documenta/pdf/Vysnovky-III-Zvychainoi-Heneralnoi-Kapituly-UK.pdf",
+      "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-thalith-AR.pdf"
      },
      "pages": {
       "es": 45,
@@ -28967,7 +28972,8 @@
       "fr": 47,
       "en": 45,
       "de": 49,
-      "uk": 43
+      "uk": 43,
+      "ar": 34
      },
      "cover": {
       "es": "documenta/img/conclusiones-iii-cgo-es.jpg",
@@ -28975,7 +28981,8 @@
       "fr": "documenta/img/conclusiones-iii-cgo-fr.jpg",
       "en": "documenta/img/conclusiones-iii-cgo-en.jpg",
       "de": "documenta/img/conclusiones-iii-cgo-de.jpg",
-      "uk": "documenta/img/conclusiones-iii-cgo-uk.jpg"
+      "uk": "documenta/img/conclusiones-iii-cgo-uk.jpg",
+      "ar": "documenta/img/conclusiones-iii-cgo-ar.jpg"
      },
      "toc": {
       "es": [
@@ -29445,6 +29452,84 @@
         "",
         "Секретаріат і архіви"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "خلاصات المجمع العامّ العاديّ الثالث 2010"
+       ],
+       [
+        "",
+        "لرهبنة خادمات الربّ وعذراء ماتارا"
+       ],
+       [
+        "",
+        "الحياة الرهبانيّة"
+       ],
+       [
+        "",
+        "الحياة الرهبانيّة في الرسالة"
+       ],
+       [
+        "",
+        "تراث الرهبنة"
+       ],
+       [
+        "",
+        "الدساتير والأدلّة"
+       ],
+       [
+        "",
+        "الحكم"
+       ],
+       [
+        "",
+        "التنشئة"
+       ],
+       [
+        "",
+        "التنشئة الفكريّة"
+       ],
+       [
+        "",
+        "الليتورجيا"
+       ],
+       [
+        "",
+        "الحياة التأمّليّة"
+       ],
+       [
+        "",
+        "الطقوس الشرقيّة"
+       ],
+       [
+        "",
+        "الرهبنة الثالثة"
+       ],
+       [
+        "",
+        "الرسالة والعمل الرسوليّ"
+       ],
+       [
+        "",
+        "أعمال الرحمة"
+       ],
+       [
+        "",
+        "الرسالة إلى الأمم"
+       ],
+       [
+        "",
+        "التواصل"
+       ],
+       [
+        "",
+        "الاقتصاد والإدارة"
+       ],
+       [
+        "",
+        "أمانة السرّ والمحفوظات"
+       ]
       ]
      },
      "excerpt": {
@@ -29453,7 +29538,8 @@
       "fr": "Dieu a voulu que notre Institut soit un Institut religieux et non une société de vie apostolique ou un Institut séculier ; c’est pourquoi nous désirons vivre les conseils évangéliques et la vie communautaire. La manière dont nous devons vivre les conseils évangéliques n’est pas laissée à la libre interprétation : elle est décrite dans nos Constitutions et elle est conforme au charisme, qui colore toute la réalité d’une congrégation, et aussi les vœux.",
       "en": "God willed that our Institute be a Religious Institute and not a society of apostolic life or a secular Institute; this is why it is our desire to live the evangelical counsels and community life. The way in which we must live the evangelical counsels is not open to free interpretation; rather, it is described in our Constitutions and is in accordance with the charism, which colors the whole reality of a congregation, and the vows as well.",
       "de": "Gott wollte, dass unser Institut ein Ordensinstitut sei und nicht eine Gesellschaft des apostolischen Lebens oder ein Säkularinstitut; deshalb ist es unser Wunsch, die evangelischen Räte und das Gemeinschaftsleben zu leben. Die Weise, wie wir die evangelischen Räte leben müssen, ist nicht der freien Auslegung überlassen, sondern sie ist in unseren Konstitutionen beschrieben und entspricht dem Charisma, das die ganze Wirklichkeit einer Kongregation prägt, auch die Gelübde.",
-      "uk": "Бог захотів, щоб наш Інститут був Чернечим Інститутом, а не товариством апостольського життя чи секулярним Інститутом; тому ми бажаємо жити євангельськими порадами і спільнотним життям. Спосіб, у який ми повинні жити євангельськими порадами, не підлягає вільному тлумаченню, а описаний у наших Конституціях і відповідає харизмі, яка забарвлює всю дійсність конгрегації, а також обіти."
+      "uk": "Бог захотів, щоб наш Інститут був Чернечим Інститутом, а не товариством апостольського життя чи секулярним Інститутом; тому ми бажаємо жити євангельськими порадами і спільнотним життям. Спосіб, у який ми повинні жити євангельськими порадами, не підлягає вільному тлумаченню, а описаний у наших Конституціях і відповідає харизмі, яка забарвлює всю дійсність конгрегації, а також обіти.",
+      "ar": "أراد الله أن تكون رهبنتنا معهدًا رهبانيًّا لا جمعيّة حياة رسوليّة ولا مؤسّسة علمانيّة، ولذلك نرغب في أن نعيش المشورات الإنجيليّة والحياة الجماعيّة. والطريقة التي يجب أن نعيش بها المشورات الإنجيليّة ليست متروكة للتفسير الحرّ، بل هي موصوفة في دساتيرنا وهي بحسب الموهبة التي تلوّن واقع الرهبنة كلّه والنذور أيضًا."
      },
      "year": {
       "first": 2010,
