@@ -30910,7 +30910,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "praxis",
@@ -30921,7 +30922,8 @@
       "en": "administrative-praxis",
       "de": "verwaltungspraxis",
       "uk": "administratyvna-praktyka",
-      "ar": "al-mumarasa-al-idariyya"
+      "ar": "al-mumarasa-al-idariyya",
+      "pt": "praxis-administrativa"
      },
      "title": {
       "es": "Praxis administrativa en el gobierno de la Provincia religiosa",
@@ -30930,7 +30932,8 @@
       "en": "Administrative Praxis in the Government of the Religious Province",
       "de": "Verwaltungspraxis in der Leitung der Ordensprovinz",
       "uk": "Адміністративна практика в управлінні чернечою Провінцією",
-      "ar": "الممارسة الإداريّة في حكم الإقليم الرهبانيّ"
+      "ar": "الممارسة الإداريّة في حكم الإقليم الرهبانيّ",
+      "pt": "Práxis administrativa no governo da Província religiosa"
      },
      "subtitle": {
       "es": "",
@@ -30939,7 +30942,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Praxis-administrativa-en-el-gobierno-de-la-Provincia-religiosa-ES.pdf",
@@ -30948,7 +30952,8 @@
       "en": "documenta/pdf/Administrative-Praxis-in-the-Government-of-the-Religious-Province-EN.pdf",
       "de": "documenta/pdf/Verwaltungspraxis-in-der-Leitung-der-Ordensprovinz-DE.pdf",
       "uk": "documenta/pdf/Administratyvna-praktyka-v-upravlinni-chernechoiu-Provintsiieiu-UK.pdf",
-      "ar": "documenta/pdf/Al-mumarasa-al-idariyya-AR.pdf"
+      "ar": "documenta/pdf/Al-mumarasa-al-idariyya-AR.pdf",
+      "pt": "documenta/pdf/Praxis-administrativa-PT.pdf"
      },
      "pages": {
       "es": 70,
@@ -30957,7 +30962,8 @@
       "en": 64,
       "de": 69,
       "uk": 65,
-      "ar": 51
+      "ar": 51,
+      "pt": 63
      },
      "cover": {
       "es": "documenta/img/praxis-administrativa-es.jpg",
@@ -30966,7 +30972,8 @@
       "en": "documenta/img/praxis-administrativa-en.jpg",
       "de": "documenta/img/praxis-administrativa-de.jpg",
       "uk": "documenta/img/praxis-administrativa-uk.jpg",
-      "ar": "documenta/img/praxis-administrativa-ar.jpg"
+      "ar": "documenta/img/praxis-administrativa-ar.jpg",
+      "pt": "documenta/img/praxis-administrativa-pt.jpg"
      },
      "toc": {
       "es": [
@@ -31150,6 +31157,32 @@
         "",
         "ملحق. نماذج الاستمارات"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. A superiora provincial e o seu conselho"
+       ],
+       [
+        "",
+        "2. Admissão ao instituto"
+       ],
+       [
+        "",
+        "Apêndice 1. diretrizes para preparar os relatórios pessoais"
+       ],
+       [
+        "",
+        "Apêndice 2. delegação da superiora provincial"
+       ],
+       [
+        "",
+        "3. Separação do instituto"
+       ],
+       [
+        "",
+        "Apêndice. modelos de formulários"
+       ]
       ]
      },
      "excerpt": {
@@ -31159,7 +31192,8 @@
       "en": "Our Constitutions establish that “to make the government of the Institute of the Servants of the Lord and of the Virgin of Matará easier and more effective, territorial divisions called Provinces are permanently established in it, according to the various conditions of persons, places and time” (Constitutions, 339).",
       "de": "Unsere Konstitutionen bestimmen: „Um die Leitung des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará leichter und wirksamer zu machen, werden in ihm dauerhaft, je nach den verschiedenen Verhältnissen der Personen, Orte und Zeiten, Gebietseinteilungen festgelegt, die Provinzen genannt werden“ (Konstitutionen, 339).",
       "uk": "У наших Конституціях встановлено, що «з метою зробити легшим і дієвішим управління Інститутом Сестер Служебниць Господа і Діви Марії з Матару в ньому на постійній основі встановлюються, відповідно до різних умов осіб, місць і часу, територіальні поділи, які називаються Провінціями» (Конституції, 339).",
-      "ar": "تحدّد دساتيرنا: «ليكون حكم رهبنة خادمات الربّ وعذراء ماتارا أسهل وأفعل، تُقام فيها بصورة ثابتة، بحسب مختلف أحوال الأشخاص والأمكنة والأزمنة، تقسيمات إقليميّة تُسمّى أقاليم» (الدساتير، 339)."
+      "ar": "تحدّد دساتيرنا: «ليكون حكم رهبنة خادمات الربّ وعذراء ماتارا أسهل وأفعل، تُقام فيها بصورة ثابتة، بحسب مختلف أحوال الأشخاص والأمكنة والأزمنة، تقسيمات إقليميّة تُسمّى أقاليم» (الدساتير، 339).",
+      "pt": "Nas nossas Constituições estabelece-se que, “a fim de tornar mais fácil e eficaz o regime do Instituto Servidoras do Senhor e da Virgem de Matará, se estabelecem nele de modo permanente, segundo as diversas condições de pessoas, lugares e tempos, divisões territoriais que se chamam Províncias” (Constituições, 339)."
      },
      "year": {
       "first": 2016,
