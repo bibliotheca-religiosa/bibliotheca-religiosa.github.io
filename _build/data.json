@@ -9760,7 +9760,8 @@
       "en": "saint-catherine-of-siena-and-our-proper-law",
       "de": "die-heilige-katharina-von-siena-und-unser-eigenrecht",
       "uk": "sviata-kateryna-siienska-i-nashe-vlasne-pravo",
-      "ar": "al-qiddisa-katarina-wa-haqquna-al-khass"
+      "ar": "al-qiddisa-katarina-wa-haqquna-al-khass",
+      "pt": "santa-catarina-de-sena-e-o-nosso-direito-proprio"
      },
      "title": {
       "es": "Santa Catalina de Siena y nuestro Derecho Propio",
@@ -9769,7 +9770,8 @@
       "en": "Saint Catherine of Siena and Our Proper Law",
       "de": "Die heilige Katharina von Siena und unser Eigenrecht",
       "uk": "Свята Катерина Сієнська і наше Власне право",
-      "ar": "القديسة كاترينا السيانيّة وحقّنا الخاصّ"
+      "ar": "القديسة كاترينا السيانيّة وحقّنا الخاصّ",
+      "pt": "Santa Catarina de Sena e o nosso Direito Próprio"
      },
      "subtitle": {
       "es": "",
@@ -9778,7 +9780,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf",
@@ -9787,7 +9790,8 @@
       "en": "sanctis/pdf/Saint-Catherine-of-Siena-and-Our-Proper-Law-EN.pdf",
       "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-und-unser-Eigenrecht-DE.pdf",
       "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-i-nashe-Vlasne-pravo-UK.pdf",
-      "ar": "sanctis/pdf/Al-qiddisa-Katarina-wa-haqquna-al-khass-AR.pdf"
+      "ar": "sanctis/pdf/Al-qiddisa-Katarina-wa-haqquna-al-khass-AR.pdf",
+      "pt": "sanctis/pdf/Santa-Catarina-de-Sena-e-o-nosso-Direito-Proprio-PT.pdf"
      },
      "pages": {
       "es": 30,
@@ -9796,7 +9800,8 @@
       "en": 32,
       "de": 34,
       "uk": 30,
-      "ar": "25"
+      "ar": "25",
+      "pt": 30
      },
      "cover": {
       "es": "sanctis/img/iii-es.jpg",
@@ -9805,7 +9810,8 @@
       "en": "sanctis/img/iii-en.jpg",
       "de": "sanctis/img/iii-de.jpg",
       "uk": "sanctis/img/iii-uk.jpg",
-      "ar": "sanctis/img/iii-ar.jpg"
+      "ar": "sanctis/img/iii-ar.jpg",
+      "pt": "sanctis/img/iii-pt.jpg"
      },
      "toc": {
       "es": [
@@ -10017,6 +10023,36 @@
         "",
         "خاتمة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Prólogo jurídico-carismático"
+       ],
+       [
+        "",
+        "1. Santa Catarina nas nossas constituições e no nosso diretório de espiritualidade"
+       ],
+       [
+        "",
+        "2. Santa Catarina no Diretório de Vida Consagrada"
+       ],
+       [
+        "",
+        "3. Santa Catarina no Diretório de Direção Espiritual"
+       ],
+       [
+        "",
+        "4. Santa Catarina no Diretório e na <i>Ratio</i> de Formação Permanente"
+       ],
+       [
+        "",
+        "5. Santa Catarina nos Escritos do Fundador"
+       ],
+       [
+        "",
+        "Conclusão"
+       ]
       ]
      },
      "excerpt": {
@@ -10026,7 +10062,8 @@
       "en": "Divine Providence has willed that our Proper Law be enriched in certain respects by the teaching of Saint Catherine of Siena. In a certain sense, one could say that the saint of Siena is part of the spiritual patrimony of our religious Family.",
       "de": "Die göttliche Vorsehung hat gewollt, dass unser Eigenrecht in bestimmten Punkten durch die Lehre der heiligen Katharina von Siena bereichert wird. In gewisser Weise könnte man sagen, dass die Heilige aus Siena zum geistlichen Erbe unserer Ordensfamilie gehört.",
       "uk": "Божественне Провидіння захотіло, щоб наше Власне право було збагачене в певних аспектах наукою святої Катерини Сієнської. У певному сенсі можна сказати, що сієнська свята належить до духовної спадщини нашої чернечої Родини.",
-      "ar": "شاءت العناية الإلهيّة أن يغتني حقّنا الخاصّ في جوانب معيّنة بعقيدة القديسة كاترينا السيانيّة. ويمكن القول، بنحو ما، إنّ القدّيسة السيانيّة جزء من التراث الروحيّ لعائلتنا الرهبانيّة."
+      "ar": "شاءت العناية الإلهيّة أن يغتني حقّنا الخاصّ في جوانب معيّنة بعقيدة القديسة كاترينا السيانيّة. ويمكن القول، بنحو ما، إنّ القدّيسة السيانيّة جزء من التراث الروحيّ لعائلتنا الرهبانيّة.",
+      "pt": "A Divina Providência quis que o nosso Direito Próprio fosse enriquecido em determinados aspectos pela doutrina de Santa Catarina de Sena. Estas páginas percorrem os textos das Constituições, dos Diretórios e dos escritos do Fundador que citam a santa de Sena."
      },
      "about": {
       "es": [
@@ -10102,6 +10139,10 @@
       "ar": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/ar",
        "n": 23
+      },
+      "pt": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/pt",
+       "n": 28
       }
      }
     },
