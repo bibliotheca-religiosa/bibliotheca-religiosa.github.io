@@ -52,7 +52,7 @@
       "en": 150,
       "de": 166,
       "uk": 146,
-      "ar": 134
+      "ar": "124"
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
@@ -413,7 +413,7 @@
       },
       "ar": {
        "dir": "opuscula/hojas/autorite-et-obeissance/ar",
-       "n": 132
+       "n": 122
       }
      },
      "year": {
@@ -837,7 +837,7 @@
       "en": 111,
       "de": 115,
       "uk": 111,
-      "ar": 97
+      "ar": "95"
      },
      "cover": {
       "es": "opuscula/img/iii-es.jpg",
@@ -1436,7 +1436,7 @@
       },
       "ar": {
        "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/ar",
-       "n": 95
+       "n": 93
       }
      },
      "year": {
@@ -1491,7 +1491,7 @@
       "en": 58,
       "de": 63,
       "uk": 58,
-      "ar": 50
+      "ar": "48"
      },
      "cover": {
       "it": "opuscula/img/iv-it.jpg",
@@ -1712,7 +1712,7 @@
       },
       "ar": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/ar",
-       "n": 48
+       "n": 46
       }
      },
      "toclabel": "part",
@@ -1843,7 +1843,7 @@
       "en": 35,
       "de": 37,
       "uk": 35,
-      "ar": 27
+      "ar": "27"
      },
      "cover": {
       "it": "opuscula/img/vi-it.jpg",
@@ -2184,7 +2184,7 @@
       "en": 33,
       "de": 37,
       "uk": 33,
-      "ar": 31
+      "ar": "29"
      },
      "cover": {
       "fr": "opuscula/img/vii-fr.jpg",
@@ -2614,7 +2614,7 @@
       },
       "ar": {
        "dir": "opuscula/hojas/la-propriete-d-organicite-du-corps-de-l-eglise/ar",
-       "n": 29
+       "n": 27
       }
      }
     },
@@ -2665,7 +2665,7 @@
       "en": 52,
       "de": 56,
       "uk": 54,
-      "ar": 45
+      "ar": "45"
      },
      "cover": {
       "fr": "opuscula/img/viii-fr.jpg",
@@ -6577,7 +6577,7 @@
       "en": 35,
       "de": 35,
       "uk": 35,
-      "ar": 27
+      "ar": "27"
      },
      "cover": {
       "fr": "opuscula/img/xi-fr.jpg",
@@ -7142,7 +7142,7 @@
       "en": 110,
       "de": 119,
       "uk": 108,
-      "ar": 92
+      "ar": "90"
      },
      "cover": {
       "es": "opuscula/img/xii-es.jpg",
@@ -9013,7 +9013,7 @@
       "en": 73,
       "de": 77,
       "uk": 68,
-      "ar": 60
+      "ar": "60"
      },
      "cover": {
       "es": "sanctis/img/i-es.jpg",
@@ -9349,7 +9349,7 @@
       "en": 75,
       "de": 84,
       "uk": 70,
-      "ar": 58
+      "ar": "56"
      },
      "cover": {
       "es": "sanctis/img/ii-es.jpg",
@@ -9626,7 +9626,7 @@
       },
       "ar": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/ar",
-       "n": 56
+       "n": 54
       }
      }
     },
@@ -9677,7 +9677,7 @@
       "en": 32,
       "de": 34,
       "uk": 30,
-      "ar": 26
+      "ar": "25"
      },
      "cover": {
       "es": "sanctis/img/iii-es.jpg",
@@ -9982,7 +9982,7 @@
       },
       "ar": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/ar",
-       "n": 24
+       "n": 23
       }
      }
     },
@@ -10033,7 +10033,7 @@
       "en": 30,
       "de": 31,
       "uk": 28,
-      "ar": 25
+      "ar": "25"
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
@@ -10416,7 +10416,7 @@
       "en": 23,
       "de": 23,
       "uk": 23,
-      "ar": 23
+      "ar": "21"
      },
      "cover": {
       "es": "sanctis/img/v-es.jpg",
@@ -10617,7 +10617,7 @@
       },
       "ar": {
        "dir": "sanctis/hojas/similis-gloria-in-caelo/ar",
-       "n": 21
+       "n": 19
       }
      }
     },
@@ -10669,7 +10669,7 @@
       "en": 46,
       "de": 48,
       "uk": 46,
-      "ar": 44
+      "ar": "42"
      },
      "cover": {
       "es": "sanctis/img/vi-es.jpg",
@@ -10958,10 +10958,6 @@
        "dir": "sanctis/hojas/l-office-principal/es",
        "n": 44
       },
-      "ar": {
-       "dir": "sanctis/hojas/l-office-principal/ar",
-       "n": 42
-      },
       "it": {
        "dir": "sanctis/hojas/l-office-principal/it",
        "n": 44
@@ -10977,6 +10973,10 @@
       "de": {
        "dir": "sanctis/hojas/l-office-principal/de",
        "n": 46
+      },
+      "ar": {
+       "dir": "sanctis/hojas/l-office-principal/ar",
+       "n": 40
       }
      }
     }
@@ -11050,7 +11050,7 @@
       "en": 80,
       "de": 84,
       "uk": 76,
-      "ar": 62
+      "ar": "60"
      },
      "cover": {
       "fr": "iure/img/i-fr.jpg",
@@ -11327,7 +11327,7 @@
       },
       "ar": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/ar",
-       "n": 60
+       "n": 58
       }
      }
     },
@@ -11378,7 +11378,7 @@
       "en": 29,
       "de": 31,
       "uk": 29,
-      "ar": 26
+      "ar": "25"
      },
      "cover": {
       "it": "iure/img/ii-it.jpg",
@@ -11627,7 +11627,7 @@
       },
       "ar": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/ar",
-       "n": 24
+       "n": 23
       }
      }
     },
@@ -11678,7 +11678,7 @@
       "en": "37",
       "de": "38",
       "uk": "36",
-      "ar": "32"
+      "ar": "31"
      },
      "cover": {
       "es": "iure/img/iii-es.jpg",
@@ -12033,13 +12033,13 @@
        "dir": "iure/hojas/for-interne-et-for-externe/es",
        "n": 34
       },
-      "ar": {
-       "dir": "iure/hojas/for-interne-et-for-externe/ar",
-       "n": 30
-      },
       "uk": {
        "dir": "iure/hojas/for-interne-et-for-externe/uk",
        "n": 34
+      },
+      "ar": {
+       "dir": "iure/hojas/for-interne-et-for-externe/ar",
+       "n": 29
       }
      }
     },
@@ -12090,7 +12090,7 @@
       "en": 27,
       "de": 28,
       "uk": "26",
-      "ar": "24"
+      "ar": "23"
      },
      "cover": {
       "es": "iure/img/iv-es.jpg",
@@ -12507,7 +12507,7 @@
       },
       "ar": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/ar",
-       "n": 22
+       "n": 21
       }
      }
     },
@@ -12558,7 +12558,7 @@
       "en": "35",
       "de": 36,
       "uk": 35,
-      "ar": 32
+      "ar": "31"
      },
      "cover": {
       "es": "iure/img/v-es.jpg",
@@ -12947,7 +12947,7 @@
       },
       "ar": {
        "dir": "iure/hojas/le-chapitre-des-coulpes/ar",
-       "n": 30
+       "n": 29
       }
      }
     },
@@ -12998,7 +12998,7 @@
       "en": 41,
       "de": 44,
       "uk": 40,
-      "ar": "35"
+      "ar": "34"
      },
      "cover": {
       "es": "iure/img/vi-es.jpg",
@@ -13359,7 +13359,7 @@
       },
       "ar": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/ar",
-       "n": 33
+       "n": 32
       }
      }
     },
@@ -13478,7 +13478,7 @@
       "en": 26,
       "de": 27,
       "uk": 26,
-      "ar": 23
+      "ar": "22"
      },
      "cover": {
       "es": "iure/img/viii-es.jpg",
@@ -13677,10 +13677,6 @@
        "dir": "iure/hojas/admissions-et-duree-du-noviciat/es",
        "n": 24
       },
-      "ar": {
-       "dir": "iure/hojas/admissions-et-duree-du-noviciat/ar",
-       "n": 21
-      },
       "it": {
        "dir": "iure/hojas/admissions-et-duree-du-noviciat/it",
        "n": 24
@@ -13696,6 +13692,10 @@
       "de": {
        "dir": "iure/hojas/admissions-et-duree-du-noviciat/de",
        "n": 25
+      },
+      "ar": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/ar",
+       "n": 20
       }
      }
     },
