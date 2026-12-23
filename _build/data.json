@@ -16524,7 +16524,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -16534,7 +16535,8 @@
       "fr": "directoire-maisons-accueil",
       "en": "directory-houses-welcome",
       "de": "direktorium-aufnahmehaeuser",
-      "uk": "dyrektorii-domiv-pryiomu"
+      "uk": "dyrektorii-domiv-pryiomu",
+      "ar": "dalil-buyut-al-istiqbal"
      },
      "title": {
       "es": "Directorio de Casas de Acogida para jóvenes",
@@ -16542,7 +16544,8 @@
       "fr": "Directoire des Maisons d’accueil pour jeunes filles",
       "en": "Directory of the Houses of Welcome for Young Women",
       "de": "Direktorium der Aufnahmehäuser für junge Frauen",
-      "uk": "Директорій домів прийому для молодих дівчат"
+      "uk": "Директорій домів прийому для молодих дівчат",
+      "ar": "دليل بيوت الاستقبال للشابّات"
      },
      "subtitle": {
       "es": "",
@@ -16550,7 +16553,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Casas-de-Acogida-para-jovenes-ES.pdf",
@@ -16558,7 +16562,8 @@
       "fr": "documenta/pdf/Directoire-des-Maisons-d-Accueil-pour-jeunes-filles-FR.pdf",
       "en": "documenta/pdf/Directory-of-the-Houses-of-Welcome-for-Young-Women-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Aufnahmehaeuser-fuer-junge-Frauen-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-domiv-pryiomu-dlia-divchat-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-domiv-pryiomu-dlia-divchat-UK.pdf",
+      "ar": "documenta/pdf/Dalil-buyut-al-istiqbal-lil-shabbat-AR.pdf"
      },
      "pages": {
       "es": 48,
@@ -16566,7 +16571,8 @@
       "fr": 49,
       "en": 48,
       "de": 51,
-      "uk": 48
+      "uk": 48,
+      "ar": 37
      },
      "cover": {
       "es": "documenta/img/directorio-casas-acogida-es.jpg",
@@ -16574,7 +16580,8 @@
       "fr": "documenta/img/directorio-casas-acogida-fr.jpg",
       "en": "documenta/img/directorio-casas-acogida-en.jpg",
       "de": "documenta/img/directorio-casas-acogida-de.jpg",
-      "uk": "documenta/img/directorio-casas-acogida-uk.jpg"
+      "uk": "documenta/img/directorio-casas-acogida-uk.jpg",
+      "ar": "documenta/img/directorio-casas-acogida-ar.jpg"
      },
      "toc": {
       "es": [
@@ -16804,6 +16811,44 @@
         "",
         "Зразок протоколу прохання про добровільний вихід (повнолітні)"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. طبيعة بيوت استقبال الشابّات وغايتها"
+       ],
+       [
+        "",
+        "2. المبادئ الأساسيّة في تنشئة الشابّات"
+       ],
+       [
+        "",
+        "3. ميادين التنشئة"
+       ],
+       [
+        "",
+        "4. جماعة بيوت استقبال الشابّات"
+       ],
+       [
+        "",
+        "5. متابعة الشابّات بعد خروجهنّ من البيت"
+       ],
+       [
+        "",
+        "6. الانضباط الداخليّ"
+       ],
+       [
+        "",
+        "ملاحق"
+       ],
+       [
+        "",
+        "نموذج التزام إقامة للشابّات (الراشدات)"
+       ],
+       [
+        "",
+        "نموذج محضر طلب الخروج الطوعيّ (الراشدات)"
+       ]
       ]
      },
      "excerpt": {
@@ -16812,7 +16857,8 @@
       "fr": "Nous sommes convaincues de l’importance de guider et de conduire la jeunesse, en particulier les jeunes filles abandonnées. C’est Jésus lui-même que nous voulons servir en chacune des jeunes filles qui nous sont confiées : Chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait (Mt 25, 40). C’est pourquoi nous cherchons à leur donner les moyens nécessaires à un sain développement humain en vue du salut de leur âme.",
       "en": "We are convinced of the importance of guiding and leading the youth, especially abandoned young women. It is Jesus himself whom we wish to serve in each of the young women entrusted to us: Whatever you did for one of these least brothers of mine, you did for me (Mt 25:40). For this reason we seek to give them the means necessary for a healthy human development ordered to the salvation of their souls.",
       "de": "Wir sind überzeugt, wie wichtig es ist, die Jugend zu führen und zu leiten, besonders die verlassenen jungen Frauen. Jesus selbst wollen wir in jeder der jungen Frauen dienen, die uns anvertraut werden: Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan (Mt 25,40). Deshalb suchen wir ihnen die notwendigen Mittel für eine gesunde menschliche Entwicklung im Hinblick auf das Heil ihrer Seelen zu geben.",
-      "uk": "Ми переконані, наскільки важливо провадити і скеровувати молодь, особливо покинутих дівчат. Саме Ісусові ми хочемо служити в кожній із дівчат, які нам довірені: Те, що ви зробили одному з моїх найменших, ви мені зробили (Мт 25,40). Тому ми прагнемо дати їм необхідні засоби для здорового людського розвитку, спрямованого до спасіння їхніх душ."
+      "uk": "Ми переконані, наскільки важливо провадити і скеровувати молодь, особливо покинутих дівчат. Саме Ісусові ми хочемо служити в кожній із дівчат, які нам довірені: Те, що ви зробили одному з моїх найменших, ви мені зробили (Мт 25,40). Тому ми прагнемо дати їм необхідні засоби для здорового людського розвитку, спрямованого до спасіння їхніх душ.",
+      "ar": "نحن مقتنعات بأهمّيّة إرشاد الشبيبة وقيادتها، وخصوصًا الشابّات المتروكات. ويسوع نفسه هو مَن نريد أن نخدمه في كلّ واحدة من الشابّات الموكولات إلينا: «كلّ ما فعلتموه لأحد إخوتي هؤلاء الصغار فلي فعلتموه» (متّى 25: 40). لذلك نسعى إلى إعطائهنّ الوسائل اللازمة لنموّ إنسانيّ سليم من أجل خلاص نفوسهنّ."
      },
      "year": {
       "first": 2016,
