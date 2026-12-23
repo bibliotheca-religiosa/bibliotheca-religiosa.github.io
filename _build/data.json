@@ -15717,7 +15717,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -15726,42 +15727,48 @@
       "it": "direttorio-aspirantato",
       "fr": "directoire-aspirantat",
       "en": "directory-aspirancy",
-      "de": "direktorium-aspirantat"
+      "de": "direktorium-aspirantat",
+      "uk": "dyrektorii-aspirantatu"
      },
      "title": {
       "es": "Directorio de Aspirantado",
       "it": "Direttorio dell’Aspirantato",
       "fr": "Directoire de l’Aspirantat",
       "en": "Directory of the Aspirancy",
-      "de": "Direktorium des Aspirantats"
+      "de": "Direktorium des Aspirantats",
+      "uk": "Директорій Аспірантату"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Aspirantado-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Aspirantato-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-l-Aspirantat-FR.pdf",
       "en": "documenta/pdf/Directory-of-the-Aspirancy-EN.pdf",
-      "de": "documenta/pdf/Direktorium-des-Aspirantats-DE.pdf"
+      "de": "documenta/pdf/Direktorium-des-Aspirantats-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-aspirantatu-UK.pdf"
      },
      "pages": {
       "es": 65,
       "it": 64,
       "fr": 66,
       "en": 64,
-      "de": 70
+      "de": 70,
+      "uk": 64
      },
      "cover": {
       "es": "documenta/img/directorio-aspirantado-es.jpg",
       "it": "documenta/img/directorio-aspirantado-it.jpg",
       "fr": "documenta/img/directorio-aspirantado-fr.jpg",
       "en": "documenta/img/directorio-aspirantado-en.jpg",
-      "de": "documenta/img/directorio-aspirantado-de.jpg"
+      "de": "documenta/img/directorio-aspirantado-de.jpg",
+      "uk": "documenta/img/directorio-aspirantado-uk.jpg"
      },
      "toc": {
       "es": [
@@ -16273,6 +16280,108 @@
         "",
         "Präventivmethode, nützlich für ausbilderinnen und mitarbeiterinnen"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Потреба і природа аспірантату"
+       ],
+       [
+        "",
+        "Формація в аспірантаті"
+       ],
+       [
+        "",
+        "1. Духовне і літургійне життя"
+       ],
+       [
+        "",
+        "2. Формація в чесноті"
+       ],
+       [
+        "",
+        "Засоби"
+       ],
+       [
+        "",
+        "Школа"
+       ],
+       [
+        "",
+        "Інша інтелектуальна і культурна діяльність"
+       ],
+       [
+        "",
+        "Музика"
+       ],
+       [
+        "",
+        "Театр"
+       ],
+       [
+        "",
+        "Наслідки занедбання формації"
+       ],
+       [
+        "",
+        "Волі"
+       ],
+       [
+        "",
+        "Засоби"
+       ],
+       [
+        "",
+        "Деякі чесноти, які слід виділити"
+       ],
+       [
+        "",
+        "3. Спільнотне життя"
+       ],
+       [
+        "",
+        "4. Апостольство"
+       ],
+       [
+        "",
+        "Спільнота аспірантату"
+       ],
+       [
+        "",
+        "1. Формаційні"
+       ],
+       [
+        "",
+        "Обов’язки настоятельки"
+       ],
+       [
+        "",
+        "2. Бедельки"
+       ],
+       [
+        "",
+        "Деякі обов’язки бедельок"
+       ],
+       [
+        "",
+        "3. Духовний порадник"
+       ],
+       [
+        "",
+        "4. Духовний провідник"
+       ],
+       [
+        "",
+        "5. Аспірантки"
+       ],
+       [
+        "",
+        "6. Деякі засади"
+       ],
+       [
+        "",
+        "Превентивного методу, корисні для формаційних і співпрацівниць"
+       ]
       ]
      },
      "excerpt": {
@@ -16280,7 +16389,8 @@
       "it": "La Chiesa ha sempre vegliato sulle vocazioni. Ha pregato per chiederle, le ha promosse e ha aiutato a discernerle e a fortificarle.",
       "fr": "L’Église a toujours veillé sur les vocations. Elle a prié pour les demander, elle les a favorisées et a aidé à les discerner et à les fortifier.",
       "en": "The Church has always watched over vocations. She has prayed for them, fostered them, and helped to discern and strengthen them.",
-      "de": "Die Kirche hat stets über die Berufungen gewacht. Sie hat um sie gebetet, sie gefördert und geholfen, sie zu unterscheiden und zu stärken."
+      "de": "Die Kirche hat stets über die Berufungen gewacht. Sie hat um sie gebetet, sie gefördert und geholfen, sie zu unterscheiden und zu stärken.",
+      "uk": "Церква завжди пильнувала за покликаннями. Вона молилася, просячи їх, підтримувала їх і допомагала їх розпізнавати і зміцнювати."
      },
      "year": {
       "first": 2016,
