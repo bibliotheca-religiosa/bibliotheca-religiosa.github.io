@@ -2725,7 +2725,8 @@
       "en": "consecration-gift-of-god",
       "de": "die-weihe-gabe-gottes",
       "uk": "posviachennia-dar-boha",
-      "ar": "al-takris-atiyyat-allah"
+      "ar": "al-takris-atiyyat-allah",
+      "pt": "a-consagracao-dom-de-deus"
      },
      "title": {
       "fr": "La consécration : don de Dieu et don de la personne",
@@ -2734,7 +2735,8 @@
       "en": "Consecration: Gift of God and Gift of the Person",
       "de": "Die Weihe: Gabe Gottes und Hingabe der Person",
       "uk": "Посвячення: дар Бога і дар особи",
-      "ar": "التكريس: عطيّة الله وعطيّة الشخص"
+      "ar": "التكريس: عطيّة الله وعطيّة الشخص",
+      "pt": "A consagração: dom de Deus e dom da pessoa"
      },
      "subtitle": {
       "fr": "Théologie de la consécration et liturgie de la profession religieuse",
@@ -2743,7 +2745,8 @@
       "en": "Theology of Consecration and the Liturgy of Religious Profession",
       "de": "Theologie der Weihe und Liturgie der Ordensprofess",
       "uk": "Богослов’я посвячення і літургія чернечої професії",
-      "ar": "لاهوت التكريس وليتورجيا النذر الرهبانيّ"
+      "ar": "لاهوت التكريس وليتورجيا النذر الرهبانيّ",
+      "pt": "Teologia da consagração e liturgia da profissão religiosa"
      },
      "pdf": {
       "fr": "opuscula/pdf/La-consecration-don-de-Dieu-FR.pdf",
@@ -2752,7 +2755,8 @@
       "en": "opuscula/pdf/Consecration-Gift-of-God-EN.pdf",
       "de": "opuscula/pdf/Die-Weihe-Gabe-Gottes-DE.pdf",
       "uk": "opuscula/pdf/Posviachennia-dar-Boha-UK.pdf",
-      "ar": "opuscula/pdf/Al-takris-atiyyat-Allah-AR.pdf"
+      "ar": "opuscula/pdf/Al-takris-atiyyat-Allah-AR.pdf",
+      "pt": "opuscula/pdf/A-consagracao-dom-de-Deus-PT.pdf"
      },
      "pages": {
       "fr": 54,
@@ -2761,7 +2765,8 @@
       "en": 52,
       "de": 56,
       "uk": 54,
-      "ar": "45"
+      "ar": "45",
+      "pt": 52
      },
      "cover": {
       "fr": "opuscula/img/viii-fr.jpg",
@@ -2770,7 +2775,8 @@
       "en": "opuscula/img/viii-en.jpg",
       "de": "opuscula/img/viii-de.jpg",
       "uk": "opuscula/img/viii-uk.jpg",
-      "ar": "opuscula/img/viii-ar.jpg"
+      "ar": "opuscula/img/viii-ar.jpg",
+      "pt": "opuscula/img/viii-pt.jpg"
      },
      "toc": {
       "fr": [
@@ -3122,6 +3128,56 @@
         "",
         "المراجع"
        ]
+      ],
+      "pt": [
+       [
+        "Primeira parte",
+        "Fundamentos da consagração cristã"
+       ],
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Fundamentos conceituais"
+       ],
+       [
+        "",
+        "2. Fundamentos bíblicos"
+       ],
+       [
+        "",
+        "3. Desenvolvimentos teológicos"
+       ],
+       [
+        "",
+        "4. Conclusão"
+       ],
+       [
+        "Segunda parte",
+        "Abordagem litúrgica da consagração pela profissão dos conselhos evangélicos segundo o <i>Missale Romanum</i> e o <i>Ordo professionis religiosae</i>"
+       ],
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "I. Fundamentos teológicos e canônicos da “consagração religiosa”"
+       ],
+       [
+        "",
+        "II. Dimensão litúrgica da profissão perpétua"
+       ],
+       [
+        "",
+        "Conclusão"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
       ]
      },
      "excerpt": {
@@ -3131,7 +3187,8 @@
       "en": "The notion of consecration is frequently used in Christian language, but its meaning often remains varied and at times equivocal. The usual definitions—“setting apart for God,” “separation from the profane”—are too narrow to account for it. As we studied in the course on the theology of consecration, it is a far richer reality. For the present synthesis we have chosen to adopt a key to reading, taken from the conclusions of the course, that runs through the whole of it.",
       "de": "Der Begriff der Weihe wird in der christlichen Sprache häufig verwendet, doch bleibt seine Bedeutung oft vielfältig und bisweilen mehrdeutig. Die üblichen Definitionen – „Aussonderung für Gott“, „Trennung vom Profanen“ – sind zu eng, um ihm gerecht zu werden. Wie wir in der Vorlesung über die Theologie der Weihe gesehen haben, handelt es sich um eine weit reichere Wirklichkeit. Für die vorliegende Synthese haben wir einen Leseschlüssel gewählt, der den Ergebnissen der Vorlesung entnommen ist und sie als Ganze durchzieht.",
       "uk": "Поняття посвячення часто вживають у християнській мові, але його значення нерідко буває розмаїтим, а часом і двозначним. Звичні визначення — «відокремлення для Бога», «відділення від мирського» — надто вузькі, щоб його охопити. Як ми бачили в курсі богослов’я посвячення, ідеться про дійсність значно багатшу.",
-      "ar": "كثيرًا ما يُستعمل مفهوم التكريس في اللغة المسيحيّة، لكنّ معناه يبقى في الغالب متنوّعًا وأحيانًا ملتبسًا. فالتعريفات المألوفة، «الإفراز لله»، «الانفصال عن الدنيويّ»، أضيق من أن تحيط به. وكما درسنا في مقرّر لاهوت التكريس، فإنّ الأمر يتعلّق بحقيقة أغنى من ذلك بكثير."
+      "ar": "كثيرًا ما يُستعمل مفهوم التكريس في اللغة المسيحيّة، لكنّ معناه يبقى في الغالب متنوّعًا وأحيانًا ملتبسًا. فالتعريفات المألوفة، «الإفراز لله»، «الانفصال عن الدنيويّ»، أضيق من أن تحيط به. وكما درسنا في مقرّر لاهوت التكريس، فإنّ الأمر يتعلّق بحقيقة أغنى من ذلك بكثير.",
+      "pt": "A noção de consagração usa-se com frequência na linguagem cristã, mas o seu sentido continua a ser muitas vezes diverso e por vezes equívoco. As definições habituais – “posta à parte para Deus”, “separação do profano” – são demasiado limitadas para dar conta dela. Como se estudou no curso de teologia da consagração, trata-se de uma realidade muito mais rica."
      },
      "about": {
       "es": [
@@ -3190,7 +3247,8 @@
       "en": "Validation paper presented for the course in the theology of consecration, Faculty of Theology, University of Fribourg (Switzerland), spring semester 2025.",
       "de": "Validierungsarbeit für die Vorlesung über die Theologie der Weihe, Theologische Fakultät der Universität Freiburg (Schweiz), Frühjahrssemester 2025.",
       "uk": "Залікова робота, підготована для курсу богослов’я посвячення, Богословський факультет Університету Фрібура (Швейцарія), весняний семестр 2025 р.",
-      "ar": "بحث تقييميّ قُدِّم في مادّة لاهوت التكريس، كلّيّة اللاهوت في جامعة فريبورغ (سويسرا)، الفصل الدراسيّ الربيعيّ 2025."
+      "ar": "بحث تقييميّ قُدِّم في مادّة لاهوت التكريس، كلّيّة اللاهوت في جامعة فريبورغ (سويسرا)، الفصل الدراسيّ الربيعيّ 2025.",
+      "pt": "Trabalho de validação apresentado para o curso de teologia da consagração, Faculdade de Teologia da Universidade de Friburgo (Suíça), semestre de primavera de 2025."
      },
      "leaves": {
       "fr": {
@@ -3220,6 +3278,10 @@
       "ar": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/ar",
        "n": 43
+      },
+      "pt": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/pt",
+       "n": 50
       }
      }
     },
