@@ -28145,7 +28145,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -28156,7 +28157,8 @@
       "en": "directory-vocations",
       "de": "direktorium-berufungen",
       "uk": "dyrektorii-poklykan",
-      "ar": "dalil-al-daawat"
+      "ar": "dalil-al-daawat",
+      "pt": "diretorio-vocacoes"
      },
      "title": {
       "es": "Directorio de Vocaciones",
@@ -28165,7 +28167,8 @@
       "en": "Directory of Vocations",
       "de": "Direktorium der Berufungen",
       "uk": "Директорій покликань",
-      "ar": "دليل الدعوات"
+      "ar": "دليل الدعوات",
+      "pt": "Diretório de Vocações"
      },
      "subtitle": {
       "es": "",
@@ -28174,7 +28177,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf",
@@ -28183,7 +28187,8 @@
       "en": "documenta/pdf/Directory-of-Vocations-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Berufungen-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-poklykan-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-daawat-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-daawat-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Vocacoes-PT.pdf"
      },
      "pages": {
       "es": 49,
@@ -28192,7 +28197,8 @@
       "en": 48,
       "de": 52,
       "uk": 49,
-      "ar": 38
+      "ar": 38,
+      "pt": 48
      },
      "cover": {
       "es": "documenta/img/directorio-vocaciones-es.jpg",
@@ -28201,7 +28207,8 @@
       "en": "documenta/img/directorio-vocaciones-en.jpg",
       "de": "documenta/img/directorio-vocaciones-de.jpg",
       "uk": "documenta/img/directorio-vocaciones-uk.jpg",
-      "ar": "documenta/img/directorio-vocaciones-ar.jpg"
+      "ar": "documenta/img/directorio-vocaciones-ar.jpg",
+      "pt": "documenta/img/directorio-vocaciones-pt.jpg"
      },
      "toc": {
       "es": [
@@ -28497,6 +28504,48 @@
         "",
         "خاتمة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Os chamados"
+       ],
+       [
+        "",
+        "2. O chamado em si"
+       ],
+       [
+        "",
+        "3. Como deus chama?"
+       ],
+       [
+        "",
+        "4. Objeções astutas"
+       ],
+       [
+        "",
+        "Enganos que afetam a inteligência"
+       ],
+       [
+        "",
+        "Enganos que afetam mais a vontade"
+       ],
+       [
+        "",
+        "Enganos que afetam mais a sensibilidade"
+       ],
+       [
+        "",
+        "5. A perseverança na vocação"
+       ],
+       [
+        "",
+        "Conclusão"
+       ]
       ]
      },
      "excerpt": {
@@ -28506,7 +28555,8 @@
       "en": "The abundance of vocations is something that has characterized our Religious Family in its first years of life. We must be aware that it is a gratuitous gift of God for our Institutes and, as far as is given to us, we must ask ourselves the reasons for the divine good pleasure, in order to respond with fidelity. We think they are:",
       "de": "Die Fülle an Berufungen ist etwas, das unsere Ordensfamilie in ihren ersten Lebensjahren gekennzeichnet hat. Wir müssen uns bewusst sein, dass sie ein ungeschuldetes Geschenk Gottes an unsere Institute ist, und wir müssen uns, soweit es uns gegeben ist, nach den Gründen des göttlichen Wohlgefallens fragen, um mit Treue zu antworten. Wir meinen, es sind:",
       "uk": "Рясність покликань — це те, що характеризувало нашу Чернечу родину в перші роки її життя. Маємо усвідомлювати, що це безкоштовний дар Бога нашим Інститутам, і, наскільки нам дано, маємо питати себе про причини Божого вподобання, щоб відповідати вірно. Вважаємо, що це:",
-      "ar": "وفرة الدعوات أمر ميّز عائلتنا الرهبانيّة في سنوات حياتها الأولى. علينا أن نعي أنّها عطيّة مجّانيّة من الله لرهبنتَينا، وفي ما أُعطي لنا، علينا أن نتساءل عن أسباب الرضى الإلهيّ، لنجيب بأمانة. نرى أنّها:"
+      "ar": "وفرة الدعوات أمر ميّز عائلتنا الرهبانيّة في سنوات حياتها الأولى. علينا أن نعي أنّها عطيّة مجّانيّة من الله لرهبنتَينا، وفي ما أُعطي لنا، علينا أن نتساءل عن أسباب الرضى الإلهيّ، لنجيب بأمانة. نرى أنّها:",
+      "pt": "A abundância de vocações é algo que caracterizou a nossa Família Religiosa nos primeiros anos de vida. Devemos ser conscientes de que é um dom gratuito de Deus para os nossos Institutos, e, no que nos é dado, temos de nos perguntar as razões do beneplácito divino, para responder com fidelidade. Pensamos que são:"
      },
      "year": {
       "first": 2016,
