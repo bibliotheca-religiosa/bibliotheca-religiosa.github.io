@@ -24690,7 +24690,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -24700,7 +24701,8 @@
       "fr": "directoire-vie-consacree",
       "en": "directory-consecrated-life",
       "de": "direktorium-geweihtes-leben",
-      "uk": "dyrektorii-bohoposviachenoho-zhyttia"
+      "uk": "dyrektorii-bohoposviachenoho-zhyttia",
+      "ar": "dalil-al-hayat-al-mukarrasa"
      },
      "title": {
       "es": "Directorio de Vida consagrada",
@@ -24708,7 +24710,8 @@
       "fr": "Directoire de Vie consacrée",
       "en": "Directory of Consecrated Life",
       "de": "Direktorium des geweihten Lebens",
-      "uk": "Директорій богопосвяченого життя"
+      "uk": "Директорій богопосвяченого життя",
+      "ar": "دليل الحياة المكرّسة"
      },
      "subtitle": {
       "es": "",
@@ -24716,7 +24719,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf",
@@ -24724,7 +24728,8 @@
       "fr": "documenta/pdf/Directoire-de-Vie-consacree-FR.pdf",
       "en": "documenta/pdf/Directory-of-Consecrated-Life-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-geweihten-Lebens-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-bohoposviachenoho-zhyttia-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-bohoposviachenoho-zhyttia-UK.pdf",
+      "ar": "documenta/pdf/Dalil-al-hayat-al-mukarrasa-AR.pdf"
      },
      "pages": {
       "es": 154,
@@ -24732,7 +24737,8 @@
       "fr": 153,
       "en": 150,
       "de": 162,
-      "uk": 147
+      "uk": 147,
+      "ar": 113
      },
      "cover": {
       "es": "documenta/img/directorio-vida-consagrada-es.jpg",
@@ -24740,7 +24746,8 @@
       "fr": "documenta/img/directorio-vida-consagrada-fr.jpg",
       "en": "documenta/img/directorio-vida-consagrada-en.jpg",
       "de": "documenta/img/directorio-vida-consagrada-de.jpg",
-      "uk": "documenta/img/directorio-vida-consagrada-uk.jpg"
+      "uk": "documenta/img/directorio-vida-consagrada-uk.jpg",
+      "ar": "documenta/img/directorio-vida-consagrada-ar.jpg"
      },
      "toc": {
       "es": [
@@ -25234,6 +25241,84 @@
         "",
         "3. Деякі характерні аспекти"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مدخل"
+       ],
+       [
+        "",
+        "التكريس الرهبانيّ"
+       ],
+       [
+        "",
+        "1. الطبيعة"
+       ],
+       [
+        "",
+        "2. الحياة الرهبانيّة والقداسة"
+       ],
+       [
+        "",
+        "3. اتّباع المسيح"
+       ],
+       [
+        "",
+        "النذور"
+       ],
+       [
+        "",
+        "1. النذور عمومًا"
+       ],
+       [
+        "",
+        "2. النذور خصوصًا"
+       ],
+       [
+        "",
+        "السمات الخاصّة للتكريس الرهبانيّ"
+       ],
+       [
+        "",
+        "1. الطابع المسيحانيّ للحياة المكرّسة"
+       ],
+       [
+        "",
+        "2. الطابع الثالوثيّ للحياة المكرّسة"
+       ],
+       [
+        "",
+        "3. عروس المسيح"
+       ],
+       [
+        "",
+        "4. عروس المسيح وناسوت يسوع"
+       ],
+       [
+        "",
+        "5. الأمومة الروحيّة"
+       ],
+       [
+        "",
+        "الرسالة"
+       ],
+       [
+        "",
+        "الحياة الرهبانيّة والموهبة"
+       ],
+       [
+        "",
+        "1. مواهب المؤسّسات"
+       ],
+       [
+        "",
+        "2. موهبة رهبنتنا"
+       ],
+       [
+        "",
+        "3. بعض الوجوه المميّزة"
+       ]
       ]
      },
      "excerpt": {
@@ -25242,7 +25327,8 @@
       "fr": "En ce qui concerne la vie consacrée et notre configuration spirituelle comme Institut religieux, selon le charisme reçu du Fondateur, nous disposons en premier lieu et principalement des Constitutions et du Directoire de Spiritualité comme sources écrites. À un autre niveau, spécifiquement distinct mais complémentaire, nous disposons des Directoires relatifs à la formation propre d’un Institut religieux : noviciats, studentats, formation intellectuelle ; et aussi des Directoires de gouvernement, de vie fraternelle en communauté, d’évangélisation de la culture, etc.",
       "en": "With regard to consecrated life and our spiritual configuration as a religious Institute, according to the charism received from the Founder, we have first and foremost the Constitutions and the Directory of Spirituality as written sources. On another level, specifically distinct but complementary, we have the Directories concerning the formation proper to a religious Institute: novitiates, studentates, intellectual formation; and also the Directories of government, of fraternal life in community, of the evangelization of culture, etc.",
       "de": "Was das geweihte Leben und unsere geistliche Gestalt als Ordensinstitut gemäß dem vom Gründer empfangenen Charisma betrifft, haben wir als schriftliche Quellen vor allem die Konstitutionen und das Direktorium der Spiritualität. Auf einer anderen Ebene, spezifisch verschieden, aber ergänzend, haben wir die Direktorien über die einem Ordensinstitut eigene Ausbildung: Noviziate, Studentate, intellektuelle Ausbildung; und ebenso die Direktorien der Leitung, des brüderlichen Lebens in Gemeinschaft, der Evangelisierung der Kultur usw.",
-      "uk": "Щодо богопосвяченого життя і нашого духовного обличчя як чернечого Інституту згідно з харизмою, отриманою від Засновника, ми маємо як письмові джерела насамперед Конституції і Директорій духовності. На іншому рівні, специфічно відмінному, але доповняльному, ми маємо Директорії про формацію, властиву чернечому Інститутові: новіціати, студентати, інтелектуальна формація; а також Директорії управління, братерського життя у спільноті, євангелізації культури тощо."
+      "uk": "Щодо богопосвяченого життя і нашого духовного обличчя як чернечого Інституту згідно з харизмою, отриманою від Засновника, ми маємо як письмові джерела насамперед Конституції і Директорій духовності. На іншому рівні, специфічно відмінному, але доповняльному, ми маємо Директорії про формацію, властиву чернечому Інститутові: новіціати, студентати, інтелектуальна формація; а також Директорії управління, братерського життя у спільноті, євангелізації культури тощо.",
+      "ar": "في ما يخصّ الحياة المكرّسة وهيئتنا الروحيّة مؤسّسةً رهبانيّة بحسب الموهبة المقبولة من المؤسّس، لنا مصادرَ مكتوبةً، قبل كلّ شيء، الدساتير ودليل الروحانيّة. وعلى صعيد آخر، مختلف نوعيًّا لكنّه مكمِّل، لنا الأدلّة في التنشئة الخاصّة بمؤسّسة رهبانيّة: دور الابتداء، دور الدراسة، التنشئة الفكريّة؛ وكذلك أدلّة الحكم، والحياة الأخويّة في الجماعة، وتبشير الثقافة، إلخ."
      },
      "year": {
       "first": 2016,
