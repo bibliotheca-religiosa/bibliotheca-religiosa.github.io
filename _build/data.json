@@ -29861,7 +29861,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -29872,7 +29873,8 @@
       "en": "regulations-liturgy",
       "de": "reglement-fuer-liturgie",
       "uk": "pravylnyk-liturhii",
-      "ar": "nizam-al-liturjiya"
+      "ar": "nizam-al-liturjiya",
+      "pt": "regulamento-de-liturgia"
      },
      "title": {
       "es": "Reglamento de Liturgia",
@@ -29881,7 +29883,8 @@
       "en": "Regulations for Liturgy",
       "de": "Reglement für die Liturgie",
       "uk": "Правильник літургії",
-      "ar": "نظام الليتورجيا"
+      "ar": "نظام الليتورجيا",
+      "pt": "Regulamento de Liturgia"
      },
      "subtitle": {
       "es": "",
@@ -29890,7 +29893,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Liturgia-ES.pdf",
@@ -29899,7 +29903,8 @@
       "en": "documenta/pdf/Regulations-for-Liturgy-EN.pdf",
       "de": "documenta/pdf/Reglement-fuer-die-Liturgie-DE.pdf",
       "uk": "documenta/pdf/Pravylnyk-liturhii-UK.pdf",
-      "ar": "documenta/pdf/Nizam-al-liturjiya-AR.pdf"
+      "ar": "documenta/pdf/Nizam-al-liturjiya-AR.pdf",
+      "pt": "documenta/pdf/Regulamento-de-Liturgia-PT.pdf"
      },
      "pages": {
       "es": 154,
@@ -29908,7 +29913,8 @@
       "en": 151,
       "de": 159,
       "uk": 149,
-      "ar": 121
+      "ar": 121,
+      "pt": 150
      },
      "cover": {
       "es": "documenta/img/reglamento-liturgia-es.jpg",
@@ -29917,7 +29923,8 @@
       "en": "documenta/img/reglamento-liturgia-en.jpg",
       "de": "documenta/img/reglamento-liturgia-de.jpg",
       "uk": "documenta/img/reglamento-liturgia-uk.jpg",
-      "ar": "documenta/img/reglamento-liturgia-ar.jpg"
+      "ar": "documenta/img/reglamento-liturgia-ar.jpg",
+      "pt": "documenta/img/reglamento-liturgia-pt.jpg"
      },
      "toc": {
       "es": [
@@ -30437,6 +30444,80 @@
         "",
         "معونة لمرافقة راهبة من خادمات الربّ وعذراء ماتارا في لحظات المرض العضال والموت"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Normas gerais para as celebrações litúrgicas no nosso instituto"
+       ],
+       [
+        "",
+        "2. O culto à santíssima eucaristia"
+       ],
+       [
+        "",
+        "3. A liturgia das horas"
+       ],
+       [
+        "",
+        "4. Outras celebrações litúrgicas"
+       ],
+       [
+        "",
+        "5. Solenidades e celebrações próprias"
+       ],
+       [
+        "",
+        "6. Etapas da vida religiosa no nosso instituto: cerimônias próprias"
+       ],
+       [
+        "",
+        "7. A liturgia no ramo contemplativo"
+       ],
+       [
+        "",
+        "8. Organização da liturgia no nosso instituto"
+       ],
+       [
+        "",
+        "Conclusão"
+       ],
+       [
+        "",
+        "Anexos"
+       ],
+       [
+        "",
+        "Guia para as cerimônias próprias do instituto"
+       ],
+       [
+        "",
+        "Devocionário do instituto servidoras do senhor e da virgem de matará"
+       ],
+       [
+        "",
+        "Missa própria de nossa senhora de luján"
+       ],
+       [
+        "",
+        "Ofício próprio de nossa senhora de luján – solenidade –"
+       ],
+       [
+        "",
+        "Missa própria de são joão paulo II – memória –"
+       ],
+       [
+        "",
+        "Ofício próprio de são joão paulo II – memória –"
+       ],
+       [
+        "",
+        "Subsídio para a atenção a uma religiosa servidora do senhor e da virgem de matará nos momentos de doença terminal e morte"
+       ]
       ]
      },
      "excerpt": {
@@ -30446,7 +30527,8 @@
       "en": "The Liturgy, because it is the work of Christ the priest and of his Body, which is the Church, “is a sacred action surpassing all others; no other action of the Church can equal its efficacy by the same title and to the same degree”, Sacrosanctum Concilium, 7..",
       "de": "Die Liturgie ist, weil sie Werk Christi des Priesters und seines Leibes, der Kirche, ist, „in vorzüglichem Sinn heilige Handlung, deren Wirksamkeit kein anderes Tun der Kirche an Rang und Maß erreicht“, Sacrosanctum Concilium, 7..",
       "uk": "Літургія, оскільки вона є ділом Христа Священика та Його Тіла, Церкви, — це «священна дія в найвищому сенсі, дієвості якої жодна інша дія Церкви не досягає ні за рангом, ні за мірою».",
-      "ar": "الليتورجيا، لأنّها عمل المسيح الكاهن وجسده الذي هو الكنيسة، هي «عمل مقدّس بامتياز، لا يبلغ فعّاليّتَه، بالمرتبة نفسها والدرجة نفسها، أيّ عمل آخر من أعمال الكنيسة»، 7.."
+      "ar": "الليتورجيا، لأنّها عمل المسيح الكاهن وجسده الذي هو الكنيسة، هي «عمل مقدّس بامتياز، لا يبلغ فعّاليّتَه، بالمرتبة نفسها والدرجة نفسها، أيّ عمل آخر من أعمال الكنيسة»، 7..",
+      "pt": "A Liturgia, por ser obra de Cristo sacerdote e do seu Corpo, que é a Igreja, “é ação sagrada por excelência, cuja eficácia, com o mesmo título e no mesmo grau, não é igualada por nenhuma outra ação da Igreja”."
      },
      "year": {
       "first": 2016,
