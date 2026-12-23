@@ -31829,7 +31829,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "otros",
@@ -31840,7 +31841,8 @@
       "en": "monastic-rule",
       "de": "monastische-regel",
       "uk": "monastyrskyi-ustav",
-      "ar": "al-qanun-al-rahbani"
+      "ar": "al-qanun-al-rahbani",
+      "pt": "regra-monastica"
      },
      "title": {
       "es": "Regla Monástica",
@@ -31849,7 +31851,8 @@
       "en": "Monastic Rule",
       "de": "Monastische Regel",
       "uk": "Монастирський устав",
-      "ar": "القانون الرهبانيّ"
+      "ar": "القانون الرهبانيّ",
+      "pt": "Regra Monástica"
      },
      "subtitle": {
       "es": "",
@@ -31858,7 +31861,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Regla-Monastica-ES.pdf",
@@ -31867,7 +31871,8 @@
       "en": "documenta/pdf/Monastic-Rule-EN.pdf",
       "de": "documenta/pdf/Monastische-Regel-DE.pdf",
       "uk": "documenta/pdf/Monastyrskyi-ustav-UK.pdf",
-      "ar": "documenta/pdf/Al-qanun-al-rahbani-AR.pdf"
+      "ar": "documenta/pdf/Al-qanun-al-rahbani-AR.pdf",
+      "pt": "documenta/pdf/Regra-Monastica-PT.pdf"
      },
      "pages": {
       "es": 105,
@@ -31876,7 +31881,8 @@
       "en": 99,
       "de": 106,
       "uk": 99,
-      "ar": 78
+      "ar": 78,
+      "pt": 99
      },
      "cover": {
       "es": "documenta/img/regla-monastica-es.jpg",
@@ -31885,7 +31891,8 @@
       "en": "documenta/img/regla-monastica-en.jpg",
       "de": "documenta/img/regla-monastica-de.jpg",
       "uk": "documenta/img/regla-monastica-uk.jpg",
-      "ar": "documenta/img/regla-monastica-ar.jpg"
+      "ar": "documenta/img/regla-monastica-ar.jpg",
+      "pt": "documenta/img/regla-monastica-pt.jpg"
      },
      "toc": {
       "es": [
@@ -33033,6 +33040,168 @@
         "",
         "خطّة التنشئة للحياة الديريّة (للأخوات اللواتي أنهين التنشئة الأولى)"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Natureza e fim da vida contemplativa"
+       ],
+       [
+        "",
+        "Espiritualidade"
+       ],
+       [
+        "",
+        "1. A vida de oração"
+       ],
+       [
+        "",
+        "2. A penitência"
+       ],
+       [
+        "",
+        "3. Vida de silêncio"
+       ],
+       [
+        "",
+        "4. A cela"
+       ],
+       [
+        "",
+        "Vida comunitária"
+       ],
+       [
+        "",
+        "1. Constituição orgânica da comunidade"
+       ],
+       [
+        "",
+        "2. O trabalho"
+       ],
+       [
+        "",
+        "3. O refeitório"
+       ],
+       [
+        "",
+        "4. O recreio"
+       ],
+       [
+        "",
+        "5. O apostolado"
+       ],
+       [
+        "",
+        "Formação"
+       ],
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Natureza"
+       ],
+       [
+        "",
+        "2. Itinerário de formação"
+       ],
+       [
+        "",
+        "3. Estudo e vida contemplativa"
+       ],
+       [
+        "",
+        "4. A contemplativa e a cultura"
+       ],
+       [
+        "",
+        "Clausura"
+       ],
+       [
+        "",
+        "1. Noção e sentido da clausura"
+       ],
+       [
+        "",
+        "2. Normas gerais"
+       ],
+       [
+        "",
+        "Ingresso, admissão e separação de membros"
+       ],
+       [
+        "",
+        "1. Ingresso no mosteiro"
+       ],
+       [
+        "",
+        "2. Admissão definitiva"
+       ],
+       [
+        "",
+        "3. Separação da vida monástica"
+       ],
+       [
+        "",
+        "Governo"
+       ],
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Das superioras"
+       ],
+       [
+        "",
+        "2. Dos capítulos"
+       ],
+       [
+        "",
+        "3. Do governo do mosteiro"
+       ],
+       [
+        "",
+        "Da representante"
+       ],
+       [
+        "",
+        "Anexos"
+       ],
+       [
+        "",
+        "Coisas a ter em conta"
+       ],
+       [
+        "",
+        "Regulamento sobre o modo de celebrar as solenidades e festas nos mosteiros das SSVM"
+       ],
+       [
+        "",
+        "Clausura. carta circular sobre as licenças de saída"
+       ],
+       [
+        "",
+        "Regulamento modelo"
+       ],
+       [
+        "",
+        "Rito de admissão à vida contemplativa. servidoras do senhor e da virgem de matará"
+       ],
+       [
+        "",
+        "Ratio studiorum para o noviciado e o estudantado monástico"
+       ],
+       [
+        "",
+        "Plano de formação para a vida monástica (para as irmãs que já terminaram a formação inicial)"
+       ]
       ]
      },
      "excerpt": {
@@ -33042,7 +33211,8 @@
       "en": "The whole life of religious must be ordered to contemplation, Contra impugnantes Dei cultum et religionem, ch. II, no. 20, Marietti, Turin 1972, 11. as a constitutive element of Christian perfection; nevertheless, “…it is necessary that some of the faithful express this contemplative note of the Church by living in a particular way, truly withdrawing into solitude…”, Venite seorsum, 15/08/1969, 1. Hereafter: Venite seorsum.. In this perspective, contemplative nuns are witnesses of the transcendent, for by their vocation and way of life they proclaim that God is all and must be all in all. They are in the vanguard of the movement by which all creation returns to the Creator, and they are in haste to bring it to completion, renouncing everything and aiming directly at the End.",
       "de": "Das ganze Leben der Ordensleute muss auf die Kontemplation hingeordnet sein, Contra impugnantes Dei cultum et religionem, Kap. II, Nr. 20, Marietti, Turin 1972, 11. als ein wesentliches Element der christlichen Vollkommenheit; dennoch „… ist es notwendig, dass einige Gläubige diesen kontemplativen Zug der Kirche dadurch zum Ausdruck bringen, dass sie auf besondere Weise leben und sich wirklich in die Einsamkeit zurückziehen …“, Venite seorsum, 15.08.1969, 1. Im Folgenden: Venite seorsum.. In dieser Sicht sind die kontemplativen Nonnen Zeuginnen des Transzendenten, denn sie verkünden mit ihrer Berufung und ihrer Lebensweise, dass Gott alles ist und alles in allem sein soll. Sie stehen an der Spitze der Bewegung, in der die ganze Schöpfung zum Schöpfer zurückkehrt, und sie haben es eilig, sie zu vollenden, indem sie auf alles verzichten und unmittelbar auf das Ziel zugehen.",
       "uk": "Усе життя ченців має бути спрямоване до споглядання як складового елемента християнської досконалості; однак «…потрібно, щоб деякі вірні виражали цю споглядальну ознаку Церкви, живучи особливим способом, справді зосереджуючись у самоті…». У цій перспективі споглядальні монахині — свідки трансцендентного, бо проголошують своїм покликанням і способом життя, що Бог є всім і має бути всім у всьому. Вони в авангарді руху повернення всього створіння до Творця і поспішають довести його до кінця, зрікаючись усього і прямуючи безпосередньо до Мети.",
-      "ar": "يجب أن تتّجه حياة الرهبان كلّها إلى التأمّل، الفصل 2، العدد 20، Marietti، تورينو 1972، 11. بما هو عنصر مقوِّم للكمال المسيحيّ؛ غير أنّه «…من الضروريّ أن يعبّر بعض المؤمنين عن هذه السمة التأمّليّة في الكنيسة بعيشهم على نحو خاصّ، مختلين فعلًا في العزلة…»، 15/8/1969، 1. في ما يلي: Venite seorsum.. وفي هذا المنظور، الراهبات التأمّليّات شاهدات للمتعالي، إذ يعلنّ بدعوتهنّ ونمط حياتهنّ أنّ الله هو كلّ شيء وأنّه يجب أن يكون الكلّ في الكلّ. إنّهنّ في طليعة حركة عودة الخليقة كلّها إلى الخالق، ويستعجلن إتمامها بالتخلّي عن كلّ شيء والتوجّه مباشرةً إلى الغاية."
+      "ar": "يجب أن تتّجه حياة الرهبان كلّها إلى التأمّل، الفصل 2، العدد 20، Marietti، تورينو 1972، 11. بما هو عنصر مقوِّم للكمال المسيحيّ؛ غير أنّه «…من الضروريّ أن يعبّر بعض المؤمنين عن هذه السمة التأمّليّة في الكنيسة بعيشهم على نحو خاصّ، مختلين فعلًا في العزلة…»، 15/8/1969، 1. في ما يلي: Venite seorsum.. وفي هذا المنظور، الراهبات التأمّليّات شاهدات للمتعالي، إذ يعلنّ بدعوتهنّ ونمط حياتهنّ أنّ الله هو كلّ شيء وأنّه يجب أن يكون الكلّ في الكلّ. إنّهنّ في طليعة حركة عودة الخليقة كلّها إلى الخالق، ويستعجلن إتمامها بالتخلّي عن كلّ شيء والتوجّه مباشرةً إلى الغاية.",
+      "pt": "Toda a vida dos religiosos deve ordenar-se à contemplação como elemento constitutivo da perfeição cristã; no entanto, “…é necessário que alguns fiéis exprimam esta nota contemplativa da Igreja vivendo de modo peculiar, recolhendo-se realmente na solidão…”. Nesta perspectiva, as monjas contemplativas são testemunhas do transcendente, pois proclamam com a sua vocação e gênero de vida que Deus é tudo e que deve ser tudo em todos. Elas estão na vanguarda do movimento de retorno de toda a criação ao Criador e têm pressa de levá-lo a termo, renunciando a tudo e apontando diretamente para o Fim."
      },
      "year": {
       "first": 2016,
