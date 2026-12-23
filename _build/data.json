@@ -13551,7 +13551,8 @@
       "en": "the-principle-of-subsidiarity",
       "de": "das-subsidiaritaetsprinzip",
       "uk": "pryntsyp-subsydiarnosti",
-      "ar": "mabda-al-tabaiyya"
+      "ar": "mabda-al-tabaiyya",
+      "pt": "o-principio-de-subsidiariedade"
      },
      "title": {
       "es": "El principio de subsidiariedad en los institutos religiosos",
@@ -13560,7 +13561,8 @@
       "en": "The Principle of Subsidiarity in Religious Institutes",
       "de": "Das Subsidiaritätsprinzip in den Ordensinstituten",
       "uk": "Принцип субсидіарності в чернечих інститутах",
-      "ar": "مبدأ التبعيّة في المعاهد الرهبانيّة"
+      "ar": "مبدأ التبعيّة في المعاهد الرهبانيّة",
+      "pt": "O princípio de subsidiariedade nos institutos religiosos"
      },
      "subtitle": {
       "es": "Fundamento, recepción canónica y aplicación al gobierno",
@@ -13569,7 +13571,8 @@
       "en": "Foundation, Canonical Reception and Application to Governance",
       "de": "Grundlegung, kanonische Rezeption und Anwendung auf die Leitung",
       "uk": "Основа, канонічна рецепція і застосування в управлінні",
-      "ar": "الأساس، والتلقّي القانونيّ، والتطبيق على الحكم"
+      "ar": "الأساس، والتلقّي القانونيّ، والتطبيق على الحكم",
+      "pt": "Fundamento, recepção canônica e aplicação ao governo"
      },
      "pdf": {
       "es": "iure/pdf/El-principio-de-subsidiariedad-ES.pdf",
@@ -13578,7 +13581,8 @@
       "en": "iure/pdf/The-Principle-of-Subsidiarity-EN.pdf",
       "de": "iure/pdf/Das-Subsidiaritaetsprinzip-DE.pdf",
       "uk": "iure/pdf/Pryntsyp-subsydiarnosti-UK.pdf",
-      "ar": "iure/pdf/Mabda-al-tabaiyya-AR.pdf"
+      "ar": "iure/pdf/Mabda-al-tabaiyya-AR.pdf",
+      "pt": "iure/pdf/O-principio-de-subsidiariedade-PT.pdf"
      },
      "pages": {
       "es": 41,
@@ -13587,7 +13591,8 @@
       "en": 41,
       "de": 44,
       "uk": 40,
-      "ar": "34"
+      "ar": "34",
+      "pt": 41
      },
      "cover": {
       "es": "iure/img/vi-es.jpg",
@@ -13596,7 +13601,8 @@
       "en": "iure/img/vi-en.jpg",
       "de": "iure/img/vi-de.jpg",
       "uk": "iure/img/vi-uk.jpg",
-      "ar": "iure/img/vi-ar.jpg"
+      "ar": "iure/img/vi-ar.jpg",
+      "pt": "iure/img/vi-pt.jpg"
      },
      "toc": {
       "es": [
@@ -13864,6 +13870,44 @@
         "",
         "خلاصات"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Noção e fundamento"
+       ],
+       [
+        "",
+        "2. O princípio na doutrina social da Igreja"
+       ],
+       [
+        "",
+        "3. A aplicação do princípio à Igreja"
+       ],
+       [
+        "",
+        "4. A subsidiariedade no Código de Direito Canônico"
+       ],
+       [
+        "",
+        "5. A subsidiariedade nos institutos religiosos"
+       ],
+       [
+        "",
+        "6. Os limites da subsidiariedade na vida religiosa"
+       ],
+       [
+        "",
+        "7. Subsidiariedade e abuso de autoridade"
+       ],
+       [
+        "",
+        "Conclusões"
+       ]
       ]
      },
      "excerpt": {
@@ -13873,7 +13917,8 @@
       "en": "As a religious institute grows, the structures of governance, which ensure the transmission of the charism by means of norms, ought to become more solid. The members keep the spirit alive through their lives, in fidelity to the rules; the juridical structures ensure the continuity of that spirit, so that it does not depend only on a few persons or on one sector or another of the institute.\n\nIt is normal for a growing institute to face two demands at once. On the one hand, it must strengthen the structures of governance that ensure its unity. On the other, it needs to respect the autonomy of each of the intermediate bodies, so that they can grow without being stifled by structures that have become too narrow, and at the same time with the peace that comes from the support and vigilance of the higher levels of governance. All this always within obedience, which is, in the end, what assures us that we are on the path of the divine will.\n\nThe criterion that allows these two demands to be harmonized has a name in the social doctrine of the Church: the principle of subsidiarity. Pius XI formulated it in 1931 for the relations between the State and the intermediate social bodies. Pius XII affirmed that it also applies to the life of the Church, \"without prejudice to her hierarchical structure\". It was one of the principles that guided the revision of the Code of Canon Law, and the post-conciliar documents of the Holy See on religious government mention it expressly. Its application to the Church, however, has been disputed, and in religious life it has not always been invoked with precision: it has been confused with decentralization, with democracy, or with an autonomy that would dispense from obedience.",
       "de": "In dem Maß, in dem ein Ordensinstitut wächst, sollten die Leitungsstrukturen, die die Weitergabe des Charismas mittels Normen sichern, sich festigen. Die Mitglieder bewahren den Geist durch ihr Leben, in der Treue zu den Regeln; die rechtlichen Strukturen sichern die Kontinuität dieses Geistes, damit er nicht nur von einigen Personen oder von diesem oder jenem Bereich des Instituts abhängt.\n\nEs ist normal, dass ein wachsendes Institut zwei Erfordernissen zugleich gegenübersteht. Einerseits muss es die Leitungsstrukturen stärken, die seine Einheit sichern. Andererseits muss es die Autonomie jeder der mittleren Instanzen achten, damit sie wachsen können, ohne in zu eng gewordenen Strukturen zu ersticken, und zugleich mit der Ruhe, die die Unterstützung und Aufsicht der höheren Leitungsinstanzen geben. Das alles stets im Gehorsam, der letztlich das ist, was uns sicher macht, auf dem Weg des göttlichen Willens zu sein.\n\nDas Kriterium, das beide Erfordernisse miteinander in Einklang bringt, hat in der Soziallehre der Kirche einen Namen: das Subsidiaritätsprinzip. Pius XI. hat es 1931 für die Beziehungen zwischen dem Staat und den gesellschaftlichen Zwischengliedern formuliert. Pius XII. hat erklärt, dass es auch für das Leben der Kirche gilt, „unbeschadet ihrer hierarchischen Struktur“. Es gehörte zu den Leitsätzen der Revision des Codex des kanonischen Rechtes, und die nachkonziliaren Dokumente des Heiligen Stuhls über die Leitung der Orden erwähnen es ausdrücklich. Seine Anwendung auf die Kirche ist jedoch umstritten gewesen, und im Ordensleben hat man sich nicht immer genau darauf berufen: Man hat es mit Dezentralisierung verwechselt, mit Demokratie oder mit einer Autonomie, die vom Gehorsam entbinden würde.",
       "uk": "У міру того як чернечий інститут зростає, мали б зміцнюватися структури управління, які забезпечують передання харизми через норми. Члени бережуть дух своїм життям, у вірності правилам; юридичні структури забезпечують тяглість цього духу, щоб він не залежав лише від кількох осіб чи від тієї чи іншої частини інституту.\n\nПриродно, що інститут, який зростає, стоїть перед двома вимогами водночас. З одного боку, він мусить зміцнювати структури управління, які тримають його в єдності. З другого — йому треба шанувати автономію кожної з проміжних інстанцій, щоб вони могли зростати, не задихаючись у структурах, які вже стали для них тісними, і водночас із тим спокоєм, який дає підтримка й нагляд вищих інстанцій управління. Усе це завжди в послусі, який, зрештою, і запевняє нас, що ми на шляху Божої волі.\n\nКритерій, що дає змогу узгодити ці дві вимоги, має в соціальному вченні Церкви назву: принцип субсидіарності. Пій XI сформулював його 1931 року для відносин між державою і проміжними суспільними тілами. Пій XII ствердив, що він має силу й для життя Церкви, «без шкоди для її ієрархічної структури». Це була одна із засад, що спрямовували перегляд Кодексу канонічного права, і документи Святого Престолу про чернече управління після Собору виразно його згадують. Проте його застосування до Церкви було предметом дискусії, а в чернечому житті на нього не завжди посилалися точно: його плутали з децентралізацією, з демократією чи з автономією, яка нібито звільняла б від послуху.",
-      "ar": "بقدر ما ينمو المعهد الرهبانيّ، ينبغي أن تترسّخ هياكل الحكم التي تضمن نقل الموهبة بواسطة القواعد. فالأعضاء يحرسون الروح بحياتهم، في الأمانة للقوانين؛ والهياكل القانونيّة تضمن استمراريّة هذه الروح، لكي لا تتوقّف على بعض الأشخاص وحدهم ولا على هذا القطاع أو ذاك من المعهد.\n\nومن الطبيعيّ أن يجد المعهد النامي نفسه أمام مقتضيين معًا. فمن جهة، عليه أن يقوّي هياكل الحكم التي تحفظ وحدته. ومن جهة أخرى، يحتاج إلى أن يحترم استقلال كلّ واحدة من الهيئات الوسيطة، لكي تستطيع أن تنمو من غير أن تختنق في هياكل صارت ضيّقة عليها، وفي الوقت نفسه بالطمأنينة التي يمنحها دعم هيئات الحكم العليا وسهرها. وكلّ ذلك دائمًا تحت الطاعة، التي هي في نهاية الأمر ما يضمن لنا أنّنا على طريق المشيئة الإلهيّة.\n\nوللمعيار الذي يسمح بالتوفيق بين المقتضيين اسمٌ في تعليم الكنيسة الاجتماعيّ: مبدأ التبعيّة. صاغه بيوس الحادي عشر سنة 1931 للعلاقات بين الدولة والهيئات الاجتماعيّة الوسيطة. وأكّد بيوس الثاني عشر أنّه يصلح أيضًا لحياة الكنيسة، «مع عدم المساس ببنيتها التراتبيّة». وكان أحد المبادئ التي وجّهت مراجعة مجموعة الحقّ القانونيّ، وتذكره صراحةً وثائقُ الكرسيّ الرسوليّ في الحكم الرهبانيّ اللاحقة للمجمع. غير أنّ تطبيقه على الكنيسة كان موضع نقاش، ولم يُستند إليه دائمًا بدقّة في الحياة الرهبانيّة: فقد خُلط بينه وبين اللامركزيّة، أو الديمقراطيّة، أو استقلالٍ يُعفي من الطاعة."
+      "ar": "بقدر ما ينمو المعهد الرهبانيّ، ينبغي أن تترسّخ هياكل الحكم التي تضمن نقل الموهبة بواسطة القواعد. فالأعضاء يحرسون الروح بحياتهم، في الأمانة للقوانين؛ والهياكل القانونيّة تضمن استمراريّة هذه الروح، لكي لا تتوقّف على بعض الأشخاص وحدهم ولا على هذا القطاع أو ذاك من المعهد.\n\nومن الطبيعيّ أن يجد المعهد النامي نفسه أمام مقتضيين معًا. فمن جهة، عليه أن يقوّي هياكل الحكم التي تحفظ وحدته. ومن جهة أخرى، يحتاج إلى أن يحترم استقلال كلّ واحدة من الهيئات الوسيطة، لكي تستطيع أن تنمو من غير أن تختنق في هياكل صارت ضيّقة عليها، وفي الوقت نفسه بالطمأنينة التي يمنحها دعم هيئات الحكم العليا وسهرها. وكلّ ذلك دائمًا تحت الطاعة، التي هي في نهاية الأمر ما يضمن لنا أنّنا على طريق المشيئة الإلهيّة.\n\nوللمعيار الذي يسمح بالتوفيق بين المقتضيين اسمٌ في تعليم الكنيسة الاجتماعيّ: مبدأ التبعيّة. صاغه بيوس الحادي عشر سنة 1931 للعلاقات بين الدولة والهيئات الاجتماعيّة الوسيطة. وأكّد بيوس الثاني عشر أنّه يصلح أيضًا لحياة الكنيسة، «مع عدم المساس ببنيتها التراتبيّة». وكان أحد المبادئ التي وجّهت مراجعة مجموعة الحقّ القانونيّ، وتذكره صراحةً وثائقُ الكرسيّ الرسوليّ في الحكم الرهبانيّ اللاحقة للمجمع. غير أنّ تطبيقه على الكنيسة كان موضع نقاش، ولم يُستند إليه دائمًا بدقّة في الحياة الرهبانيّة: فقد خُلط بينه وبين اللامركزيّة، أو الديمقراطيّة، أو استقلالٍ يُعفي من الطاعة.",
+      "pt": "À medida que um instituto religioso cresce, deveriam ir-se consolidando as estruturas de governo, que asseguram a transmissão do carisma por meio de normas. Os membros guardam o espírito com a sua vida, na fidelidade às regras; as estruturas jurídicas asseguram a continuidade desse espírito, para que não dependa apenas de algumas pessoas nem de um ou outro setor do instituto.\n\nÉ normal que um instituto que cresce se encontre diante de duas exigências ao mesmo tempo. Por um lado, deve fortalecer as estruturas de governo que o mantêm unido. Por outro, precisa respeitar a autonomia de cada uma das instâncias intermédias, para que possam crescer sem se asfixiar em estruturas que já lhes ficam estreitas, e ao mesmo tempo com a tranquilidade que dão o apoio e a vigilância das instâncias maiores de governo. Tudo isso sempre sob a obediência, que é, em definitivo, a que nos assegura estar no caminho da vontade divina.\n\nO critério que permite harmonizar ambas as exigências tem um nome na doutrina social da Igreja: princípio de subsidiariedade. Pio XI formulou-o em 1931 para as relações entre o Estado e os corpos sociais intermédios. Pio XII afirmou que vale também para a vida da Igreja, “sem prejuízo da sua estrutura hierárquica”. Foi um dos princípios que orientaram a revisão do Código de Direito Canônico, e os documentos da Santa Sé sobre o governo religioso posteriores ao Concílio mencionam-no expressamente. A sua aplicação à Igreja, porém, tem sido discutida, e na vida religiosa nem sempre foi invocado com exatidão: foi confundido com a descentralização, com a democracia ou com uma autonomia que dispensaria da obediência."
      },
      "about": {
       "es": [
@@ -13949,6 +13994,10 @@
       "ar": {
        "dir": "iure/hojas/le-principe-de-subsidiarite/ar",
        "n": 32
+      },
+      "pt": {
+       "dir": "iure/hojas/le-principe-de-subsidiarite/pt",
+       "n": 39
       }
      }
     },
