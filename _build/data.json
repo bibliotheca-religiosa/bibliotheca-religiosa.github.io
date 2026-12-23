@@ -17704,7 +17704,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -17714,7 +17715,8 @@
       "fr": "directoire-formation-intellectuelle",
       "en": "directory-intellectual-formation",
       "de": "direktorium-intellektuelle-ausbildung",
-      "uk": "dyrektorii-intelektualnoi-formatsii"
+      "uk": "dyrektorii-intelektualnoi-formatsii",
+      "ar": "dalil-al-tanshia-al-fikriyya"
      },
      "title": {
       "es": "Directorio de Formación intelectual",
@@ -17722,7 +17724,8 @@
       "fr": "Directoire de Formation intellectuelle",
       "en": "Directory of Intellectual Formation",
       "de": "Direktorium der intellektuellen Ausbildung",
-      "uk": "Директорій інтелектуальної формації"
+      "uk": "Директорій інтелектуальної формації",
+      "ar": "دليل التنشئة الفكريّة"
      },
      "subtitle": {
       "es": "",
@@ -17730,7 +17733,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-intelectual-ES.pdf",
@@ -17738,7 +17742,8 @@
       "fr": "documenta/pdf/Directoire-de-Formation-intellectuelle-FR.pdf",
       "en": "documenta/pdf/Directory-of-Intellectual-Formation-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-intellektuellen-Ausbildung-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-intelektualnoi-formatsii-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-intelektualnoi-formatsii-UK.pdf",
+      "ar": "documenta/pdf/Dalil-al-tanshia-al-fikriyya-AR.pdf"
      },
      "pages": {
       "es": 46,
@@ -17746,7 +17751,8 @@
       "fr": 46,
       "en": 44,
       "de": 48,
-      "uk": 45
+      "uk": 45,
+      "ar": 35
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-intelectual-es.jpg",
@@ -17754,7 +17760,8 @@
       "fr": "documenta/img/directorio-formacion-intelectual-fr.jpg",
       "en": "documenta/img/directorio-formacion-intelectual-en.jpg",
       "de": "documenta/img/directorio-formacion-intelectual-de.jpg",
-      "uk": "documenta/img/directorio-formacion-intelectual-uk.jpg"
+      "uk": "documenta/img/directorio-formacion-intelectual-uk.jpg",
+      "ar": "documenta/img/directorio-formacion-intelectual-ar.jpg"
      },
      "toc": {
       "es": [
@@ -17976,6 +17983,32 @@
         "",
         "Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. الدرس"
+       ],
+       [
+        "",
+        "2. الفضائل لاكتساب الحقيقة"
+       ],
+       [
+        "",
+        "3. المهمّة الفكريّة"
+       ],
+       [
+        "",
+        "4. خطّة التنشئة"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -17984,7 +18017,8 @@
       "fr": "Aussi bien la période de formation initiale de la religieuse (noviciat et studentat) que la formation permanente (licence, doctorat et études personnelles ultérieures) impliquent un vaste et profond travail de développement intellectuel, qui doit être en parfait équilibre avec le développement moral et affectif (vertus morales et éducation de l’affectivité) et avec le développement spirituel (vie théologale).",
       "en": "Both the period of initial formation of the religious (novitiate and studentate) and ongoing formation (licentiate, doctorate and later personal studies) involve a broad and deep work of intellectual development, which must be in perfect balance with moral and affective development (the moral virtues and the education of affectivity) and with spiritual development (the theological life).",
       "de": "Sowohl die Zeit der Grundausbildung der Ordensfrau (Noviziat und Studentat) als auch die ständige Weiterbildung (Lizentiat, Doktorat und spätere persönliche Studien) verlangen eine breite und tiefe Arbeit der intellektuellen Entfaltung, die in vollkommenem Gleichgewicht mit der sittlichen und affektiven Entfaltung (sittliche Tugenden und Erziehung der Affektivität) und mit der geistlichen Entfaltung (theologales Leben) stehen muss.",
-      "uk": "Як період початкової формації черниці (новіціат і студентат), так і постійна формація (ліценціат, докторат і подальші особисті студії) передбачають широку і глибоку працю інтелектуального розвитку, яка має бути в досконалій рівновазі з моральним і афективним розвитком (моральні чесноти і виховання афективності) та з духовним (теологальне життя)."
+      "uk": "Як період початкової формації черниці (новіціат і студентат), так і постійна формація (ліценціат, докторат і подальші особисті студії) передбачають широку і глибоку працю інтелектуального розвитку, яка має бути в досконалій рівновазі з моральним і афективним розвитком (моральні чесноти і виховання афективності) та з духовним (теологальне життя).",
+      "ar": "مرحلة التنشئة الأولى للراهبة (الابتداء ودار الدراسة) والتنشئة الدائمة (الإجازة والدكتوراه والدروس الشخصيّة اللاحقة) كلتاهما تقتضيان عملًا واسعًا وعميقًا من النموّ الفكريّ، يجب أن يكون في توازن كامل مع النموّ الأدبيّ والعاطفيّ (الفضائل الأدبيّة وتربية العاطفة) ومع الروحيّ (الحياة اللاهوتيّة)."
      },
      "year": {
       "first": 2015,
