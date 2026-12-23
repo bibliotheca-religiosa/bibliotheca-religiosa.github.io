@@ -15294,7 +15294,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -15304,7 +15305,8 @@
       "fr": "directoire-annonce-parole",
       "en": "directory-announcing-word",
       "de": "direktorium-verkuendigung-wort",
-      "uk": "dyrektorii-proholoshennia-slova"
+      "uk": "dyrektorii-proholoshennia-slova",
+      "ar": "dalil-ilan-kalimat-allah"
      },
      "title": {
       "es": "Directorio de Anuncio de la Palabra de Dios",
@@ -15312,7 +15314,8 @@
       "fr": "Directoire de l’Annonce de la Parole de Dieu",
       "en": "Directory of the Announcing of the Word of God",
       "de": "Direktorium der Verkündigung des Wortes Gottes",
-      "uk": "Директорій проголошення Божого Слова"
+      "uk": "Директорій проголошення Божого Слова",
+      "ar": "دليل إعلان كلمة الله"
      },
      "subtitle": {
       "es": "",
@@ -15320,7 +15323,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
@@ -15328,7 +15332,8 @@
       "fr": "documenta/pdf/Directoire-de-l-Annonce-de-la-Parole-de-Dieu-FR.pdf",
       "en": "documenta/pdf/Directory-of-the-Announcing-of-the-Word-of-God-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Verkuendigung-des-Wortes-Gottes-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-proholoshennia-Slova-Bozhoho-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-proholoshennia-Slova-Bozhoho-UK.pdf",
+      "ar": "documenta/pdf/Dalil-ilan-kalimat-Allah-AR.pdf"
      },
      "pages": {
       "es": 48,
@@ -15336,7 +15341,8 @@
       "fr": 48,
       "en": 48,
       "de": 51,
-      "uk": 47
+      "uk": 47,
+      "ar": 38
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
@@ -15344,7 +15350,8 @@
       "fr": "documenta/img/directorio-anuncio-palabra-fr.jpg",
       "en": "documenta/img/directorio-anuncio-palabra-en.jpg",
       "de": "documenta/img/directorio-anuncio-palabra-de.jpg",
-      "uk": "documenta/img/directorio-anuncio-palabra-uk.jpg"
+      "uk": "documenta/img/directorio-anuncio-palabra-uk.jpg",
+      "ar": "documenta/img/directorio-anuncio-palabra-ar.jpg"
      },
      "toc": {
       "es": [
@@ -15814,6 +15821,60 @@
         "",
         "9. Часи і засоби"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. الوعظ المسيحيّ"
+       ],
+       [
+        "",
+        "2. كلمة الله"
+       ],
+       [
+        "",
+        "3. غايات الإعلان"
+       ],
+       [
+        "",
+        "4. قيمة الإعلان"
+       ],
+       [
+        "",
+        "5. مادّة الإعلان"
+       ],
+       [
+        "",
+        "6. المعلِن"
+       ],
+       [
+        "",
+        "القدّيس غريغوريوس الكبير"
+       ],
+       [
+        "",
+        "القدّيس لويس ماري غرينيون دي مونفور"
+       ],
+       [
+        "",
+        "القدّيس أنطونيوس ماري كلاريت"
+       ],
+       [
+        "",
+        "القدّيس بيوس العاشر"
+       ],
+       [
+        "",
+        "7. ميزات الإعلان"
+       ],
+       [
+        "",
+        "8. عوائق الإعلان"
+       ],
+       [
+        "",
+        "9. الأزمنة والوسائل"
+       ]
       ]
      },
      "excerpt": {
@@ -15822,7 +15883,8 @@
       "fr": "Benoît XV, dans l’encyclique Humani Generis Redemptionem, expose quatre idées fondamentales sur lesquelles repose la notion authentique de la prédication sacrée :",
       "en": "Benedict XV, in the encyclical Humani Generis Redemptionem, sets forth four fundamental ideas on which the genuine concept of sacred preaching rests:",
       "de": "Benedikt XV. legt in der Enzyklika Humani Generis Redemptionem vier grundlegende Gedanken dar, auf denen der echte Begriff der heiligen Predigt beruht:",
-      "uk": "Бенедикт XV в енцикліці Humani Generis Redemptionem викладає чотири основні думки, на яких спирається справжнє поняття священної проповіді:"
+      "uk": "Бенедикт XV в енцикліці Humani Generis Redemptionem викладає чотири основні думки, на яких спирається справжнє поняття священної проповіді:",
+      "ar": "بندكتس الخامس عشر في الرسالة العامّة Humani Generis Redemptionem، 15/06/1917. يعرض أربع أفكار أساسيّة، يقوم عليها المفهوم الأصيل للوعظ المقدّس:"
      },
      "year": {
       "first": 2015,
