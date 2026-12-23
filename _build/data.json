@@ -29096,7 +29096,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -29107,7 +29108,8 @@
       "en": "regulations-annual-letters",
       "de": "reglement-jahresbriefe",
       "uk": "rehlament-richni-lysty",
-      "ar": "nizam-al-rasail-al-sanawiyya"
+      "ar": "nizam-al-rasail-al-sanawiyya",
+      "pt": "regulamento-cartas-anuas"
      },
      "title": {
       "es": "Reglamento para Cartas Annuas",
@@ -29116,7 +29118,8 @@
       "en": "Regulations for Annual Letters",
       "de": "Reglement für die Jahresbriefe",
       "uk": "Регламент річних листів",
-      "ar": "نظام الرسائل السنويّة"
+      "ar": "نظام الرسائل السنويّة",
+      "pt": "Regulamento para as Cartas Ânuas"
      },
      "subtitle": {
       "es": "",
@@ -29125,7 +29128,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-Cartas-Annuas-ES.pdf",
@@ -29134,7 +29138,8 @@
       "en": "documenta/pdf/Regulations-for-Annual-Letters-EN.pdf",
       "de": "documenta/pdf/Reglement-fuer-die-Jahresbriefe-DE.pdf",
       "uk": "documenta/pdf/Rehlament-richnykh-lystiv-UK.pdf",
-      "ar": "documenta/pdf/Nizam-al-rasail-al-sanawiyya-AR.pdf"
+      "ar": "documenta/pdf/Nizam-al-rasail-al-sanawiyya-AR.pdf",
+      "pt": "documenta/pdf/Regulamento-das-cartas-anuas-PT.pdf"
      },
      "pages": {
       "es": 12,
@@ -29143,7 +29148,8 @@
       "en": 13,
       "de": 13,
       "uk": 13,
-      "ar": 12
+      "ar": 12,
+      "pt": 13
      },
      "cover": {
       "es": "documenta/img/reglamento-cartas-annuas-es.jpg",
@@ -29152,7 +29158,8 @@
       "en": "documenta/img/reglamento-cartas-annuas-en.jpg",
       "de": "documenta/img/reglamento-cartas-annuas-de.jpg",
       "uk": "documenta/img/reglamento-cartas-annuas-uk.jpg",
-      "ar": "documenta/img/reglamento-cartas-annuas-ar.jpg"
+      "ar": "documenta/img/reglamento-cartas-annuas-ar.jpg",
+      "pt": "documenta/img/reglamento-cartas-annuas-pt.jpg"
      },
      "toc": {
       "es": [],
@@ -29161,7 +29168,8 @@
       "en": [],
       "de": [],
       "uk": [],
-      "ar": []
+      "ar": [],
+      "pt": []
      },
      "excerpt": {
       "es": "Viendo el crecimiento que Dios Nuestro Señor está dando a nuestro Instituto, y la variadísima actividad que están desarrollando nuestras hermanas en sus distintos destinos, parece conveniente dejar establecido cada año lo que han hecho ese año, de modo que por medio de estas Cartas puedan ser edificadas las almas, y se dé gloria a Dios Nuestro Señor, como decía San Ignacio de Loyola al instituir esta costumbre en la Compañía de Jesús: “Y así os exhorto, como soy tenido a mayor gloria de Dios Nuestro Señor, y os ruego por sólo su amor y reverencia, os enmendéis en vuestro escribir, preciándoos dello, y deseando edificar a vuestros hermanos y a los otros prójimos con vuestras letras, que la hora que en esto gastáredes, vaya sobre mí, que será bien gasta en el Señor”. Esto mismo se aplica a nuestras religiosas.",
@@ -29170,7 +29178,8 @@
       "en": "Seeing the growth that God our Lord is giving to our Institute, and the very varied activity our sisters are carrying out in their different assignments, it seems fitting to record each year what they have done during that year, so that through these Letters souls may be edified and glory given to God our Lord, as Saint Ignatius of Loyola said when he instituted this custom in the Society of Jesus: “And so I exhort you, as I am bound to do for the greater glory of God our Lord, and I beg you, solely for his love and reverence, to amend your writing, valuing it and desiring to edify your brothers and other neighbors with your letters; and let the time you spend on this be charged to me, for it will be well spent in the Lord.” The same applies to our religious.",
       "de": "Angesichts des Wachstums, das Gott unser Herr unserem Institut schenkt, und der überaus vielfältigen Tätigkeit, die unsere Schwestern an ihren verschiedenen Einsatzorten entfalten, scheint es angebracht, jedes Jahr festzuhalten, was sie in diesem Jahr getan haben, damit durch diese Briefe die Seelen erbaut werden und Gott unserem Herrn Ehre gegeben wird, wie der heilige Ignatius von Loyola sagte, als er diesen Brauch in der Gesellschaft Jesu einführte: „Und so ermahne ich euch, wie ich es zur größeren Ehre Gottes unseres Herrn schuldig bin, und bitte euch allein um seiner Liebe und Ehrfurcht willen, euch in eurem Schreiben zu bessern, es wertzuschätzen und mit euren Briefen eure Brüder und die anderen Nächsten erbauen zu wollen; die Zeit, die ihr darauf verwendet, mag auf meine Rechnung gehen, denn sie wird im Herrn gut verwendet sein“. Dasselbe gilt für unsere Ordensfrauen.",
       "uk": "Бачачи зростання, яке Бог, наш Господь, дає нашому Інститутові, і вельми різноманітну діяльність, яку провадять наші сестри у своїх різних призначеннях, видається доцільним щороку записувати те, що вони зробили того року, щоб через ці Листи могли будуватися душі і щоб давалася слава Богові, нашому Господеві, як казав святий Ігнатій з Лойоли, запроваджуючи цей звичай у Товаристві Ісуса: «І тому закликаю вас, як я зобов’язаний задля більшої слави Бога, нашого Господа, і прошу вас лише з любові й пошани до Нього, виправитися у вашому писанні, дорожачи ним і прагнучи будувати ваших братів та інших ближніх вашими листами, щоб час, який ви на це витратите, був на мою відповідальність, бо він буде добре витрачений у Господі». Те саме стосується наших черниць.",
-      "ar": "إذ نرى النموّ الذي يهبه الله ربّنا لرهبنتنا، والنشاط البالغ التنوّع الذي تقوم به أخواتنا في مختلف أماكن تعيينهنّ، يبدو من المناسب أن يُثبَّت كلّ سنة ما عملنه في تلك السنة، حتّى تُبنى النفوس بهذه الرسائل ويُمجَّد الله ربّنا، كما قال القدّيس إغناطيوس دي لويولا حين أنشأ هذه العادة في الرهبنة اليسوعيّة: «ولذلك أحثّكم، كما يجب عليّ لمجد الله ربّنا الأعظم، وأرجوكم حبًّا به وإجلالًا له وحده، أن تُصلحوا طريقة كتابتكم، معتزّين بذلك، وراغبين في أن تبنوا إخوتكم وسائر القريب برسائلكم، ولتكن الساعة التي تصرفونها في هذا على حسابي، فإنّها تكون قد صُرفت حسنًا في الربّ». وهذا عينه ينطبق على راهباتنا."
+      "ar": "إذ نرى النموّ الذي يهبه الله ربّنا لرهبنتنا، والنشاط البالغ التنوّع الذي تقوم به أخواتنا في مختلف أماكن تعيينهنّ، يبدو من المناسب أن يُثبَّت كلّ سنة ما عملنه في تلك السنة، حتّى تُبنى النفوس بهذه الرسائل ويُمجَّد الله ربّنا، كما قال القدّيس إغناطيوس دي لويولا حين أنشأ هذه العادة في الرهبنة اليسوعيّة: «ولذلك أحثّكم، كما يجب عليّ لمجد الله ربّنا الأعظم، وأرجوكم حبًّا به وإجلالًا له وحده، أن تُصلحوا طريقة كتابتكم، معتزّين بذلك، وراغبين في أن تبنوا إخوتكم وسائر القريب برسائلكم، ولتكن الساعة التي تصرفونها في هذا على حسابي، فإنّها تكون قد صُرفت حسنًا في الربّ». وهذا عينه ينطبق على راهباتنا.",
+      "pt": "Vendo o crescimento que Deus Nosso Senhor está dando ao nosso Instituto e a variadíssima atividade que as nossas irmãs estão desenvolvendo nos seus diferentes destinos, parece conveniente deixar registrado cada ano o que fizeram nesse ano, de modo que por meio destas Cartas as almas possam ser edificadas e se dê glória a Deus Nosso Senhor, como dizia Santo Inácio de Loyola ao instituir este costume na Companhia de Jesus: “E assim vos exorto, como sou obrigado para maior glória de Deus Nosso Senhor, e vos rogo somente pelo seu amor e reverência, que vos emendeis no vosso escrever, prezando-o e desejando edificar os vossos irmãos e os outros próximos com as vossas cartas; e que a hora que nisto gastardes fique por minha conta, pois será bem gasta no Senhor”. Isto mesmo se aplica às nossas religiosas."
      },
      "year": {
       "first": 2016,
@@ -29339,7 +29348,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -29350,7 +29360,8 @@
       "en": "regulations-use-vehicles",
       "de": "reglement-fahrzeuge",
       "uk": "rehlament-transportni-zasoby",
-      "ar": "nizam-istimal-al-markabat"
+      "ar": "nizam-istimal-al-markabat",
+      "pt": "regulamento-uso-veiculos"
      },
      "title": {
       "es": "Reglamento para el uso de vehículos",
@@ -29359,7 +29370,8 @@
       "en": "Regulations for the Use of Vehicles",
       "de": "Reglement für die Benutzung von Fahrzeugen",
       "uk": "Регламент користування транспортними засобами",
-      "ar": "نظام استعمال المركبات"
+      "ar": "نظام استعمال المركبات",
+      "pt": "Regulamento para o uso de veículos"
      },
      "subtitle": {
       "es": "",
@@ -29368,7 +29380,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-vehiculos-ES.pdf",
@@ -29377,7 +29390,8 @@
       "en": "documenta/pdf/Regulations-for-the-Use-of-Vehicles-EN.pdf",
       "de": "documenta/pdf/Reglement-fuer-die-Benutzung-von-Fahrzeugen-DE.pdf",
       "uk": "documenta/pdf/Rehlament-korystuvannia-transportnymy-zasobamy-UK.pdf",
-      "ar": "documenta/pdf/Nizam-istimal-al-markabat-AR.pdf"
+      "ar": "documenta/pdf/Nizam-istimal-al-markabat-AR.pdf",
+      "pt": "documenta/pdf/Regulamento-para-o-uso-de-veiculos-PT.pdf"
      },
      "pages": {
       "es": 12,
@@ -29386,7 +29400,8 @@
       "en": 12,
       "de": 12,
       "uk": 12,
-      "ar": 11
+      "ar": 11,
+      "pt": 12
      },
      "cover": {
       "es": "documenta/img/reglamento-vehiculos-es.jpg",
@@ -29395,7 +29410,8 @@
       "en": "documenta/img/reglamento-vehiculos-en.jpg",
       "de": "documenta/img/reglamento-vehiculos-de.jpg",
       "uk": "documenta/img/reglamento-vehiculos-uk.jpg",
-      "ar": "documenta/img/reglamento-vehiculos-ar.jpg"
+      "ar": "documenta/img/reglamento-vehiculos-ar.jpg",
+      "pt": "documenta/img/reglamento-vehiculos-pt.jpg"
      },
      "toc": {
       "es": [
@@ -29499,6 +29515,20 @@
         "",
         "القواعد المتعلّقة بالأشياء المنقولة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Normas relativas aos veículos"
+       ],
+       [
+        "",
+        "Normas relativas ao condutor"
+       ],
+       [
+        "",
+        "Normas relativas às coisas transportadas"
+       ]
       ]
      },
      "excerpt": {
@@ -29508,7 +29538,8 @@
       "en": "Given the growing number of members of the Institute, and the consequent increase in journeys and vehicles, it is necessary to establish some norms to ensure safety and to prevent, as far as possible, members of the Institute or third parties from being involved in accidents. At the same time the aim is to prevent the Institute or any of its members from becoming involved in legal matters of this kind.",
       "de": "Angesichts der wachsenden Zahl der Mitglieder des Instituts und der damit einhergehenden Zunahme der Reisen und Fahrzeuge erscheint es notwendig, einige Normen festzulegen, um die Sicherheit zu gewährleisten und so weit wie möglich zu vermeiden, dass Mitglieder des Instituts oder Dritte in Unfälle verwickelt werden. Zugleich soll vermieden werden, dass das Institut oder eines seiner Mitglieder in Rechtsstreitigkeiten dieser Art hineingezogen wird.",
       "uk": "З огляду на зростання кількості членів Інституту, а отже, і збільшення кількості поїздок і транспортних засобів, видається необхідним установити деякі норми, щоб гарантувати безпеку й уникнути, наскільки це можливо, того, щоб члени Інституту або треті особи постраждали в аваріях. Водночас ідеться про те, щоб Інститут або хтось із його членів не опинилися заплутаними в правових справах такого роду.",
-      "ar": "نظرًا إلى تزايد عدد أعضاء الرهبنة، وما يتبعه من تكاثر الأسفار والمركبات، ظهرت الحاجة إلى وضع بعض القواعد لضمان السلامة وتجنيب أعضاء الرهبنة أو الغير، قدر الإمكان، أضرار الحوادث. ويُراد في الوقت نفسه تجنّب تورّط الرهبنة أو أحد أعضائها في مسائل قانونيّة من هذا النوع."
+      "ar": "نظرًا إلى تزايد عدد أعضاء الرهبنة، وما يتبعه من تكاثر الأسفار والمركبات، ظهرت الحاجة إلى وضع بعض القواعد لضمان السلامة وتجنيب أعضاء الرهبنة أو الغير، قدر الإمكان، أضرار الحوادث. ويُراد في الوقت نفسه تجنّب تورّط الرهبنة أو أحد أعضائها في مسائل قانونيّة من هذا النوع.",
+      "pt": "Dado o número crescente dos membros do Instituto e, por conseguinte, a multiplicação das viagens e dos veículos, mostra-se necessário estabelecer algumas normas para garantir a segurança e evitar, na medida do possível, que os membros do Instituto ou terceiros sejam atingidos por acidentes. Ao mesmo tempo, quer-se evitar que o Instituto ou algum dos seus membros fiquem envolvidos em questões legais desta espécie."
      },
      "year": {
       "first": 2016,
@@ -31882,7 +31913,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "otros",
@@ -31893,7 +31925,8 @@
       "en": "instruction-local-council",
       "de": "instruktion-lokalrat",
       "uk": "instruktsiia-mistseva-rada",
-      "ar": "talimat-fi-al-majlis-al-mahalli"
+      "ar": "talimat-fi-al-majlis-al-mahalli",
+      "pt": "instrucao-conselho-local"
      },
      "title": {
       "es": "Instrucción sobre el Consejo Local",
@@ -31902,7 +31935,8 @@
       "en": "Instruction on the Local Council",
       "de": "Instruktion über den Lokalrat",
       "uk": "Інструкція про Місцеву раду",
-      "ar": "تعليمات في المجلس المحلّيّ"
+      "ar": "تعليمات في المجلس المحلّيّ",
+      "pt": "Instrução sobre o Conselho Local"
      },
      "subtitle": {
       "es": "",
@@ -31911,7 +31945,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-el-Consejo-Local-ES.pdf",
@@ -31920,7 +31955,8 @@
       "en": "documenta/pdf/Instruction-on-the-Local-Council-EN.pdf",
       "de": "documenta/pdf/Instruktion-ueber-den-Lokalrat-DE.pdf",
       "uk": "documenta/pdf/Instruktsiia-pro-mistsevu-radu-UK.pdf",
-      "ar": "documenta/pdf/Talimat-fi-al-majlis-al-mahalli-AR.pdf"
+      "ar": "documenta/pdf/Talimat-fi-al-majlis-al-mahalli-AR.pdf",
+      "pt": "documenta/pdf/Instrucao-sobre-o-Conselho-Local-PT.pdf"
      },
      "pages": {
       "es": 15,
@@ -31929,7 +31965,8 @@
       "en": 15,
       "de": 16,
       "uk": 15,
-      "ar": 14
+      "ar": 14,
+      "pt": 15
      },
      "cover": {
       "es": "documenta/img/instruccion-consejo-local-es.jpg",
@@ -31938,7 +31975,8 @@
       "en": "documenta/img/instruccion-consejo-local-en.jpg",
       "de": "documenta/img/instruccion-consejo-local-de.jpg",
       "uk": "documenta/img/instruccion-consejo-local-uk.jpg",
-      "ar": "documenta/img/instruccion-consejo-local-ar.jpg"
+      "ar": "documenta/img/instruccion-consejo-local-ar.jpg",
+      "pt": "documenta/img/instruccion-consejo-local-pt.jpg"
      },
      "toc": {
       "es": [
@@ -32122,6 +32160,48 @@
         "",
         "النظام المحلّيّ"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. Sobre a razão do conselho local"
+       ],
+       [
+        "",
+        "2. Sobre os membros do conselho local"
+       ],
+       [
+        "",
+        "O conselheiro local do IVE"
+       ],
+       [
+        "",
+        "3. Sobre as funções do conselho local"
+       ],
+       [
+        "",
+        "Vida cotidiana na comunidade"
+       ],
+       [
+        "",
+        "Vida litúrgica"
+       ],
+       [
+        "",
+        "Orientação da ação pastoral"
+       ],
+       [
+        "",
+        "Formação permanente"
+       ],
+       [
+        "",
+        "Economia da casa"
+       ],
+       [
+        "",
+        "Regulamento local"
+       ]
       ]
      },
      "excerpt": {
@@ -32131,7 +32211,8 @@
       "en": "The Code of Canon Law, while affirming the specific role of the Superior, also calls for the responsibility of all members in the life of the Institute and for their participation.",
       "de": "Der Codex des kanonischen Rechtes betont die besondere Rolle des Oberen und fordert zugleich die Verantwortung aller Mitglieder für das Leben des Instituts und ihre Beteiligung ein.",
       "uk": "Кодекс канонічного права, утверджуючи особливу роль Настоятеля, водночас вимагає і відповідальності всіх членів за життя Інституту та їхньої участі в ньому.",
-      "ar": "إنّ مجموعة الحقّ القانونيّ، فيما تؤكّد الدور الخاصّ بالرئيس، تطالب أيضًا بمسؤوليّة جميع الأعضاء عن حياة المعهد وبالمشاركة."
+      "ar": "إنّ مجموعة الحقّ القانونيّ، فيما تؤكّد الدور الخاصّ بالرئيس، تطالب أيضًا بمسؤوليّة جميع الأعضاء عن حياة المعهد وبالمشاركة.",
+      "pt": "O Código de Direito Canônico, ao mesmo tempo que reivindica o papel específico do Superior, reclama também a responsabilidade de todos os membros na vida do Instituto e na participação."
      },
      "year": {
       "first": 2016,
