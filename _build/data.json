@@ -33811,7 +33811,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -33822,7 +33823,8 @@
       "en": "conclusions-4th-general-chapter",
       "de": "schlussfolgerungen-iv-generalkapitel",
       "uk": "vysnovky-iv-heneralnoi-kapituly",
-      "ar": "khulasat-al-majma-al-amm-al-rabi"
+      "ar": "khulasat-al-majma-al-amm-al-rabi",
+      "pt": "conclusoes-iv-capitulo-geral"
      },
      "title": {
       "es": "Conclusiones del IV Capítulo General Ordinario",
@@ -33831,7 +33833,8 @@
       "en": "Conclusions of the 4th Ordinary General Chapter",
       "de": "Schlussfolgerungen des IV. Ordentlichen Generalkapitels",
       "uk": "Висновки IV Звичайної Генеральної Капітули",
-      "ar": "خلاصات المجمع العامّ العاديّ الرابع"
+      "ar": "خلاصات المجمع العامّ العاديّ الرابع",
+      "pt": "Conclusões do IV Capítulo Geral Ordinário"
      },
      "subtitle": {
       "es": "",
@@ -33840,7 +33843,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-IV-Capitulo-General-Ordinario-ES.pdf",
@@ -33849,7 +33853,8 @@
       "en": "documenta/pdf/Conclusions-of-the-4th-Ordinary-General-Chapter-EN.pdf",
       "de": "documenta/pdf/Schlussfolgerungen-des-IV-Ordentlichen-Generalkapitels-DE.pdf",
       "uk": "documenta/pdf/Vysnovky-IV-Zvychainoi-Heneralnoi-Kapituly-UK.pdf",
-      "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-rabi-AR.pdf"
+      "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-rabi-AR.pdf",
+      "pt": "documenta/pdf/Conclusoes-do-IV-Capitulo-Geral-PT.pdf"
      },
      "pages": {
       "es": 41,
@@ -33858,7 +33863,8 @@
       "en": 36,
       "de": 39,
       "uk": 36,
-      "ar": 29
+      "ar": 29,
+      "pt": 36
      },
      "cover": {
       "es": "documenta/img/conclusiones-iv-cgo-es.jpg",
@@ -33867,7 +33873,8 @@
       "en": "documenta/img/conclusiones-iv-cgo-en.jpg",
       "de": "documenta/img/conclusiones-iv-cgo-de.jpg",
       "uk": "documenta/img/conclusiones-iv-cgo-uk.jpg",
-      "ar": "documenta/img/conclusiones-iv-cgo-ar.jpg"
+      "ar": "documenta/img/conclusiones-iv-cgo-ar.jpg",
+      "pt": "documenta/img/conclusiones-iv-cgo-pt.jpg"
      },
      "toc": {
       "es": [
@@ -34283,6 +34290,64 @@
         "",
         "الانتشار"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Conclusões do IV Capítulo Geral Ordinário 2016 do Instituto Servidoras do Senhor e da Virgem de Matará"
+       ],
+       [
+        "",
+        "Vida religiosa"
+       ],
+       [
+        "",
+        "Casas de formação"
+       ],
+       [
+        "",
+        "Trabalho com as vocações e exercícios espirituais"
+       ],
+       [
+        "",
+        "Formação permanente"
+       ],
+       [
+        "",
+        "Governo"
+       ],
+       [
+        "",
+        "Patrimônio do instituto"
+       ],
+       [
+        "",
+        "Unidade"
+       ],
+       [
+        "",
+        "Vida contemplativa"
+       ],
+       [
+        "",
+        "Missão e apostolados"
+       ],
+       [
+        "",
+        "Meios de comunicação"
+       ],
+       [
+        "",
+        "Economia e administração"
+       ],
+       [
+        "",
+        "Secretaria e arquivos"
+       ],
+       [
+        "",
+        "Expansão"
+       ]
       ]
      },
      "excerpt": {
@@ -34292,7 +34357,8 @@
       "en": "Consecrated life is nourished by a solid spiritual life. Each Institute and community must be a school of authentic evangelical spirituality, of unity with the Most Holy Trinity. Our way of living the four vows is outlined in the Constitutions.",
       "de": "Das geweihte Leben nährt sich aus einem soliden geistlichen Leben. Jedes Institut und jede Gemeinschaft müssen Schulen echter evangelischer Spiritualität sein, der Einheit mit der Heiligsten Dreifaltigkeit. Unsere Weise, die vier Gelübde zu leben, ist in den Konstitutionen umrissen.",
       "uk": "Богопосвячене життя живиться міцним духовним життям. Кожен Інститут і кожна спільнота повинні бути школами справжньої євангельської духовності, єдності з Пресвятою Трійцею. Наш спосіб жити чотирма обітами окреслено в Конституціях.",
-      "ar": "تتغذّى الحياة المكرّسة من حياة روحيّة متينة. وعلى كلّ معهد وكلّ جماعة أن يكونا مدرستَين للروحانيّة الإنجيليّة الأصيلة وللاتّحاد بالثالوث الأقدس. وطريقتنا في عيش النذور الأربعة مرسومة في الدساتير."
+      "ar": "تتغذّى الحياة المكرّسة من حياة روحيّة متينة. وعلى كلّ معهد وكلّ جماعة أن يكونا مدرستَين للروحانيّة الإنجيليّة الأصيلة وللاتّحاد بالثالوث الأقدس. وطريقتنا في عيش النذور الأربعة مرسومة في الدساتير.",
+      "pt": "A vida consagrada nutre-se de uma sólida vida espiritual. Cada Instituto e comunidade devem ser escolas de autêntica espiritualidade evangélica, de unidade com a Santíssima Trindade. O nosso modo de viver os quatro votos está delineado nas Constituições."
      },
      "year": {
       "first": 2016,
