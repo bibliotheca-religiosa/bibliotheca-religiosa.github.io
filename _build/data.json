@@ -25797,7 +25797,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "lineamientos",
@@ -25807,7 +25808,8 @@
       "fr": "lignes-directrices-mineurs",
       "en": "guidelines-minors",
       "de": "leitlinien-minderjaehrige",
-      "uk": "nastanovy-nepovnolitni"
+      "uk": "nastanovy-nepovnolitni",
+      "ar": "tawjihat-al-qasirin"
      },
      "title": {
       "es": "Lineamientos para el trabajo con menores y ante acusaciones",
@@ -25815,7 +25817,8 @@
       "fr": "Lignes directrices pour le travail avec les mineurs et face aux accusations",
       "en": "Guidelines for Work with Minors and in the Face of Accusations",
       "de": "Leitlinien für die Arbeit mit Minderjährigen und bei Anschuldigungen",
-      "uk": "Настанови щодо праці з неповнолітніми і щодо звинувачень"
+      "uk": "Настанови щодо праці з неповнолітніми і щодо звинувачень",
+      "ar": "توجيهات للعمل مع القاصرين وأمام الاتّهامات"
      },
      "subtitle": {
       "es": "",
@@ -25823,7 +25826,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf",
@@ -25831,7 +25835,8 @@
       "fr": "documenta/pdf/Lignes-directrices-pour-le-travail-avec-les-mineurs-FR.pdf",
       "en": "documenta/pdf/Guidelines-for-Work-with-Minors-EN.pdf",
       "de": "documenta/pdf/Leitlinien-fuer-die-Arbeit-mit-Minderjaehrigen-DE.pdf",
-      "uk": "documenta/pdf/Nastanovy-dlia-pratsi-z-nepovnolitnimy-UK.pdf"
+      "uk": "documenta/pdf/Nastanovy-dlia-pratsi-z-nepovnolitnimy-UK.pdf",
+      "ar": "documenta/pdf/Tawjihat-lil-amal-maa-al-qasirin-AR.pdf"
      },
      "pages": {
       "es": 25,
@@ -25839,7 +25844,8 @@
       "fr": 25,
       "en": 24,
       "de": 26,
-      "uk": 25
+      "uk": 25,
+      "ar": 20
      },
      "cover": {
       "es": "documenta/img/lineamientos-menores-es.jpg",
@@ -25847,7 +25853,8 @@
       "fr": "documenta/img/lineamientos-menores-fr.jpg",
       "en": "documenta/img/lineamientos-menores-en.jpg",
       "de": "documenta/img/lineamientos-menores-de.jpg",
-      "uk": "documenta/img/lineamientos-menores-uk.jpg"
+      "uk": "documenta/img/lineamientos-menores-uk.jpg",
+      "ar": "documenta/img/lineamientos-menores-ar.jpg"
      },
      "toc": {
       "es": [
@@ -25957,6 +25964,24 @@
         "",
         "3. Публічна процедура"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. توجيهات وقائيّة"
+       ],
+       [
+        "",
+        "2. الإجراء الداخليّ"
+       ],
+       [
+        "",
+        "3. الإجراء العلنيّ"
+       ]
       ]
      },
      "excerpt": {
@@ -25965,7 +25990,8 @@
       "fr": "« La religieuse doit être avant tout mère, puisqu’elle engendre des enfants par la croix, par la prière, par le zèle apostolique, par l’exemple, par l’annonce ».",
       "en": "“The religious woman must above all be a mother, since she begets children through the cross, through prayer, through apostolic zeal, through example, through proclamation”.",
       "de": "„Die Ordensfrau muss vor allem Mutter sein, denn sie bringt Kinder hervor durch das Kreuz, durch das Gebet, durch den apostolischen Eifer, durch das Beispiel, durch die Verkündigung“.",
-      "uk": "«Черниця насамперед повинна бути матір’ю, бо народжує дітей через хрест, через молитву, через апостольську ревність, через приклад, через проповідь»."
+      "uk": "«Черниця насамперед повинна бути матір’ю, бо народжує дітей через хрест, через молитву, через апостольську ревність, через приклад, через проповідь».",
+      "ar": "«على الراهبة قبل كلّ شيء أن تكون أمًّا، لأنّها تلد أبناء بالصليب، وبالصلاة، وبالغيرة الرسوليّة، وبالمثال، وبالإعلان»."
      },
      "year": {
       "first": 2016,
@@ -27451,7 +27477,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "otros",
@@ -27461,7 +27488,8 @@
       "fr": "entretien-superieure",
       "en": "colloquy-superior",
       "de": "gespraech-oberin",
-      "uk": "rozmova-z-nastoiatelkoiu"
+      "uk": "rozmova-z-nastoiatelkoiu",
+      "ar": "al-muhadatha-maa-al-raisa"
      },
      "title": {
       "es": "El coloquio con la Superiora",
@@ -27469,7 +27497,8 @@
       "fr": "L’entretien avec la Supérieure",
       "en": "The Colloquy with the Superior",
       "de": "Das Gespräch mit der Oberin",
-      "uk": "Розмова з Настоятелькою"
+      "uk": "Розмова з Настоятелькою",
+      "ar": "المحادثة مع الرئيسة"
      },
      "subtitle": {
       "es": "",
@@ -27477,7 +27506,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/El-coloquio-con-la-Superiora-ES.pdf",
@@ -27485,7 +27515,8 @@
       "fr": "documenta/pdf/L-entretien-avec-la-Superieure-FR.pdf",
       "en": "documenta/pdf/The-Colloquy-with-the-Superior-EN.pdf",
       "de": "documenta/pdf/Das-Gespraech-mit-der-Oberin-DE.pdf",
-      "uk": "documenta/pdf/Rozmova-z-Nastoiatelkoiu-UK.pdf"
+      "uk": "documenta/pdf/Rozmova-z-Nastoiatelkoiu-UK.pdf",
+      "ar": "documenta/pdf/Al-muhadatha-maa-al-raisa-AR.pdf"
      },
      "pages": {
       "es": 20,
@@ -27493,7 +27524,8 @@
       "fr": 20,
       "en": 20,
       "de": 22,
-      "uk": 20
+      "uk": 20,
+      "ar": 17
      },
      "cover": {
       "es": "documenta/img/coloquio-es.jpg",
@@ -27501,7 +27533,8 @@
       "fr": "documenta/img/coloquio-fr.jpg",
       "en": "documenta/img/coloquio-en.jpg",
       "de": "documenta/img/coloquio-de.jpg",
-      "uk": "documenta/img/coloquio-uk.jpg"
+      "uk": "documenta/img/coloquio-uk.jpg",
+      "ar": "documenta/img/coloquio-ar.jpg"
      },
      "toc": {
       "es": [
@@ -27659,6 +27692,32 @@
         "",
         "Межі розмови"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "طبيعتها وأهمّيّتها"
+       ],
+       [
+        "",
+        "الشروط الأساسيّة"
+       ],
+       [
+        "",
+        "الوتيرة"
+       ],
+       [
+        "",
+        "مادّة المحادثة وطريقتها"
+       ],
+       [
+        "",
+        "حدود المحادثة"
+       ]
       ]
      },
      "excerpt": {
@@ -27667,7 +27726,8 @@
       "fr": "Les Constitutions des Servantes du Seigneur et de la Vierge de Matará établissent au numéro 146 la pratique du dialogue ou entretien que les membres d’une communauté doivent avoir régulièrement avec leur Supérieure. Le présent écrit a pour objet d’expliquer en quoi consiste cette pratique et d’en montrer l’utilité et les limites, afin que les supérieures comme les autres sœurs puissent s’en servir de manière correcte et bienfaisante, en obtenant les fruits de sainteté attendus.",
       "en": "The Constitutions of the Servants of the Lord and the Virgin of Matará establish in number 146 the practice of the dialogue or colloquy that the members of a community must regularly have with their Superior. The purpose of this writing is to explain what this practice consists of and to show its usefulness and limits, so that both the Superiors and the other sisters may make correct and beneficial use of it, obtaining the hoped-for fruits of holiness.",
       "de": "Die Konstitutionen der Dienerinnen des Herrn und der Jungfrau von Matará legen in Nummer 146 die Praxis des Dialogs oder Gesprächs fest, das die Mitglieder einer Gemeinschaft regelmäßig mit der eigenen Oberin führen müssen. Die vorliegende Schrift will erklären, worin diese Praxis besteht, und ihren Nutzen und ihre Grenzen aufzeigen, damit sowohl die Oberinnen als auch die anderen Schwestern sie richtig und segensreich gebrauchen und die erhofften Früchte der Heiligkeit erlangen.",
-      "uk": "Конституції Сестер Служебниць Господа і Діви Марії з Матару встановлюють у пункті 146 практику діалогу, або розмови, яку члени спільноти мають регулярно провадити з власною Настоятелькою. Мета цього писання — пояснити, в чому полягає ця практика, і показати її користь і межі, щоб і настоятельки, і інші сестри могли користуватися нею правильно й корисно, здобуваючи очікувані плоди святості."
+      "uk": "Конституції Сестер Служебниць Господа і Діви Марії з Матару встановлюють у пункті 146 практику діалогу, або розмови, яку члени спільноти мають регулярно провадити з власною Настоятелькою. Мета цього писання — пояснити, в чому полягає ця практика, і показати її користь і межі, щоб і настоятельки, і інші сестри могли користуватися нею правильно й корисно, здобуваючи очікувані плоди святості.",
+      "ar": "تقرّر دساتير خادمات الربّ وعذراء ماتارا في الرقم 146 ممارسة الحوار أو المحادثة التي يجب أن يُجريها أعضاء الجماعة بانتظام مع رئيستهم. وغرض هذه الكتابة شرح قوام هذه الممارسة وإظهار فائدتها وحدودها، حتّى تتمكّن الرئيسات وسائر الأخوات من استعمالها على نحو صحيح ونافع، فيجنين ثمار القداسة المرجوّة."
      },
      "year": {
       "first": 2016,
