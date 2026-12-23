@@ -1807,7 +1807,8 @@
       "en": "the-problem-of-can-207",
       "de": "die-problematik-von-can-207",
       "uk": "problematyka-kan-207",
-      "ar": "ishkaliyyat-al-qanun-207"
+      "ar": "ishkaliyyat-al-qanun-207",
+      "pt": "a-problematica-do-can-207"
      },
      "title": {
       "it": "La problematica del can. 207 del Codice latino",
@@ -1816,7 +1817,8 @@
       "en": "The Problem of Can. 207 of the Latin Code",
       "de": "Die Problematik von can. 207 des lateinischen Codex",
       "uk": "Проблематика кан. 207 латинського Кодексу",
-      "ar": "إشكاليّة القانون 207 من المجموعة اللاتينيّة"
+      "ar": "إشكاليّة القانون 207 من المجموعة اللاتينيّة",
+      "pt": "A problemática do cân. 207 do Código latino"
      },
      "subtitle": {
       "it": "sugli stati di vita nella Chiesa a 25 anni da <i>Vita consecrata</i>",
@@ -1825,7 +1827,8 @@
       "en": "on the States of Life in the Church, 25 Years after <i>Vita consecrata</i>",
       "de": "über die Lebensstände in der Kirche, 25 Jahre nach <i>Vita consecrata</i>",
       "uk": "про стани життя в Церкві, через 25 років після <i>Vita consecrata</i>",
-      "ar": "في حالات الحياة في الكنيسة، بعد 25 سنة من <bdi><i>Vita consecrata</i></bdi>"
+      "ar": "في حالات الحياة في الكنيسة، بعد 25 سنة من <bdi><i>Vita consecrata</i></bdi>",
+      "pt": "sobre os estados de vida na Igreja 25 anos depois de <i>Vita consecrata</i>"
      },
      "pdf": {
       "it": "opuscula/pdf/La-problematica-del-can-207-IT.pdf",
@@ -1834,7 +1837,8 @@
       "en": "opuscula/pdf/The-Problem-of-Can-207-EN.pdf",
       "de": "opuscula/pdf/Die-Problematik-von-can-207-DE.pdf",
       "uk": "opuscula/pdf/Problematyka-kan-207-UK.pdf",
-      "ar": "opuscula/pdf/Ishkaliyyat-al-qanun-207-AR.pdf"
+      "ar": "opuscula/pdf/Ishkaliyyat-al-qanun-207-AR.pdf",
+      "pt": "opuscula/pdf/A-problematica-do-can-207-PT.pdf"
      },
      "pages": {
       "it": 33,
@@ -1843,7 +1847,8 @@
       "en": 35,
       "de": 37,
       "uk": 35,
-      "ar": "27"
+      "ar": "27",
+      "pt": 34
      },
      "cover": {
       "it": "opuscula/img/vi-it.jpg",
@@ -1852,7 +1857,8 @@
       "en": "opuscula/img/vi-en.jpg",
       "de": "opuscula/img/vi-de.jpg",
       "uk": "opuscula/img/vi-uk.jpg",
-      "ar": "opuscula/img/vi-ar.jpg"
+      "ar": "opuscula/img/vi-ar.jpg",
+      "pt": "opuscula/img/vi-pt.jpg"
      },
      "toc": {
       "it": [
@@ -2036,6 +2042,32 @@
         "",
         "6. اعتبارات ختاميّة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. Finalidade do presente artigo"
+       ],
+       [
+        "",
+        "2. Que entendemos por “eclesialidade da vida consagrada”?"
+       ],
+       [
+        "",
+        "3. Breve análise histórica das fontes do cân. 207, CIC 1983"
+       ],
+       [
+        "",
+        "4. A problemática do cân. 207, CIC 1983"
+       ],
+       [
+        "",
+        "5. Tripartição canônica: os estados de vida na Igreja"
+       ],
+       [
+        "",
+        "6. Considerações conclusivas"
+       ]
       ]
      },
      "excerpt": {
@@ -2045,7 +2077,8 @@
       "en": "This short article sets out to point out some difficulties found in the CIC 1983 concerning the identity of the states of life in the Church, with particular reference to the state of consecrated life. It seems, in fact, that can. 207 of the present Code allows a “certain ambiguity” to show through in the canonical (and theological) division of the states of life. Indeed, the Commission for the Revision of the Pio-Benedictine Code – whose arduous work produced the new Code of 1983 – had met (in the words of the Consultors themselves) “non parvam difficultatem” when it had to translate into norms the conciliar doctrine on the states of life, especially as regards the nature and the ecclesiality of the “religious state”.",
       "de": "Dieser kurze Beitrag will einige Schwierigkeiten aufzeigen, die sich im CIC 1983 hinsichtlich der Identität der Lebensstände in der Kirche finden, besonders im Hinblick auf den Stand des geweihten Lebens. Es scheint nämlich, dass can. 207 des geltenden Codex eine „gewisse Mehrdeutigkeit“ in der kanonischen (und theologischen) Einteilung der Lebensstände durchscheinen lässt. Tatsächlich war die Kommission zur Revision des Pianisch-Benediktinischen Codex – deren mühevolle Arbeit den neuen Codex von 1983 hervorbrachte – (nach dem Ausdruck der Konsultoren selbst) auf „non parvam difficultatem“ gestoßen, als sie die konziliare Lehre über die Lebensstände in Normen fassen musste, besonders was die Natur und die Kirchlichkeit des „Ordensstandes“ betraf.",
       "uk": "Ця коротка стаття має на меті вказати на деякі труднощі, які можна виявити в CIC 1983 щодо ідентичності станів життя в Церкві, зокрема стану богопосвяченого життя. Здається, справді, що кан. 207 чинного Кодексу виявляє «певну двозначність» в канонічному (і богословському) поділі станів життя. Адже Комісія з перегляду Піо-Бенедиктинського Кодексу, чия важка праця дала новий Кодекс 1983 року, зустріла (за висловом самих консульторів) «<i>non parvam difficultatem</i>», коли мусила перекласти на норми соборову науку про стани життя, особливо щодо природи й еклезіальності «чернечого стану».",
-      "ar": "تهدف هذه المقالة القصيرة إلى إبراز بعض الصعوبات التي يمكن ملاحظتها في مجموعة الحقّ القانونيّ لسنة 1983 في ما يخصّ هويّة حالات الحياة في الكنيسة، ولا سيّما حالة الحياة المكرّسة. إذ يبدو أنّ القانون 207 من المجموعة الحاليّة يكشف عن «شيء من الالتباس» في التقسيم القانونيّ (واللاهوتيّ) لحالات الحياة. والواقع أنّ لجنة مراجعة المجموعة البيّو-بندكتيّة، التي أنتج عملُها الشاقّ المجموعةَ الجديدة لسنة 1983، كانت قد واجهت (بحسب تعبير المستشارين أنفسهم) «<bdi><i>non parvam difficultatem</i></bdi>» («صعوبةً غير يسيرة») حين كان عليها أن تترجم إلى قواعد التعليمَ المجمعيّ في حالات الحياة، ولا سيّما في ما يتعلّق بطبيعة “الحالة الرهبانيّة” وكنسيّتها."
+      "ar": "تهدف هذه المقالة القصيرة إلى إبراز بعض الصعوبات التي يمكن ملاحظتها في مجموعة الحقّ القانونيّ لسنة 1983 في ما يخصّ هويّة حالات الحياة في الكنيسة، ولا سيّما حالة الحياة المكرّسة. إذ يبدو أنّ القانون 207 من المجموعة الحاليّة يكشف عن «شيء من الالتباس» في التقسيم القانونيّ (واللاهوتيّ) لحالات الحياة. والواقع أنّ لجنة مراجعة المجموعة البيّو-بندكتيّة، التي أنتج عملُها الشاقّ المجموعةَ الجديدة لسنة 1983، كانت قد واجهت (بحسب تعبير المستشارين أنفسهم) «<bdi><i>non parvam difficultatem</i></bdi>» («صعوبةً غير يسيرة») حين كان عليها أن تترجم إلى قواعد التعليمَ المجمعيّ في حالات الحياة، ولا سيّما في ما يتعلّق بطبيعة “الحالة الرهبانيّة” وكنسيّتها.",
+      "pt": "Este breve artigo propõe-se assinalar algumas dificuldades que se encontram no CIC 1983 quanto à identidade dos estados de vida na Igreja, com particular referência ao estado de vida consagrada. Parece, com efeito, que o cân. 207 do Código vigente deixa transparecer uma “certa ambiguidade” na divisão canônica (e teológica) dos estados de vida. De fato, a Comissão de Revisão do Código pio-beneditino — cujo árduo trabalho produziu o novo Código de 1983 — tinha encontrado (segundo a expressão dos próprios Consultores) “<i>non parvam difficultatem</i>” no momento em que teve de traduzir em normas a doutrina conciliar sobre os estados de vida, especialmente no que se referia à natureza e à eclesialidade do “estado religioso”."
      },
      "about": {
       "es": [
@@ -2104,7 +2137,8 @@
       "en": "First published in <i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA).",
       "de": "Erstveröffentlichung: <i>Commentarium pro Religiosis</i> 102 (2021), S. 75-96 (EDIURCLA).",
       "uk": "Уперше опубліковано: <i>Commentarium pro Religiosis</i> 102 (2021), с. 75-96 (EDIURCLA).",
-      "ar": "نُشر أوّلًا: <bdi><i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA)</bdi>."
+      "ar": "نُشر أوّلًا: <bdi><i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA)</bdi>.",
+      "pt": "Publicado anteriormente em <i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA)."
      },
      "leaves": {
       "it": {
@@ -2134,6 +2168,10 @@
       "ar": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/ar",
        "n": 25
+      },
+      "pt": {
+       "dir": "opuscula/hojas/la-problematique-du-can-207/pt",
+       "n": 32
       }
      }
     },
