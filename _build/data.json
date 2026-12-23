@@ -23912,7 +23912,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -23922,7 +23923,8 @@
       "fr": "directoire-vie-fraternelle",
       "en": "directory-fraternal-life",
       "de": "direktorium-bruederliches-leben",
-      "uk": "dyrektorii-braterskoho-zhyttia"
+      "uk": "dyrektorii-braterskoho-zhyttia",
+      "ar": "dalil-al-hayat-al-akhawiyya-al-mushtaraka"
      },
      "title": {
       "es": "Directorio de Vida fraterna en común",
@@ -23930,7 +23932,8 @@
       "fr": "Directoire de Vie fraternelle en commun",
       "en": "Directory of Fraternal Life in Common",
       "de": "Direktorium des brüderlichen Lebens in Gemeinschaft",
-      "uk": "Директорій братерського життя у спільноті"
+      "uk": "Директорій братерського життя у спільноті",
+      "ar": "دليل الحياة الأخويّة المشتركة"
      },
      "subtitle": {
       "es": "",
@@ -23938,7 +23941,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf",
@@ -23946,7 +23950,8 @@
       "fr": "documenta/pdf/Directoire-de-Vie-fraternelle-en-commun-FR.pdf",
       "en": "documenta/pdf/Directory-of-Fraternal-Life-in-Common-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-bruederlichen-Lebens-in-Gemeinschaft-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-braterskoho-zhyttia-u-spilnoti-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-braterskoho-zhyttia-u-spilnoti-UK.pdf",
+      "ar": "documenta/pdf/Dalil-al-hayat-al-akhawiyya-al-mushtaraka-AR.pdf"
      },
      "pages": {
       "es": 44,
@@ -23954,7 +23959,8 @@
       "fr": 44,
       "en": 43,
       "de": 47,
-      "uk": 42
+      "uk": 42,
+      "ar": 33
      },
      "cover": {
       "es": "documenta/img/directorio-vida-fraterna-es.jpg",
@@ -23962,7 +23968,8 @@
       "fr": "documenta/img/directorio-vida-fraterna-fr.jpg",
       "en": "documenta/img/directorio-vida-fraterna-en.jpg",
       "de": "documenta/img/directorio-vida-fraterna-de.jpg",
-      "uk": "documenta/img/directorio-vida-fraterna-uk.jpg"
+      "uk": "documenta/img/directorio-vida-fraterna-uk.jpg",
+      "ar": "documenta/img/directorio-vida-fraterna-ar.jpg"
      },
      "toc": {
       "es": [
@@ -24188,6 +24195,28 @@
         "",
         "Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. الضرورة والأهمّيّة"
+       ],
+       [
+        "",
+        "2. طبيعة الحياة الجماعيّة"
+       ],
+       [
+        "",
+        "3. نموّ الحياة الجماعيّة"
+       ],
+       [
+        "",
+        "4. آثار الحياة الجماعيّة"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -24196,7 +24225,8 @@
       "fr": "Dans nos Constitutions, nous présentons la vie fraternelle en commun comme une note distinctive de notre Institut, qui le rend particulier : « C’est précisément par la vie fraternelle que nous nous montrons, unis dans le Christ : vous tous, vous êtes un dans le Christ Jésus (Ga 3, 28), comme une famille religieuse particulière… ».",
       "en": "In our Constitutions we present fraternal life in common as a distinctive note of our Institute, one that makes it particular: “It is precisely through fraternal life that we show ourselves, united in Christ, you are all one in Christ Jesus (Gal 3:28), as a distinct religious family…”.",
       "de": "In unseren Konstitutionen stellen wir das brüderliche Leben in Gemeinschaft als ein Unterscheidungsmerkmal unseres Instituts dar, das ihm seine Eigenart verleiht: „Gerade durch das brüderliche Leben zeigen wir uns, in Christus vereint: denn ihr alle seid einer in Christus Jesus (Gal 3,28), als eine besondere Ordensfamilie …“.",
-      "uk": "У наших Конституціях ми представляємо братнє життя у спільноті як відмінну рису нашого Інституту, що робить його особливим: «Саме через братнє життя ми показуємо себе, з’єднані в Христі: усі ви одне в Христі Ісусі (Гал 3,28), як особлива Чернеча родина…»."
+      "uk": "У наших Конституціях ми представляємо братнє життя у спільноті як відмінну рису нашого Інституту, що робить його особливим: «Саме через братнє життя ми показуємо себе, з’єднані в Христі: усі ви одне в Христі Ісусі (Гал 3,28), як особлива Чернеча родина…».",
+      "ar": "في دساتيرنا نضع الحياة الأخويّة المشتركة علامة مميِّزة لرهبنتنا، تجعلها خاصّة: «بالحياة الأخويّة بالذات نَظهر، متّحدين في المسيح: «فإنّكم جميعًا واحد في المسيح يسوع» (غل 3: 28)، عائلةً رهبانيّة خاصّة…»."
      },
      "year": {
       "first": 2016,
