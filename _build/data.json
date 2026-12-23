@@ -14031,49 +14031,56 @@
       "es": "la-naturaleza-de-la-vida-consagrada",
       "fr": "la-nature-de-la-vie-consacree",
       "en": "the-nature-of-consecrated-life",
-      "de": "die-natur-des-geweihten-lebens"
+      "de": "die-natur-des-geweihten-lebens",
+      "uk": "pryroda-bohoposviachenoho-zhyttia"
      },
      "title": {
       "it": "La natura della vita consacrata",
       "es": "La naturaleza de la vida consagrada",
       "fr": "La nature de la vie consacrée",
       "en": "The Nature of Consecrated Life",
-      "de": "Die Natur des geweihten Lebens"
+      "de": "Die Natur des geweihten Lebens",
+      "uk": "Природа богопосвяченого життя"
      },
      "subtitle": {
       "it": "Uno studio teologico-giuridico sull’ecclesialità della vita consacrata (can. 207, CIC 1983) · Versione provvisoria (dicembre 2026)",
       "es": "Estudio teológico-jurídico sobre la eclesialidad de la vida consagrada (can. 207, CIC 1983) · Versión provisional (diciembre de 2026)",
       "fr": "Étude théologico-juridique sur l’ecclésialité de la vie consacrée (can. 207, CIC 1983) · Version provisoire (décembre 2026)",
       "en": "A Theological-Juridical Study on the Ecclesiality of Consecrated Life (can. 207, CIC 1983) · Provisional version (December 2026)",
-      "de": "Eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens (can. 207, CIC 1983) · Vorläufige Fassung (Dezember 2026)"
+      "de": "Eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens (can. 207, CIC 1983) · Vorläufige Fassung (Dezember 2026)",
+      "uk": "Богословсько-правове дослідження церковності богопосвяченого життя (кан. 207, CIC 1983) · Попередня версія (грудень 2026)"
      },
      "preface": {
       "it": "Presentazione di P. Domingo Andrés Gutiérrez",
       "es": "Presentación del P. Domingo Andrés Gutiérrez",
       "fr": "Présentation du P. Domingo Andrés Gutiérrez (en espagnol)",
       "en": "Presentation by Fr Domingo Andrés Gutiérrez (in Spanish)",
-      "de": "Vorstellung von P. Domingo Andrés Gutiérrez (auf Spanisch)"
+      "de": "Vorstellung von P. Domingo Andrés Gutiérrez (auf Spanisch)",
+      "uk": "Представлення о. Домінго Андреса Гутьєрреса (іспанською)"
      },
      "pdf": {
       "it": "libri/pdf/La-natura-della-vita-consacrata-IT-provvisoria.pdf",
       "es": "libri/pdf/La-naturaleza-de-la-vida-consagrada-ES-provisional.pdf",
       "fr": "libri/pdf/La-nature-de-la-vie-consacree-FR-provisoire.pdf",
       "en": "libri/pdf/The-Nature-of-Consecrated-Life-EN-provisional.pdf",
-      "de": "libri/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf"
+      "de": "libri/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf",
+      "uk": "libri/pdf/Pryroda-bohoposviachenoho-zhyttia-UK.pdf"
      },
      "pages": {
       "it": 904,
       "es": 922,
       "fr": 926,
       "en": 916,
-      "de": 992
+      "de": 992,
+      "uk": 893
      },
      "cover": {
       "it": "libri/img/i-it.jpg",
       "es": "libri/img/i-es.jpg",
       "fr": "libri/img/i-fr.jpg",
       "en": "libri/img/i-en.jpg",
-      "de": "libri/img/i-de.jpg"
+      "de": "libri/img/i-de.jpg",
+      "uk": "libri/img/i-uk.jpg"
      },
      "toc": {
       "it": [
@@ -14245,6 +14252,40 @@
         "",
         "Allgemeine Schlussfolgerungen"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "Частина перша",
+        "Церковність «чернечого стану» та інших правних станів досконалості в дособоровий період"
+       ],
+       [
+        "Розділ I",
+        "<i>Codex Iuris Canonici</i> 1917 року"
+       ],
+       [
+        "Розділ II",
+        "Учительство Пія XII"
+       ],
+       [
+        "Частина друга",
+        "Церковність «чернечого стану» чи «стану богопосвяченого життя» у Другому Ватиканському Соборі і в CIC 1983"
+       ],
+       [
+        "Розділ I",
+        "Церковність «чернечого стану» у Другому Ватиканському Соборі"
+       ],
+       [
+        "Розділ II",
+        "Церковність «стану богопосвяченого життя» в <i>Codex Iuris Canonici</i> 1983 року"
+       ],
+       [
+        "",
+        "Загальні висновки"
+       ]
       ]
      },
      "excerpt": {
@@ -14252,7 +14293,8 @@
       "es": "<i>Operari sequitur esse</i>. La obra presenta un estudio teológico-jurídico sobre la eclesialidad de la vida consagrada. La eclesialidad guarda estrecha relación con la esencia, con la naturaleza de la vida consagrada, y es definida por ella. El estudio de todas las fuentes canónicas y teológicas del can. 207, CIC 1983, y la comparación con el Código de los Cánones de las Iglesias Orientales nos permiten comprender en profundidad y definir con nitidez –y, por tanto, vivir con plena conciencia– lo que llamamos la “vida consagrada por medio de los consejos evangélicos”.",
       "fr": "<i>Operari sequitur esse</i>. L’ouvrage présente une étude théologico-juridique sur l’ecclésialité de la vie consacrée. L’ecclésialité est étroitement liée à l’essence, à la nature de la vie consacrée, et elle est définie par elle. L’étude de toutes les sources canoniques et théologiques du can. 207, CIC 1983, et la comparaison avec le Code des canons des Églises orientales nous permettent de comprendre en profondeur et de définir avec netteté – et donc de vivre en pleine conscience – ce que nous appelons la « vie consacrée par les conseils évangéliques ».",
       "en": "<i>Operari sequitur esse</i>. The work presents a theological-juridical study on the ecclesiality of consecrated life. Ecclesiality is closely linked to the essence, to the nature of consecrated life, and is defined by it. The study of all the canonical and theological sources of can. 207, CIC 1983, and the comparison with the Code of Canons of the Eastern Churches allow us to understand in depth and to define clearly – and therefore to live in full awareness – what we call “consecrated life through the evangelical counsels”.",
-      "de": "<i>Operari sequitur esse</i>. Das Werk legt eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens vor. Die Kirchlichkeit ist eng mit dem Wesen, mit der Natur des geweihten Lebens verbunden und wird von ihr bestimmt. Die Untersuchung aller kanonischen und theologischen Quellen des can. 207 CIC 1983 und der Vergleich mit dem Kodex der Canones der Ostkirchen erlauben es, das, was wir „geweihtes Leben durch die evangelischen Räte“ nennen, tief zu verstehen und klar zu bestimmen – und es daher in vollem Bewusstsein zu leben."
+      "de": "<i>Operari sequitur esse</i>. Das Werk legt eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens vor. Die Kirchlichkeit ist eng mit dem Wesen, mit der Natur des geweihten Lebens verbunden und wird von ihr bestimmt. Die Untersuchung aller kanonischen und theologischen Quellen des can. 207 CIC 1983 und der Vergleich mit dem Kodex der Canones der Ostkirchen erlauben es, das, was wir „geweihtes Leben durch die evangelischen Räte“ nennen, tief zu verstehen und klar zu bestimmen – und es daher in vollem Bewusstsein zu leben.",
+      "uk": "<i>Operari sequitur esse</i>. Праця подає богословсько-правове дослідження церковності богопосвяченого життя. Церковність тісно пов’язана із суттю, з природою богопосвяченого життя, і нею визначається. Вивчення всіх канонічних і богословських джерел кан. 207 CIC 1983 і порівняння з Кодексом канонів Східних Церков дають змогу глибоко зрозуміти і ясно визначити – а отже, і жити в повній свідомості – те, що ми називаємо «богопосвяченим життям через євангельські поради»."
      },
      "about": {
       "it": [
@@ -14310,7 +14352,8 @@
       "es": "La primera edición fue publicada por Editrice del Verbo Incarnato (ED.IVI), Roma 2021.",
       "fr": "La première édition a été publiée par Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
       "en": "The first edition was published by Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
-      "de": "Die Erstausgabe ist bei der Editrice del Verbo Incarnato (ED.IVI), Rom 2021, erschienen."
+      "de": "Die Erstausgabe ist bei der Editrice del Verbo Incarnato (ED.IVI), Rom 2021, erschienen.",
+      "uk": "Перше видання вийшло в Editrice del Verbo Incarnato (ED.IVI), Рим 2021."
      },
      "pdfview": true
     },
