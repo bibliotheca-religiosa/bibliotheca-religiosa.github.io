@@ -3503,7 +3503,8 @@
       "en": "Saint Catherine of Siena",
       "de": "Heilige Katharina von Siena",
       "uk": "Свята Катерина Сієнська",
-      "ar": "القدّيسة كاترينا السيينيّة"
+      "ar": "القدّيسة كاترينا السيينيّة",
+      "pt": "Santa Catarina de Siena"
      },
      "orig": "es",
      "slug": {
@@ -3513,7 +3514,8 @@
       "en": "letters-on-the-religious-life",
       "de": "briefe-ueber-das-ordensleben",
       "uk": "lysty-pro-cherneche-zhyttia",
-      "ar": "majmuat-rasail-fi-al-hayat-al-rahbaniyya"
+      "ar": "majmuat-rasail-fi-al-hayat-al-rahbaniyya",
+      "pt": "cartas-sobre-a-vida-religiosa"
      },
      "title": {
       "es": "Colección de cartas sobre la vida religiosa",
@@ -3522,7 +3524,8 @@
       "en": "Collection of Letters on the Religious Life",
       "de": "Sammlung von Briefen über das Ordensleben",
       "uk": "Збірка листів про чернече життя",
-      "ar": "مجموعة رسائل في الحياة الرهبانيّة"
+      "ar": "مجموعة رسائل في الحياة الرهبانيّة",
+      "pt": "Coleção de cartas sobre a vida religiosa"
      },
      "subtitle": {
       "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM",
@@ -3531,7 +3534,8 @@
       "en": "Selection by María Vergine dei Tramonti Simmermacher, SSVM",
       "de": "Auswahl von María Vergine dei Tramonti Simmermacher, SSVM",
       "uk": "Вибір: María Vergine dei Tramonti Simmermacher, SSVM",
-      "ar": "اختيار María Vergine dei Tramonti Simmermacher, SSVM"
+      "ar": "اختيار María Vergine dei Tramonti Simmermacher, SSVM",
+      "pt": "Seleção: María Vergine dei Tramonti Simmermacher, SSVM"
      },
      "pdf": {
       "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf",
@@ -3540,7 +3544,8 @@
       "en": "opuscula/pdf/Collection-of-Letters-on-the-Religious-Life-EN.pdf",
       "de": "opuscula/pdf/Sammlung-von-Briefen-ueber-das-Ordensleben-DE.pdf",
       "uk": "opuscula/pdf/Zbirka-lystiv-pro-cherneche-zhyttia-UK.pdf",
-      "ar": "opuscula/pdf/Majmuat-rasail-fi-al-hayat-al-rahbaniyya-AR.pdf"
+      "ar": "opuscula/pdf/Majmuat-rasail-fi-al-hayat-al-rahbaniyya-AR.pdf",
+      "pt": "opuscula/pdf/Colecao-de-cartas-sobre-a-vida-religiosa-PT.pdf"
      },
      "pages": {
       "es": "370",
@@ -3549,7 +3554,8 @@
       "en": "370",
       "de": "412",
       "uk": "372",
-      "ar": "269"
+      "ar": "269",
+      "pt": "362"
      },
      "cover": {
       "es": "opuscula/img/ix-es.jpg",
@@ -3558,7 +3564,8 @@
       "en": "opuscula/img/ix-en.jpg",
       "de": "opuscula/img/ix-de.jpg",
       "uk": "opuscula/img/ix-uk.jpg",
-      "ar": "opuscula/img/ix-ar.jpg"
+      "ar": "opuscula/img/ix-ar.jpg",
+      "pt": "opuscula/img/ix-pt.jpg"
      },
      "toc": {
       "es": [
@@ -6094,6 +6101,368 @@
         "الرسالة 366",
         "في حبّ الله والقريب"
        ]
+      ],
+      "pt": [
+       [
+        "Carta 4",
+        "A utilidade da dor"
+       ],
+       [
+        "Carta 12",
+        "Cuidado das almas"
+       ],
+       [
+        "Carta 15",
+        "Sobre a virtude da perseverança"
+       ],
+       [
+        "Carta 16",
+        "Ter fome de almas à semelhança de Cristo"
+       ],
+       [
+        "Carta 17",
+        "Aceitação da vontade de Deus nos sofrimentos"
+       ],
+       [
+        "Carta 22",
+        "Cuidar do jardim como bom hortelão"
+       ],
+       [
+        "Carta 25",
+        "Como tirar proveito dos sofrimentos"
+       ],
+       [
+        "Carta 26",
+        "Conselhos para a vida religiosa"
+       ],
+       [
+        "Carta 27",
+        "Enxertar-se em Cristo crucificado"
+       ],
+       [
+        "Carta 30",
+        "Conselhos para a vida espiritual"
+       ],
+       [
+        "Carta 32",
+        "Confiança em Deus durante os sofrimentos"
+       ],
+       [
+        "Carta 33",
+        "Sobre a virtude da caridade"
+       ],
+       [
+        "Carta 34",
+        "Como bom e viril pastor de suas ovelhas"
+       ],
+       [
+        "Carta 36",
+        "Instrução espiritual sobre a vida religiosa"
+       ],
+       [
+        "Carta 37",
+        "Para chegar ao conhecimento de si e de Deus"
+       ],
+       [
+        "Carta 38",
+        "Conformidade com a vontade de Deus"
+       ],
+       [
+        "Carta 39",
+        "É preciso tolerar os defeitos dos outros"
+       ],
+       [
+        "Carta 47",
+        "A perseverança e a confiança em Deus"
+       ],
+       [
+        "Carta 50",
+        "Do amor a Deus nasce o amor ao próximo"
+       ],
+       [
+        "Carta 52",
+        "Modo de chegar à perfeição"
+       ],
+       [
+        "Carta 53",
+        "Relação entre o amor a Deus e o amor ao próximo"
+       ],
+       [
+        "Carta 55",
+        "Conselhos para o governo da ordem"
+       ],
+       [
+        "Carta 56",
+        "A meditação sobre o sangue de Cristo"
+       ],
+       [
+        "Carta 58",
+        "Seguir o exemplo de humildade de Santa Inês"
+       ],
+       [
+        "Carta 61",
+        "Santa Madalena, discípula enamorada de Nosso Senhor"
+       ],
+       [
+        "Carta 67",
+        "A vida religiosa e os três votos"
+       ],
+       [
+        "Carta 69",
+        "Fé e confiança em Deus"
+       ],
+       [
+        "Carta 71",
+        "Como se alcança a união com Deus"
+       ],
+       [
+        "Carta 72",
+        "Sobre a virtude da obediência"
+       ],
+       [
+        "Carta 73",
+        "A meditação do sangue de Cristo, meio de santificação"
+       ],
+       [
+        "Carta 74",
+        "Importância das tribulações"
+       ],
+       [
+        "Carta 75",
+        "Obediência à nova abadessa"
+       ],
+       [
+        "Carta 76",
+        "Perseverança na obediência"
+       ],
+       [
+        "Carta 79",
+        "Entrega total a Deus"
+       ],
+       [
+        "Carta 84",
+        "Recomenda com muito empenho a obediência"
+       ],
+       [
+        "Carta 85",
+        "Recomenda-se a entrega total a Deus"
+       ],
+       [
+        "Carta 86",
+        "Guardar as observâncias do mosteiro"
+       ],
+       [
+        "Carta 87",
+        "Reverência e embeber-se do sangue de Cristo"
+       ],
+       [
+        "Carta 95",
+        "Anima-os na vocação"
+       ],
+       [
+        "Carta 96",
+        "Exortação a aperfeiçoar-se no amor de Deus"
+       ],
+       [
+        "Carta 97",
+        "Exortação ao amor de Deus"
+       ],
+       [
+        "Carta 98",
+        "Exortação ao sofrimento por amor de Deus"
+       ],
+       [
+        "Carta 99",
+        "Inestimável e amada caridade"
+       ],
+       [
+        "Carta 102",
+        "Exortação a conhecer-se a si mesmo"
+       ],
+       [
+        "Carta 109",
+        "A vida pela Santa Igreja"
+       ],
+       [
+        "Carta 110",
+        "Paciência e confiança em Deus"
+       ],
+       [
+        "Carta 111",
+        "Despojar-se do mundo e confiar em Deus"
+       ],
+       [
+        "Carta 112",
+        "Exortação a seguir a vocação religiosa"
+       ],
+       [
+        "Carta 113",
+        "Sobre a vocação religiosa"
+       ],
+       [
+        "Carta 114",
+        "Não se opor à vocação religiosa"
+       ],
+       [
+        "Carta 125",
+        "O bem das ovelhas"
+       ],
+       [
+        "Carta 134",
+        "A perfeição do amor a Deus"
+       ],
+       [
+        "Carta 154",
+        "Conselhos sobre a vida religiosa"
+       ],
+       [
+        "Carta 165",
+        "Como seguir a Jesus Cristo"
+       ],
+       [
+        "Carta 169",
+        "A luta contra as tentações"
+       ],
+       [
+        "Carta 173",
+        "Voltar ao redil"
+       ],
+       [
+        "Carta 184",
+        "Orações pela reforma da Igreja"
+       ],
+       [
+        "Carta 194",
+        "Convite à oração contínua"
+       ],
+       [
+        "Carta 199",
+        "Sobre a perseverança"
+       ],
+       [
+        "Carta 203",
+        "Exortação à gratidão, à obediência e à oração"
+       ],
+       [
+        "Carta 213",
+        "As penitências corporais são um meio para adquirir a perfeição"
+       ],
+       [
+        "Carta 214",
+        "Orações pela cristandade"
+       ],
+       [
+        "Carta 215",
+        "Sobre a reforma de um mosteiro"
+       ],
+       [
+        "Carta 216",
+        "Oração pela reforma da Igreja"
+       ],
+       [
+        "Carta 217",
+        "Sobre a perfeição religiosa"
+       ],
+       [
+        "Carta 221",
+        "Utilidade das tentações"
+       ],
+       [
+        "Carta 225",
+        "Utilidade dos sofrimentos"
+       ],
+       [
+        "Carta 244",
+        "O pecado deve ser aborrecido por sua gravidade"
+       ],
+       [
+        "Carta 245",
+        "Afastar-se das ocasiões de pecado"
+       ],
+       [
+        "Carta 246",
+        "Utilidade de sofrer contradições"
+       ],
+       [
+        "Carta 248",
+        "Exortação ao amor de Deus"
+       ],
+       [
+        "Carta 250",
+        "A luz da fé"
+       ],
+       [
+        "Carta 258",
+        "Conselhos espirituais a um leigo"
+       ],
+       [
+        "Carta 260",
+        "Exortação a sofrer pensando em Cristo"
+       ],
+       [
+        "Carta 262",
+        "Esposa de Cristo crucificado"
+       ],
+       [
+        "Carta 263",
+        "Sobre o amor divino e a perfeição cristã"
+       ],
+       [
+        "Carta 266",
+        "Sobre a contrição prévia à comunhão"
+       ],
+       [
+        "Carta 296",
+        "Sobre os pecados do mundo"
+       ],
+       [
+        "Carta 314",
+        "Confiança na misericórdia divina"
+       ],
+       [
+        "Carta 316",
+        "Consulta sobre se devia seguir o chamado de Deus ou a opinião dos outros"
+       ],
+       [
+        "Carta 318",
+        "O Crucificado, livro de perfeição"
+       ],
+       [
+        "Carta 321",
+        "Trabalhador de duas vinhas"
+       ],
+       [
+        "Carta 322",
+        "Sobre a divina caridade"
+       ],
+       [
+        "Carta 323",
+        "Ao serviço da Igreja"
+       ],
+       [
+        "Carta 336",
+        "A profissão religiosa"
+       ],
+       [
+        "Carta 340",
+        "A penitência é somente um instrumento para alcançar a perfeição"
+       ],
+       [
+        "Carta 342",
+        "A união com Deus por meio da caridade"
+       ],
+       [
+        "Carta 343",
+        "Sobre os escrúpulos"
+       ],
+       [
+        "Carta 353",
+        "A comida angélica"
+       ],
+       [
+        "Carta 366",
+        "Sobre o amor a Deus e ao próximo"
+       ]
       ]
      },
      "excerpt": {
@@ -6103,7 +6472,8 @@
       "en": "To you, my dearest and most beloved brother in Christ Jesus, I, Catherine, servant and slave of the servants of God, write and give comfort in the precious blood of his Son, with the desire to see your heart and soul united and transformed in the consummate love of the Son of God, for without this true love we cannot have the life of grace, nor bear our burdens with good and perfect patience. And I do not see how we can have this true charity, dear brother, unless the soul considers the inestimable love that God has had for you, and in particular sees him drained of blood on the wood of the most holy cross, where love alone held him nailed and pierced.",
       "de": "Euch, liebster und geliebtester Bruder in Christus Jesus, schreibe ich, Katharina, Dienerin und Sklavin der Diener Gottes, und tröste Euch im kostbaren Blut seines Sohnes, mit dem Wunsch, Euer Herz und Eure Seele vereint und verwandelt zu sehen in der vollendeten Liebe des Sohnes Gottes; denn ohne diese wahre Liebe können wir weder das Leben der Gnade haben noch die Lasten mit guter und vollkommener Geduld tragen. Und ich sehe nicht, wie wir diese wahre Liebe haben könnten, lieber Bruder, wenn die Seele nicht die unschätzbare Liebe betrachtet, die Gott zu Euch gehabt hat; besonders wenn sie ihn ausgeblutet auf dem Holz des heiligsten Kreuzes sieht, wo allein die Liebe ihn angenagelt und durchbohrt festgehalten hat.",
       "uk": "Вам, найдорожчий і дорогий брате в Христі Ісусі, я, Катерина, слугиня і невільниця слуг Божих, пишу і втішаю Вас у дорогоцінній крові Його Сина; з бажанням бачити Ваше серце і душу з’єднаними й перетвореними у довершеній любові Сина Божого, бо без цієї правдивої любові ми не можемо мати життя благодаті, ані нести тягарі з доброю і досконалою терпеливістю. І не бачу, як могли б ми мати цю правдиву любов, дорогий брате, якщо душа не розважає неоціненної любові, яку Бог мав до Вас; особливо бачачи Його знекровленим на дереві пресвятого хреста, де тільки любов тримала Його прибитим і пробитим.",
-      "ar": "إليك، أيّها الأخ الأعزّ والعزيز في المسيح يسوع، أنا كاترينا، خادمة وأَمة خدّام الله، أكتب وأعزّيك في دم ابنه الثمين؛ راغبةً في أن أرى قلبك ونفسك متّحدين ومتحوّلين في الحبّ الكامل الذي لابن الله، لأنّنا من دون هذا الحبّ الحقيقيّ لا نستطيع أن تكون لنا حياة النعمة، ولا أن نحمل الأثقال بصبر صالح كامل. ولا أرى كيف يمكن أن تكون لنا هذه المحبّة الحقيقيّة، أيّها الأخ العزيز، إن لم تتأمّل النفس الحبّ الذي لا يُقدَّر الذي أحبّك الله به؛ وخصوصًا أن تراه نازفًا دمه على خشبة الصليب الكلّيّ القداسة."
+      "ar": "إليك، أيّها الأخ الأعزّ والعزيز في المسيح يسوع، أنا كاترينا، خادمة وأَمة خدّام الله، أكتب وأعزّيك في دم ابنه الثمين؛ راغبةً في أن أرى قلبك ونفسك متّحدين ومتحوّلين في الحبّ الكامل الذي لابن الله، لأنّنا من دون هذا الحبّ الحقيقيّ لا نستطيع أن تكون لنا حياة النعمة، ولا أن نحمل الأثقال بصبر صالح كامل. ولا أرى كيف يمكن أن تكون لنا هذه المحبّة الحقيقيّة، أيّها الأخ العزيز، إن لم تتأمّل النفس الحبّ الذي لا يُقدَّر الذي أحبّك الله به؛ وخصوصًا أن تراه نازفًا دمه على خشبة الصليب الكلّيّ القداسة.",
+      "pt": "A vós, caríssimo e querido irmão em Cristo Jesus, eu, Catarina, serva e escrava dos servos de Deus, vos escrevo e vos conforto no precioso sangue de seu Filho; com o desejo de ver vosso coração e alma unidos e transformados no amor consumado do Filho de Deus, porque sem esse verdadeiro amor não podemos ter a vida da graça, nem levar os fardos com boa e perfeita paciência. E não vejo como possamos ter essa verdadeira caridade, querido irmão, se a alma não considera o inestimável amor que Deus teve por vós; particularmente vê-lo dessangrado sobre o lenho da santíssima cruz, onde só o amor o manteve cravado e traspassado."
      },
      "about": {},
      "motto": {},
@@ -6118,7 +6488,8 @@
       "en": "First edition (in Spanish): General House of the Servants of the Lord and of the Virgin of Matará, Rome 2020 (series “La Mística del Verbo Encarnado”, 6).",
       "de": "Erstausgabe (auf Spanisch): Generalhaus der Dienerinnen des Herrn und der Jungfrau von Matará, Rom 2020 (Reihe „La Mística del Verbo Encarnado“, 6).",
       "uk": "Перше видання (іспанською мовою): Генеральний дім Сестер Служебниць Господа і Діви Марії з Матару, Рим 2020 (серія «La Mística del Verbo Encarnado», 6).",
-      "ar": "الطبعة الأولى (بالإسبانيّة): البيت العامّ لرهبنة خادمات الربّ وعذراء ماتارا، روما 2020 (سلسلة <bdi>«La Mística del Verbo Encarnado»</bdi>، 6)."
+      "ar": "الطبعة الأولى (بالإسبانيّة): البيت العامّ لرهبنة خادمات الربّ وعذراء ماتارا، روما 2020 (سلسلة <bdi>«La Mística del Verbo Encarnado»</bdi>، 6).",
+      "pt": "Primeira edição (em espanhol): Casa Generalícia das Servidoras do Senhor e da Virgem de Matará, Roma 2020 (coleção «La Mística del Verbo Encarnado», 6)."
      },
      "leaves": {
       "es": {
@@ -6148,6 +6519,10 @@
       "ar": {
        "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/ar",
        "n": 267
+      },
+      "pt": {
+       "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/pt",
+       "n": 360
       }
      }
     },
