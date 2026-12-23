@@ -19150,7 +19150,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -19160,7 +19161,8 @@
       "fr": "directoire-missions-ad-gentes",
       "en": "directory-missions-ad-gentes",
       "de": "direktorium-missionen-ad-gentes",
-      "uk": "dyrektorii-misii-ad-gentes"
+      "uk": "dyrektorii-misii-ad-gentes",
+      "ar": "dalil-al-risalat-ila-al-umam"
      },
      "title": {
       "es": "Directorio de Misiones Ad Gentes",
@@ -19168,7 +19170,8 @@
       "fr": "Directoire des Missions Ad Gentes",
       "en": "Directory of Missions Ad Gentes",
       "de": "Direktorium der Missionen Ad Gentes",
-      "uk": "Директорій місій Ad Gentes"
+      "uk": "Директорій місій Ad Gentes",
+      "ar": "دليل الرسالات إلى الأمم"
      },
      "subtitle": {
       "es": "",
@@ -19176,7 +19179,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Misiones-Ad-Gentes-ES.pdf",
@@ -19184,7 +19188,8 @@
       "fr": "documenta/pdf/Directoire-des-Missions-Ad-Gentes-FR.pdf",
       "en": "documenta/pdf/Directory-of-Missions-Ad-Gentes-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Missionen-Ad-Gentes-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-misii-ad-gentes-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-misii-ad-gentes-UK.pdf",
+      "ar": "documenta/pdf/Dalil-al-risalat-ila-al-umam-AR.pdf"
      },
      "pages": {
       "es": 59,
@@ -19192,7 +19197,8 @@
       "fr": 59,
       "en": 58,
       "de": 63,
-      "uk": 57
+      "uk": 57,
+      "ar": 44
      },
      "cover": {
       "es": "documenta/img/directorio-mision-ad-gentes-es.jpg",
@@ -19200,7 +19206,8 @@
       "fr": "documenta/img/directorio-mision-ad-gentes-fr.jpg",
       "en": "documenta/img/directorio-mision-ad-gentes-en.jpg",
       "de": "documenta/img/directorio-mision-ad-gentes-de.jpg",
-      "uk": "documenta/img/directorio-mision-ad-gentes-uk.jpg"
+      "uk": "documenta/img/directorio-mision-ad-gentes-uk.jpg",
+      "ar": "documenta/img/directorio-mision-ad-gentes-ar.jpg"
      },
      "toc": {
       "es": [
@@ -19418,6 +19425,36 @@
         "",
         "Висновок"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. طبيعة الرسالة إلى الأمم ومصدرها وغايتها"
+       ],
+       [
+        "",
+        "2. الروح القدس، نفس الرسالة"
+       ],
+       [
+        "",
+        "3. المخاطَبون بالتبشير"
+       ],
+       [
+        "",
+        "4. الأهداف الأولى"
+       ],
+       [
+        "",
+        "5. المرسلون"
+       ],
+       [
+        "",
+        "6. مريم، مثال المرسَل"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -19426,7 +19463,8 @@
       "fr": "« Le Christ ressuscité, comme l’indiquent les quatre évangélistes, nous donne le mandat de la mission : Comme le Père m’a envoyé, moi aussi je vous envoie (Jn 20, 21)… Pour ne pas se dérober à l’aventure missionnaire, et y entraîner beaucoup d’autres, il faut avoir quelque chose du poète, car les peuples n’ont été mus que par les poètes ; et quel poète plus grand que Jésus-Christ ! et quelle poésie plus grande que son cri : Avance au large, Duc in altum ! (Lc 5, 4)… C’est une invitation à accomplir de grandes œuvres, des entreprises extraordinaires où il y a beaucoup d’aventure, de vertige, de danger, où les vagues secouent la barque, où l’eau salée éclabousse le visage, où la proue s’ouvre un passage pour la première fois, où il n’y a pas de traces et où les seuls repères sont les étoiles, où la quille est secouée par des tourbillons contraires, où les voiles déployées reçoivent la […]",
       "en": "“The risen Christ, as the four evangelists tell us, gives us the mandate of the mission: As the Father has sent me, so I send you (Jn 20:21)… In order not to shy away from the missionary adventure, and to urge many others towards it, one must have something of the poet, because peoples have been moved only by poets, and what greater poet than Jesus Christ! and what greater poem than His cry: Put out into the deep, Duc in altum! (Lk 5:4)… It is an invitation to accomplish great works, extraordinary enterprises in which there is much of adventure, of vertigo, of danger, where the waves toss the boat, the salt water sprays the face, the prow opens a passage for the first time, where there are no tracks and the only points of reference are the stars, where the keel is shaken by contrary whirlpools, the unfurled sails receive the fury of the wind, the masts creak… and the soul trembles… Into […]",
       "de": "„Der auferstandene Christus gibt uns, wie die vier Evangelisten berichten, den Sendungsauftrag: Wie mich der Vater gesandt hat, so sende ich euch (Joh 20,21)… Um sich dem missionarischen Abenteuer nicht zu entziehen und viele andere dazu anzutreiben, muss man etwas vom Dichter haben, denn die Völker sind nur von Dichtern bewegt worden, und welcher Dichter ist größer als Jesus Christus! und welches Gedicht größer als sein Ruf: Fahrt hinaus auf den See, Duc in altum! (Lk 5,4)… Es ist eine Einladung, große Werke zu vollbringen, außergewöhnliche Unternehmungen, in denen viel Abenteuer, Schwindel und Gefahr liegt, wo die Wellen das Boot schütteln, das Salzwasser ins Gesicht spritzt, der Bug sich zum ersten Mal einen Weg bahnt, wo es keine Spuren gibt und die einzigen Anhaltspunkte die Sterne sind, wo der Kiel von entgegengesetzten Strudeln erschüttert wird, die geblähten Segel die Wut des […]",
-      "uk": "«Воскреслий Христос, як вказують чотири євангелисти, дає нам доручення місії: Як Отець послав мене, так і я посилаю вас (Ів 20,21)… Щоб не ухилятися від місіонерської пригоди і спонукати до неї багатьох інших, треба мати в собі щось від поета, бо народи рухали лише поети, а який поет більший за Ісуса Христа!, і яка поезія більша, ніж його поклик до нас: Відпливи на глибінь, Duc in altum! (Лк 5,4)… Це запрошення здійснювати великі діла, надзвичайні починання, де багато пригоди, запаморочення, небезпеки, де хвилі гойдають човен, солона вода бризкає в обличчя, ніс корабля вперше прокладає собі шлях, де немає слідів, а орієнтирами є лише зорі, де кіль гойдають зустрічні вири, розгорнуті вітрила приймають лють вітру, щогли тріщать… і душа здригається… На глибінь!, далеко від берега і твердої землі, від суто людських думок, розрахункових і холодних, (…) де вода вирує, серце б’ється швидко, де […]"
+      "uk": "«Воскреслий Христос, як вказують чотири євангелисти, дає нам доручення місії: Як Отець послав мене, так і я посилаю вас (Ів 20,21)… Щоб не ухилятися від місіонерської пригоди і спонукати до неї багатьох інших, треба мати в собі щось від поета, бо народи рухали лише поети, а який поет більший за Ісуса Христа!, і яка поезія більша, ніж його поклик до нас: Відпливи на глибінь, Duc in altum! (Лк 5,4)… Це запрошення здійснювати великі діла, надзвичайні починання, де багато пригоди, запаморочення, небезпеки, де хвилі гойдають човен, солона вода бризкає в обличчя, ніс корабля вперше прокладає собі шлях, де немає слідів, а орієнтирами є лише зорі, де кіль гойдають зустрічні вири, розгорнуті вітрила приймають лють вітру, щогли тріщать… і душа здригається… На глибінь!, далеко від берега і твердої землі, від суто людських думок, розрахункових і холодних, (…) де вода вирує, серце б’ється швидко, де […]",
+      "ar": "«المسيح القائم من بين الأموات، كما يبيّن الإنجيليّون الأربعة، يعطينا وصيّة الرسالة: كما أرسلني الآب، كذلك أنا أرسلكم (يو 20: 21)… ولكي لا نتهرّب من المغامرة الإرساليّة، ولكي نحرّك كثيرين غيرنا إليها، لا بدّ من أن يكون فينا شيء من الشاعر، إذ لم يحرّك الشعوبَ إلّا الشعراء، وأيّ شاعر أعظم من يسوع المسيح! وأيّ شعر أعظم من أن يصرخ بنا: سِرْ في العرض! Duc in altum! (لو 5: 4)… إنّها دعوة إلى القيام بأعمال عظيمة، بمشاريع خارقة فيها كثير من المغامرة والدُّوار والخطر، حيث تهزّ الأمواج السفينة، ويرشّ الماء المالح الوجه، وتشقّ المقدّمة طريقها للمرّة الأولى، حيث لا آثار ولا معالم سوى النجوم، حيث تهزّ الدوّامات المتعاكسة قاع السفينة، وتتلقّى الأشرعة المنشورة غضب الريح، وتصرّ الصواري… وترتعد النفس… إلى العرض! بعيدًا عن الشاطئ وعن اليابسة، عن الأفكار البشريّة المحض، الحاسبة والباردة، (…) حيث يغلي الماء، ويخفق القلب مسرعًا، وحيث تعرف النفس نشوات سماويّة وأفراحًا أخّاذة. السير في العرض هو أن نأخذ مأخذ […]"
      },
      "year": {
       "first": 2015,
