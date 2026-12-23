@@ -19265,7 +19265,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -19276,7 +19277,8 @@
       "en": "directory-schools",
       "de": "direktorium-schulen",
       "uk": "dyrektorii-shkil",
-      "ar": "dalil-al-madaris"
+      "ar": "dalil-al-madaris",
+      "pt": "diretorio-colegios"
      },
      "title": {
       "es": "Directorio de Colegios",
@@ -19285,7 +19287,8 @@
       "en": "Directory of Schools",
       "de": "Direktorium der Schulen",
       "uk": "Директорій шкіл",
-      "ar": "دليل المدارس"
+      "ar": "دليل المدارس",
+      "pt": "Diretório de Colégios"
      },
      "subtitle": {
       "es": "",
@@ -19294,7 +19297,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf",
@@ -19303,7 +19307,8 @@
       "en": "documenta/pdf/Directory-of-Schools-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Schulen-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-shkil-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-madaris-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-madaris-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Colegios-PT.pdf"
      },
      "pages": {
       "es": 62,
@@ -19312,7 +19317,8 @@
       "en": 61,
       "de": 67,
       "uk": 60,
-      "ar": 47
+      "ar": 47,
+      "pt": 61
      },
      "cover": {
       "es": "documenta/img/directorio-colegios-es.jpg",
@@ -19321,7 +19327,8 @@
       "en": "documenta/img/directorio-colegios-en.jpg",
       "de": "documenta/img/directorio-colegios-de.jpg",
       "uk": "documenta/img/directorio-colegios-uk.jpg",
-      "ar": "documenta/img/directorio-colegios-ar.jpg"
+      "ar": "documenta/img/directorio-colegios-ar.jpg",
+      "pt": "documenta/img/directorio-colegios-pt.jpg"
      },
      "toc": {
       "es": [
@@ -19701,6 +19708,60 @@
         "",
         "ملحق في الحكم"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Missão salvífica da igreja"
+       ],
+       [
+        "",
+        "Educação integral"
+       ],
+       [
+        "",
+        "Educação sobrenatural"
+       ],
+       [
+        "",
+        "Educação natural"
+       ],
+       [
+        "",
+        "A família (quanto à sua natureza e desafios na atualidade)"
+       ],
+       [
+        "",
+        "A sociedade civil (problemas atuais)"
+       ],
+       [
+        "",
+        "A escola católica"
+       ],
+       [
+        "",
+        "Natureza da escola católica"
+       ],
+       [
+        "",
+        "2. A educação no nosso instituto"
+       ],
+       [
+        "",
+        "Pessoal do colégio e as suas funções"
+       ],
+       [
+        "",
+        "Conclusão"
+       ],
+       [
+        "",
+        "Apêndice de governo"
+       ]
       ]
      },
      "excerpt": {
@@ -19710,7 +19771,8 @@
       "en": "Our Constitutions say: “As our specific and singular end, we want to dedicate ourselves to the evangelization of culture, that is, to work to ‘transform by the power of the Gospel humanity’s criteria of judgment, determining values, points of interest, lines of thought, sources of inspiration and models of life’; ‘so that the ways of thinking, the criteria of judgment, the norms of action may be imbued with the power of the Gospel.’”",
       "de": "Unsere Konstitutionen sagen: „Als spezifisches und besonderes Ziel wollen wir uns der Evangelisierung der Kultur widmen, das heißt, daran arbeiten, ‚die Urteilskriterien, die bestimmenden Werte, die Interessenpunkte, die Denkweisen, die Quellen der Inspiration und die Lebensmodelle der Menschheit mit der Kraft des Evangeliums umzuwandeln‘; ‚damit die Denkweisen, die Urteilskriterien und die Handlungsnormen von der Kraft des Evangeliums durchdrungen werden‘“.",
       "uk": "Наші Конституції кажуть: «Ми хочемо як специфічну і особливу мету присвятити себе євангелізації культури, тобто працювати, щоб „перетворювати силою Євангелія критерії судження, визначальні цінності, точки зацікавлення, напрями думки, джерела натхнення, моделі життя людства“; „щоб способи мислення, критерії судження, норми дії були пройняті силою Євангелія“».",
-      "ar": "تقول دساتيرنا: «نريد، غايةً خاصّة وفريدة، أن نتفرّغ لتبشير الثقافة، أي أن نعمل لكي ”تُحوَّل بقوّة الإنجيل معايير الحكم، والقيم المحدِّدة، ونقاط الاهتمام، وخطوط الفكر، والينابيع الملهِمة، ونماذج حياة البشريّة“؛ ”لتكون مشبعة بقوّة الإنجيل طرائق التفكير ومعايير الحكم وقواعد العمل“»."
+      "ar": "تقول دساتيرنا: «نريد، غايةً خاصّة وفريدة، أن نتفرّغ لتبشير الثقافة، أي أن نعمل لكي ”تُحوَّل بقوّة الإنجيل معايير الحكم، والقيم المحدِّدة، ونقاط الاهتمام، وخطوط الفكر، والينابيع الملهِمة، ونماذج حياة البشريّة“؛ ”لتكون مشبعة بقوّة الإنجيل طرائق التفكير ومعايير الحكم وقواعد العمل“».",
+      "pt": "Dizem as nossas Constituições: “Queremos, como fim específico e singular, dedicar-nos à evangelização da cultura, isto é, trabalhar para ‘transformar com a força do Evangelho os critérios de juízo, os valores determinantes, os pontos de interesse, as linhas de pensamento, as fontes inspiradoras, os modelos de vida da humanidade’; ‘para que estejam imbuídos da força do Evangelho os modos de pensar, os critérios de juízo, as normas de ação’”."
      },
      "year": {
       "first": 2015,
