@@ -22287,7 +22287,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -22298,7 +22299,8 @@
       "en": "directory-novitiates",
       "de": "direktorium-noviziate",
       "uk": "dyrektorii-noviciativ",
-      "ar": "dalil-al-ibtida"
+      "ar": "dalil-al-ibtida",
+      "pt": "diretorio-noviciados"
      },
      "title": {
       "es": "Directorio de Noviciados",
@@ -22307,7 +22309,8 @@
       "en": "Directory of Novitiates",
       "de": "Direktorium der Noviziate",
       "uk": "Директорій Новіціатів",
-      "ar": "دليل الابتداء"
+      "ar": "دليل الابتداء",
+      "pt": "Diretório dos Noviciados"
      },
      "subtitle": {
       "es": "",
@@ -22316,7 +22319,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Noviciados-ES.pdf",
@@ -22325,7 +22329,8 @@
       "en": "documenta/pdf/Directory-of-Novitiates-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Noviziate-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-noviciativ-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-ibtida-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-ibtida-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-dos-Noviciados-PT.pdf"
      },
      "pages": {
       "es": 77,
@@ -22334,7 +22339,8 @@
       "en": 77,
       "de": 83,
       "uk": 76,
-      "ar": 59
+      "ar": 59,
+      "pt": 76
      },
      "cover": {
       "es": "documenta/img/directorio-noviciado-es.jpg",
@@ -22343,7 +22349,8 @@
       "en": "documenta/img/directorio-noviciado-en.jpg",
       "de": "documenta/img/directorio-noviciado-de.jpg",
       "uk": "documenta/img/directorio-noviciado-uk.jpg",
-      "ar": "documenta/img/directorio-noviciado-ar.jpg"
+      "ar": "documenta/img/directorio-noviciado-ar.jpg",
+      "pt": "documenta/img/directorio-noviciado-pt.jpg"
      },
      "toc": {
       "es": [
@@ -22763,6 +22770,64 @@
         "",
         "مثال جدول أوقات للابتداء"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Natureza"
+       ],
+       [
+        "",
+        "2. Admissão ao noviciado"
+       ],
+       [
+        "",
+        "3. Diversas etapas"
+       ],
+       [
+        "",
+        "4. As formadoras"
+       ],
+       [
+        "",
+        "5. Conteúdos e meios de formação"
+       ],
+       [
+        "",
+        "6. As noviças"
+       ],
+       [
+        "",
+        "7. Conclusão do noviciado"
+       ],
+       [
+        "",
+        "Anexo: regulamento-modelo para o noviciado"
+       ],
+       [
+        "",
+        "Plano de estudos"
+       ],
+       [
+        "",
+        "Anexo ao Regulamento"
+       ],
+       [
+        "",
+        "Horários da casa"
+       ],
+       [
+        "",
+        "Horário provisório do postulantado"
+       ],
+       [
+        "",
+        "Horário provisório do noviciado"
+       ]
       ]
      },
      "excerpt": {
@@ -22772,7 +22837,8 @@
       "en": "When Saint Thomas speaks of the evangelical counsels, he insists on the adverb “totally” as the element that distinguishes counsels from precepts. The history of the apostles, the first religious, opens with a relictis omnibus—having left all things—which the Gospel of Saint Luke underlines (cf. 5:11). Turning toward worldly things poisons the love that we must direct to God in all its purity. Still on this negative, ascetical side of religious life, there is only one attitude: attachment to the things of the world must be totally destroyed; in other words: attachment to earthly things checks the drive toward the ideal, preventing man from dedicating himself totally to the service of God. The step becomes lighter when this ballast is thrown off: one arrives sooner by totally renouncing all the goods of this world. The function reserved to the three vows, which impose detachment from […]",
       "de": "Wenn der heilige Thomas von den evangelischen Räten spricht, betont er das Adverb „ganz“ als das Element, das die Räte von den Geboten unterscheidet. Die Geschichte der Apostel, der ersten Ordensleute, beginnt mit einem relictis omnibus – sie verließen alles –, das das Evangelium des heiligen Lukas hervorhebt (vgl. 5,11). Die Hinwendung zu den weltlichen Dingen vergiftet die Liebe, die wir in ihrer ganzen Reinheit auf Gott richten müssen. Auf dieser negativen, asketischen Seite des Ordenslebens gibt es nur eine einzige Haltung: Die Anhänglichkeit an die Dinge der Welt muss ganz zerstört werden; mit anderen Worten: Die Anhänglichkeit an die irdischen Dinge bremst den Aufschwung zum Ideal, indem sie verhindert, dass der Mensch sich ganz dem Dienst Gottes weiht. Der Schritt wird leichter, wenn man diesen Ballast abwirft: Man kommt schneller an, wenn man ganz auf alle Güter dieser Welt […]",
       "uk": "Коли святий Тома говорить про євангельські поради, він наголошує на прислівнику «цілком» як на відмінній ознаці між порадами і заповідями. Історія апостолів, перших ченців, відкривається словами relictis omnibus — залишивши все, — які підкреслює Євангеліє від святого Луки (пор. 5,11). Відхилення до світських речей отруює любов, яку ми маємо спрямовувати до Бога в усій її чистоті. Завжди в цьому негативному, аскетичному вимірі чернечого життя є лише одна настанова: треба цілком знищити прив’язаність до речей світу; іншими словами: прив’язаність до земних речей гальмує порив до ідеалу, перешкоджаючи тому, щоб людина цілком віддалася служінню Богові. Крок стає легшим, коли позбуваєшся цього баласту: швидше доходиш, цілком зрікаючись усіх благ цього світу. Не інша функція відведена трьом обітам, які накладають відречення від створінь: цілком залишити ці три речі, наскільки це можливо, […]",
-      "ar": "حين يتكلّم القدّيس توما على المشورات الإنجيليّة يلحّ على الظرف «كلّيًّا» علامةً مميِّزة بين المشورات والوصايا. تاريخ الرسل، أوّل الرهبان، يُفتتَح بـrelictis omnibus – تاركين كلّ شيء –، وهو ما يبرزه إنجيل القدّيس لوقا (راجع 5: 11). الانحراف نحو الأمور الدنيويّة يسمّم الحبّ الذي علينا أن نوجّهه إلى الله في كلّ نقائه. ودائمًا في هذا الجانب السلبيّ، النسكيّ، من الحياة الرهبانيّة، ليس هناك سوى موقف واحد: يلزم هدم التعلّق بأمور العالم كلّيًّا؛ وبعبارة أخرى: التعلّق بالأمور الأرضيّة يكبح الاندفاع نحو المثال، فيمنع الإنسان من أن يبذل نفسه كلّيًّا لخدمة الله. الخطوة تخفّ بإزالة هذا الثقل: يصل المرء أسرع بالتخلّي كلّيًّا عن كلّ خيرات هذا العالم. وليست غير هذه الوظيفة المحفوظة للنذور الثلاثة، التي تفرض التجرّد عن الخلائق: ترك الأمور الثلاثة كلّيًّا، بقدر الإمكان، هو من شأن المشورات الإنجيليّة."
+      "ar": "حين يتكلّم القدّيس توما على المشورات الإنجيليّة يلحّ على الظرف «كلّيًّا» علامةً مميِّزة بين المشورات والوصايا. تاريخ الرسل، أوّل الرهبان، يُفتتَح بـrelictis omnibus – تاركين كلّ شيء –، وهو ما يبرزه إنجيل القدّيس لوقا (راجع 5: 11). الانحراف نحو الأمور الدنيويّة يسمّم الحبّ الذي علينا أن نوجّهه إلى الله في كلّ نقائه. ودائمًا في هذا الجانب السلبيّ، النسكيّ، من الحياة الرهبانيّة، ليس هناك سوى موقف واحد: يلزم هدم التعلّق بأمور العالم كلّيًّا؛ وبعبارة أخرى: التعلّق بالأمور الأرضيّة يكبح الاندفاع نحو المثال، فيمنع الإنسان من أن يبذل نفسه كلّيًّا لخدمة الله. الخطوة تخفّ بإزالة هذا الثقل: يصل المرء أسرع بالتخلّي كلّيًّا عن كلّ خيرات هذا العالم. وليست غير هذه الوظيفة المحفوظة للنذور الثلاثة، التي تفرض التجرّد عن الخلائق: ترك الأمور الثلاثة كلّيًّا، بقدر الإمكان، هو من شأن المشورات الإنجيليّة.",
+      "pt": "Quando Santo Tomás fala dos conselhos evangélicos, insiste no advérbio “totalmente” como elemento distintivo entre conselhos e preceitos. A história dos apóstolos, os primeiros religiosos, abre-se com um relictis omnibus –deixadas todas as coisas–, que o evangelho de São Lucas sublinha (cf. 5,11). O desvio para as coisas mundanas envenena o amor que devemos dirigir a Deus em toda a sua pureza. Sempre nesta vertente negativa, ascética, da vida religiosa, não há mais que uma só atitude: é necessário destruir totalmente o apego às coisas do mundo; dito noutros termos: o apego às coisas terrenas freia o impulso para o ideal, impedindo que o homem se entregue totalmente ao serviço de Deus. O passo torna-se mais leve eliminando esse lastro: chega-se mais rapidamente renunciando totalmente a todos os bens deste mundo. Não é outra a função reservada aos três votos, que impõem o desapego das […]"
      },
      "year": {
       "first": 2016,
