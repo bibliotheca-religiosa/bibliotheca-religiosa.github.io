@@ -9353,7 +9353,8 @@
       "en": "saint-john-of-the-cross-doctor-mysticus",
       "de": "johannes-vom-kreuz-doctor-mysticus",
       "uk": "ivan-vid-khresta-doctor-mysticus",
-      "ar": "yuhanna-al-salib-doctor-mysticus"
+      "ar": "yuhanna-al-salib-doctor-mysticus",
+      "pt": "sao-joao-da-cruz-doctor-mysticus"
      },
      "title": {
       "es": "San Juan de la Cruz, <i>doctor mysticus</i>",
@@ -9362,7 +9363,8 @@
       "en": "Saint John of the Cross, <i>Doctor Mysticus</i>",
       "de": "Johannes vom Kreuz, <i>doctor mysticus</i>",
       "uk": "Іван від Хреста, <i>doctor mysticus</i>",
-      "ar": "يوحنّا الصليب، <i>doctor mysticus</i>"
+      "ar": "يوحنّا الصليب، <i>doctor mysticus</i>",
+      "pt": "São João da Cruz, <i>doctor mysticus</i>"
      },
      "subtitle": {
       "es": "Fundamentos canónicos y teológicos del doctorado eclesial (1926–2026)",
@@ -9371,7 +9373,8 @@
       "en": "Canonical and Theological Foundations of the Ecclesial Doctorate (1926–2026)",
       "de": "Kanonische und theologische Grundlagen der Erhebung zum Kirchenlehrer (1926–2026)",
       "uk": "Канонічні й богословські підстави проголошення Учителем Церкви (1926–2026)",
-      "ar": "الأسس القانونيّة واللاهوتيّة لإعلانه ملفانًا للكنيسة (1926–2026)"
+      "ar": "الأسس القانونيّة واللاهوتيّة لإعلانه ملفانًا للكنيسة (1926–2026)",
+      "pt": "Fundamentos canônicos e teológicos do doutorado eclesial (1926–2026)"
      },
      "pdf": {
       "es": "sanctis/pdf/San-Juan-de-la-Cruz-doctor-mysticus-ES.pdf",
@@ -9380,7 +9383,8 @@
       "en": "sanctis/pdf/Saint-John-of-the-Cross-Doctor-Mysticus-EN.pdf",
       "de": "sanctis/pdf/Johannes-vom-Kreuz-doctor-mysticus-DE.pdf",
       "uk": "sanctis/pdf/Ivan-vid-Khresta-doctor-mysticus-UK.pdf",
-      "ar": "sanctis/pdf/Yuhanna-al-Salib-doctor-mysticus-AR.pdf"
+      "ar": "sanctis/pdf/Yuhanna-al-Salib-doctor-mysticus-AR.pdf",
+      "pt": "sanctis/pdf/Sao-Joao-da-Cruz-doctor-mysticus-PT.pdf"
      },
      "pages": {
       "es": 73,
@@ -9389,7 +9393,8 @@
       "en": 73,
       "de": 77,
       "uk": 68,
-      "ar": "60"
+      "ar": "60",
+      "pt": 70
      },
      "cover": {
       "es": "sanctis/img/i-es.jpg",
@@ -9398,7 +9403,8 @@
       "en": "sanctis/img/i-en.jpg",
       "de": "sanctis/img/i-de.jpg",
       "uk": "sanctis/img/i-uk.jpg",
-      "ar": "sanctis/img/i-ar.jpg"
+      "ar": "sanctis/img/i-ar.jpg",
+      "pt": "sanctis/img/i-pt.jpg"
      },
      "toc": {
       "es": [
@@ -9582,6 +9588,32 @@
         "",
         "6. خاتمة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. Introdução"
+       ],
+       [
+        "",
+        "2. Pressupostos histórico-jurídicos do doutorado sanjuanista"
+       ],
+       [
+        "",
+        "3. Quadro jurídico vigente do doutorado eclesial"
+       ],
+       [
+        "",
+        "4. O procedimento canônico para a proclamação de um doutor da Igreja"
+       ],
+       [
+        "",
+        "5. O iter histórico na proclamação de São João da Cruz"
+       ],
+       [
+        "",
+        "6. Conclusão"
+       ]
       ]
      },
      "excerpt": {
@@ -9591,7 +9623,8 @@
       "en": "We are celebrating the centenary of the proclamation of Saint John of the Cross as Doctor of the universal Church by Pope Pius XI, which took place on 24 August 1926. A hundred years after that act, it is fitting to return to its canonical and theological foundations, examining the juridical meaning of the title <i>doctor Ecclesiae universalis</i> and, in particular, the distinctive connotation of <i>doctor mysticus</i> which the papal declaration confirmed, in continuity with an already consolidated doctrinal tradition.",
       "de": "Wir begehen den hundertsten Jahrestag der Erhebung des heiligen Johannes vom Kreuz zum Kirchenlehrer der universalen Kirche durch Papst Pius XI. am 24. August 1926. Hundert Jahre nach diesem Akt ist es angebracht, sich seinen kanonischen und theologischen Grundlagen erneut zuzuwenden und dabei den rechtlichen Sinn des Titels <i>doctor Ecclesiae universalis</i> zu untersuchen, insbesondere die besondere Prägung als <i>doctor mysticus</i>, die durch die päpstliche Erklärung in Kontinuität mit einer bereits gefestigten Lehrtradition bestätigt wurde.",
       "uk": "Ми відзначаємо сторіччя проголошення святого Івана від Хреста Учителем вселенської Церкви, яке здійснив папа Пій XI 24 серпня 1926 року.",
-      "ar": "نحتفل بالمئويّة الأولى لإعلان القدّيس يوحنّا الصليب ملفانًا للكنيسة الجامعة، الذي أصدره البابا بيوس الحادي عشر في 24 آب/أغسطس 1926."
+      "ar": "نحتفل بالمئويّة الأولى لإعلان القدّيس يوحنّا الصليب ملفانًا للكنيسة الجامعة، الذي أصدره البابا بيوس الحادي عشر في 24 آب/أغسطس 1926.",
+      "pt": "Estamos celebrando o centenário da proclamação de São João da Cruz como doutor da Igreja universal pelo papa Pio XI, realizada em 24 de agosto de 1926. Cem anos depois desse ato, convém voltar aos seus fundamentos canônicos e teológicos, examinando o sentido jurídico do título <i>doctor Ecclesiae universalis</i> e, em particular, a conotação singular de <i>doctor mysticus</i> que a declaração papal veio confirmar, em continuidade com uma tradição doutrinal já consolidada."
      },
      "about": {
       "es": [
@@ -9675,6 +9708,10 @@
       "ar": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/ar",
        "n": 58
+      },
+      "pt": {
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/pt",
+       "n": 68
       }
      }
     },
