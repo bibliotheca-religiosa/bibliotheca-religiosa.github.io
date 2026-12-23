@@ -11532,7 +11532,8 @@
       "en": "the-administrative-decree-in-the-dismissal",
       "de": "das-verwaltungsdekret-bei-der-entlassung",
       "uk": "administratyvnyi-dekret-pry-zvilnenni",
-      "ar": "al-marsum-al-idari-fi-sarf-al-rahib"
+      "ar": "al-marsum-al-idari-fi-sarf-al-rahib",
+      "pt": "o-decreto-administrativo-na-demissao"
      },
      "title": {
       "it": "Il decreto amministrativo nella dimissione di un religioso",
@@ -11541,7 +11542,8 @@
       "en": "The Administrative Decree in the Dismissal of a Religious",
       "de": "Das Verwaltungsdekret bei der Entlassung eines Ordensangehörigen",
       "uk": "Адміністративний декрет при звільненні ченця",
-      "ar": "المرسوم الإداريّ في صرف الراهب"
+      "ar": "المرسوم الإداريّ في صرف الراهب",
+      "pt": "O decreto administrativo na demissão de um religioso"
      },
      "subtitle": {
       "it": "Cann. 699 e 700",
@@ -11550,7 +11552,8 @@
       "en": "Canons 699 and 700",
       "de": "Cann. 699 und 700",
       "uk": "Кан. 699 і 700",
-      "ar": "القانونان 699 و700"
+      "ar": "القانونان 699 و700",
+      "pt": "Cânn. 699 e 700"
      },
      "pdf": {
       "it": "iure/pdf/Il-decreto-amministrativo-nella-dimissione-IT.pdf",
@@ -11559,7 +11562,8 @@
       "en": "iure/pdf/The-Administrative-Decree-in-the-Dismissal-EN.pdf",
       "de": "iure/pdf/Das-Verwaltungsdekret-bei-der-Entlassung-DE.pdf",
       "uk": "iure/pdf/Administratyvnyi-dekret-pry-zvilnenni-UK.pdf",
-      "ar": "iure/pdf/Al-marsum-al-idari-fi-sarf-al-rahib-AR.pdf"
+      "ar": "iure/pdf/Al-marsum-al-idari-fi-sarf-al-rahib-AR.pdf",
+      "pt": "iure/pdf/O-decreto-administrativo-na-demissao-PT.pdf"
      },
      "pages": {
       "it": 29,
@@ -11568,7 +11572,8 @@
       "en": 29,
       "de": 31,
       "uk": 29,
-      "ar": "25"
+      "ar": "25",
+      "pt": 29
      },
      "cover": {
       "it": "iure/img/ii-it.jpg",
@@ -11577,7 +11582,8 @@
       "en": "iure/img/ii-en.jpg",
       "de": "iure/img/ii-de.jpg",
       "uk": "iure/img/ii-uk.jpg",
-      "ar": "iure/img/ii-ar.jpg"
+      "ar": "iure/img/ii-ar.jpg",
+      "pt": "iure/img/ii-pt.jpg"
      },
      "toc": {
       "it": [
@@ -11733,6 +11739,28 @@
         "",
         "ملاحظة تحديث (2026)"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. A demissão dos religiosos em geral"
+       ],
+       [
+        "",
+        "2. O decreto de demissão"
+       ],
+       [
+        "",
+        "3. Demissão: procedimento administrativo ou processo judicial penal?"
+       ],
+       [
+        "",
+        "Conclusão"
+       ],
+       [
+        "",
+        "Nota de atualização (2026)"
+       ]
       ]
      },
      "excerpt": {
@@ -11742,7 +11770,8 @@
       "en": "The separation of members from the institute is regulated by the <i>Codex Iuris Canonici</i> (CIC 1983) in cann. 684-704. The various ways of separation are codified and described in the three articles into which the matter of chapter VI is divided, under the title concerning religious: transfer to another institute (art. 1: cann. 684-685), departure from the institute (art. 2: cann. 686-693) and dismissal of religious (art. 3: cann. 694-704). This chapter of the CIC takes into account situations that differ greatly from one another, both from the juridical point of view and with regard to the moral and spiritual life of the person. A deeper analysis at the theological and ecclesiological level shows us the wider context that must be kept in mind in the separation of members: religious life concerns not only the relationship of the individual religious with his or her institute, but also, and above all, the whole Church. Since consecrated life is “a stable form of living” (can. 573), and in particular, in the case of a religious, since it is “a consecration of the whole person” and “a total self-giving as a sacrifice offered to God”, through which “his or her whole existence becomes a continuous worship of God in charity” (can. 607), the juridical regulation must “take into account the harm that may come from it to the whole Church and the protection of her common good”.",
       "de": "Die Trennung der Mitglieder vom Institut ist im <i>Codex Iuris Canonici</i> (CIC 1983) in den cann. 684-704 geregelt. Die verschiedenen Formen der Trennung sind in den drei Artikeln kodifiziert und beschrieben, in die der Stoff des VI. Kapitels unter dem Titel über die Ordensleute gegliedert ist: der Übertritt in ein anderes Institut (Art. 1: cann. 684-685), das Ausscheiden aus dem Institut (Art. 2: cann. 686-693) und die Entlassung von Ordensleuten (Art. 3: cann. 694-704). In diesem Kapitel des CIC werden sehr unterschiedliche Situationen berücksichtigt, sowohl in rechtlicher Hinsicht als auch im Blick auf das sittliche und geistliche Leben der Person. Eine tiefere Analyse auf theologischer und ekklesiologischer Ebene zeigt uns den weiteren Zusammenhang, der bei der Trennung der Mitglieder zu beachten ist: Das Ordensleben betrifft nicht nur die Beziehung des einzelnen Ordensangehörigen zu seinem Institut, sondern auch und vor allem die ganze Kirche. Da das geweihte Leben eine „auf Dauer angelegte Lebensweise“ ist (can. 573) und es sich besonders beim Ordensangehörigen um eine „Weihe der ganzen Person“ und um eine „völlige Hingabe gleichsam als ein Gott dargebrachtes Opfer“ handelt, „wodurch sein ganzes Dasein zu einer beständigen Verehrung Gottes in der Liebe wird“ (can. 607), muss die rechtliche Regelung „den Schaden berücksichtigen, der daraus der ganzen Kirche entstehen kann, und den Schutz ihres Gemeinwohls“.",
       "uk": "Відокремлення членів від Інституту регулює <i>Codex Iuris Canonici</i> (CIC 1983) у кан. 684–704. Різні способи відокремлення кодифіковано й описано в трьох статтях, на які поділено матерію глави VI під титулом про ченців: перехід до іншого Інституту (ст. 1: кан. 684–685), вихід з Інституту (ст. 2: кан. 686–693) і звільнення ченців (ст. 3: кан. 694–704). У цій главі CIC розглянуто дуже різні ситуації, як з юридичного погляду, так і щодо морального й духовного життя особи. Глибший аналіз у богословському й еклезіологічному плані вказує нам ширший контекст, який слід брати до уваги при відокремленні членів: чернече життя стосується не лише стосунку окремого ченця з його Інститутом, а також і насамперед усієї Церкви. Оскільки богопосвячене життя є «стабільною формою життя» (кан. 573), а зокрема у випадку ченця йдеться про «посвяту всієї особи» і про «повне дарування себе як жертву, принесену Богові», у якій «усе його існування стає безперервним культом Богові в любові» (кан. 607), юридичне регулювання має «брати до уваги шкоду, яка може з цього постати для всієї Церкви, і захист її спільного блага».",
-      "ar": "ينظّم <i>Codex Iuris Canonici</i> (مجموعة الحقّ القانونيّ 1983) انفصال الأعضاء عن المعهد في القوانين 684-704. وطرق الانفصال المختلفة مقنّنة وموصوفة في المقالات الثلاث التي تنقسم إليها مادّة الفصل السادس، تحت العنوان المتعلّق بالرهبان: الانتقال إلى معهد آخر (المقالة 1: ق. 684-685)، والخروج من المعهد (المقالة 2: ق. 686-693)، وصرف الرهبان (المقالة 3: ق. 694-704). ويتناول هذا الفصل من المجموعة أوضاعًا مختلفة جدًّا بعضها عن بعض، سواء من الناحية القانونيّة أو في ما يخصّ الحياة الأخلاقيّة والروحيّة للشخص. ويدلّنا تحليل أعمق على الصعيدين اللاهوتيّ والكنسيّ على السياق الأوسع الذي ينبغي مراعاته في انفصال الأعضاء: فالحياة الرهبانيّة لا تخصّ علاقة الراهب الفرد بمعهده فحسب، بل تخصّ أيضًا، بل قبل كلّ شيء، الكنيسة كلّها. وبما أنّ الحياة المكرّسة «نمط ثابت من الحياة» (ق. 573)، ولا سيّما، في حالة الراهب، بما أنّها «تكريس للشخص كلّه» و«بذل كامل للذات ذبيحةً مقدَّمة لله»، فيه «يصير وجوده كلّه عبادة متواصلة لله في المحبّة» (ق. 607)، فإنّ التنظيم القانونيّ يجب أن «يراعي الضرر الذي قد يلحق بالكنيسة كلّها وحماية خيرها العامّ»."
+      "ar": "ينظّم <i>Codex Iuris Canonici</i> (مجموعة الحقّ القانونيّ 1983) انفصال الأعضاء عن المعهد في القوانين 684-704. وطرق الانفصال المختلفة مقنّنة وموصوفة في المقالات الثلاث التي تنقسم إليها مادّة الفصل السادس، تحت العنوان المتعلّق بالرهبان: الانتقال إلى معهد آخر (المقالة 1: ق. 684-685)، والخروج من المعهد (المقالة 2: ق. 686-693)، وصرف الرهبان (المقالة 3: ق. 694-704). ويتناول هذا الفصل من المجموعة أوضاعًا مختلفة جدًّا بعضها عن بعض، سواء من الناحية القانونيّة أو في ما يخصّ الحياة الأخلاقيّة والروحيّة للشخص. ويدلّنا تحليل أعمق على الصعيدين اللاهوتيّ والكنسيّ على السياق الأوسع الذي ينبغي مراعاته في انفصال الأعضاء: فالحياة الرهبانيّة لا تخصّ علاقة الراهب الفرد بمعهده فحسب، بل تخصّ أيضًا، بل قبل كلّ شيء، الكنيسة كلّها. وبما أنّ الحياة المكرّسة «نمط ثابت من الحياة» (ق. 573)، ولا سيّما، في حالة الراهب، بما أنّها «تكريس للشخص كلّه» و«بذل كامل للذات ذبيحةً مقدَّمة لله»، فيه «يصير وجوده كلّه عبادة متواصلة لله في المحبّة» (ق. 607)، فإنّ التنظيم القانونيّ يجب أن «يراعي الضرر الذي قد يلحق بالكنيسة كلّها وحماية خيرها العامّ».",
+      "pt": "A separação dos membros do instituto é regulada pelo <i>Codex Iuris Canonici</i> (CIC 1983) nos cânn. 684-704. Os diversos modos de separação estão codificados e descritos nos três artigos em que se divide a matéria do capítulo VI, sob o título que se refere aos religiosos: a transferência para outro instituto (art. 1: cânn. 684-685), a saída do instituto (art. 2: cânn. 686-693) e a demissão dos religiosos (art. 3: cânn. 694-704). Neste capítulo do CIC consideram-se situações muito diferentes entre si, tanto do ponto de vista jurídico como no que diz respeito à vida moral e espiritual da pessoa. Uma análise mais profunda no plano teológico e eclesiológico indica-nos o contexto mais amplo que se deve ter em conta na separação dos membros: a vida religiosa não diz respeito apenas à relação de cada religioso com o seu instituto, mas também, e sobretudo, à Igreja inteira. Visto que a vida consagrada é uma “forma estável de viver” (cân. 573) e, em particular, no caso do religioso, se trata de uma “consagração da pessoa toda” e da “doação total de si mesmo como sacrifício oferecido a Deus”, pela qual “a sua existência toda se torna culto contínuo a Deus na caridade” (cân. 607), a regulação jurídica deve “ter em conta o dano que daí pode advir a toda a Igreja e a proteção do seu bem comum”."
      },
      "about": {
       "es": [
@@ -11818,6 +11847,10 @@
       "ar": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/ar",
        "n": 23
+      },
+      "pt": {
+       "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/pt",
+       "n": 27
       }
      }
     },
