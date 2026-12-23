@@ -26325,7 +26325,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "otros",
@@ -26334,42 +26335,48 @@
       "it": "regola-monastica",
       "fr": "regle-monastique",
       "en": "monastic-rule",
-      "de": "monastische-regel"
+      "de": "monastische-regel",
+      "uk": "monastyrskyi-ustav"
      },
      "title": {
       "es": "Regla Monástica",
       "it": "Regola Monastica",
       "fr": "Règle monastique",
       "en": "Monastic Rule",
-      "de": "Monastische Regel"
+      "de": "Monastische Regel",
+      "uk": "Монастирський устав"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Regla-Monastica-ES.pdf",
       "it": "documenta/pdf/Regola-Monastica-IT.pdf",
       "fr": "documenta/pdf/Regle-Monastique-FR.pdf",
       "en": "documenta/pdf/Monastic-Rule-EN.pdf",
-      "de": "documenta/pdf/Monastische-Regel-DE.pdf"
+      "de": "documenta/pdf/Monastische-Regel-DE.pdf",
+      "uk": "documenta/pdf/Monastyrskyi-ustav-UK.pdf"
      },
      "pages": {
       "es": 105,
       "it": 99,
       "fr": 102,
       "en": 99,
-      "de": 106
+      "de": 106,
+      "uk": 99
      },
      "cover": {
       "es": "documenta/img/regla-monastica-es.jpg",
       "it": "documenta/img/regla-monastica-it.jpg",
       "fr": "documenta/img/regla-monastica-fr.jpg",
       "en": "documenta/img/regla-monastica-en.jpg",
-      "de": "documenta/img/regla-monastica-de.jpg"
+      "de": "documenta/img/regla-monastica-de.jpg",
+      "uk": "documenta/img/regla-monastica-uk.jpg"
      },
      "toc": {
       "es": [
@@ -27193,6 +27200,168 @@
         "",
         "Ausbildungsplan für das monastische leben (für die schwestern, die die grundausbildung bereits abgeschlossen haben)"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Природа і мета споглядального життя"
+       ],
+       [
+        "",
+        "Духовність"
+       ],
+       [
+        "",
+        "1. Життя молитви"
+       ],
+       [
+        "",
+        "2. Покута"
+       ],
+       [
+        "",
+        "3. Життя тиші"
+       ],
+       [
+        "",
+        "4. Келія"
+       ],
+       [
+        "",
+        "Спільнотне життя"
+       ],
+       [
+        "",
+        "1. Органічний устрій спільноти"
+       ],
+       [
+        "",
+        "2. Праця"
+       ],
+       [
+        "",
+        "3. Трапезна"
+       ],
+       [
+        "",
+        "4. Рекреація"
+       ],
+       [
+        "",
+        "5. Апостольство"
+       ],
+       [
+        "",
+        "Формація"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Природа"
+       ],
+       [
+        "",
+        "2. Шлях формації"
+       ],
+       [
+        "",
+        "3. Навчання і споглядальне життя"
+       ],
+       [
+        "",
+        "4. Споглядальниця і культура"
+       ],
+       [
+        "",
+        "Клаузура"
+       ],
+       [
+        "",
+        "1. Поняття і сенс клаузури"
+       ],
+       [
+        "",
+        "2. Загальні норми"
+       ],
+       [
+        "",
+        "Вступ, прийняття і відокремлення членів"
+       ],
+       [
+        "",
+        "1. Вступ до монастиря"
+       ],
+       [
+        "",
+        "2. Остаточне прийняття"
+       ],
+       [
+        "",
+        "3. Відокремлення від монашого життя"
+       ],
+       [
+        "",
+        "Управління"
+       ],
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Настоятельки"
+       ],
+       [
+        "",
+        "2. Капітули"
+       ],
+       [
+        "",
+        "3. Управління монастирем"
+       ],
+       [
+        "",
+        "Представниця"
+       ],
+       [
+        "",
+        "Додатки"
+       ],
+       [
+        "",
+        "Що слід мати на увазі"
+       ],
+       [
+        "",
+        "Правильник про спосіб святкування урочистостей і свят у монастирях SSVM"
+       ],
+       [
+        "",
+        "Клаузура. циркулярний лист про дозволи на вихід"
+       ],
+       [
+        "",
+        "Зразковий правильник"
+       ],
+       [
+        "",
+        "Обряд прийняття до споглядального життя. служебниці господа і діви марії з матару"
+       ],
+       [
+        "",
+        "Ratio studiorum для новіціату і монашого студентату"
+       ],
+       [
+        "",
+        "План формації до монашого життя (для сестер, які вже закінчили початкову формацію)"
+       ]
       ]
      },
      "excerpt": {
@@ -27200,7 +27369,8 @@
       "it": "Tutta la vita dei religiosi deve essere ordinata alla contemplazione, Contra impugnantes Dei cultum et religionem, cap. II, n. 20, Marietti, Torino 1972, 11. come elemento costitutivo della perfezione cristiana; tuttavia “…è necessario che alcuni fedeli esprimano questa nota contemplativa della Chiesa vivendo in modo peculiare, raccogliendosi realmente nella solitudine…”, Venite seorsum, 15/08/1969, 1. D’ora in poi: Venite seorsum.. In questa prospettiva le monache contemplative sono testimoni del trascendente, poiché proclamano con la loro vocazione e il loro genere di vita che Dio è tutto e deve essere tutto in tutti. Esse stanno all’avanguardia del movimento di ritorno di tutta la creazione al Creatore e hanno fretta di portarlo a compimento, rinunciando a tutto e puntando direttamente al Fine.",
       "fr": "Toute la vie des religieux doit être ordonnée à la contemplation, Contra impugnantes Dei cultum et religionem, chap. II, n. 20, Marietti, Turin 1972, 11. comme élément constitutif de la perfection chrétienne ; cependant, « … il est nécessaire que certains fidèles expriment cette note contemplative de l’Église en vivant d’une manière particulière, en se recueillant réellement dans la solitude… », Venite seorsum, 15/08/1969, 1. Ci-après : Venite seorsum.. Dans cette perspective, les moniales contemplatives sont témoins du transcendant, car elles proclament par leur vocation et leur genre de vie que Dieu est tout et qu’il doit être tout en tous. Elles sont à l’avant-garde du mouvement de retour de toute la création vers le Créateur et elles ont hâte de le mener à son terme en renonçant à tout et en visant directement la Fin.",
       "en": "The whole life of religious must be ordered to contemplation, Contra impugnantes Dei cultum et religionem, ch. II, no. 20, Marietti, Turin 1972, 11. as a constitutive element of Christian perfection; nevertheless, “…it is necessary that some of the faithful express this contemplative note of the Church by living in a particular way, truly withdrawing into solitude…”, Venite seorsum, 15/08/1969, 1. Hereafter: Venite seorsum.. In this perspective, contemplative nuns are witnesses of the transcendent, for by their vocation and way of life they proclaim that God is all and must be all in all. They are in the vanguard of the movement by which all creation returns to the Creator, and they are in haste to bring it to completion, renouncing everything and aiming directly at the End.",
-      "de": "Das ganze Leben der Ordensleute muss auf die Kontemplation hingeordnet sein, Contra impugnantes Dei cultum et religionem, Kap. II, Nr. 20, Marietti, Turin 1972, 11. als ein wesentliches Element der christlichen Vollkommenheit; dennoch „… ist es notwendig, dass einige Gläubige diesen kontemplativen Zug der Kirche dadurch zum Ausdruck bringen, dass sie auf besondere Weise leben und sich wirklich in die Einsamkeit zurückziehen …“, Venite seorsum, 15.08.1969, 1. Im Folgenden: Venite seorsum.. In dieser Sicht sind die kontemplativen Nonnen Zeuginnen des Transzendenten, denn sie verkünden mit ihrer Berufung und ihrer Lebensweise, dass Gott alles ist und alles in allem sein soll. Sie stehen an der Spitze der Bewegung, in der die ganze Schöpfung zum Schöpfer zurückkehrt, und sie haben es eilig, sie zu vollenden, indem sie auf alles verzichten und unmittelbar auf das Ziel zugehen."
+      "de": "Das ganze Leben der Ordensleute muss auf die Kontemplation hingeordnet sein, Contra impugnantes Dei cultum et religionem, Kap. II, Nr. 20, Marietti, Turin 1972, 11. als ein wesentliches Element der christlichen Vollkommenheit; dennoch „… ist es notwendig, dass einige Gläubige diesen kontemplativen Zug der Kirche dadurch zum Ausdruck bringen, dass sie auf besondere Weise leben und sich wirklich in die Einsamkeit zurückziehen …“, Venite seorsum, 15.08.1969, 1. Im Folgenden: Venite seorsum.. In dieser Sicht sind die kontemplativen Nonnen Zeuginnen des Transzendenten, denn sie verkünden mit ihrer Berufung und ihrer Lebensweise, dass Gott alles ist und alles in allem sein soll. Sie stehen an der Spitze der Bewegung, in der die ganze Schöpfung zum Schöpfer zurückkehrt, und sie haben es eilig, sie zu vollenden, indem sie auf alles verzichten und unmittelbar auf das Ziel zugehen.",
+      "uk": "Усе життя ченців має бути спрямоване до споглядання як складового елемента християнської досконалості; однак «…потрібно, щоб деякі вірні виражали цю споглядальну ознаку Церкви, живучи особливим способом, справді зосереджуючись у самоті…». У цій перспективі споглядальні монахині — свідки трансцендентного, бо проголошують своїм покликанням і способом життя, що Бог є всім і має бути всім у всьому. Вони в авангарді руху повернення всього створіння до Творця і поспішають довести його до кінця, зрікаючись усього і прямуючи безпосередньо до Мети."
      },
      "year": {
       "first": 2016,
