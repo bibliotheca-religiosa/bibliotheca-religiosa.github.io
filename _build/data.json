@@ -21329,7 +21329,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -21340,7 +21341,8 @@
       "en": "directory-liturgy",
       "de": "direktorium-liturgie",
       "uk": "dyrektorii-liturhii",
-      "ar": "dalil-al-liturjiya"
+      "ar": "dalil-al-liturjiya",
+      "pt": "diretorio-liturgia"
      },
      "title": {
       "es": "Directorio de Liturgia",
@@ -21349,7 +21351,8 @@
       "en": "Directory of Liturgy",
       "de": "Direktorium der Liturgie",
       "uk": "Директорій літургії",
-      "ar": "دليل الليتورجيا"
+      "ar": "دليل الليتورجيا",
+      "pt": "Diretório de Liturgia"
      },
      "subtitle": {
       "es": "",
@@ -21358,7 +21361,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Liturgia-ES.pdf",
@@ -21367,7 +21371,8 @@
       "en": "documenta/pdf/Directory-of-Liturgy-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Liturgie-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-liturhii-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-liturjiya-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-liturjiya-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Liturgia-PT.pdf"
      },
      "pages": {
       "es": 45,
@@ -21376,7 +21381,8 @@
       "en": 45,
       "de": 48,
       "uk": 44,
-      "ar": 35
+      "ar": 35,
+      "pt": 45
      },
      "cover": {
       "es": "documenta/img/directorio-liturgia-es.jpg",
@@ -21385,7 +21391,8 @@
       "en": "documenta/img/directorio-liturgia-en.jpg",
       "de": "documenta/img/directorio-liturgia-de.jpg",
       "uk": "documenta/img/directorio-liturgia-uk.jpg",
-      "ar": "documenta/img/directorio-liturgia-ar.jpg"
+      "ar": "documenta/img/directorio-liturgia-ar.jpg",
+      "pt": "documenta/img/directorio-liturgia-pt.jpg"
      },
      "toc": {
       "es": [
@@ -21577,6 +21584,32 @@
         "",
         "خاتمة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. A participação litúrgica"
+       ],
+       [
+        "",
+        "2. Palavras e gestos"
+       ],
+       [
+        "",
+        "3. Outras celebrações litúrgicas"
+       ],
+       [
+        "",
+        "4. Diversos ritos e culturas"
+       ],
+       [
+        "",
+        "5. Formação permanente"
+       ],
+       [
+        "",
+        "Conclusão"
+       ]
       ]
      },
      "excerpt": {
@@ -21586,7 +21619,8 @@
       "en": "The purpose of this Directory is not to do liturgical theology, nor to replace any approved rubric, but, as far as possible, to set forth a “style” of sacred celebrations that are worthy, sober, solemn, with liturgical rhythm, festive, living, faithful and creative… Not trivial nor superficially noisy, not secularized nor desacralized, not vulgar nor childish, not ostentatious nor stiff. Furthermore, by this Directory we wish to emphasize the importance, not only cultic but also educational, that the Sacred Liturgy must have in our Religious Family.",
       "de": "Der Zweck dieses Direktoriums ist es nicht, liturgische Theologie zu betreiben oder irgendeine approbierte Rubrik zu ersetzen, sondern, soweit möglich, einen „Stil“ sakraler Feiern vorzugeben, die würdig, schlicht, feierlich, von liturgischem Rhythmus getragen, festlich, lebendig, treu und schöpferisch sind… Weder banal noch oberflächlich lärmend, weder säkularisiert noch entsakralisiert, weder geschmacklos noch kindisch, weder prunkvoll noch steif. Außerdem wollen wir mit diesem Direktorium die nicht nur kultische, sondern auch erzieherische Bedeutung hervorheben, die die heilige Liturgie in unserer Ordensfamilie haben muss.",
       "uk": "Мета цього Директорію полягає не в тому, щоб займатися літургійним богослов’ям чи замінювати якусь затверджену рубрику, а в тому, щоб, наскільки можливо, позначити «стиль» священних звершень — гідних, стриманих, урочистих, з літургійним ритмом, святкових, живих, вірних і творчих… Не банальних і не поверхово галасливих, не секуляризованих і не десакралізованих, не вульгарних і не дитячих, не показних і не задерев’янілих. І, крім того, цим Директорієм ми хочемо наголосити на важливості, не лише культовій, а й виховній, яку повинна мати Священна Літургія в нашій Чернечій родині.",
-      "ar": "ليست غاية هذا الدليل صنع لاهوت ليتورجيّ، ولا استبدال أيّ رتبة مصدَّقة؛ بل، بقدر الممكن، رسم «أسلوب» احتفالات قدسيّة كريمة، بسيطة، احتفاليّة، ذات إيقاع ليتورجيّ، بهيّة، حيّة، أمينة وخلّاقة… لا مبتذلة ولا صاخبة سطحيًّا، لا معلمَنة ولا منزوعة القدسيّة، لا سوقيّة ولا صبيانيّة، لا متكلّفة ولا جامدة. وفوق ذلك، بهذا الدليل نريد أن نشدّد على الأهمّيّة، لا العباديّة فقط بل التربويّة أيضًا، التي يجب أن تكون لليتورجيا المقدّسة في عائلتنا الرهبانيّة."
+      "ar": "ليست غاية هذا الدليل صنع لاهوت ليتورجيّ، ولا استبدال أيّ رتبة مصدَّقة؛ بل، بقدر الممكن، رسم «أسلوب» احتفالات قدسيّة كريمة، بسيطة، احتفاليّة، ذات إيقاع ليتورجيّ، بهيّة، حيّة، أمينة وخلّاقة… لا مبتذلة ولا صاخبة سطحيًّا، لا معلمَنة ولا منزوعة القدسيّة، لا سوقيّة ولا صبيانيّة، لا متكلّفة ولا جامدة. وفوق ذلك، بهذا الدليل نريد أن نشدّد على الأهمّيّة، لا العباديّة فقط بل التربويّة أيضًا، التي يجب أن تكون لليتورجيا المقدّسة في عائلتنا الرهبانيّة.",
+      "pt": "A finalidade deste Diretório não é fazer teologia litúrgica, nem substituir nenhuma rubrica aprovada, mas, na medida do possível, marcar um “estilo” de celebrações sacrais dignas, sóbrias, solenes, com ritmo litúrgico, festivas, vivas, fiéis e criativas… Não triviais nem superficialmente barulhentas, não secularizadas nem dessacralizadas, não vulgares nem pueris, não aparatosas nem rígidas. E, além disso, por este Diretório queremos sublinhar a importância, não só cultual, mas também educativa, que a Sagrada Liturgia deve ter na nossa Família Religiosa."
      },
      "year": {
       "first": 2016,
