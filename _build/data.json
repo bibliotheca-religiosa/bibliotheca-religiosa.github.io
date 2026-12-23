@@ -20411,7 +20411,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -20422,7 +20423,8 @@
       "en": "directory-ongoing-formation",
       "de": "direktorium-staendige-weiterbildung",
       "uk": "dyrektorii-postiinoi-formatsii",
-      "ar": "dalil-al-tanshia-al-daima"
+      "ar": "dalil-al-tanshia-al-daima",
+      "pt": "diretorio-formacao-permanente"
      },
      "title": {
       "es": "Directorio de Formación permanente",
@@ -20431,7 +20433,8 @@
       "en": "Directory of Ongoing Formation",
       "de": "Direktorium der ständigen Weiterbildung",
       "uk": "Директорій постійної формації",
-      "ar": "دليل التنشئة الدائمة"
+      "ar": "دليل التنشئة الدائمة",
+      "pt": "Diretório de Formação Permanente"
      },
      "subtitle": {
       "es": "",
@@ -20440,7 +20443,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf",
@@ -20449,7 +20453,8 @@
       "en": "documenta/pdf/Directory-of-Ongoing-Formation-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-staendigen-Weiterbildung-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-postiinoi-formatsii-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-tanshia-al-daima-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-tanshia-al-daima-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Formacao-Permanente-PT.pdf"
      },
      "pages": {
       "es": 41,
@@ -20458,7 +20463,8 @@
       "en": 39,
       "de": 43,
       "uk": 39,
-      "ar": 32
+      "ar": 32,
+      "pt": 40
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-permanente-es.jpg",
@@ -20467,7 +20473,8 @@
       "en": "documenta/img/directorio-formacion-permanente-en.jpg",
       "de": "documenta/img/directorio-formacion-permanente-de.jpg",
       "uk": "documenta/img/directorio-formacion-permanente-uk.jpg",
-      "ar": "documenta/img/directorio-formacion-permanente-ar.jpg"
+      "ar": "documenta/img/directorio-formacion-permanente-ar.jpg",
+      "pt": "documenta/img/directorio-formacion-permanente-pt.jpg"
      },
      "toc": {
       "es": [
@@ -20687,6 +20694,92 @@
         "",
         "5. المسؤولون عن التنشئة الدائمة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1. Natureza da formação permanente"
+       ],
+       [
+        "",
+        "Contínua conversão"
+       ],
+       [
+        "",
+        "Renovação do chamado"
+       ],
+       [
+        "",
+        "Garantias de perseverança na fidelidade"
+       ],
+       [
+        "",
+        "2. Razões da formação permanente"
+       ],
+       [
+        "",
+        "Razões teológicas"
+       ],
+       [
+        "",
+        "Razões pastorais"
+       ],
+       [
+        "",
+        "Razões humanas"
+       ],
+       [
+        "",
+        "3. Dimensões e conteúdo da formação permanente"
+       ],
+       [
+        "",
+        "Dimensão espiritual"
+       ],
+       [
+        "",
+        "Dimensão humana e fraterna"
+       ],
+       [
+        "",
+        "Dimensão pastoral"
+       ],
+       [
+        "",
+        "Dimensão intelectual"
+       ],
+       [
+        "",
+        "Dimensão do carisma"
+       ],
+       [
+        "",
+        "4. Tempos da formação permanente"
+       ],
+       [
+        "",
+        "Em qualquer período da vida"
+       ],
+       [
+        "",
+        "Tempos fortes da formação contínua"
+       ],
+       [
+        "",
+        "5. Responsáveis pela formação permanente"
+       ],
+       [
+        "",
+        "As superioras"
+       ],
+       [
+        "",
+        "O instituto"
+       ],
+       [
+        "",
+        "As religiosas"
+       ]
       ]
      },
      "excerpt": {
@@ -20696,7 +20789,8 @@
       "en": "“We aspire to form for the Catholic Church religious (…) eager for ongoing formation.” The “desire to grow” must characterize our religious, in imitation of Christ, who grew in wisdom, age and grace (Lk 2:52), convinced that it is possible to give oneself with greater fullness and intensity, under the action of the Holy Spirit: “You have not only a glorious history to remember and to recount, but also a great history still to be accomplished! Look to the future, where the Spirit is sending you in order to do even greater things.”",
       "de": "„Wir streben danach, für die katholische Kirche Ordensfrauen heranzubilden (…), die nach ständiger Weiterbildung verlangen.“ Das „Verlangen zu wachsen“ muss unsere Ordensfrauen kennzeichnen, in Nachahmung Christi, der an Weisheit, Alter und Gnade zunahm (Lk 2,52), in der Überzeugung, dass es möglich ist, sich unter dem Wirken des Heiligen Geistes in größerer Fülle und Intensität hinzugeben: „Ihr habt nicht nur eine glorreiche Geschichte, an die ihr euch erinnern und die ihr erzählen könnt, sondern eine große Geschichte, die noch aufzubauen ist! Blickt in die Zukunft, in die der Geist euch führt, um mit euch noch große Dinge zu vollbringen.“",
       "uk": "«Прагнемо формувати для Католицької Церкви черниць (…), які прагнуть постійної формації». «Жага зростання» повинна характеризувати наших черниць, за прикладом Христа, який зростав мудрістю, віком і благодаттю (Лк 2,52), переконаних, що можна віддавати себе щораз повніше й інтенсивніше під дією Святого Духа: «Ви маєте не тільки славну історію, яку треба згадувати й розповідати, а й велику історію, яку треба будувати! Спрямуйте погляд у майбутнє, до якого вас спонукає Дух, щоб і далі чинити з вами великі речі».",
-      "ar": "«نطمح إلى أن ننشّئ للكنيسة الكاثوليكيّة راهبات (…) راغبات في التنشئة الدائمة». و«التوق إلى النموّ» يجب أن يميّز راهباتنا، اقتداءً بالمسيح الذي كان ينمو «في الحكمة والقامة والنعمة» (لو 2: 52)، وهنّ مقتنعات بأنّه ممكن بذل الذات بملء وشدّة أكبر، بعمل الروح القدس: «ليس لكم تاريخ مجيد تذكرونه وتروونه فقط، بل تاريخ عظيم تبنونه! ضعوا عيونكم على المستقبل الذي يدفعكم إليه الروح ليواصل معكم صنع أمور عظيمة».."
+      "ar": "«نطمح إلى أن ننشّئ للكنيسة الكاثوليكيّة راهبات (…) راغبات في التنشئة الدائمة». و«التوق إلى النموّ» يجب أن يميّز راهباتنا، اقتداءً بالمسيح الذي كان ينمو «في الحكمة والقامة والنعمة» (لو 2: 52)، وهنّ مقتنعات بأنّه ممكن بذل الذات بملء وشدّة أكبر، بعمل الروح القدس: «ليس لكم تاريخ مجيد تذكرونه وتروونه فقط، بل تاريخ عظيم تبنونه! ضعوا عيونكم على المستقبل الذي يدفعكم إليه الروح ليواصل معكم صنع أمور عظيمة»..",
+      "pt": "“Aspiramos a formar para a Igreja Católica religiosas (…) desejosas da formação permanente”. O “anseio de crescer” deve caracterizar as nossas religiosas, à imitação de Cristo, que crescia em sabedoria, em estatura e em graça (Lc 2,52), convencidas de que é possível doar-se com maior plenitude e intensidade, sob a ação do Espírito Santo: “Vós não tendes apenas uma história gloriosa para recordar e narrar, mas uma grande história a construir! Olhai para o futuro, para o qual o Espírito vos impele a fim de realizar ainda convosco grandes coisas”."
      },
      "year": {
       "first": 2017,
