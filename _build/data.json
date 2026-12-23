@@ -20738,7 +20738,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -20748,7 +20749,8 @@
       "fr": "directoire-paroisses",
       "en": "directory-parishes",
       "de": "direktorium-pfarreien",
-      "uk": "dyrektorii-parafii"
+      "uk": "dyrektorii-parafii",
+      "ar": "dalil-al-raaya"
      },
      "title": {
       "es": "Directorio de Parroquias",
@@ -20756,7 +20758,8 @@
       "fr": "Directoire des Paroisses",
       "en": "Directory of Parishes",
       "de": "Direktorium der Pfarreien",
-      "uk": "Директорій парафій"
+      "uk": "Директорій парафій",
+      "ar": "دليل الرعايا"
      },
      "subtitle": {
       "es": "",
@@ -20764,7 +20767,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
@@ -20772,7 +20776,8 @@
       "fr": "documenta/pdf/Directoire-des-Paroisses-FR.pdf",
       "en": "documenta/pdf/Directory-of-Parishes-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Pfarreien-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-parafii-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-parafii-UK.pdf",
+      "ar": "documenta/pdf/Dalil-al-raaya-AR.pdf"
      },
      "pages": {
       "es": 55,
@@ -20780,7 +20785,8 @@
       "fr": 55,
       "en": 53,
       "de": 58,
-      "uk": 54
+      "uk": 54,
+      "ar": 42
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
@@ -20788,7 +20794,8 @@
       "fr": "documenta/img/directorio-parroquias-fr.jpg",
       "en": "documenta/img/directorio-parroquias-en.jpg",
       "de": "documenta/img/directorio-parroquias-de.jpg",
-      "uk": "documenta/img/directorio-parroquias-uk.jpg"
+      "uk": "documenta/img/directorio-parroquias-uk.jpg",
+      "ar": "documenta/img/directorio-parroquias-ar.jpg"
      },
      "toc": {
       "es": [
@@ -21558,6 +21565,132 @@
         "",
         "Додаток 2. можливий орієнтир щодо праці SSVM у парафії"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. الحياة الرهبانيّة في الرعيّة"
+       ],
+       [
+        "",
+        "أ. الحكم"
+       ],
+       [
+        "",
+        "ب. المرؤوسات"
+       ],
+       [
+        "",
+        "بناء الجماعة"
+       ],
+       [
+        "",
+        "2. الحياة الرعويّة"
+       ],
+       [
+        "",
+        "كلّ عمل رعويّ يجب أن يكون مطبوعًا بالروح الرهبانيّ"
+       ],
+       [
+        "",
+        "يجب أن ينبع من الاتّحاد بالله ويقود إليه"
+       ],
+       [
+        "",
+        "يجب أن يتمّ في الاتّحاد بالكنيسة"
+       ],
+       [
+        "",
+        "الممارسة الرعويّة"
+       ],
+       [
+        "",
+        "3. النفوس الموكولة إلينا"
+       ],
+       [
+        "",
+        "الولد"
+       ],
+       [
+        "",
+        "الشابّ"
+       ],
+       [
+        "",
+        "البالغون"
+       ],
+       [
+        "",
+        "المسنّون"
+       ],
+       [
+        "",
+        "الدعوات إلى الحياة المكرّسة"
+       ],
+       [
+        "",
+        "الأزواج"
+       ],
+       [
+        "",
+        "الأغنياء والفقراء"
+       ],
+       [
+        "",
+        "المتعلّمون والجهّال"
+       ],
+       [
+        "",
+        "أصحاب المهن"
+       ],
+       [
+        "",
+        "العاملون عمومًا"
+       ],
+       [
+        "",
+        "السجناء"
+       ],
+       [
+        "",
+        "المرضى"
+       ],
+       [
+        "",
+        "الخطأة"
+       ],
+       [
+        "",
+        "الأبرياء"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "",
+        "الملحق 1. الرعيّة الرهبانيّة"
+       ],
+       [
+        "",
+        "التفاهم بين الأساقفة والرؤساء في تنظيم رسالة الرهبان"
+       ],
+       [
+        "",
+        "التعاون في العمل الرسوليّ بقيادة الأسقف (مجموعة الحقّ القانونيّ، ق. 680)"
+       ],
+       [
+        "",
+        "إسناد الأعمال ومنح الوظائف (مجموعة الحقّ القانونيّ، ق. 681 و682)"
+       ],
+       [
+        "",
+        "الملحق 2. دليل ممكن يُراعى في عمل SSVM في رعيّة"
+       ]
       ]
      },
      "excerpt": {
@@ -21566,7 +21699,8 @@
       "fr": "Au numéro 173 des Constitutions, on lit : « Pour répondre aux demandes des Évêques, on pourra accepter l’aide dans des paroisses, de préférence dans des zones missionnaires ou plus nécessiteuses ».",
       "en": "Number 173 of the Constitutions reads: “In response to the requests of Bishops, help in parishes may be accepted, preferably in missionary areas or those in greater need.”",
       "de": "In Nummer 173 der Konstitutionen heißt es: „Auf Bitten der Bischöfe kann die Hilfe in Pfarreien angenommen werden, vorzugsweise in Missionsgebieten oder in bedürftigeren Gebieten.“",
-      "uk": "У числі 173 Конституцій читаємо: «Відповідаючи на прохання Єпископів, можна приймати допомогу в парафіях, переважно в місіонерських або найбільш нужденних районах»."
+      "uk": "У числі 173 Конституцій читаємо: «Відповідаючи на прохання Єпископів, можна приймати допомогу в парафіях, переважно в місіонерських або найбільш нужденних районах».",
+      "ar": "في العدد 173 من الدساتير يُقرأ: «تلبيةً لطلبات الأساقفة، يمكن قبول المعاونة في الرعايا، بالأفضليّة في المناطق الإرساليّة أو الأشدّ حاجة»."
      },
      "year": {
       "first": 2016,
