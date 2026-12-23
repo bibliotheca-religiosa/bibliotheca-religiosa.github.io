@@ -33320,7 +33320,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -33331,7 +33332,8 @@
       "en": "conclusions-3rd-general-chapter",
       "de": "schlussfolgerungen-iii-generalkapitel",
       "uk": "vysnovky-iii-heneralnoi-kapituly",
-      "ar": "khulasat-al-majma-al-amm-al-thalith"
+      "ar": "khulasat-al-majma-al-amm-al-thalith",
+      "pt": "conclusoes-iii-capitulo-geral"
      },
      "title": {
       "es": "Conclusiones del III Capítulo General Ordinario",
@@ -33340,7 +33342,8 @@
       "en": "Conclusions of the 3rd Ordinary General Chapter",
       "de": "Schlussfolgerungen des III. Ordentlichen Generalkapitels",
       "uk": "Висновки III Звичайної Генеральної Капітули",
-      "ar": "خلاصات المجمع العامّ العاديّ الثالث"
+      "ar": "خلاصات المجمع العامّ العاديّ الثالث",
+      "pt": "Conclusões do III Capítulo Geral Ordinário"
      },
      "subtitle": {
       "es": "",
@@ -33349,7 +33352,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-III-Capitulo-General-Ordinario-ES.pdf",
@@ -33358,7 +33362,8 @@
       "en": "documenta/pdf/Conclusions-of-the-3rd-Ordinary-General-Chapter-EN.pdf",
       "de": "documenta/pdf/Schlussfolgerungen-des-III-Ordentlichen-Generalkapitels-DE.pdf",
       "uk": "documenta/pdf/Vysnovky-III-Zvychainoi-Heneralnoi-Kapituly-UK.pdf",
-      "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-thalith-AR.pdf"
+      "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-thalith-AR.pdf",
+      "pt": "documenta/pdf/Conclusoes-do-III-Capitulo-Geral-Ordinario-PT.pdf"
      },
      "pages": {
       "es": 45,
@@ -33367,7 +33372,8 @@
       "en": 45,
       "de": 49,
       "uk": 43,
-      "ar": 34
+      "ar": 34,
+      "pt": 44
      },
      "cover": {
       "es": "documenta/img/conclusiones-iii-cgo-es.jpg",
@@ -33376,7 +33382,8 @@
       "en": "documenta/img/conclusiones-iii-cgo-en.jpg",
       "de": "documenta/img/conclusiones-iii-cgo-de.jpg",
       "uk": "documenta/img/conclusiones-iii-cgo-uk.jpg",
-      "ar": "documenta/img/conclusiones-iii-cgo-ar.jpg"
+      "ar": "documenta/img/conclusiones-iii-cgo-ar.jpg",
+      "pt": "documenta/img/conclusiones-iii-cgo-pt.jpg"
      },
      "toc": {
       "es": [
@@ -33924,6 +33931,84 @@
         "",
         "أمانة السرّ والمحفوظات"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Conclusões do III Capítulo Geral Ordinário 2010"
+       ],
+       [
+        "",
+        "do Instituto Servidoras do Senhor e da Virgem de Matará"
+       ],
+       [
+        "",
+        "Vida religiosa"
+       ],
+       [
+        "",
+        "Vida religiosa na missão"
+       ],
+       [
+        "",
+        "Patrimônio do instituto"
+       ],
+       [
+        "",
+        "Constituições e diretórios"
+       ],
+       [
+        "",
+        "Governo"
+       ],
+       [
+        "",
+        "Formação"
+       ],
+       [
+        "",
+        "Formação intelectual"
+       ],
+       [
+        "",
+        "Liturgia"
+       ],
+       [
+        "",
+        "Vida contemplativa"
+       ],
+       [
+        "",
+        "Ritos orientais"
+       ],
+       [
+        "",
+        "Ordem terceira"
+       ],
+       [
+        "",
+        "Missão e apostolado"
+       ],
+       [
+        "",
+        "Obras de misericórdia"
+       ],
+       [
+        "",
+        "Missão ad gentes"
+       ],
+       [
+        "",
+        "Comunicações"
+       ],
+       [
+        "",
+        "Economia e administração"
+       ],
+       [
+        "",
+        "Secretaria e arquivos"
+       ]
       ]
      },
      "excerpt": {
@@ -33933,7 +34018,8 @@
       "en": "God willed that our Institute be a Religious Institute and not a society of apostolic life or a secular Institute; this is why it is our desire to live the evangelical counsels and community life. The way in which we must live the evangelical counsels is not open to free interpretation; rather, it is described in our Constitutions and is in accordance with the charism, which colors the whole reality of a congregation, and the vows as well.",
       "de": "Gott wollte, dass unser Institut ein Ordensinstitut sei und nicht eine Gesellschaft des apostolischen Lebens oder ein Säkularinstitut; deshalb ist es unser Wunsch, die evangelischen Räte und das Gemeinschaftsleben zu leben. Die Weise, wie wir die evangelischen Räte leben müssen, ist nicht der freien Auslegung überlassen, sondern sie ist in unseren Konstitutionen beschrieben und entspricht dem Charisma, das die ganze Wirklichkeit einer Kongregation prägt, auch die Gelübde.",
       "uk": "Бог захотів, щоб наш Інститут був Чернечим Інститутом, а не товариством апостольського життя чи секулярним Інститутом; тому ми бажаємо жити євангельськими порадами і спільнотним життям. Спосіб, у який ми повинні жити євангельськими порадами, не підлягає вільному тлумаченню, а описаний у наших Конституціях і відповідає харизмі, яка забарвлює всю дійсність конгрегації, а також обіти.",
-      "ar": "أراد الله أن تكون رهبنتنا معهدًا رهبانيًّا لا جمعيّة حياة رسوليّة ولا مؤسّسة علمانيّة، ولذلك نرغب في أن نعيش المشورات الإنجيليّة والحياة الجماعيّة. والطريقة التي يجب أن نعيش بها المشورات الإنجيليّة ليست متروكة للتفسير الحرّ، بل هي موصوفة في دساتيرنا وهي بحسب الموهبة التي تلوّن واقع الرهبنة كلّه والنذور أيضًا."
+      "ar": "أراد الله أن تكون رهبنتنا معهدًا رهبانيًّا لا جمعيّة حياة رسوليّة ولا مؤسّسة علمانيّة، ولذلك نرغب في أن نعيش المشورات الإنجيليّة والحياة الجماعيّة. والطريقة التي يجب أن نعيش بها المشورات الإنجيليّة ليست متروكة للتفسير الحرّ، بل هي موصوفة في دساتيرنا وهي بحسب الموهبة التي تلوّن واقع الرهبنة كلّه والنذور أيضًا.",
+      "pt": "Deus quis que o nosso Instituto fosse um Instituto Religioso, e não uma sociedade de vida apostólica ou um Instituto secular; é por isso que é nosso desejo viver os conselhos evangélicos e a vida comunitária. O modo como devemos viver os conselhos evangélicos não é de livre interpretação, mas está descrito nas nossas Constituições e é segundo o carisma, o qual dá cor a toda a realidade de uma congregação e também aos votos."
      },
      "year": {
       "first": 2010,
