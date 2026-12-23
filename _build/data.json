@@ -25250,7 +25250,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -25260,7 +25261,8 @@
       "fr": "reglement-moyens-communication",
       "en": "regulations-means-communication",
       "de": "reglement-kommunikationsmittel",
-      "uk": "rehlament-zasoby-komunikatsii"
+      "uk": "rehlament-zasoby-komunikatsii",
+      "ar": "nizam-istimal-wasail-al-ittisal"
      },
      "title": {
       "es": "Reglamento para el uso de los medios de comunicación",
@@ -25268,7 +25270,8 @@
       "fr": "Règlement pour l’usage des moyens de communication",
       "en": "Regulations for the Use of the Means of Communication",
       "de": "Reglement für den Gebrauch der Kommunikationsmittel",
-      "uk": "Регламент користування засобами комунікації"
+      "uk": "Регламент користування засобами комунікації",
+      "ar": "نظام استعمال وسائل الاتّصال"
      },
      "subtitle": {
       "es": "",
@@ -25276,7 +25279,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf",
@@ -25284,7 +25288,8 @@
       "fr": "documenta/pdf/Reglement-pour-l-usage-des-moyens-de-communication-FR.pdf",
       "en": "documenta/pdf/Regulations-for-the-Use-of-the-Means-of-Communication-EN.pdf",
       "de": "documenta/pdf/Reglement-fuer-den-Gebrauch-der-Kommunikationsmittel-DE.pdf",
-      "uk": "documenta/pdf/Rehlament-korystuvannia-zasobamy-komunikatsii-UK.pdf"
+      "uk": "documenta/pdf/Rehlament-korystuvannia-zasobamy-komunikatsii-UK.pdf",
+      "ar": "documenta/pdf/Nizam-istimal-wasail-al-ittisal-AR.pdf"
      },
      "pages": {
       "es": 20,
@@ -25292,7 +25297,8 @@
       "fr": 20,
       "en": 19,
       "de": 21,
-      "uk": 20
+      "uk": 20,
+      "ar": 17
      },
      "cover": {
       "es": "documenta/img/reglamento-medios-comunicacion-es.jpg",
@@ -25300,7 +25306,8 @@
       "fr": "documenta/img/reglamento-medios-comunicacion-fr.jpg",
       "en": "documenta/img/reglamento-medios-comunicacion-en.jpg",
       "de": "documenta/img/reglamento-medios-comunicacion-de.jpg",
-      "uk": "documenta/img/reglamento-medios-comunicacion-uk.jpg"
+      "uk": "documenta/img/reglamento-medios-comunicacion-uk.jpg",
+      "ar": "documenta/img/reglamento-medios-comunicacion-ar.jpg"
      },
      "toc": {
       "es": [
@@ -25362,6 +25369,16 @@
         "",
         "Нормативна частина"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "القسم العقائديّ"
+       ],
+       [
+        "",
+        "القسم التنظيميّ"
+       ]
       ]
      },
      "excerpt": {
@@ -25370,7 +25387,8 @@
       "fr": "Le progrès de la technologie influe profondément sur la société de notre temps en offrant constamment de nouveaux instruments qui modifient peu à peu la manière de travailler, la mentalité, les loisirs, en un mot, les mœurs. Ce progrès est particulièrement notable dans la technologie électronique, qui met à la disposition de la société des moyens de communication toujours plus puissants et universels. La vie religieuse n’échappe pas à l’influence de ces avancées technologiques, qui peuvent certainement influer sur le mode de vie et sur les critères de pensée à l’intérieur des communautés.",
       "en": "The progress of technology has a profound influence on present-day society, constantly offering new instruments that little by little change the way people work, their mentality, their pastimes, in a word, their customs. This progress is especially notable in electronic technology, which places ever more powerful and universal means of communication at society’s disposal. Religious life is not exempt from the influence of these technological advances, which can certainly affect the way of life and the criteria of thought within communities.",
       "de": "Der technische Fortschritt beeinflusst die heutige Gesellschaft tiefgreifend, indem er ständig neue Instrumente anbietet, die nach und nach die Arbeitsweise, die Mentalität, die Freizeitgestaltung, mit einem Wort die Sitten verändern. Besonders bemerkenswert ist dieser Fortschritt in der elektronischen Technik, die der Gesellschaft immer leistungsfähigere und umfassendere Kommunikationsmittel zur Verfügung stellt. Das Ordensleben ist vom Einfluss dieser technischen Fortschritte nicht ausgenommen; sie können durchaus die Lebensweise und die Denkmaßstäbe innerhalb der Gemeinschaften beeinflussen.",
-      "uk": "Поступ техніки глибоко впливає на сучасне суспільство, постійно пропонуючи нові знаряддя, які поступово змінюють спосіб праці, мислення, дозвілля, одним словом, звичаї. Цей поступ особливо помітний в електронній техніці, яка надає суспільству дедалі потужніші й універсальніші засоби комунікації. Чернече життя не вільне від впливу цих технічних досягнень, які, безперечно, можуть впливати на спосіб життя і на критерії мислення в спільнотах."
+      "uk": "Поступ техніки глибоко впливає на сучасне суспільство, постійно пропонуючи нові знаряддя, які поступово змінюють спосіб праці, мислення, дозвілля, одним словом, звичаї. Цей поступ особливо помітний в електронній техніці, яка надає суспільству дедалі потужніші й універсальніші засоби комунікації. Чернече життя не вільне від впливу цих технічних досягнень, які, безперечно, можуть впливати на спосіб життя і на критерії мислення в спільнотах.",
+      "ar": "يؤثّر تقدّم التكنولوجيا تأثيرًا عميقًا في مجتمع أيّامنا، إذ يقدّم باستمرار أدوات جديدة تغيّر شيئًا فشيئًا طريقة العمل والذهنيّة ووسائل التسلية، وبكلمة واحدة: العادات. وهذا التقدّم ظاهر بنوع خاصّ في التكنولوجيا الإلكترونيّة، التي تضع في تصرّف المجتمع وسائل اتّصال تزداد قوّة وشمولًا. والحياة الرهبانيّة ليست في منأى عن تأثير هذه التطوّرات التكنولوجيّة، التي يمكن حقًّا أن تؤثّر في نمط الحياة وفي معايير التفكير داخل الجماعات."
      },
      "year": {
       "first": 2016,
@@ -25570,7 +25588,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "instructivo",
@@ -25580,7 +25599,8 @@
       "fr": "instructions-secretariat",
       "en": "secretariat-instructions",
       "de": "instruktionen-sekretariat",
-      "uk": "instruktsii-sekretariat"
+      "uk": "instruktsii-sekretariat",
+      "ar": "talimat-amanat-al-sirr"
      },
      "title": {
       "es": "Instructivo de Secretaría Local y Provincial",
@@ -25588,7 +25608,8 @@
       "fr": "Instructions pour le Secrétariat local et provincial",
       "en": "Instructions for the Local and Provincial Secretariat",
       "de": "Instruktionen für das Lokal- und Provinzsekretariat",
-      "uk": "Інструкції для місцевого і провінційного секретаріату"
+      "uk": "Інструкції для місцевого і провінційного секретаріату",
+      "ar": "تعليمات أمانة السرّ المحلّيّة والإقليميّة"
      },
      "subtitle": {
       "es": "",
@@ -25596,7 +25617,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf",
@@ -25604,7 +25626,8 @@
       "fr": "documenta/pdf/Instructions-pour-le-Secretariat-local-et-provincial-FR.pdf",
       "en": "documenta/pdf/Instructions-for-the-Local-and-Provincial-Secretariat-EN.pdf",
       "de": "documenta/pdf/Instruktionen-fuer-das-Lokal-und-Provinzsekretariat-DE.pdf",
-      "uk": "documenta/pdf/Instruktsii-dlia-mistsevoho-i-provintsiinoho-sekretariatu-UK.pdf"
+      "uk": "documenta/pdf/Instruktsii-dlia-mistsevoho-i-provintsiinoho-sekretariatu-UK.pdf",
+      "ar": "documenta/pdf/Talimat-amanat-al-sirr-al-mahalliyya-wa-al-iqlimiyya-AR.pdf"
      },
      "pages": {
       "es": 25,
@@ -25612,7 +25635,8 @@
       "fr": 26,
       "en": 25,
       "de": 26,
-      "uk": 25
+      "uk": 25,
+      "ar": 22
      },
      "cover": {
       "es": "documenta/img/instructivo-secretaria-es.jpg",
@@ -25620,7 +25644,8 @@
       "fr": "documenta/img/instructivo-secretaria-fr.jpg",
       "en": "documenta/img/instructivo-secretaria-en.jpg",
       "de": "documenta/img/instructivo-secretaria-de.jpg",
-      "uk": "documenta/img/instructivo-secretaria-uk.jpg"
+      "uk": "documenta/img/instructivo-secretaria-uk.jpg",
+      "ar": "documenta/img/instructivo-secretaria-ar.jpg"
      },
      "toc": {
       "es": [
@@ -25730,6 +25755,24 @@
         "",
         "Річний звіт провінційного секретаріату генеральному секретаріатові"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "وثائق المحفوظات المحلّيّة"
+       ],
+       [
+        "",
+        "وثائق المحفوظات الإقليميّة"
+       ],
+       [
+        "",
+        "البيانات التي يجب أن تكون لكلّ أخت في ملفّها"
+       ],
+       [
+        "",
+        "التقرير السنويّ لأمانة السرّ الإقليميّة إلى أمانة السرّ العامّة"
+       ]
       ]
      },
      "excerpt": {
@@ -25738,7 +25781,8 @@
       "fr": "a. De nomination de la Supérieure locale et acceptation de la part de la Supérieure.",
       "en": "a. Of appointment of the Local Superior and acceptance by the Superior.",
       "de": "a. Über die Ernennung der Lokaloberin und die Annahme durch die Oberin.",
-      "uk": "a. Про призначення місцевої Настоятельки і прийняття з боку Настоятельки."
+      "uk": "a. Про призначення місцевої Настоятельки і прийняття з боку Настоятельки.",
+      "ar": "* تصدره الرئيسة العامّة إذا تعلّق الأمر ببيوت التنشئة أو الأديرة، أو الرئيسة الإقليميّة إذا تعلّق بسائر البيوت."
      },
      "year": {
       "first": 2016,
@@ -25936,7 +25980,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "ratio",
@@ -25946,7 +25991,8 @@
       "fr": "ratio-formation-permanente",
       "en": "ratio-ongoing-formation",
       "de": "ratio-staendige-weiterbildung",
-      "uk": "ratio-postiinoi-formatsii"
+      "uk": "ratio-postiinoi-formatsii",
+      "ar": "ratio-al-tanshia-al-daima"
      },
      "title": {
       "es": "Ratio de Formación Permanente",
@@ -25954,7 +26000,8 @@
       "fr": "Ratio de Formation permanente",
       "en": "Ratio of Ongoing Formation",
       "de": "Ratio der ständigen Weiterbildung",
-      "uk": "Ratio постійної формації"
+      "uk": "Ratio постійної формації",
+      "ar": "Ratio التنشئة الدائمة"
      },
      "subtitle": {
       "es": "",
@@ -25962,7 +26009,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Ratio-de-Formacion-Permanente-ES.pdf",
@@ -25970,7 +26018,8 @@
       "fr": "documenta/pdf/Ratio-de-Formation-permanente-FR.pdf",
       "en": "documenta/pdf/Ratio-of-Ongoing-Formation-EN.pdf",
       "de": "documenta/pdf/Ratio-der-staendigen-Weiterbildung-DE.pdf",
-      "uk": "documenta/pdf/Ratio-postiinoi-formatsii-UK.pdf"
+      "uk": "documenta/pdf/Ratio-postiinoi-formatsii-UK.pdf",
+      "ar": "documenta/pdf/Ratio-al-tanshia-al-daima-AR.pdf"
      },
      "pages": {
       "es": 23,
@@ -25978,7 +26027,8 @@
       "fr": 22,
       "en": 22,
       "de": 23,
-      "uk": 22
+      "uk": 22,
+      "ar": 19
      },
      "cover": {
       "es": "documenta/img/ratio-formacion-permanente-es.jpg",
@@ -25986,7 +26036,8 @@
       "fr": "documenta/img/ratio-formacion-permanente-fr.jpg",
       "en": "documenta/img/ratio-formacion-permanente-en.jpg",
       "de": "documenta/img/ratio-formacion-permanente-de.jpg",
-      "uk": "documenta/img/ratio-formacion-permanente-uk.jpg"
+      "uk": "documenta/img/ratio-formacion-permanente-uk.jpg",
+      "ar": "documenta/img/ratio-formacion-permanente-ar.jpg"
      },
      "toc": {
       "es": [
@@ -26072,6 +26123,20 @@
         "",
         "2. Загальні норми"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. مبادئ عامّة"
+       ],
+       [
+        "",
+        "2. قواعد عامّة"
+       ]
       ]
      },
      "excerpt": {
@@ -26080,7 +26145,8 @@
       "fr": "Chaque Institut doit, selon la prescription du droit universel, définir, établir et élaborer ses propres directives et son propre programme de formation (ratio), Directives sur la formation dans les instituts religieux, 4.85.98. Ci-après : Directives sur la formation… ; Saint Jean-Paul II, Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 2 ; La collaboration entre instituts pour la formation, 10.24. pour ses membres, non seulement dans les étapes initiales de la vie religieuse, mais aussi, et en particulier, pour la formation permanente, Vita consecrata, 69 ; Discours aux participants à l’Assemblée plénière de la Congrégation pour les Religieux et les Instituts séculiers, 01/12/1988, 4..",
       "en": "Each Institute must, according to the prescription of universal law, define, establish and draw up its own directives and program of formation (ratio), Directives on Formation in Religious Institutes, 4.85.98. Hereafter: Directives on Formation…; Saint John Paul II, Address to the Participants in the Plenary Assembly of the Congregation for Religious and Secular Institutes, December 1, 1988, 2; Inter-Institute Collaboration for Formation, 10.24. for its members, not only in the initial stages of religious life but also, and in particular, for ongoing formation, Vita consecrata, 69; Address to the Participants in the Plenary Assembly of the Congregation for Religious and Secular Institutes, December 1, 1988, 4..",
       "de": "Jedes Institut muss nach der Vorschrift des allgemeinen Rechts die eigenen Richtlinien und das eigene Ausbildungsprogramm (ratio), Richtlinien für die Ausbildung in den Ordensinstituten, 4.85.98. Im Folgenden: Richtlinien für die Ausbildung…; Hl. Johannes Paul II., Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 2; Die Zusammenarbeit zwischen den Instituten in der Ausbildung, 10.24. für seine Mitglieder festlegen, bestimmen und ausarbeiten, nicht nur für die Anfangsstufen des Ordenslebens, sondern auch, und insbesondere, für die ständige Weiterbildung, Vita consecrata, 69; Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 4..",
-      "uk": "Кожен Інститут повинен, згідно з приписом вселенського права, визначити, встановити й опрацювати власні настанови і програму формації (ratio) для своїх членів не лише на початкових етапах чернечого життя, а й, зокрема, для постійної формації."
+      "uk": "Кожен Інститут повинен, згідно з приписом вселенського права, визначити, встановити й опрацювати власні настанови і програму формації (ratio) для своїх членів не лише на початкових етапах чернечого життя, а й, зокрема, для постійної формації.",
+      "ar": "على كلّ معهد، بحسب ما يأمر به الحقّ العامّ، أن يحدّد ويقرّر ويضع توجيهاته الخاصّة وبرنامج التنشئة (ratio) لأعضائه، لا في المراحل الأولى من الحياة الرهبانيّة فقط، بل أيضًا، وبنوع خاصّ، للتنشئة الدائمة، 69؛ خطاب إلى المشاركين في الجمعيّة العامّة لمجمع الرهبان والمؤسّسات العلمانيّة، 01/12/1988، 4.."
      },
      "year": {
       "first": 2016,
