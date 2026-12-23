@@ -20140,7 +20140,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -20150,7 +20151,8 @@
       "fr": "directoire-oeuvres-misericorde",
       "en": "directory-works-mercy",
       "de": "direktorium-werke-barmherzigkeit",
-      "uk": "dyrektorii-dil-myloserdia"
+      "uk": "dyrektorii-dil-myloserdia",
+      "ar": "dalil-aamal-al-rahma"
      },
      "title": {
       "es": "Directorio de Obras de misericordia",
@@ -20158,7 +20160,8 @@
       "fr": "Directoire des Œuvres de miséricorde",
       "en": "Directory of Works of Mercy",
       "de": "Direktorium der Werke der Barmherzigkeit",
-      "uk": "Директорій діл милосердя"
+      "uk": "Директорій діл милосердя",
+      "ar": "دليل أعمال الرحمة"
      },
      "subtitle": {
       "es": "",
@@ -20166,7 +20169,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf",
@@ -20174,7 +20178,8 @@
       "fr": "documenta/pdf/Directoire-des-Oeuvres-de-misericorde-FR.pdf",
       "en": "documenta/pdf/Directory-of-Works-of-Mercy-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Werke-der-Barmherzigkeit-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-dil-myloserdia-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-dil-myloserdia-UK.pdf",
+      "ar": "documenta/pdf/Dalil-aamal-al-rahma-AR.pdf"
      },
      "pages": {
       "es": 145,
@@ -20182,7 +20187,8 @@
       "fr": 148,
       "en": 141,
       "de": 153,
-      "uk": 140
+      "uk": 140,
+      "ar": 107
      },
      "cover": {
       "es": "documenta/img/directorio-obras-misericordia-es.jpg",
@@ -20190,7 +20196,8 @@
       "fr": "documenta/img/directorio-obras-misericordia-fr.jpg",
       "en": "documenta/img/directorio-obras-misericordia-en.jpg",
       "de": "documenta/img/directorio-obras-misericordia-de.jpg",
-      "uk": "documenta/img/directorio-obras-misericordia-uk.jpg"
+      "uk": "documenta/img/directorio-obras-misericordia-uk.jpg",
+      "ar": "documenta/img/directorio-obras-misericordia-ar.jpg"
      },
      "toc": {
       "es": [
@@ -20644,6 +20651,80 @@
         "",
         "5. Управління майном і фінанси"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. تعليم في الرحمة"
+       ],
+       [
+        "",
+        "2. أعمال الرحمة عند خادمات الربّ وعذراء ماتارا"
+       ],
+       [
+        "",
+        "3. عناصر في «مدينة المحبّة»"
+       ],
+       [
+        "",
+        "الملحق 1"
+       ],
+       [
+        "",
+        "الملحق 2 الكنيسة غير الدافعة الجزية هي التي تخدم المسيح"
+       ],
+       [
+        "",
+        "ملحق"
+       ],
+       [
+        "",
+        "العمل مع المسنّين: التطبيق"
+       ],
+       [
+        "",
+        "العمل في المستشفيات"
+       ],
+       [
+        "",
+        "العمل في دور الأطفال المتروكين"
+       ],
+       [
+        "",
+        "العمل في دور الأطفال والشبّان ذوي الإعاقة"
+       ],
+       [
+        "",
+        "العمل في دور الحضانة النهاريّة"
+       ],
+       [
+        "",
+        "عناصر مشتركة بين أعمال الرحمة"
+       ],
+       [
+        "",
+        "1. جماعة الراهبات"
+       ],
+       [
+        "",
+        "2. التطوّع الاجتماعيّ"
+       ],
+       [
+        "",
+        "3. العمل مع العاملين العلمانيّين"
+       ],
+       [
+        "",
+        "4. الجانب القانونيّ"
+       ],
+       [
+        "",
+        "5. الإدارة والماليّة"
+       ]
       ]
      },
      "excerpt": {
@@ -20652,7 +20733,8 @@
       "fr": "Dieu est amour (1 Jn 4, 16) et il aime tout ce qui existe, car Dieu crée toutes choses par sa volonté, c’est-à-dire que tout ce qui a l’être est voulu par Dieu ; et comme aimer n’est rien d’autre que vouloir du bien à quelqu’un, il est évident que toutes choses existent parce que Dieu les aime.",
       "en": "God is love (1 Jn 4:16) and He loves all that exists, since God creates all things by His will; that is, everything that has being is willed by God. And since to love is nothing other than to will the good of someone, it is evident that all things exist because God loves them.",
       "de": "Gott ist die Liebe (1 Joh 4,16), und er liebt alles, was existiert, denn Gott erschafft alle Dinge durch seinen Willen; das heißt, alles, was Sein hat, ist von Gott gewollt. Und da lieben nichts anderes ist, als jemandem das Gute zu wollen, ist offenkundig, dass alle Dinge existieren, weil Gott sie liebt.",
-      "uk": "Бог є любов (1 Ів 4,16), і Він любить усе, що існує, бо Бог творить усі речі своєю волею; тобто все, що має буття, Бог хоче. А оскільки любити — не що інше, як бажати комусь добра, очевидно, що всі речі існують, бо Бог їх любить."
+      "uk": "Бог є любов (1 Ів 4,16), і Він любить усе, що існує, бо Бог творить усі речі своєю волею; тобто все, що має буття, Бог хоче. А оскільки любити — не що інше, як бажати комусь добра, очевидно, що всі речі існують, бо Бог їх любить.",
+      "ar": "الله محبّة (1 يو 4: 16)، وهو يحبّ كلّ ما هو موجود، لأنّ الله يخلق جميع الأشياء بإرادته؛ أي إنّ كلّ ما له وجود هو مراد من الله. وبما أنّ الحبّ ليس سوى إرادة الخير لأحد، فمن البيّن أنّ جميع الأشياء موجودة لأنّ الله يحبّها."
      },
      "year": {
       "first": 2016,
