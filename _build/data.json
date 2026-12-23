@@ -27995,7 +27995,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -28006,7 +28007,8 @@
       "en": "directory-consecrated-life",
       "de": "direktorium-geweihtes-leben",
       "uk": "dyrektorii-bohoposviachenoho-zhyttia",
-      "ar": "dalil-al-hayat-al-mukarrasa"
+      "ar": "dalil-al-hayat-al-mukarrasa",
+      "pt": "diretorio-de-vida-consagrada"
      },
      "title": {
       "es": "Directorio de Vida consagrada",
@@ -28015,7 +28017,8 @@
       "en": "Directory of Consecrated Life",
       "de": "Direktorium des geweihten Lebens",
       "uk": "Директорій богопосвяченого життя",
-      "ar": "دليل الحياة المكرّسة"
+      "ar": "دليل الحياة المكرّسة",
+      "pt": "Diretório de Vida Consagrada"
      },
      "subtitle": {
       "es": "",
@@ -28024,7 +28027,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf",
@@ -28033,7 +28037,8 @@
       "en": "documenta/pdf/Directory-of-Consecrated-Life-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-geweihten-Lebens-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-bohoposviachenoho-zhyttia-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-hayat-al-mukarrasa-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-hayat-al-mukarrasa-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Vida-Consagrada-PT.pdf"
      },
      "pages": {
       "es": 154,
@@ -28042,7 +28047,8 @@
       "en": 150,
       "de": 162,
       "uk": 147,
-      "ar": 113
+      "ar": 113,
+      "pt": 148
      },
      "cover": {
       "es": "documenta/img/directorio-vida-consagrada-es.jpg",
@@ -28051,7 +28057,8 @@
       "en": "documenta/img/directorio-vida-consagrada-en.jpg",
       "de": "documenta/img/directorio-vida-consagrada-de.jpg",
       "uk": "documenta/img/directorio-vida-consagrada-uk.jpg",
-      "ar": "documenta/img/directorio-vida-consagrada-ar.jpg"
+      "ar": "documenta/img/directorio-vida-consagrada-ar.jpg",
+      "pt": "documenta/img/directorio-vida-consagrada-pt.jpg"
      },
      "toc": {
       "es": [
@@ -28623,6 +28630,84 @@
         "",
         "3. بعض الوجوه المميّزة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "Consagração religiosa"
+       ],
+       [
+        "",
+        "1. Natureza"
+       ],
+       [
+        "",
+        "2. Vida religiosa e santidade"
+       ],
+       [
+        "",
+        "3. Imitação de cristo"
+       ],
+       [
+        "",
+        "Os votos"
+       ],
+       [
+        "",
+        "1. Os votos em geral"
+       ],
+       [
+        "",
+        "2. Os votos em particular"
+       ],
+       [
+        "",
+        "Características particulares da consagração religiosa"
+       ],
+       [
+        "",
+        "1. Caráter cristológico da vida consagrada"
+       ],
+       [
+        "",
+        "2. Caráter trinitário da vida consagrada"
+       ],
+       [
+        "",
+        "3. Esposa de cristo"
+       ],
+       [
+        "",
+        "4. A esposa de cristo e a humanidade de jesus"
+       ],
+       [
+        "",
+        "5. A maternidade espiritual"
+       ],
+       [
+        "",
+        "Apostolado"
+       ],
+       [
+        "",
+        "Vida religiosa e carisma"
+       ],
+       [
+        "",
+        "1. Carismas dos institutos"
+       ],
+       [
+        "",
+        "2. Carisma do nosso instituto"
+       ],
+       [
+        "",
+        "3. Alguns aspectos característicos"
+       ]
       ]
      },
      "excerpt": {
@@ -28632,7 +28717,8 @@
       "en": "With regard to consecrated life and our spiritual configuration as a religious Institute, according to the charism received from the Founder, we have first and foremost the Constitutions and the Directory of Spirituality as written sources. On another level, specifically distinct but complementary, we have the Directories concerning the formation proper to a religious Institute: novitiates, studentates, intellectual formation; and also the Directories of government, of fraternal life in community, of the evangelization of culture, etc.",
       "de": "Was das geweihte Leben und unsere geistliche Gestalt als Ordensinstitut gemäß dem vom Gründer empfangenen Charisma betrifft, haben wir als schriftliche Quellen vor allem die Konstitutionen und das Direktorium der Spiritualität. Auf einer anderen Ebene, spezifisch verschieden, aber ergänzend, haben wir die Direktorien über die einem Ordensinstitut eigene Ausbildung: Noviziate, Studentate, intellektuelle Ausbildung; und ebenso die Direktorien der Leitung, des brüderlichen Lebens in Gemeinschaft, der Evangelisierung der Kultur usw.",
       "uk": "Щодо богопосвяченого життя і нашого духовного обличчя як чернечого Інституту згідно з харизмою, отриманою від Засновника, ми маємо як письмові джерела насамперед Конституції і Директорій духовності. На іншому рівні, специфічно відмінному, але доповняльному, ми маємо Директорії про формацію, властиву чернечому Інститутові: новіціати, студентати, інтелектуальна формація; а також Директорії управління, братерського життя у спільноті, євангелізації культури тощо.",
-      "ar": "في ما يخصّ الحياة المكرّسة وهيئتنا الروحيّة مؤسّسةً رهبانيّة بحسب الموهبة المقبولة من المؤسّس، لنا مصادرَ مكتوبةً، قبل كلّ شيء، الدساتير ودليل الروحانيّة. وعلى صعيد آخر، مختلف نوعيًّا لكنّه مكمِّل، لنا الأدلّة في التنشئة الخاصّة بمؤسّسة رهبانيّة: دور الابتداء، دور الدراسة، التنشئة الفكريّة؛ وكذلك أدلّة الحكم، والحياة الأخويّة في الجماعة، وتبشير الثقافة، إلخ."
+      "ar": "في ما يخصّ الحياة المكرّسة وهيئتنا الروحيّة مؤسّسةً رهبانيّة بحسب الموهبة المقبولة من المؤسّس، لنا مصادرَ مكتوبةً، قبل كلّ شيء، الدساتير ودليل الروحانيّة. وعلى صعيد آخر، مختلف نوعيًّا لكنّه مكمِّل، لنا الأدلّة في التنشئة الخاصّة بمؤسّسة رهبانيّة: دور الابتداء، دور الدراسة، التنشئة الفكريّة؛ وكذلك أدلّة الحكم، والحياة الأخويّة في الجماعة، وتبشير الثقافة، إلخ.",
+      "pt": "Em relação à vida consagrada e à nossa própria configuração espiritual como Instituto religioso, segundo o carisma recebido do Fundador, contamos em primeiro lugar e principalmente com as Constituições e o Diretório de Espiritualidade, como fontes escritas. Em outro nível, especificamente distinto mas complementar, contamos com os Diretórios relativos à formação própria de um Instituto religioso: noviciados, estudantados, formação intelectual; também com os Diretórios de governo, de vida fraterna em comum, de evangelização da cultura etc."
      },
      "year": {
       "first": 2016,
