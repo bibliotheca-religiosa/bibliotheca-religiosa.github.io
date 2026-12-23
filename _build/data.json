@@ -11030,7 +11030,8 @@
       "en": "the-principal-office",
       "de": "das-vornehmste-amt",
       "uk": "naiholovnishe-sluzhinnia",
-      "ar": "al-muhimma-al-ula"
+      "ar": "al-muhimma-al-ula",
+      "pt": "o-oficio-principal"
      },
      "title": {
       "es": "El oficio principal",
@@ -11039,7 +11040,8 @@
       "en": "The Principal Office",
       "de": "Das vornehmste Amt",
       "uk": "Найголовніше служіння",
-      "ar": "المهمّة الأولى"
+      "ar": "المهمّة الأولى",
+      "pt": "O ofício principal"
      },
      "subtitle": {
       "es": "Recreación piadosa. Diálogos sobre la vida religiosa entre santa Matilde de Hackeborn y santa Gertrudis",
@@ -11048,7 +11050,8 @@
       "en": "A pious recreation. Dialogues on religious life between Saint Mechtilde of Hackeborn and Saint Gertrude",
       "de": "Eine fromme Rekreation. Zwiegespräche über das Ordensleben zwischen der heiligen Mechthild von Hackeborn und der heiligen Gertrud",
       "uk": "Побожна рекреація. Діалоги про чернече життя між святою Мехтильдою з Гакеборну і святою Гертрудою",
-      "ar": "تمثيليّة تقويّة. حوارات حول الحياة الرهبانيّة بين القديسة متيلدا الهاكبورنيّة والقديسة جرترود"
+      "ar": "تمثيليّة تقويّة. حوارات حول الحياة الرهبانيّة بين القديسة متيلدا الهاكبورنيّة والقديسة جرترود",
+      "pt": "Recreação piedosa. Diálogos sobre a vida religiosa entre santa Matilde de Hackeborn e santa Gertrudes"
      },
      "pdf": {
       "es": "sanctis/pdf/El-oficio-principal-ES.pdf",
@@ -11057,7 +11060,8 @@
       "en": "sanctis/pdf/The-Principal-Office-EN.pdf",
       "de": "sanctis/pdf/Das-vornehmste-Amt-DE.pdf",
       "uk": "sanctis/pdf/Naiholovnishe-sluzhinnia-UK.pdf",
-      "ar": "sanctis/pdf/Al-muhimma-al-ula-AR.pdf"
+      "ar": "sanctis/pdf/Al-muhimma-al-ula-AR.pdf",
+      "pt": "sanctis/pdf/O-oficio-principal-PT.pdf"
      },
      "pages": {
       "es": 46,
@@ -11066,7 +11070,8 @@
       "en": 46,
       "de": 48,
       "uk": 46,
-      "ar": "42"
+      "ar": "42",
+      "pt": 46
      },
      "cover": {
       "es": "sanctis/img/vi-es.jpg",
@@ -11075,7 +11080,8 @@
       "en": "sanctis/img/vi-en.jpg",
       "de": "sanctis/img/vi-de.jpg",
       "uk": "sanctis/img/vi-uk.jpg",
-      "ar": "sanctis/img/vi-ar.jpg"
+      "ar": "sanctis/img/vi-ar.jpg",
+      "pt": "sanctis/img/vi-pt.jpg"
      },
      "toc": {
       "es": [
@@ -11287,6 +11293,36 @@
         "",
         "ملحق: المخطوطة الأصلية بخطّ المؤلّفة (صورة طبق الأصل)"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Lugar e história"
+       ],
+       [
+        "",
+        "Cena 1"
+       ],
+       [
+        "",
+        "Cena 2"
+       ],
+       [
+        "",
+        "Cena 3"
+       ],
+       [
+        "",
+        "Cena 4"
+       ],
+       [
+        "",
+        "Cena 5"
+       ],
+       [
+        "",
+        "Apêndice. Manuscrito autógrafo (fac-símile)"
+       ]
       ]
      },
      "excerpt": {
@@ -11296,7 +11332,8 @@
       "en": "Here is our chief occupation, our principal office as religious, as brides of the Incarnate Word: to console the divine Heart of Jesus, which is so often offended by men. That is why He longs to find hearts where He may rest gently, so that He can do His work there.",
       "de": "Hier ist unsere wichtigste Beschäftigung, unser vornehmstes Amt als Ordensfrauen, als Bräute des menschgewordenen Wortes: das göttliche Herz Jesu zu trösten, das von den Menschen so oft beleidigt wird. Darum sehnt Er sich danach, Herzen zu finden, in denen Er sanft ruhen kann, um dort sein Werk zu wirken.",
       "uk": "Ось наше головне заняття, наше найголовніше служіння як монахинь, як наречених Воплоченого Слова: потішати божественне Серце Ісуса, яке люди так часто ображають. Тому Він прагне знайти серця, де міг би лагідно спочити, щоб чинити там Своє діло.",
-      "ar": "هذا هو انشغالنا الأوّل، مهمّتنا الأولى بصفتنا راهبات، بصفتنا عرائس الكلمة المتجسّد: أن نعزّي قلب يسوع الإلهيّ، الذي كثيرًا ما يهينه البشر. ولهذا يرغب في أن يجد قلوبًا يستريح فيها بهدوء، ليصنع فيها عمله."
+      "ar": "هذا هو انشغالنا الأوّل، مهمّتنا الأولى بصفتنا راهبات، بصفتنا عرائس الكلمة المتجسّد: أن نعزّي قلب يسوع الإلهيّ، الذي كثيرًا ما يهينه البشر. ولهذا يرغب في أن يجد قلوبًا يستريح فيها بهدوء، ليصنع فيها عمله.",
+      "pt": "Eis a nossa principal ocupação, o nosso ofício principal como religiosas, como esposas do Verbo Encarnado: consolar o divino Coração de Jesus, que é frequentemente ofendido pelos homens. Por isso Ele deseja encontrar corações onde repousar suavemente, de modo que possa fazer ali a sua obra."
      },
      "about": {
       "es": [
@@ -11348,7 +11385,8 @@
       "en": "A pious recreation for novices, with adaptations by María de las Virtudes Maggi, SSVM (typed version, 2020). An appendix reproduces the autograph manuscript (in Spanish), the first draft of the text, in facsimile. Translated from the Spanish.",
       "de": "Eine fromme Rekreation für Novizinnen, mit Bearbeitungen von María de las Virtudes Maggi, SSVM (maschinenschriftliche Fassung, 2020). Im Anhang das Faksimile der eigenhändigen Handschrift (spanisch), der ersten Fassung des Textes. Aus dem Spanischen übersetzt.",
       "uk": "Побожна рекреація для новичок, з доповненнями María de las Virtudes Maggi, SSVM (машинописна версія, 2020). У додатку відтворено факсиміле автографа рукопису (іспанською), першої редакції тексту. Переклад з іспанської.",
-      "ar": "تمثيليّة تقويّة للمبتدئات، مع تعديلات <bdi>María de las Virtudes Maggi, SSVM</bdi> (النسخة المطبوعة على الآلة الكاتبة، 2020). في الملحق صورة طبق الأصل للمخطوطة الأصليّة بخطّ المؤلّفة (بالإسبانيّة)، وهي التحرير الأوّل للنصّ. مترجم عن الإسبانيّة."
+      "ar": "تمثيليّة تقويّة للمبتدئات، مع تعديلات <bdi>María de las Virtudes Maggi, SSVM</bdi> (النسخة المطبوعة على الآلة الكاتبة، 2020). في الملحق صورة طبق الأصل للمخطوطة الأصليّة بخطّ المؤلّفة (بالإسبانيّة)، وهي التحرير الأوّل للنصّ. مترجم عن الإسبانيّة.",
+      "pt": "Recreação piedosa para noviças, com arranjos de María de las Virtudes Maggi, SSVM (versão datilografada, 2020). Em apêndice reproduz-se o fac-símile do manuscrito autógrafo (em espanhol), primeira redação do texto. Tradução do espanhol."
      },
      "leaves": {
       "es": {
