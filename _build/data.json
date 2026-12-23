@@ -431,7 +431,8 @@
       "fr": "l-ecclesialite-de-la-vie-consacree",
       "en": "the-ecclesiality-of-consecrated-life",
       "de": "die-kirchlichkeit-des-geweihten-lebens",
-      "uk": "tserkovnist-bohoposviachenoho-zhyttia"
+      "uk": "tserkovnist-bohoposviachenoho-zhyttia",
+      "ar": "kanasiyyat-al-hayat-al-mukarrasa"
      },
      "title": {
       "it": "L’ecclesialità della vita consacrata",
@@ -439,7 +440,8 @@
       "fr": "L’ecclésialité de la vie consacrée",
       "en": "The Ecclesiality of Consecrated Life",
       "de": "Die Kirchlichkeit des geweihten Lebens",
-      "uk": "Церковність богопосвяченого життя"
+      "uk": "Церковність богопосвяченого життя",
+      "ar": "كنسيّة الحياة المكرّسة"
      },
      "subtitle": {
       "it": "Con particolare riferimento alla problematica del can. 207 del CIC 1983",
@@ -447,7 +449,8 @@
       "fr": "Avec une référence particulière à la problématique du can. 207 du CIC 1983",
       "en": "With Particular Reference to the Problem of Can. 207 of the 1983 CIC",
       "de": "Unter besonderer Berücksichtigung der Problematik von can. 207 CIC 1983",
-      "uk": "З особливим посиланням на проблематику кан. 207 CIC 1983"
+      "uk": "З особливим посиланням на проблематику кан. 207 CIC 1983",
+      "ar": "مع إشارة خاصّة إلى إشكاليّة القانون 207 من مجموعة الحقّ القانونيّ لسنة 1983"
      },
      "preface": {
       "it": "Prefazione di don Andrea D’Auria",
@@ -455,7 +458,8 @@
       "fr": "Préface de don Andrea D’Auria",
       "en": "Preface by don Andrea D’Auria",
       "de": "Vorwort von Don Andrea D’Auria",
-      "uk": "Передмова дона Андреа Д’Аурія"
+      "uk": "Передмова дона Андреа Д’Аурія",
+      "ar": "تقديم الأب أندريا داوريا"
      },
      "pdf": {
       "it": "opuscula/pdf/L-ecclesialita-della-vita-consacrata-IT.pdf",
@@ -463,7 +467,8 @@
       "fr": "opuscula/pdf/L-ecclesialite-de-la-vie-consacree-FR.pdf",
       "en": "opuscula/pdf/The-Ecclesiality-of-Consecrated-Life-EN.pdf",
       "de": "opuscula/pdf/Die-Kirchlichkeit-des-geweihten-Lebens-DE.pdf",
-      "uk": "opuscula/pdf/Tserkovnist-bohoposviachenoho-zhyttia-UK.pdf"
+      "uk": "opuscula/pdf/Tserkovnist-bohoposviachenoho-zhyttia-UK.pdf",
+      "ar": "opuscula/pdf/Kanasiyyat-al-hayat-al-mukarrasa-AR.pdf"
      },
      "pages": {
       "it": 336,
@@ -471,7 +476,8 @@
       "fr": 344,
       "en": 338,
       "de": 368,
-      "uk": 330
+      "uk": 330,
+      "ar": "264"
      },
      "cover": {
       "it": "opuscula/img/ii-it.jpg",
@@ -479,7 +485,8 @@
       "fr": "opuscula/img/ii-fr.jpg",
       "en": "opuscula/img/ii-en.jpg",
       "de": "opuscula/img/ii-de.jpg",
-      "uk": "opuscula/img/ii-uk.jpg"
+      "uk": "opuscula/img/ii-uk.jpg",
+      "ar": "opuscula/img/ii-ar.jpg"
      },
      "toc": {
       "it": [
@@ -661,6 +668,36 @@
         "",
         "Бібліографія"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "تقديم"
+       ],
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "I",
+        "مسألة الكنسيّة في <i><bdi>iter</bdi></i> تكوين مجموعة 1983"
+       ],
+       [
+        "II",
+        "كنسيّة ”حالة الحياة المكرّسة“ في <i><bdi>Codex Iuris Canonici</bdi></i> لسنة 1983: ”التباينات“ في قوانين المجموعة"
+       ],
+       [
+        "III",
+        "في كنسيّة الحياة المكرّسة: اقتراح لإعادة ترتيب المجموعة اللاتينيّة"
+       ],
+       [
+        "",
+        "الخاتمة"
+       ],
+       [
+        "",
+        "المراجع"
+       ]
       ]
      },
      "excerpt": {
@@ -669,7 +706,8 @@
       "fr": "La présente étude a pour objet l’ecclésialité de la vie consacrée dans le débat postconciliaire, avec une référence particulière au Code de droit canonique de 1983. Lorsque nous parlons d’“ecclésialité de la vie consacrée”, nous voulons parler de la place que la vie consacrée occupe – et du rôle qu’elle joue – dans la constitution de l’Église. Cela concerne évidemment – de manière conjointe et inséparable – la théologie et l’ecclésiologie, qui sont à leur tour le fondement du droit canonique.",
       "en": "The object of this study is the ecclesiality of consecrated life in the post-conciliar debate, with special reference to the Code of Canon Law of 1983. When we speak of the “ecclesiality of consecrated life” we mean the place that consecrated life occupies – and the role it plays – in the constitution of the Church. Evidently, this concerns – jointly and inseparably – theology and ecclesiology, which in turn are the foundation of canon law.",
       "de": "Gegenstand der vorliegenden Studie ist die Kirchlichkeit des geweihten Lebens in der nachkonziliaren Debatte, mit besonderem Bezug auf den Kodex des kanonischen Rechtes von 1983. Wenn wir von der „Kirchlichkeit des geweihten Lebens“ sprechen, meinen wir den Platz, den das geweihte Leben in der Verfassung der Kirche einnimmt, und die Rolle, die es darin spielt. Offensichtlich betrifft dies – in verbundener und untrennbarer Weise – die Theologie und die Ekklesiologie, die ihrerseits Grundlage des kanonischen Rechtes sind.",
-      "uk": "Предметом цього дослідження є церковність богопосвяченого життя в післясоборовій дискусії з особливим урахуванням Кодексу канонічного права 1983 року. Говорячи про «церковність богопосвяченого життя», ми маємо на увазі місце, яке богопосвячене життя посідає, — і роль, яку воно відіграє, — в устрої Церкви. Очевидно, це стосується — спільно й нероздільно — богослов’я та еклезіології, які, своєю чергою, є основою канонічного права."
+      "uk": "Предметом цього дослідження є церковність богопосвяченого життя в післясоборовій дискусії з особливим урахуванням Кодексу канонічного права 1983 року. Говорячи про «церковність богопосвяченого життя», ми маємо на увазі місце, яке богопосвячене життя посідає, — і роль, яку воно відіграє, — в устрої Церкви. Очевидно, це стосується — спільно й нероздільно — богослов’я та еклезіології, які, своєю чергою, є основою канонічного права.",
+      "ar": "موضوع هذه الدراسة كنسيّة الحياة المكرّسة في النقاش الذي تلا المجمع، مع إشارة خاصّة إلى مجموعة الحقّ القانونيّ لسنة 1983. وحين نتكلّم على ”كنسيّة الحياة المكرّسة“ نقصد المكان الذي تحتلّه الحياة المكرّسة – والدور الذي تؤدّيه – في بنية الكنيسة. وبديهيّ أنّ ذلك يخصّ – على نحو متلازم لا ينفصل – اللاهوت وعلم الكنيسة، وهما بدورهما أساس الحقّ القانونيّ."
      },
      "about": {
       "it": [
@@ -741,6 +779,10 @@
       "uk": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/uk",
        "n": 328
+      },
+      "ar": {
+       "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/ar",
+       "n": 264
       }
      },
      "year": {
