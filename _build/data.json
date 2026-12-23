@@ -18254,7 +18254,8 @@
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
-      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
      },
      "orig": "es",
      "type": "directorios",
@@ -18264,7 +18265,8 @@
       "fr": "directoire-gouvernement",
       "en": "directory-government",
       "de": "direktorium-leitung",
-      "uk": "dyrektorii-upravlinnia"
+      "uk": "dyrektorii-upravlinnia",
+      "ar": "dalil-al-hukm"
      },
      "title": {
       "es": "Directorio de Gobierno",
@@ -18272,7 +18274,8 @@
       "fr": "Directoire de Gouvernement",
       "en": "Directory of Government",
       "de": "Direktorium der Leitung",
-      "uk": "Директорій управління"
+      "uk": "Директорій управління",
+      "ar": "دليل الحكم"
      },
      "subtitle": {
       "es": "",
@@ -18280,7 +18283,8 @@
       "fr": "",
       "en": "",
       "de": "",
-      "uk": ""
+      "uk": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Gobierno-ES.pdf",
@@ -18288,7 +18292,8 @@
       "fr": "documenta/pdf/Directoire-de-Gouvernement-FR.pdf",
       "en": "documenta/pdf/Directory-of-Government-EN.pdf",
       "de": "documenta/pdf/Direktorium-der-Leitung-DE.pdf",
-      "uk": "documenta/pdf/Dyrektorii-upravlinnia-UK.pdf"
+      "uk": "documenta/pdf/Dyrektorii-upravlinnia-UK.pdf",
+      "ar": "documenta/pdf/Dalil-al-hukm-AR.pdf"
      },
      "pages": {
       "es": 51,
@@ -18296,7 +18301,8 @@
       "fr": 51,
       "en": 50,
       "de": 53,
-      "uk": 51
+      "uk": 51,
+      "ar": 40
      },
      "cover": {
       "es": "documenta/img/directorio-gobierno-es.jpg",
@@ -18304,7 +18310,8 @@
       "fr": "documenta/img/directorio-gobierno-fr.jpg",
       "en": "documenta/img/directorio-gobierno-en.jpg",
       "de": "documenta/img/directorio-gobierno-de.jpg",
-      "uk": "documenta/img/directorio-gobierno-uk.jpg"
+      "uk": "documenta/img/directorio-gobierno-uk.jpg",
+      "ar": "documenta/img/directorio-gobierno-ar.jpg"
      },
      "toc": {
       "es": [
@@ -18574,6 +18581,48 @@
         "",
         "10. Генеральна координаційна рада"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "1. في المجامع العامّة"
+       ],
+       [
+        "",
+        "2. في المؤتمرات العامّة"
+       ],
+       [
+        "",
+        "3. في الحكم العامّ"
+       ],
+       [
+        "",
+        "4. في الحكم الإقليميّ"
+       ],
+       [
+        "",
+        "5. في الزيارات القانونيّة"
+       ],
+       [
+        "",
+        "6. في الجماعات المحلّيّة"
+       ],
+       [
+        "",
+        "7. الفرع التأمّليّ"
+       ],
+       [
+        "",
+        "8. الفرع الرجاليّ"
+       ],
+       [
+        "",
+        "9. الرهبنة الثالثة"
+       ],
+       [
+        "",
+        "10. الهيئة التنسيقيّة العامّة"
+       ]
       ]
      },
      "excerpt": {
@@ -18582,7 +18631,8 @@
       "fr": "L’exercice du gouvernement dans la vie religieuse est un office sacré, puisqu’il est ordonné principalement et éminemment à la sanctification des religieux qui composent une communauté. C’est au Supérieur religieux qu’il revient de manière particulière, par l’exercice de son gouvernement –avec la collaboration de ses sujets–, de garantir que la vie religieuse soit vécue selon le charisme et la modalité propre de l’Institut dans lequel les religieux ont donné leur vie dans le but sublime d’atteindre la perfection de la charité.",
       "en": "The exercise of government in religious life is a sacred office, since it is directed principally and eminently to the sanctification of the religious who make up a community. It belongs in a particular way to the religious Superior, through the exercise of his government –with the collaboration of his subjects–, to ensure that religious life is lived according to the charism and the proper character of the Institute in which the religious have given their lives with the sublime aim of reaching the perfection of charity.",
       "de": "Die Ausübung der Leitung im Ordensleben ist ein heiliges Amt, da sie hauptsächlich und vorzüglich auf die Heiligung der Ordensleute ausgerichtet ist, die eine Gemeinschaft bilden. Dem Ordensoberen kommt es in besonderer Weise zu, durch die Ausübung seiner Leitung –unter Mitwirkung seiner Untergebenen– zu gewährleisten, dass das Ordensleben gemäß dem Charisma und der eigenen Prägung des Instituts gelebt wird, in dem die Ordensleute ihr Leben hingegeben haben mit dem erhabenen Ziel, die Vollkommenheit der Liebe zu erreichen.",
-      "uk": "Здійснення управління в чернечому житті є священним урядом, бо воно спрямоване головно і насамперед на освячення ченців, які складають спільноту. Саме чернечому Настоятелеві особливо належить через здійснення свого управління – за співпраці своїх підлеглих – забезпечувати, щоб чернечим життям жили згідно з харизмою і власним способом Інституту, в якому ченці віддали своє життя з піднесеною метою досягти досконалості любові."
+      "uk": "Здійснення управління в чернечому житті є священним урядом, бо воно спрямоване головно і насамперед на освячення ченців, які складають спільноту. Саме чернечому Настоятелеві особливо належить через здійснення свого управління – за співпраці своїх підлеглих – забезпечувати, щоб чернечим життям жили згідно з харизмою і власним способом Інституту, в якому ченці віддали своє життя з піднесеною метою досягти досконалості любові.",
+      "ar": "ممارسة الحكم في الحياة الرهبانيّة وظيفة مقدّسة، لأنّها تتوجّه أوّلًا وبامتياز إلى تقديس الرهبان الذين يؤلّفون جماعة. وإلى الرئيس الرهبانيّ يعود على نحو خاصّ، بممارسة حكمه، وبمعاونة مرؤوسيه، أن يضمن أن تُعاش الحياة الرهبانيّة وفق موهبة الرهبنة وكيفيّتها الخاصّة، تلك الرهبنة التي بذل فيها الرهبان حياتهم للغاية السامية، غاية بلوغ كمال المحبّة."
      },
      "year": {
       "first": 2015,
