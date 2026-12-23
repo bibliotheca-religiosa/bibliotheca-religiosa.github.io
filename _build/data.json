@@ -32737,7 +32737,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -32748,7 +32749,8 @@
       "en": "conclusions-2nd-general-chapter",
       "de": "schlussfolgerungen-ii-generalkapitel",
       "uk": "vysnovky-ii-heneralnoi-kapituly",
-      "ar": "khulasat-al-majma-al-amm-al-thani"
+      "ar": "khulasat-al-majma-al-amm-al-thani",
+      "pt": "conclusoes-ii-capitulo-geral"
      },
      "title": {
       "es": "Conclusiones del II Capítulo General Ordinario",
@@ -32757,7 +32759,8 @@
       "en": "Conclusions of the 2nd Ordinary General Chapter",
       "de": "Schlussfolgerungen des II. Ordentlichen Generalkapitels",
       "uk": "Висновки II Звичайної Генеральної Капітули",
-      "ar": "خلاصات المجمع العامّ العاديّ الثاني"
+      "ar": "خلاصات المجمع العامّ العاديّ الثاني",
+      "pt": "Conclusões do II Capítulo Geral Ordinário"
      },
      "subtitle": {
       "es": "",
@@ -32766,7 +32769,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf",
@@ -32775,7 +32779,8 @@
       "en": "documenta/pdf/Conclusions-of-the-2nd-Ordinary-General-Chapter-EN.pdf",
       "de": "documenta/pdf/Schlussfolgerungen-des-II-Ordentlichen-Generalkapitels-DE.pdf",
       "uk": "documenta/pdf/Vysnovky-II-Zvychainoi-Heneralnoi-Kapituly-UK.pdf",
-      "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-thani-AR.pdf"
+      "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-thani-AR.pdf",
+      "pt": "documenta/pdf/Conclusoes-do-II-Capitulo-Geral-PT.pdf"
      },
      "pages": {
       "es": 41,
@@ -32784,7 +32789,8 @@
       "en": 40,
       "de": 43,
       "uk": 40,
-      "ar": 31
+      "ar": 31,
+      "pt": 40
      },
      "cover": {
       "es": "documenta/img/conclusiones-ii-cgo-es.jpg",
@@ -32793,7 +32799,8 @@
       "en": "documenta/img/conclusiones-ii-cgo-en.jpg",
       "de": "documenta/img/conclusiones-ii-cgo-de.jpg",
       "uk": "documenta/img/conclusiones-ii-cgo-uk.jpg",
-      "ar": "documenta/img/conclusiones-ii-cgo-ar.jpg"
+      "ar": "documenta/img/conclusiones-ii-cgo-ar.jpg",
+      "pt": "documenta/img/conclusiones-ii-cgo-pt.jpg"
      },
      "toc": {
       "es": [
@@ -33117,6 +33124,52 @@
         "",
         "ي. الاقتصاد"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Conclusões do II Capítulo Geral Ordinário"
+       ],
+       [
+        "",
+        "A. vida religiosa"
+       ],
+       [
+        "",
+        "B. constituições"
+       ],
+       [
+        "",
+        "C. formação"
+       ],
+       [
+        "",
+        "D. formação intelectual"
+       ],
+       [
+        "",
+        "E. liturgia"
+       ],
+       [
+        "",
+        "F. vida contemplativa"
+       ],
+       [
+        "",
+        "G. missão e apostolado"
+       ],
+       [
+        "",
+        "H. comunicações"
+       ],
+       [
+        "",
+        "I. governo"
+       ],
+       [
+        "",
+        "J. economia"
+       ]
       ]
      },
      "excerpt": {
@@ -33126,7 +33179,8 @@
       "en": "The end toward which religious life tends is union with God. The unceasing search for this union is, in a certain sense, our most proper “office.” Everything else is subordinate to it: the vows, community life, the life of prayer and penance, the apostolate, daily work, the functions of government. Everything must lead us to perfect union with God, to the perfection of charity.",
       "de": "Das Ziel, auf das das Ordensleben hinstrebt, ist die Vereinigung mit Gott. Das unablässige Suchen dieser Vereinigung ist in gewissem Sinn unser eigentlichstes „Amt“. Alles andere ist ihm untergeordnet: die Gelübde, das Gemeinschaftsleben, das Leben des Gebets und der Buße, das Apostolat, die tägliche Arbeit, die Aufgaben der Leitung. Alles muss uns zur vollkommenen Vereinigung mit Gott führen, zur Vollkommenheit der Liebe.",
       "uk": "Мета, до якої прямує чернече життя, – це єднання з Богом. Невпинне шукання цього єднання є, в певному сенсі, нашим найвласнішим «обов’язком». Усе інше підпорядковане цьому: обіти, спільнотне життя, життя молитви і покаяння, апостольство, щоденна праця, функції управління. Усе має вести нас до досконалого єднання з Богом, до досконалості любові.",
-      "ar": "الغاية التي تتّجه إليها الحياة الرهبانيّة هي الاتّحاد بالله. والسعي المتواصل إلى هذا الاتّحاد هو، بمعنى ما، «حرفتنا» الأخصّ. وكلّ ما عداه تابع له: النذور، والحياة الجماعيّة، وحياة الصلاة والتوبة، والرسالة، والعمل اليوميّ، ووظائف الحكم. كلّ شيء يجب أن يقودنا إلى الاتّحاد الكامل بالله، إلى كمال المحبّة."
+      "ar": "الغاية التي تتّجه إليها الحياة الرهبانيّة هي الاتّحاد بالله. والسعي المتواصل إلى هذا الاتّحاد هو، بمعنى ما، «حرفتنا» الأخصّ. وكلّ ما عداه تابع له: النذور، والحياة الجماعيّة، وحياة الصلاة والتوبة، والرسالة، والعمل اليوميّ، ووظائف الحكم. كلّ شيء يجب أن يقودنا إلى الاتّحاد الكامل بالله، إلى كمال المحبّة.",
+      "pt": "O fim para o qual tende a vida religiosa é a união com Deus. A busca incessante desta união é, em certo sentido, o nosso “ofício” mais próprio. Tudo o mais está subordinado a isso: os votos, a vida comunitária, a vida de oração e de penitência, o apostolado, o trabalho cotidiano, as funções de governo. Tudo deve levar-nos à perfeita união com Deus, à perfeição da caridade."
      },
      "year": {
       "first": 2004,
