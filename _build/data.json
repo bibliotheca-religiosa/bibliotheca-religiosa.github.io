@@ -7571,7 +7571,8 @@
       "en": "freedom-and-consecration",
       "de": "freiheit-und-weihe",
       "uk": "svoboda-i-posviata",
-      "ar": "al-hurriyya-wa-al-takris"
+      "ar": "al-hurriyya-wa-al-takris",
+      "pt": "liberdade-e-consagracao"
      },
      "title": {
       "es": "Libertad y consagración",
@@ -7580,7 +7581,8 @@
       "en": "Freedom and Consecration",
       "de": "Freiheit und Weihe",
       "uk": "Свобода і посвята",
-      "ar": "الحرّيّة والتكريس"
+      "ar": "الحرّيّة والتكريس",
+      "pt": "Liberdade e consagração"
      },
      "subtitle": {
       "es": "Raíces protestantes de la crisis de la vida religiosa",
@@ -7589,7 +7591,8 @@
       "en": "The Protestant Roots of the Crisis of Religious Life",
       "de": "Die protestantischen Wurzeln der Krise des Ordenslebens",
       "uk": "Протестантське коріння кризи чернечого життя",
-      "ar": "الجذور البروتستانتيّة لأزمة الحياة الرهبانيّة"
+      "ar": "الجذور البروتستانتيّة لأزمة الحياة الرهبانيّة",
+      "pt": "Raízes protestantes da crise da vida religiosa"
      },
      "pdf": {
       "es": "opuscula/pdf/Libertad-y-consagracion-ES.pdf",
@@ -7598,7 +7601,8 @@
       "en": "opuscula/pdf/Freedom-and-Consecration-EN.pdf",
       "de": "opuscula/pdf/Freiheit-und-Weihe-DE.pdf",
       "uk": "opuscula/pdf/Svoboda-i-posviata-UK.pdf",
-      "ar": "opuscula/pdf/Al-hurriyya-wa-al-takris-AR.pdf"
+      "ar": "opuscula/pdf/Al-hurriyya-wa-al-takris-AR.pdf",
+      "pt": "opuscula/pdf/Liberdade-e-consagracao-PT.pdf"
      },
      "pages": {
       "es": 106,
@@ -7607,7 +7611,8 @@
       "en": 110,
       "de": 119,
       "uk": 108,
-      "ar": "90"
+      "ar": "90",
+      "pt": 106
      },
      "cover": {
       "es": "opuscula/img/xii-es.jpg",
@@ -7616,7 +7621,8 @@
       "en": "opuscula/img/xii-en.jpg",
       "de": "opuscula/img/xii-de.jpg",
       "uk": "opuscula/img/xii-uk.jpg",
-      "ar": "opuscula/img/xii-ar.jpg"
+      "ar": "opuscula/img/xii-ar.jpg",
+      "pt": "opuscula/img/xii-pt.jpg"
      },
      "toc": {
       "es": [
@@ -9312,6 +9318,248 @@
         "",
         "فهرس الموادّ"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Siglas e abreviaturas"
+       ],
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "sub",
+        "Por que voltar a Lutero"
+       ],
+       [
+        "sub",
+        "A tese"
+       ],
+       [
+        "sub",
+        "Método e fontes"
+       ],
+       [
+        "sub",
+        "Plano do opúsculo"
+       ],
+       [
+        "",
+        "Capítulo 1. O frade que se voltou contra o seu estado"
+       ],
+       [
+        "sub",
+        "1.1. A vida religiosa no final do século XV"
+       ],
+       [
+        "sub",
+        "1.2. Frei Martinho: vocação e crise"
+       ],
+       [
+        "sub",
+        "1.3. Contra a Observância"
+       ],
+       [
+        "sub",
+        "1.4. Worms e Wartburg: o <i>Juízo sobre os votos</i>"
+       ],
+       [
+        "sub",
+        "1.5. O êxodo de 1522 e o matrimônio"
+       ],
+       [
+        "sub",
+        "1.6. Balanço: suprimir, não reformar"
+       ],
+       [
+        "",
+        "Capítulo 2. As raízes: sola fé, sola Escritura e Igreja invisível"
+       ],
+       [
+        "sub",
+        "2.1. Ockham: a liberdade de indiferença e o voluntarismo"
+       ],
+       [
+        "sub",
+        "2.2. Sola fé: justiça imputada e justiça infundida"
+       ],
+       [
+        "sub",
+        "2.3. A cruz: satisfação de Cristo e leitura penal"
+       ],
+       [
+        "sub",
+        "2.4. Sola Escritura: a autoridade passa ao intérprete"
+       ],
+       [
+        "sub",
+        "2.5. Uma Igreja sem mediação"
+       ],
+       [
+        "sub",
+        "2.6. O que fica para a vida religiosa"
+       ],
+       [
+        "",
+        "Capítulo 3. Os argumentos do <i>Juízo sobre os votos monásticos</i>"
+       ],
+       [
+        "sub",
+        "3.1. Ocasião do escrito e carta ao pai"
+       ],
+       [
+        "sub",
+        "3.2. Primeira parte: os votos contra a Palavra de Deus"
+       ],
+       [
+        "sub",
+        "3.3. Segunda parte: os votos contra a fé"
+       ],
+       [
+        "sub",
+        "3.4. Terceira parte: os votos contra a liberdade evangélica"
+       ],
+       [
+        "sub",
+        "3.5. Quarta parte: os votos contra os mandamentos de Deus"
+       ],
+       [
+        "sub",
+        "3.6. Quinta parte: a vida monástica contra a razão, e conclusão do escrito"
+       ],
+       [
+        "sub",
+        "3.7. Observações: o que Lutero concede e o que rejeita"
+       ],
+       [
+        "",
+        "Capítulo 4. Os votos diante da doutrina católica"
+       ],
+       [
+        "sub",
+        "4.1. A posição de Lutero: o alvo é o voto"
+       ],
+       [
+        "sub",
+        "4.2. Primeiro argumento: os votos contra a Palavra de Deus"
+       ],
+       [
+        "sub",
+        "4.3. Segundo argumento: os votos contra a fé"
+       ],
+       [
+        "sub",
+        "4.4. Terceiro argumento: os votos contra a liberdade evangélica"
+       ],
+       [
+        "sub",
+        "4.5. Quarto argumento: os votos contra os mandamentos e a caridade"
+       ],
+       [
+        "sub",
+        "4.6. Quinto argumento: a vida monástica contra a razão"
+       ],
+       [
+        "sub",
+        "4.7. O fundo eclesiológico e balanço do capítulo"
+       ],
+       [
+        "",
+        "Capítulo 5. A vida religiosa pertence à Igreja"
+       ],
+       [
+        "sub",
+        "5.1. A eclesiologia de Lutero e o lugar do voto"
+       ],
+       [
+        "sub",
+        "5.2. O estado religioso é estado na Igreja: Santo Tomás"
+       ],
+       [
+        "sub",
+        "5.3. A Igreja recebe os votos"
+       ],
+       [
+        "sub",
+        "5.4. A Igreja defende o estado religioso: de Guilherme de Saint-Amour a Pistoia"
+       ],
+       [
+        "sub",
+        "5.5. Um estado que não pode faltar na Igreja"
+       ],
+       [
+        "sub",
+        "5.6. Comunhão e mediação"
+       ],
+       [
+        "sub",
+        "5.7. Balanço do capítulo"
+       ],
+       [
+        "",
+        "Capítulo 6. De Lutero à crise pós-conciliar"
+       ],
+       [
+        "sub",
+        "6.1. A pergunta e o método"
+       ],
+       [
+        "sub",
+        "6.2. A repugnância aos intermediários: do protestantismo ao americanismo"
+       ],
+       [
+        "sub",
+        "6.3. A liberdade sem fundamento"
+       ],
+       [
+        "sub",
+        "6.4. O Concílio e a sua recepção"
+       ],
+       [
+        "sub",
+        "6.5. O Código de 1983 e o “appiattimento”"
+       ],
+       [
+        "sub",
+        "6.6. A recepção expressa de Lutero: <i>CONFER</i> 2017"
+       ],
+       [
+        "sub",
+        "6.7. A resposta do Magistério: obediência e liberdade"
+       ],
+       [
+        "sub",
+        "6.8. Balanço: o que se pode afirmar e o que não"
+       ],
+       [
+        "",
+        "Conclusão"
+       ],
+       [
+        "sub",
+        "O que se mostrou"
+       ],
+       [
+        "sub",
+        "Recuperar o estado religioso e a sua eclesialidade"
+       ],
+       [
+        "sub",
+        "Ler o Concílio em continuidade"
+       ],
+       [
+        "sub",
+        "Para a formação"
+       ],
+       [
+        "",
+        "Índice de autores"
+       ],
+       [
+        "",
+        "Índice de assuntos"
+       ]
       ]
      },
      "excerpt": {
@@ -9321,7 +9569,8 @@
       "en": "In November 1521, from Wartburg Castle, Martin Luther dedicated to his father a book entitled Judgment on Monastic Vows. In the letter that opens it he described himself with a formula that sums up the book: «now I am a monk and at the same time I am not; I am a new creature, not of the pope, but of Christ». The book maintained that monastic vows were contrary to the word of God, to faith, to Christian freedom, to the commandments and to reason, and concluded that they were to be «avoided and abolished altogether». In 1522 the Augustinians of Wittenberg left it to each one’s conscience to leave the friary, and they left in great numbers; in northern Germany, writes Sáenz, scarcely a single Benedictine monastery remained (ch. 1.5).",
       "de": "Im November 1521 widmete Martin Luther von der Wartburg aus seinem Vater ein Buch mit dem Titel Urteil über die Mönchsgelübde. In dem Brief, der ihm vorangeht, beschrieb er sich selbst mit einer Formel, die das Buch zusammenfasst: «jetzt bin ich Mönch und zugleich bin ich es nicht; ich bin eine neue Kreatur, nicht des Papstes, sondern Christi». Das Buch vertrat die These, die Mönchsgelübde stünden im Widerspruch zum Wort Gottes, zum Glauben, zur christlichen Freiheit, zu den Geboten und zur Vernunft, und folgerte, sie seien «zu meiden und ganz und gar abzuschaffen». 1522 stellten die Augustiner von Wittenberg es dem Gewissen jedes Einzelnen anheim, das Kloster zu verlassen, und sie verließen es in großer Zahl; in Norddeutschland, schreibt Sáenz, blieb kaum ein Benediktinerkloster übrig (Kap. 1.5).",
       "uk": "У листопаді 1521 року в замку Вартбург Мартін Лютер присвятив своєму батькові книжку під назвою Судження про чернечі обіти. У листі, що її відкриває, він описував себе формулою, яка підсумовує книжку: «тепер я чернець і водночас не чернець; я нове створіння, не папи, а Христа». Книжка стверджувала, що чернечі обіти суперечать Божому слову, вірі, християнській свободі, заповідям і розумові, і робила висновок, що їх слід «цілком уникати і скасувати». 1522 року августинці у Віттенберзі залишили на сумління кожного вихід з монастиря, і вийшло їх багато; на півночі Німеччини, пише Саенс, ледве залишився якийсь бенедиктинський монастир (розд. 1.5).",
-      "ar": "في تشرين الثاني/نوفمبر 1521، من قلعة فارتبورغ، أهدى مارتن لوثر إلى أبيه كتابًا عنوانه الحكم في النذور الرهبانيّة. وفي الرسالة التي تتصدّره وصف نفسه بعبارة تختصر الكتاب: «أنا الآن راهب ولست راهبًا في آنٍ معًا؛ أنا خليقة جديدة، لا للبابا بل للمسيح». وكان الكتاب يذهب إلى أنّ النذور الرهبانيّة مخالفة لكلمة الله وللإيمان وللحرّيّة المسيحيّة وللوصايا وللعقل، ويخلص إلى أنّه يجب «تجنّبها وإلغاؤها كلّيًّا». وفي 1522 ترك أغسطينيّو فيتنبرغ لضمير كلّ واحد أمر الخروج من الدير، فخرج عدد كبير منهم؛ وفي شمال ألمانيا، يكتب ساينس، لم يكد يبقى دير بندكتيّ واحد (الفصل 1.5)."
+      "ar": "في تشرين الثاني/نوفمبر 1521، من قلعة فارتبورغ، أهدى مارتن لوثر إلى أبيه كتابًا عنوانه الحكم في النذور الرهبانيّة. وفي الرسالة التي تتصدّره وصف نفسه بعبارة تختصر الكتاب: «أنا الآن راهب ولست راهبًا في آنٍ معًا؛ أنا خليقة جديدة، لا للبابا بل للمسيح». وكان الكتاب يذهب إلى أنّ النذور الرهبانيّة مخالفة لكلمة الله وللإيمان وللحرّيّة المسيحيّة وللوصايا وللعقل، ويخلص إلى أنّه يجب «تجنّبها وإلغاؤها كلّيًّا». وفي 1522 ترك أغسطينيّو فيتنبرغ لضمير كلّ واحد أمر الخروج من الدير، فخرج عدد كبير منهم؛ وفي شمال ألمانيا، يكتب ساينس، لم يكد يبقى دير بندكتيّ واحد (الفصل 1.5).",
+      "pt": "Em novembro de 1521, do castelo de Wartburg, Martinho Lutero dedicou ao pai um livro intitulado Juízo sobre os votos monásticos. Na carta que o encabeça descrevia-se a si mesmo com uma fórmula que resume o livro: «agora sou monge e ao mesmo tempo não o sou; sou uma nova criatura, não do papa, mas de Cristo». O livro sustentava que os votos monásticos eram contrários à palavra de Deus, à fé, à liberdade cristã, aos mandamentos e à razão, e concluía que deviam «ser evitados e suprimidos por completo». Em 1522 os agostinianos de Wittenberg deixaram à consciência de cada um sair do convento, e saíram em grande número; no norte da Alemanha, escreve Sáenz, mal restou algum mosteiro beneditino (cap. 1.5)."
      },
      "about": {
       "es": [
