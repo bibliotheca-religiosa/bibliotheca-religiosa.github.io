@@ -22794,7 +22794,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -22803,42 +22804,48 @@
       "it": "direttorio-vocazioni",
       "fr": "directoire-vocations",
       "en": "directory-vocations",
-      "de": "direktorium-berufungen"
+      "de": "direktorium-berufungen",
+      "uk": "dyrektorii-poklykan"
      },
      "title": {
       "es": "Directorio de Vocaciones",
       "it": "Direttorio delle Vocazioni",
       "fr": "Directoire des Vocations",
       "en": "Directory of Vocations",
-      "de": "Direktorium der Berufungen"
+      "de": "Direktorium der Berufungen",
+      "uk": "Директорій покликань"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Vocazioni-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Vocations-FR.pdf",
       "en": "documenta/pdf/Directory-of-Vocations-EN.pdf",
-      "de": "documenta/pdf/Direktorium-der-Berufungen-DE.pdf"
+      "de": "documenta/pdf/Direktorium-der-Berufungen-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-poklykan-UK.pdf"
      },
      "pages": {
       "es": 49,
       "it": 48,
       "fr": 50,
       "en": 48,
-      "de": 52
+      "de": 52,
+      "uk": 49
      },
      "cover": {
       "es": "documenta/img/directorio-vocaciones-es.jpg",
       "it": "documenta/img/directorio-vocaciones-it.jpg",
       "fr": "documenta/img/directorio-vocaciones-fr.jpg",
       "en": "documenta/img/directorio-vocaciones-en.jpg",
-      "de": "documenta/img/directorio-vocaciones-de.jpg"
+      "de": "documenta/img/directorio-vocaciones-de.jpg",
+      "uk": "documenta/img/directorio-vocaciones-uk.jpg"
      },
      "toc": {
       "es": [
@@ -23050,6 +23057,48 @@
         "",
         "Schluss"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Покликані"
+       ],
+       [
+        "",
+        "2. Поклик сам по собі"
+       ],
+       [
+        "",
+        "3. Як бог кличе?"
+       ],
+       [
+        "",
+        "4. Хитрі заперечення"
+       ],
+       [
+        "",
+        "Обмани, що стосуються розуму"
+       ],
+       [
+        "",
+        "Обмани, що більше стосуються волі"
+       ],
+       [
+        "",
+        "Обмани, що більше стосуються чутливості"
+       ],
+       [
+        "",
+        "5. Витривалість у покликанні"
+       ],
+       [
+        "",
+        "Завершення"
+       ]
       ]
      },
      "excerpt": {
@@ -23057,7 +23106,8 @@
       "it": "L’abbondanza di vocazioni è qualcosa che ha caratterizzato la nostra Famiglia Religiosa nei primi anni di vita. Dobbiamo essere consapevoli che è un dono gratuito di Dio per i nostri Istituti e, per quanto ci è dato, dobbiamo chiederci le ragioni del beneplacito divino, per rispondere con fedeltà. Pensiamo che siano:",
       "fr": "L’abondance des vocations est une chose qui a caractérisé notre Famille religieuse dans ses premières années de vie. Nous devons être conscients que c’est un don gratuit de Dieu pour nos Instituts et, dans la mesure où cela nous est donné, nous devons nous demander les raisons du bon plaisir divin, pour y répondre avec fidélité. Nous pensons que ce sont :",
       "en": "The abundance of vocations is something that has characterized our Religious Family in its first years of life. We must be aware that it is a gratuitous gift of God for our Institutes and, as far as is given to us, we must ask ourselves the reasons for the divine good pleasure, in order to respond with fidelity. We think they are:",
-      "de": "Die Fülle an Berufungen ist etwas, das unsere Ordensfamilie in ihren ersten Lebensjahren gekennzeichnet hat. Wir müssen uns bewusst sein, dass sie ein ungeschuldetes Geschenk Gottes an unsere Institute ist, und wir müssen uns, soweit es uns gegeben ist, nach den Gründen des göttlichen Wohlgefallens fragen, um mit Treue zu antworten. Wir meinen, es sind:"
+      "de": "Die Fülle an Berufungen ist etwas, das unsere Ordensfamilie in ihren ersten Lebensjahren gekennzeichnet hat. Wir müssen uns bewusst sein, dass sie ein ungeschuldetes Geschenk Gottes an unsere Institute ist, und wir müssen uns, soweit es uns gegeben ist, nach den Gründen des göttlichen Wohlgefallens fragen, um mit Treue zu antworten. Wir meinen, es sind:",
+      "uk": "Рясність покликань — це те, що характеризувало нашу Чернечу родину в перші роки її життя. Маємо усвідомлювати, що це безкоштовний дар Бога нашим Інститутам, і, наскільки нам дано, маємо питати себе про причини Божого вподобання, щоб відповідати вірно. Вважаємо, що це:"
      },
      "year": {
       "first": 2016,
