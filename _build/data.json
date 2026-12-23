@@ -19497,7 +19497,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -19506,42 +19507,48 @@
       "it": "direttorio-opere-misericordia",
       "fr": "directoire-oeuvres-misericorde",
       "en": "directory-works-mercy",
-      "de": "direktorium-werke-barmherzigkeit"
+      "de": "direktorium-werke-barmherzigkeit",
+      "uk": "dyrektorii-dil-myloserdia"
      },
      "title": {
       "es": "Directorio de Obras de misericordia",
       "it": "Direttorio delle Opere di misericordia",
       "fr": "Directoire des Œuvres de miséricorde",
       "en": "Directory of Works of Mercy",
-      "de": "Direktorium der Werke der Barmherzigkeit"
+      "de": "Direktorium der Werke der Barmherzigkeit",
+      "uk": "Директорій діл милосердя"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf",
       "it": "documenta/pdf/Direttorio-delle-Opere-di-misericordia-IT.pdf",
       "fr": "documenta/pdf/Directoire-des-Oeuvres-de-misericorde-FR.pdf",
       "en": "documenta/pdf/Directory-of-Works-of-Mercy-EN.pdf",
-      "de": "documenta/pdf/Direktorium-der-Werke-der-Barmherzigkeit-DE.pdf"
+      "de": "documenta/pdf/Direktorium-der-Werke-der-Barmherzigkeit-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-dil-myloserdia-UK.pdf"
      },
      "pages": {
       "es": 145,
       "it": 141,
       "fr": 148,
       "en": 141,
-      "de": 153
+      "de": 153,
+      "uk": 140
      },
      "cover": {
       "es": "documenta/img/directorio-obras-misericordia-es.jpg",
       "it": "documenta/img/directorio-obras-misericordia-it.jpg",
       "fr": "documenta/img/directorio-obras-misericordia-fr.jpg",
       "en": "documenta/img/directorio-obras-misericordia-en.jpg",
-      "de": "documenta/img/directorio-obras-misericordia-de.jpg"
+      "de": "documenta/img/directorio-obras-misericordia-de.jpg",
+      "uk": "documenta/img/directorio-obras-misericordia-uk.jpg"
      },
      "toc": {
       "es": [
@@ -19921,6 +19928,80 @@
         "",
         "5. Verwaltung und finanzen"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Вчення про милосердя"
+       ],
+       [
+        "",
+        "2. Діла милосердя в служебниць господа і діви марії з матару"
+       ],
+       [
+        "",
+        "3. Елементи про «місто любові»"
+       ],
+       [
+        "",
+        "Додаток 1"
+       ],
+       [
+        "",
+        "Додаток 2 церква, яка не є данницею, — Це та, що служить христові"
+       ],
+       [
+        "",
+        "Додаток"
+       ],
+       [
+        "",
+        "Праця з літніми людьми: здійснення"
+       ],
+       [
+        "",
+        "Праця в лікарнях"
+       ],
+       [
+        "",
+        "Праця в домах для покинутих дітей"
+       ],
+       [
+        "",
+        "Праця в домах для дітей і молоді з інвалідністю"
+       ],
+       [
+        "",
+        "Праця в дитячих яслах"
+       ],
+       [
+        "",
+        "Елементи, спільні для діл милосердя"
+       ],
+       [
+        "",
+        "1. Спільнота черниць"
+       ],
+       [
+        "",
+        "2. Соціальне волонтерство"
+       ],
+       [
+        "",
+        "3. Праця з персоналом-мирянами"
+       ],
+       [
+        "",
+        "4. Правовий аспект"
+       ],
+       [
+        "",
+        "5. Управління майном і фінанси"
+       ]
       ]
      },
      "excerpt": {
@@ -19928,7 +20009,8 @@
       "it": "Dio è amore (1Gv 4,16) e ama tutto ciò che esiste, poiché Dio crea tutte le cose per sua volontà, cioè tutto ciò che ha l’essere è voluto da Dio; e siccome amare non è altro che volere il bene a qualcuno, è evidente che tutte le cose esistono perché Dio le ama.",
       "fr": "Dieu est amour (1 Jn 4, 16) et il aime tout ce qui existe, car Dieu crée toutes choses par sa volonté, c’est-à-dire que tout ce qui a l’être est voulu par Dieu ; et comme aimer n’est rien d’autre que vouloir du bien à quelqu’un, il est évident que toutes choses existent parce que Dieu les aime.",
       "en": "God is love (1 Jn 4:16) and He loves all that exists, since God creates all things by His will; that is, everything that has being is willed by God. And since to love is nothing other than to will the good of someone, it is evident that all things exist because God loves them.",
-      "de": "Gott ist die Liebe (1 Joh 4,16), und er liebt alles, was existiert, denn Gott erschafft alle Dinge durch seinen Willen; das heißt, alles, was Sein hat, ist von Gott gewollt. Und da lieben nichts anderes ist, als jemandem das Gute zu wollen, ist offenkundig, dass alle Dinge existieren, weil Gott sie liebt."
+      "de": "Gott ist die Liebe (1 Joh 4,16), und er liebt alles, was existiert, denn Gott erschafft alle Dinge durch seinen Willen; das heißt, alles, was Sein hat, ist von Gott gewollt. Und da lieben nichts anderes ist, als jemandem das Gute zu wollen, ist offenkundig, dass alle Dinge existieren, weil Gott sie liebt.",
+      "uk": "Бог є любов (1 Ів 4,16), і Він любить усе, що існує, бо Бог творить усі речі своєю волею; тобто все, що має буття, Бог хоче. А оскільки любити — не що інше, як бажати комусь добра, очевидно, що всі речі існують, бо Бог їх любить."
      },
      "year": {
       "first": 2016,
