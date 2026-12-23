@@ -25129,7 +25129,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -25140,7 +25141,8 @@
       "en": "directory-eastern-branch",
       "de": "direktorium-oestlicher-zweig",
       "uk": "dyrektorii-skhidnoi-hilky",
-      "ar": "dalil-al-far-al-sharqi"
+      "ar": "dalil-al-far-al-sharqi",
+      "pt": "diretorio-ramo-oriental"
      },
      "title": {
       "es": "Directorio de la Rama oriental",
@@ -25149,7 +25151,8 @@
       "en": "Directory of the Eastern Branch",
       "de": "Direktorium des östlichen Zweiges",
       "uk": "Директорій Східної гілки",
-      "ar": "دليل الفرع الشرقيّ"
+      "ar": "دليل الفرع الشرقيّ",
+      "pt": "Diretório do Ramo Oriental"
      },
      "subtitle": {
       "es": "",
@@ -25158,7 +25161,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-la-Rama-oriental-ES.pdf",
@@ -25167,7 +25171,8 @@
       "en": "documenta/pdf/Directory-of-the-Eastern-Branch-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-oestlichen-Zweiges-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-skhidnoi-hilky-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-far-al-sharqi-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-far-al-sharqi-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-do-Ramo-Oriental-PT.pdf"
      },
      "pages": {
       "es": 84,
@@ -25176,7 +25181,8 @@
       "en": 85,
       "de": 89,
       "uk": 83,
-      "ar": 68
+      "ar": 68,
+      "pt": 83
      },
      "cover": {
       "es": "documenta/img/directorio-rama-oriental-es.jpg",
@@ -25185,7 +25191,8 @@
       "en": "documenta/img/directorio-rama-oriental-en.jpg",
       "de": "documenta/img/directorio-rama-oriental-de.jpg",
       "uk": "documenta/img/directorio-rama-oriental-uk.jpg",
-      "ar": "documenta/img/directorio-rama-oriental-ar.jpg"
+      "ar": "documenta/img/directorio-rama-oriental-ar.jpg",
+      "pt": "documenta/img/directorio-rama-oriental-pt.jpg"
      },
      "toc": {
       "es": [
@@ -27065,6 +27072,276 @@
         "",
         "العلاقة بالإكسرخوسيّين"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Nota"
+       ],
+       [
+        "",
+        "Organização das igrejas católicas orientais"
+       ],
+       [
+        "",
+        "Igrejas Patriarcais"
+       ],
+       [
+        "",
+        "Igrejas arquiepiscopais maiores"
+       ],
+       [
+        "",
+        "Igrejas metropolitanas sui iuris"
+       ],
+       [
+        "",
+        "Outras igrejas orientais sui iuris"
+       ],
+       [
+        "",
+        "Igrejas com hierarquia própria"
+       ],
+       [
+        "",
+        "Igrejas sem hierarquia própria"
+       ],
+       [
+        "",
+        "Resenha histórica de algumas uniões com o Romano Pontífice"
+       ],
+       [
+        "",
+        "Concílio de lião"
+       ],
+       [
+        "",
+        "Concílio de florença"
+       ],
+       [
+        "",
+        "União de brest"
+       ],
+       [
+        "",
+        "União de uzhorod"
+       ],
+       [
+        "",
+        "A união da igreja copta"
+       ],
+       [
+        "",
+        "Liturgia, ritos e Igrejas"
+       ],
+       [
+        "",
+        "Origem dos ritos"
+       ],
+       [
+        "",
+        "Origem das Igrejas"
+       ],
+       [
+        "",
+        "Diferentes ritos e Igrejas católicas orientais"
+       ],
+       [
+        "",
+        "Ritos de Antioquia"
+       ],
+       [
+        "",
+        "Rito sírio ocidental"
+       ],
+       [
+        "",
+        "Rito sírio oriental"
+       ],
+       [
+        "",
+        "Ritos bizantinos"
+       ],
+       [
+        "",
+        "Rito armênio"
+       ],
+       [
+        "",
+        "Rito bizantino"
+       ],
+       [
+        "",
+        "Ritos alexandrinos"
+       ],
+       [
+        "",
+        "Liturgia copta"
+       ],
+       [
+        "",
+        "Liturgia bizantina"
+       ],
+       [
+        "",
+        "Colossal evangelização dos Santos Cirilo e Metódio"
+       ],
+       [
+        "",
+        "Liturgia maronita"
+       ],
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Princípios teológicos"
+       ],
+       [
+        "",
+        "2. Disciplina canônica e culto litúrgico"
+       ],
+       [
+        "",
+        "Adscrições"
+       ],
+       [
+        "",
+        "Observância dos ritos"
+       ],
+       [
+        "",
+        "Conservação e estima do próprio rito"
+       ],
+       [
+        "",
+        "Condição jurídica"
+       ],
+       [
+        "",
+        "Ereção-supressão"
+       ],
+       [
+        "",
+        "Superiores maiores e hierarcas do lugar"
+       ],
+       [
+        "",
+        "Casas de vida contemplativa"
+       ],
+       [
+        "",
+        "Das casas de formação"
+       ],
+       [
+        "",
+        "Aspirantados"
+       ],
+       [
+        "",
+        "Postulantado"
+       ],
+       [
+        "",
+        "Noviciados"
+       ],
+       [
+        "",
+        "Estudantado"
+       ],
+       [
+        "",
+        "Importância do estudo de Santo Tomás para a formação segundo o Cardeal Slipyj"
+       ],
+       [
+        "",
+        "Formação permanente das religiosas da Igreja oriental"
+       ],
+       [
+        "",
+        "Profissão religiosa"
+       ],
+       [
+        "",
+        "Votos públicos"
+       ],
+       [
+        "",
+        "Profissão temporária"
+       ],
+       [
+        "",
+        "Profissão perpétua"
+       ],
+       [
+        "",
+        "Clausura"
+       ],
+       [
+        "",
+        "Hábito religioso"
+       ],
+       [
+        "",
+        "Transferência"
+       ],
+       [
+        "",
+        "Exclaustração e saída"
+       ],
+       [
+        "",
+        "Demissão do instituto"
+       ],
+       [
+        "",
+        "3. Aspectos pastorais e disciplina sacramental"
+       ],
+       [
+        "",
+        "Contratos"
+       ],
+       [
+        "",
+        "Carisma próprio"
+       ],
+       [
+        "",
+        "Seleção de ministérios"
+       ],
+       [
+        "",
+        "Dos batizados acatólicos que chegam à plena comunhão com a igreja católica"
+       ],
+       [
+        "",
+        "As grandes migrações: fiéis orientais confiados ao cuidado pastoral de párocos latinos"
+       ],
+       [
+        "",
+        "Apostolados com fiéis latinos em territórios orientais"
+       ],
+       [
+        "",
+        "Apostolados com fiéis orientais em territórios latinos"
+       ],
+       [
+        "",
+        "Relação com os patriarcas e arcebispos maiores"
+       ],
+       [
+        "",
+        "Relação com os metropolitas sui iuris"
+       ],
+       [
+        "",
+        "Relação com os bispos eparquiais"
+       ],
+       [
+        "",
+        "Relação com os exarcas"
+       ]
       ]
      },
      "excerpt": {
@@ -27074,7 +27351,8 @@
       "en": "This Directory contains a long preamble that is not properly part of the normative text, but which is important for understanding the Eastern world.",
       "de": "Dieses Direktorium enthält eine lange Präambel, die nicht im eigentlichen Sinn zum normativen Teil gehört, die aber wichtig ist, um die östliche Welt zu verstehen.",
       "uk": "Цей Директорій містить довгу преамбулу, яка власне не належить до нормативної частини, але важлива, щоб зрозуміти східний світ.",
-      "ar": "يتألّف هذا الدليل من تمهيد طويل لا يدخل بالمعنى الدقيق في الأحكام، لكنّه مهمّ لفهم العالم الشرقيّ."
+      "ar": "يتألّف هذا الدليل من تمهيد طويل لا يدخل بالمعنى الدقيق في الأحكام، لكنّه مهمّ لفهم العالم الشرقيّ.",
+      "pt": "Este Diretório consta de um longo preâmbulo que não faz parte propriamente da normativa, mas que é importante para entender o mundo oriental."
      },
      "year": {
       "first": 2016,
