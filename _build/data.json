@@ -19272,7 +19272,8 @@
       "it": "Istituto Serve del Signore e della Vergine di Matará",
       "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
-      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará"
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару"
      },
      "orig": "es",
      "type": "directorios",
@@ -19281,42 +19282,48 @@
       "it": "direttorio-oratorio",
       "fr": "directoire-oratoire",
       "en": "directory-oratory",
-      "de": "direktorium-oratorium"
+      "de": "direktorium-oratorium",
+      "uk": "dyrektorii-oratoriiu"
      },
      "title": {
       "es": "Directorio de Oratorio",
       "it": "Direttorio dell’Oratorio",
       "fr": "Directoire de l’Oratoire",
       "en": "Directory of the Oratory",
-      "de": "Direktorium des Oratoriums"
+      "de": "Direktorium des Oratoriums",
+      "uk": "Директорій Ораторію"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "uk": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Oratorio-ES.pdf",
       "it": "documenta/pdf/Direttorio-dell-Oratorio-IT.pdf",
       "fr": "documenta/pdf/Directoire-de-l-Oratoire-FR.pdf",
       "en": "documenta/pdf/Directory-of-the-Oratory-EN.pdf",
-      "de": "documenta/pdf/Direktorium-des-Oratoriums-DE.pdf"
+      "de": "documenta/pdf/Direktorium-des-Oratoriums-DE.pdf",
+      "uk": "documenta/pdf/Dyrektorii-oratoriiu-UK.pdf"
      },
      "pages": {
       "es": 61,
       "it": 60,
       "fr": 61,
       "en": 60,
-      "de": 65
+      "de": 65,
+      "uk": 60
      },
      "cover": {
       "es": "documenta/img/directorio-oratorio-es.jpg",
       "it": "documenta/img/directorio-oratorio-it.jpg",
       "fr": "documenta/img/directorio-oratorio-fr.jpg",
       "en": "documenta/img/directorio-oratorio-en.jpg",
-      "de": "documenta/img/directorio-oratorio-de.jpg"
+      "de": "documenta/img/directorio-oratorio-de.jpg",
+      "uk": "documenta/img/directorio-oratorio-uk.jpg"
      },
      "toc": {
       "es": [
@@ -19608,6 +19615,64 @@
         "",
         "Empfohlene literatur für die, die das apostolat der oratorien ausüben"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "Ораторій"
+       ],
+       [
+        "",
+        "1. Природа"
+       ],
+       [
+        "",
+        "2. Значення"
+       ],
+       [
+        "",
+        "3. Цілі ораторію"
+       ],
+       [
+        "",
+        "4. Середовище ораторію"
+       ],
+       [
+        "",
+        "Основа: вічні цінності"
+       ],
+       [
+        "",
+        "Педагогіка останніх речей"
+       ],
+       [
+        "",
+        "5. Гра в системі дона боско"
+       ],
+       [
+        "",
+        "6. Якості тих, хто працює в ораторії"
+       ],
+       [
+        "",
+        "Ораторіанський дух"
+       ],
+       [
+        "",
+        "1. Місця і часи"
+       ],
+       [
+        "",
+        "2. Застосування ораторіанського духу"
+       ],
+       [
+        "",
+        "Рекомендована література для тих, хто здійснює апостольство ораторіїв"
+       ]
       ]
      },
      "excerpt": {
@@ -19615,7 +19680,8 @@
       "it": "Affermano le nostre Costituzioni che “l’Oratorio resta molto attuale”; si intende, da quanto detto immediatamente prima, che si tratta dell’Oratorio “secondo lo spirito di san Filippo Neri e di san Giovanni Bosco”. Fu la prima istituzione educativa di quest’ultimo e quella di maggiore importanza apostolica.",
       "fr": "Nos Constitutions affirment que « l’Oratoire demeure très actuel » ; on comprend, d’après ce qui est dit immédiatement avant, qu’il s’agit de l’Oratoire « selon l’esprit de saint Philippe Néri et de saint Jean Bosco ». Ce fut la première institution éducative de ce dernier et celle de plus grande importance apostolique.",
       "en": "Our Constitutions state that “the Oratory remains very timely”; from what is said immediately before, it is understood that this refers to the Oratory “according to the spirit of St. Philip Neri and St. John Bosco”. It was the latter’s first educational institution and the one of greatest apostolic importance.",
-      "de": "Unsere Konstitutionen sagen, dass „das Oratorium sehr aktuell bleibt“; aus dem unmittelbar Vorhergehenden versteht man, dass es sich um das Oratorium „nach dem Geist des hl. Philipp Neri und des hl. Johannes Bosco“ handelt. Es war die erste Erziehungseinrichtung des Letzteren und die von größter apostolischer Bedeutung."
+      "de": "Unsere Konstitutionen sagen, dass „das Oratorium sehr aktuell bleibt“; aus dem unmittelbar Vorhergehenden versteht man, dass es sich um das Oratorium „nach dem Geist des hl. Philipp Neri und des hl. Johannes Bosco“ handelt. Es war die erste Erziehungseinrichtung des Letzteren und die von größter apostolischer Bedeutung.",
+      "uk": "Наші Конституції стверджують, що «Ораторій і далі дуже актуальний»; з того, що сказано безпосередньо перед тим, зрозуміло, що йдеться про Ораторій «за духом святого Філіпа Нері і святого Івана Боско». Це була перша виховна установа останнього і найважливіша з апостольського погляду."
      },
      "year": {
       "first": 2016,
