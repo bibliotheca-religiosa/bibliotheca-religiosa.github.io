@@ -19993,7 +19993,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -20004,7 +20005,8 @@
       "en": "directory-ecumenism",
       "de": "direktorium-oekumenismus",
       "uk": "dyrektorii-ekumenizmu",
-      "ar": "dalil-al-maskuniyya"
+      "ar": "dalil-al-maskuniyya",
+      "pt": "diretorio-ecumenismo"
      },
      "title": {
       "es": "Directorio de Ecumenismo",
@@ -20013,7 +20015,8 @@
       "en": "Directory of Ecumenism",
       "de": "Direktorium des Ökumenismus",
       "uk": "Директорій екуменізму",
-      "ar": "دليل المسكونيّة"
+      "ar": "دليل المسكونيّة",
+      "pt": "Diretório de Ecumenismo"
      },
      "subtitle": {
       "es": "",
@@ -20022,7 +20025,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Ecumenismo-ES.pdf",
@@ -20031,7 +20035,8 @@
       "en": "documenta/pdf/Directory-of-Ecumenism-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-Oekumenismus-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-ekumenizmu-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-maskuniyya-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-maskuniyya-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-de-Ecumenismo-PT.pdf"
      },
      "pages": {
       "es": 49,
@@ -20040,7 +20045,8 @@
       "en": 47,
       "de": 52,
       "uk": 47,
-      "ar": 38
+      "ar": 38,
+      "pt": 47
      },
      "cover": {
       "es": "documenta/img/directorio-ecumenismo-es.jpg",
@@ -20049,7 +20055,8 @@
       "en": "documenta/img/directorio-ecumenismo-en.jpg",
       "de": "documenta/img/directorio-ecumenismo-de.jpg",
       "uk": "documenta/img/directorio-ecumenismo-uk.jpg",
-      "ar": "documenta/img/directorio-ecumenismo-ar.jpg"
+      "ar": "documenta/img/directorio-ecumenismo-ar.jpg",
+      "pt": "documenta/img/directorio-ecumenismo-pt.jpg"
      },
      "toc": {
       "es": [
@@ -20189,6 +20196,24 @@
         "",
         "3. تصوّرات كاذبة عن المسكونيّة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Noção católica de ecumenismo"
+       ],
+       [
+        "",
+        "2. O exercício do ecumenismo"
+       ],
+       [
+        "",
+        "3. Falsas concepções sobre o ecumenismo"
+       ]
       ]
      },
      "excerpt": {
@@ -20198,7 +20223,8 @@
       "en": "The mystery of the Church is set within the mystery of the wisdom and goodness of God, who draws the whole human family, and indeed all of creation, to unity with Himself.",
       "de": "Das Geheimnis der Kirche steht im Geheimnis der Weisheit und Güte Gottes, der die ganze Menschheitsfamilie, ja die gesamte Schöpfung zur Einheit mit sich hinzieht.",
       "uk": "Таїнство Церкви розміщується в таїнстві мудрості і доброти Бога, який притягує всю людську родину і навіть усе створіння до єдності в Ньому.",
-      "ar": "سرّ الكنيسة يقع في سرّ حكمة الله وصلاحه، الذي يجتذب العائلة البشريّة كلّها، بل الخليقة بأسرها، إلى الوحدة نحوه، 1-4؛ Unitatis Redintegratio، 2.."
+      "ar": "سرّ الكنيسة يقع في سرّ حكمة الله وصلاحه، الذي يجتذب العائلة البشريّة كلّها، بل الخليقة بأسرها، إلى الوحدة نحوه، 1-4؛ Unitatis Redintegratio، 2..",
+      "pt": "O mistério da Igreja situa-se no mistério da sabedoria e da bondade de Deus, que atrai toda a família humana, e até a criação inteira, à unidade para Ele."
      },
      "year": {
       "first": 2015,
