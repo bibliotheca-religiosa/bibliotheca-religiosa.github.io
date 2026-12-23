@@ -28118,7 +28118,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -28129,7 +28130,8 @@
       "en": "regulations-administration",
       "de": "reglement-verwaltung",
       "uk": "rehlament-administruvannia",
-      "ar": "nizam-al-idara"
+      "ar": "nizam-al-idara",
+      "pt": "regulamento-administracao"
      },
      "title": {
       "es": "Reglamento de Administración",
@@ -28138,7 +28140,8 @@
       "en": "Regulations for Administration",
       "de": "Reglement für die Verwaltung",
       "uk": "Регламент адміністрування",
-      "ar": "نظام الإدارة"
+      "ar": "نظام الإدارة",
+      "pt": "Regulamento de Administração"
      },
      "subtitle": {
       "es": "",
@@ -28147,7 +28150,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Administracion-ES.pdf",
@@ -28156,7 +28160,8 @@
       "en": "documenta/pdf/Regulations-for-Administration-EN.pdf",
       "de": "documenta/pdf/Reglement-fuer-die-Verwaltung-DE.pdf",
       "uk": "documenta/pdf/Rehlament-administruvannia-UK.pdf",
-      "ar": "documenta/pdf/Nizam-al-idara-AR.pdf"
+      "ar": "documenta/pdf/Nizam-al-idara-AR.pdf",
+      "pt": "documenta/pdf/Regulamento-de-Administracao-PT.pdf"
      },
      "pages": {
       "es": 28,
@@ -28165,7 +28170,8 @@
       "en": 27,
       "de": 29,
       "uk": 28,
-      "ar": 23
+      "ar": 23,
+      "pt": 28
      },
      "cover": {
       "es": "documenta/img/reglamento-administracion-es.jpg",
@@ -28174,7 +28180,8 @@
       "en": "documenta/img/reglamento-administracion-en.jpg",
       "de": "documenta/img/reglamento-administracion-de.jpg",
       "uk": "documenta/img/reglamento-administracion-uk.jpg",
-      "ar": "documenta/img/reglamento-administracion-ar.jpg"
+      "ar": "documenta/img/reglamento-administracion-ar.jpg",
+      "pt": "documenta/img/reglamento-administracion-pt.jpg"
      },
      "toc": {
       "es": [
@@ -28470,6 +28477,48 @@
         "",
         "الملحق 2. بروتوكول للأبنية"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Modo de viver a pobreza"
+       ],
+       [
+        "",
+        "2. Administração dos bens"
+       ],
+       [
+        "",
+        "3. Os relatórios econômicos"
+       ],
+       [
+        "",
+        "4. Atos administrativos"
+       ],
+       [
+        "",
+        "5. Documentação"
+       ],
+       [
+        "",
+        "6. Dízimo"
+       ],
+       [
+        "",
+        "7. Benfeitores"
+       ],
+       [
+        "",
+        "Anexos: possíveis modelos de renúncia aos bens, testamento, cessão de administração e declaração"
+       ],
+       [
+        "",
+        "Anexo 2. protocolo para construções"
+       ]
       ]
      },
      "excerpt": {
@@ -28479,7 +28528,8 @@
       "en": "Number 68 of our Constitutions states that we aspire to live more intensely the fourth degree of poverty, that is, detaching ourselves from everything, not only from material goods but from all that is not God himself. Thus we wish to live perfect poverty, each one of us and all of us together as a Congregation. It is important to point out the way in which we actually live poverty. In former times abbeys and monasteries held large lands and properties and lived from their income. The mendicant orders revolutionized this aspect: abandoning such properties, they lived from the alms of the faithful. This way of life won the sympathy of Christians, gaining many souls for Christ and arousing great admiration. But, as always happens, it also aroused the envy of many others, so that these newborn orders were attacked above all in the way they lived poverty. One of the objections was that […]",
       "de": "In Nummer 68 unserer Konstitutionen heißt es, dass wir danach streben, den vierten Grad der Armut intensiver zu leben, das heißt, uns von allem loszulösen, nicht nur von den materiellen Gütern, sondern von allem, was nicht Gott selbst ist. So wollen wir die vollkommene Armut leben, jede Einzelne und alle zusammen als Kongregation. Es ist wichtig hervorzuheben, wie wir die Armut tatsächlich leben. Früher besaßen die Abteien und Klöster große Ländereien und Besitzungen, von deren Ertrag sie lebten. Die Bettelorden brachten in diesem Punkt eine Umwälzung: Sie gaben solche Besitzungen auf und lebten von den Almosen der Gläubigen. Diese Lebensweise weckte die Zuneigung der Christen, gewann viele Seelen für Christus und rief große Bewunderung hervor. Doch wie immer weckte sie auch den Neid vieler anderer, sodass diese neu entstehenden Orden vor allem wegen der Art, wie sie die Armut lebten, […]",
       "uk": "У пункті 68 наших Конституцій сказано, що ми прагнемо інтенсивніше жити четвертим ступенем убогості, тобто відрікаючись від усього, не лише від матеріальних благ, а й від усього, що не є самим Богом. Отже, ми хочемо жити досконалою убогістю, кожна і всі разом як Конгрегація. Важливо підкреслити, як ми фактично живемо убогістю. Колись абатства і монастирі мали у своєму володінні великі поля й маєтки, з доходу яких жили. Жебрущі ордени здійснили в цьому переворот і, покинувши ці маєтки, жили з милостині вірних. Такий спосіб життя збудив симпатію християн, здобуваючи для Христа багато душ і викликаючи велике захоплення. Але, як завжди буває, він збудив і заздрість багатьох інших, тож ці новонароджені ордени зазнавали нападів передусім через те, як вони жили убогістю. Одне із заперечень полягало в тому, що ті, хто нічого не має, мали б набагато більше турбот у пошуках щоденного прожитку, […]",
-      "ar": "يُقال في الرقم 68 من دساتيرنا إنّنا نتوق إلى أن نعيش بشدّة أكبر الدرجة الرابعة من الفقر، أي بالتجرّد من كلّ شيء، لا من الخيرات المادّيّة فقط بل من كلّ ما ليس الله نفسه. فنحن نريد أن نعيش الفقر الكامل، كلّ واحد منّا وجميعنا كجمعيّة. ومن المهمّ إبراز الطريقة التي نعيش بها الفقر فعلًا. قديمًا كانت للأديرة حقول وأملاك واسعة تعيش من ريعها. والرهبانيّات المتسوّلة أحدثت ثورة في هذا الجانب، فتخلّت عن هذه الأملاك وعاشت من صدقات المؤمنين. وأيقظ هذا النمط من الحياة مودّة المسيحيّين، فربح للمسيح نفوسًا كثيرة وأثار إعجابًا كبيرًا. لكنّه، كما يحصل دائمًا، أيقظ أيضًا حسد كثيرين آخرين، فهوجمت هذه الرهبانيّات الناشئة خصوصًا في طريقة عيشها الفقر. ومن الاعتراضات أنّ الذين لا يملكون شيئًا يكون لهم من الهموم في طلب القوت اليوميّ أكثر كثيرًا ممّا للذين أمّنوه بريع ملك ما، للدلالة على أنّ هذا الأخير يخالف ما في الإنجيل: «لا تهتمّوا لحياتكم بما تأكلون، ولا لجسدكم بما تلبسون» (لو 12: 22). ويجيب القدّيس توما عن […]"
+      "ar": "يُقال في الرقم 68 من دساتيرنا إنّنا نتوق إلى أن نعيش بشدّة أكبر الدرجة الرابعة من الفقر، أي بالتجرّد من كلّ شيء، لا من الخيرات المادّيّة فقط بل من كلّ ما ليس الله نفسه. فنحن نريد أن نعيش الفقر الكامل، كلّ واحد منّا وجميعنا كجمعيّة. ومن المهمّ إبراز الطريقة التي نعيش بها الفقر فعلًا. قديمًا كانت للأديرة حقول وأملاك واسعة تعيش من ريعها. والرهبانيّات المتسوّلة أحدثت ثورة في هذا الجانب، فتخلّت عن هذه الأملاك وعاشت من صدقات المؤمنين. وأيقظ هذا النمط من الحياة مودّة المسيحيّين، فربح للمسيح نفوسًا كثيرة وأثار إعجابًا كبيرًا. لكنّه، كما يحصل دائمًا، أيقظ أيضًا حسد كثيرين آخرين، فهوجمت هذه الرهبانيّات الناشئة خصوصًا في طريقة عيشها الفقر. ومن الاعتراضات أنّ الذين لا يملكون شيئًا يكون لهم من الهموم في طلب القوت اليوميّ أكثر كثيرًا ممّا للذين أمّنوه بريع ملك ما، للدلالة على أنّ هذا الأخير يخالف ما في الإنجيل: «لا تهتمّوا لحياتكم بما تأكلون، ولا لجسدكم بما تلبسون» (لو 12: 22). ويجيب القدّيس توما عن […]",
+      "pt": "No número 68 das nossas Constituições diz-se que aspiramos a viver mais intensamente o quarto grau de pobreza, isto é, desprendendo-nos de tudo, não só dos bens materiais, mas de tudo o que não seja o próprio Deus. De modo que queremos viver a perfeita pobreza, cada uma e todas como Congregação. É importante ressaltar o modo como, de fato, nós vivemos a pobreza. Antigamente as abadias e mosteiros tinham em seu poder grandes campos e propriedades de cuja renda viviam. As ordens mendicantes revolucionaram este aspecto e, abandonando estas propriedades, viviam da esmola dos fiéis. Tal gênero de vida despertou a simpatia dos cristãos, conquistando para Cristo muitas almas e suscitando grande admiração. Mas também, como sempre acontece, despertou a inveja de muitos outros, de modo que estas ordens que nasciam foram atacadas principalmente no modo como viviam a pobreza. Uma das objeções era […]"
      },
      "year": {
       "first": 2016,
@@ -31740,7 +31790,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "otros",
@@ -31751,7 +31802,8 @@
       "en": "colloquy-superior",
       "de": "gespraech-oberin",
       "uk": "rozmova-z-nastoiatelkoiu",
-      "ar": "al-muhadatha-maa-al-raisa"
+      "ar": "al-muhadatha-maa-al-raisa",
+      "pt": "coloquio-superiora"
      },
      "title": {
       "es": "El coloquio con la Superiora",
@@ -31760,7 +31812,8 @@
       "en": "The Colloquy with the Superior",
       "de": "Das Gespräch mit der Oberin",
       "uk": "Розмова з Настоятелькою",
-      "ar": "المحادثة مع الرئيسة"
+      "ar": "المحادثة مع الرئيسة",
+      "pt": "O colóquio com a Superiora"
      },
      "subtitle": {
       "es": "",
@@ -31769,7 +31822,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/El-coloquio-con-la-Superiora-ES.pdf",
@@ -31778,7 +31832,8 @@
       "en": "documenta/pdf/The-Colloquy-with-the-Superior-EN.pdf",
       "de": "documenta/pdf/Das-Gespraech-mit-der-Oberin-DE.pdf",
       "uk": "documenta/pdf/Rozmova-z-Nastoiatelkoiu-UK.pdf",
-      "ar": "documenta/pdf/Al-muhadatha-maa-al-raisa-AR.pdf"
+      "ar": "documenta/pdf/Al-muhadatha-maa-al-raisa-AR.pdf",
+      "pt": "documenta/pdf/O-coloquio-com-a-Superiora-PT.pdf"
      },
      "pages": {
       "es": 20,
@@ -31787,7 +31842,8 @@
       "en": 20,
       "de": 22,
       "uk": 20,
-      "ar": 17
+      "ar": 17,
+      "pt": 20
      },
      "cover": {
       "es": "documenta/img/coloquio-es.jpg",
@@ -31796,7 +31852,8 @@
       "en": "documenta/img/coloquio-en.jpg",
       "de": "documenta/img/coloquio-de.jpg",
       "uk": "documenta/img/coloquio-uk.jpg",
-      "ar": "documenta/img/coloquio-ar.jpg"
+      "ar": "documenta/img/coloquio-ar.jpg",
+      "pt": "documenta/img/coloquio-pt.jpg"
      },
      "toc": {
       "es": [
@@ -31980,6 +32037,32 @@
         "",
         "حدود المحادثة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "Natureza e importância"
+       ],
+       [
+        "",
+        "Requisitos fundamentais"
+       ],
+       [
+        "",
+        "Frequência"
+       ],
+       [
+        "",
+        "Matéria e modo do colóquio"
+       ],
+       [
+        "",
+        "Limites do colóquio"
+       ]
       ]
      },
      "excerpt": {
@@ -31989,7 +32072,8 @@
       "en": "The Constitutions of the Servants of the Lord and the Virgin of Matará establish in number 146 the practice of the dialogue or colloquy that the members of a community must regularly have with their Superior. The purpose of this writing is to explain what this practice consists of and to show its usefulness and limits, so that both the Superiors and the other sisters may make correct and beneficial use of it, obtaining the hoped-for fruits of holiness.",
       "de": "Die Konstitutionen der Dienerinnen des Herrn und der Jungfrau von Matará legen in Nummer 146 die Praxis des Dialogs oder Gesprächs fest, das die Mitglieder einer Gemeinschaft regelmäßig mit der eigenen Oberin führen müssen. Die vorliegende Schrift will erklären, worin diese Praxis besteht, und ihren Nutzen und ihre Grenzen aufzeigen, damit sowohl die Oberinnen als auch die anderen Schwestern sie richtig und segensreich gebrauchen und die erhofften Früchte der Heiligkeit erlangen.",
       "uk": "Конституції Сестер Служебниць Господа і Діви Марії з Матару встановлюють у пункті 146 практику діалогу, або розмови, яку члени спільноти мають регулярно провадити з власною Настоятелькою. Мета цього писання — пояснити, в чому полягає ця практика, і показати її користь і межі, щоб і настоятельки, і інші сестри могли користуватися нею правильно й корисно, здобуваючи очікувані плоди святості.",
-      "ar": "تقرّر دساتير خادمات الربّ وعذراء ماتارا في الرقم 146 ممارسة الحوار أو المحادثة التي يجب أن يُجريها أعضاء الجماعة بانتظام مع رئيستهم. وغرض هذه الكتابة شرح قوام هذه الممارسة وإظهار فائدتها وحدودها، حتّى تتمكّن الرئيسات وسائر الأخوات من استعمالها على نحو صحيح ونافع، فيجنين ثمار القداسة المرجوّة."
+      "ar": "تقرّر دساتير خادمات الربّ وعذراء ماتارا في الرقم 146 ممارسة الحوار أو المحادثة التي يجب أن يُجريها أعضاء الجماعة بانتظام مع رئيستهم. وغرض هذه الكتابة شرح قوام هذه الممارسة وإظهار فائدتها وحدودها، حتّى تتمكّن الرئيسات وسائر الأخوات من استعمالها على نحو صحيح ونافع، فيجنين ثمار القداسة المرجوّة.",
+      "pt": "As Constituições das Servidoras do Senhor e da Virgem de Matará estabelecem no número 146 a prática do diálogo ou colóquio que os membros de uma comunidade devem ter regularmente com a própria Superiora. O presente escrito tem por objeto explicar em que consiste esta prática e mostrar a sua utilidade e os seus limites, de modo que tanto as superioras como as demais irmãs possam servir-se dela de maneira correta e benéfica, obtendo os frutos de santidade esperados."
      },
      "year": {
       "first": 2016,
