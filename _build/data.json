@@ -15582,7 +15582,8 @@
       "en": "spiritual-families-in-the-church",
       "de": "die-geistlichen-familien-in-der-kirche",
       "uk": "dukhovni-rodyny-v-tserkvi",
-      "ar": "al-ailat-al-ruhiyya-fi-al-kanisa"
+      "ar": "al-ailat-al-ruhiyya-fi-al-kanisa",
+      "pt": "as-familias-espirituais-na-igreja"
      },
      "title": {
       "es": "Las familias espirituales en la Iglesia",
@@ -15591,7 +15592,8 @@
       "en": "Spiritual Families in the Church",
       "de": "Die geistlichen Familien in der Kirche",
       "uk": "Духовні родини в Церкві",
-      "ar": "العائلات الروحيّة في الكنيسة"
+      "ar": "العائلات الروحيّة في الكنيسة",
+      "pt": "As famílias espirituais na Igreja"
      },
      "subtitle": {
       "es": "Fundamento teológico y canónico. Estudio comparativo de trece legislaciones particulares y de sus relaciones familiares",
@@ -15600,7 +15602,8 @@
       "en": "Theological and canonical foundation. A comparative study of thirteen particular legislations and of their family relations",
       "de": "Theologische und kanonische Grundlegung. Vergleichende Studie von dreizehn Partikulargesetzgebungen und ihrer familiären Beziehungen",
       "uk": "Богословські й канонічні засади. Порівняльне дослідження тринадцяти партикулярних законодавств і їхніх родинних стосунків",
-      "ar": "الأساس اللاهوتيّ والقانونيّ. دراسة مقارنة لثلاثة عشر تشريعًا خاصًّا ولعلاقاتها العائليّة"
+      "ar": "الأساس اللاهوتيّ والقانونيّ. دراسة مقارنة لثلاثة عشر تشريعًا خاصًّا ولعلاقاتها العائليّة",
+      "pt": "Fundamento teológico e canônico. Estudo comparativo de treze legislações particulares e de suas relações familiares"
      },
      "pdf": {
       "es": "libri/pdf/Las-familias-espirituales-en-la-Iglesia-ES.pdf",
@@ -15609,7 +15612,8 @@
       "en": "libri/pdf/Spiritual-Families-in-the-Church-EN.pdf",
       "de": "libri/pdf/Die-geistlichen-Familien-in-der-Kirche-DE.pdf",
       "uk": "libri/pdf/Dukhovni-rodyny-v-Tserkvi-UK.pdf",
-      "ar": "libri/pdf/Al-ailat-al-ruhiyya-fi-al-kanisa-AR.pdf"
+      "ar": "libri/pdf/Al-ailat-al-ruhiyya-fi-al-kanisa-AR.pdf",
+      "pt": "libri/pdf/As-familias-espirituais-na-Igreja-PT.pdf"
      },
      "pages": {
       "es": 361,
@@ -15618,7 +15622,8 @@
       "en": 357,
       "de": 381,
       "uk": 343,
-      "ar": 271
+      "ar": 271,
+      "pt": 349
      },
      "cover": {
       "es": "libri/img/ii-es.jpg",
@@ -15627,7 +15632,8 @@
       "en": "libri/img/ii-en.jpg",
       "de": "libri/img/ii-de.jpg",
       "uk": "libri/img/ii-uk.jpg",
-      "ar": "libri/img/ii-ar.jpg"
+      "ar": "libri/img/ii-ar.jpg",
+      "pt": "libri/img/ii-pt.jpg"
      },
      "toc": {
       "es": [
@@ -16231,6 +16237,92 @@
         "",
         "الملاحق"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "Parte I. Fundamento teológico: unidade da família espiritual"
+       ],
+       [
+        "",
+        "Parte II. O fundador e sua “família religiosa”"
+       ],
+       [
+        "",
+        "Parte III. As famílias religiosas: estudo comparativo. Relações jurídicas entre os diversos ramos"
+       ],
+       [
+        "",
+        "1. Família Vicentina"
+       ],
+       [
+        "",
+        "2. Família Monfortina"
+       ],
+       [
+        "",
+        "3. Família Regnum Christi"
+       ],
+       [
+        "",
+        "4. Família Claretiana"
+       ],
+       [
+        "",
+        "5. Família Passionista"
+       ],
+       [
+        "",
+        "6. Família Cottolenguina"
+       ],
+       [
+        "",
+        "7. Família Salesiana"
+       ],
+       [
+        "",
+        "8. Família Paulina"
+       ],
+       [
+        "",
+        "9. Família Agostiniana"
+       ],
+       [
+        "",
+        "10. Família Dominicana"
+       ],
+       [
+        "",
+        "11. Família Franciscana"
+       ],
+       [
+        "",
+        "12. Família Carmelitana"
+       ],
+       [
+        "",
+        "13. Família do Verbo Encarnado"
+       ],
+       [
+        "",
+        "Conclusões"
+       ],
+       [
+        "",
+        "1. O conceito de Família"
+       ],
+       [
+        "",
+        "Anexos"
+       ]
       ]
      },
      "excerpt": {
@@ -16240,7 +16332,8 @@
       "en": "The constitution of the so-called spiritual families represents a well-established reality, though one insufficiently developed in contemporary theological-canonical reflection. Under this name are grouped various institutional forms – male and female religious institutes, societies of apostolic life, public or private associations of the faithful, third orders, among others – which share in one and the same founding charism, sharing substantial elements of spirituality, mission and form of life, without thereby losing their juridical autonomy.",
       "de": "Die Bildung der sogenannten geistlichen Familien stellt eine gefestigte Wirklichkeit dar, die jedoch in der zeitgenössischen theologisch-kanonistischen Reflexion unzureichend entfaltet ist. Unter dieser Bezeichnung werden verschiedene institutionelle Formen zusammengefasst – männliche und weibliche Ordensinstitute, Gesellschaften des apostolischen Lebens, öffentliche oder private Vereinigungen von Gläubigen, Dritte Orden und andere –, die an ein und demselben Gründungscharisma teilhaben und wesentliche Elemente der Spiritualität, der Sendung und der Lebensform teilen, ohne dadurch ihre rechtliche Selbständigkeit zu verlieren.",
       "uk": "Існування так званих духовних родин — це усталена дійсність, хоча в сучасній богословсько-канонічній рефлексії вона розроблена недостатньо. Під цією назвою об’єднуються різні інституційні форми — чоловічі й жіночі чернечі інститути, товариства апостольського життя, публічні чи приватні об’єднання вірних, треті ордени та інші, — що беруть участь в одній засновницькій харизмі і поділяють суттєві елементи духовності, місії і способу життя, не втрачаючи при цьому своєї юридичної автономії.",
-      "ar": "يمثّل قيام ما يُسمّى العائلات الروحيّة واقعًا راسخًا، وإن لم يتطوّر تطوّرًا كافيًا في التفكير اللاهوتيّ القانونيّ المعاصر. وتحت هذه التسمية تجتمع أشكال مؤسّسيّة متنوّعة – مؤسّسات رهبانيّة للرجال وللنساء، وجمعيّات حياة رسوليّة، وجمعيّات مؤمنين عامّة أو خاصّة، ورهبنات ثالثة، وغيرها – تشترك في موهبة تأسيسيّة واحدة، وتتقاسم عناصر جوهريّة من الروحانيّة والرسالة وشكل الحياة، من غير أن تفقد بذلك استقلالها القانونيّ."
+      "ar": "يمثّل قيام ما يُسمّى العائلات الروحيّة واقعًا راسخًا، وإن لم يتطوّر تطوّرًا كافيًا في التفكير اللاهوتيّ القانونيّ المعاصر. وتحت هذه التسمية تجتمع أشكال مؤسّسيّة متنوّعة – مؤسّسات رهبانيّة للرجال وللنساء، وجمعيّات حياة رسوليّة، وجمعيّات مؤمنين عامّة أو خاصّة، ورهبنات ثالثة، وغيرها – تشترك في موهبة تأسيسيّة واحدة، وتتقاسم عناصر جوهريّة من الروحانيّة والرسالة وشكل الحياة، من غير أن تفقد بذلك استقلالها القانونيّ.",
+      "pt": "A constituição das chamadas famílias espirituais representa uma realidade consolidada, embora insuficientemente desenvolvida na reflexão teológico-canônica contemporânea. Sob essa denominação agrupam-se diversas formas institucionais – institutos religiosos masculinos e femininos, sociedades de vida apostólica, associações públicas ou privadas de fiéis, ordens terceiras, entre outras – que participam de um mesmo carisma fundacional, compartilhando elementos substanciais de espiritualidade, missão e forma de vida, sem por isso perder sua autonomia jurídica."
      },
      "about": {
       "es": [
