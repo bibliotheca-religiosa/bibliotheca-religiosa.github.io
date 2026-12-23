@@ -10499,7 +10499,8 @@
       "en": "similis-gloria-in-caelo",
       "de": "similis-gloria-in-caelo",
       "uk": "similis-gloria-in-caelo",
-      "ar": "similis-gloria-in-caelo"
+      "ar": "similis-gloria-in-caelo",
+      "pt": "similis-gloria-in-caelo"
      },
      "title": {
       "es": "<i>Similis Gloria in Caelo</i>",
@@ -10508,7 +10509,8 @@
       "en": "<i>Similis Gloria in Caelo</i>",
       "de": "<i>Similis Gloria in Caelo</i>",
       "uk": "<i>Similis Gloria in Caelo</i>",
-      "ar": "<i>Similis Gloria in Caelo</i>"
+      "ar": "<i>Similis Gloria in Caelo</i>",
+      "pt": "<i>Similis Gloria in Caelo</i>"
      },
      "subtitle": {
       "es": "Obra teatral sobre santa Inés de Montepulciano y santa Catalina de Siena",
@@ -10517,7 +10519,8 @@
       "en": "A play about Saint Agnes of Montepulciano and Saint Catherine of Siena",
       "de": "Theaterstück über die hl. Agnes von Montepulciano und die hl. Katharina von Siena",
       "uk": "П’єса про святу Агнесу з Монтепульчано і святу Катерину Сієнську",
-      "ar": "مسرحية عن القدّيسة أنييس من مونتيبولتشانو والقدّيسة كاترينا السيانية"
+      "ar": "مسرحية عن القدّيسة أنييس من مونتيبولتشانو والقدّيسة كاترينا السيانية",
+      "pt": "Peça teatral sobre santa Inês de Montepulciano e santa Catarina de Sena"
      },
      "pdf": {
       "es": "sanctis/pdf/Similis-Gloria-in-Caelo-ES.pdf",
@@ -10526,7 +10529,8 @@
       "en": "sanctis/pdf/Similis-Gloria-in-Caelo-EN.pdf",
       "de": "sanctis/pdf/Similis-Gloria-in-Caelo-DE.pdf",
       "uk": "sanctis/pdf/Similis-Gloria-in-Caelo-UK.pdf",
-      "ar": "sanctis/pdf/Similis-Gloria-in-Caelo-AR.pdf"
+      "ar": "sanctis/pdf/Similis-Gloria-in-Caelo-AR.pdf",
+      "pt": "sanctis/pdf/Similis-Gloria-in-Caelo-PT.pdf"
      },
      "pages": {
       "es": 23,
@@ -10535,7 +10539,8 @@
       "en": 23,
       "de": 23,
       "uk": 23,
-      "ar": "21"
+      "ar": "21",
+      "pt": 23
      },
      "cover": {
       "es": "sanctis/img/v-es.jpg",
@@ -10544,7 +10549,8 @@
       "en": "sanctis/img/v-en.jpg",
       "de": "sanctis/img/v-de.jpg",
       "uk": "sanctis/img/v-uk.jpg",
-      "ar": "sanctis/img/v-ar.jpg"
+      "ar": "sanctis/img/v-ar.jpg",
+      "pt": "sanctis/img/v-pt.jpg"
      },
      "toc": {
       "es": [
@@ -10644,6 +10650,20 @@
         "",
         "الفصل الثالث. دير الراهبات الدومينيكيات"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Primeiro ato. Visita celeste: a promessa da mesma glória no Céu"
+       ],
+       [
+        "",
+        "Segundo ato. Diálogo entre Inês e Catarina"
+       ],
+       [
+        "",
+        "Terceiro ato. Convento das dominicanas"
+       ]
       ]
      },
      "excerpt": {
@@ -10653,7 +10673,8 @@
       "en": "A short play about the same glory that Saint Agnes of Montepulciano and Saint Catherine of Siena enjoy in Heaven.",
       "de": "Kurzes Theaterstück über die gleiche Herrlichkeit, die die hl. Agnes von Montepulciano und die hl. Katharina von Siena im Himmel genießen.",
       "uk": "Коротка театральна вистава про ту саму славу в Небі, якою втішаються свята Агнеса з Монтепульчано і свята Катерина Сієнська.",
-      "ar": "عرض مسرحي قصير عن المجد الواحد في السماء الذي تنعم به القدّيسة أنييس من مونتيبولتشانو والقدّيسة كاترينا السيانية."
+      "ar": "عرض مسرحي قصير عن المجد الواحد في السماء الذي تنعم به القدّيسة أنييس من مونتيبولتشانو والقدّيسة كاترينا السيانية.",
+      "pt": "Breve representação teatral sobre a mesma glória no Céu de que gozam santa Inês de Montepulciano e santa Catarina de Sena."
      },
      "about": {
       "es": [
@@ -10707,7 +10728,8 @@
       "en": "First performed at the Casa Procura in Rome on 29 April 2020, the feast of Saint Catherine of Siena. Translated from the Spanish.",
       "de": "Uraufgeführt am 29. April 2020, dem Fest der hl. Katharina von Siena, in der Casa Procura in Rom. Aus dem Spanischen übersetzt.",
       "uk": "Уперше поставлено в Casa Procura в Римі 29 квітня 2020 року, у свято святої Катерини Сієнської. Переклад з іспанської.",
-      "ar": "مُثِّلت للمرّة الأولى في «كازا بروكورا» (Casa Procura) في روما، في 29 نيسان/أبريل 2020، عيد القدّيسة كاترينا السيانية. مترجم عن الإسبانية."
+      "ar": "مُثِّلت للمرّة الأولى في «كازا بروكورا» (Casa Procura) في روما، في 29 نيسان/أبريل 2020، عيد القدّيسة كاترينا السيانية. مترجم عن الإسبانية.",
+      "pt": "Representada pela primeira vez na Casa Procura, em Roma, em 29 de abril de 2020, festa de santa Catarina de Sena. Tradução do espanhol."
      },
      "leaves": {
       "es": {
@@ -10737,6 +10759,10 @@
       "ar": {
        "dir": "sanctis/hojas/similis-gloria-in-caelo/ar",
        "n": 19
+      },
+      "pt": {
+       "dir": "sanctis/hojas/similis-gloria-in-caelo/pt",
+       "n": 21
       }
      }
     },
