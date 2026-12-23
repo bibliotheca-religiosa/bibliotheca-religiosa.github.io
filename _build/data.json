@@ -13587,7 +13587,8 @@
       "en": "admissions-and-the-length-of-the-novitiate",
       "de": "zulassungen-und-dauer-des-noviziats",
       "uk": "pryiniattia-ta-tryvalist-noviciatu",
-      "ar": "al-qubul-wa-muddat-al-ibtida"
+      "ar": "al-qubul-wa-muddat-al-ibtida",
+      "pt": "admissoes-e-duracao-do-noviciado"
      },
      "title": {
       "es": "Admisiones y duración del noviciado",
@@ -13596,7 +13597,8 @@
       "en": "Admissions and the Length of the Novitiate",
       "de": "Zulassungen und Dauer des Noviziats",
       "uk": "Прийняття та тривалість новіціату",
-      "ar": "القبول ومدّة الابتداء"
+      "ar": "القبول ومدّة الابتداء",
+      "pt": "Admissões e duração do noviciado"
      },
      "subtitle": {
       "es": "La competencia para admitir, la intimidad de las candidatas y el tiempo de prueba",
@@ -13605,7 +13607,8 @@
       "en": "Competence to Admit, the Privacy of Candidates and the Time of Probation",
       "de": "Die Zuständigkeit für die Zulassung, der Schutz der Intimsphäre der Kandidatinnen und die Probezeit",
       "uk": "Компетенція приймати, приватність кандидаток і час випробування",
-      "ar": "صلاحية القبول، وخصوصية المرشّحات، وزمن الاختبار"
+      "ar": "صلاحية القبول، وخصوصية المرشّحات، وزمن الاختبار",
+      "pt": "A competência para admitir, a intimidade das candidatas e o tempo de prova"
      },
      "pdf": {
       "es": "iure/pdf/Admisiones-y-duracion-del-noviciado-ES.pdf",
@@ -13614,7 +13617,8 @@
       "en": "iure/pdf/Admissions-and-the-Length-of-the-Novitiate-EN.pdf",
       "de": "iure/pdf/Zulassungen-und-Dauer-des-Noviziats-DE.pdf",
       "uk": "iure/pdf/Pryiniattia-ta-tryvalist-noviciatu-UK.pdf",
-      "ar": "iure/pdf/Al-qubul-wa-muddat-al-ibtida-AR.pdf"
+      "ar": "iure/pdf/Al-qubul-wa-muddat-al-ibtida-AR.pdf",
+      "pt": "iure/pdf/Admissoes-e-duracao-do-noviciado-PT.pdf"
      },
      "pages": {
       "es": 26,
@@ -13623,7 +13627,8 @@
       "en": 26,
       "de": 27,
       "uk": 26,
-      "ar": "22"
+      "ar": "22",
+      "pt": 26
      },
      "cover": {
       "es": "iure/img/viii-es.jpg",
@@ -13632,7 +13637,8 @@
       "en": "iure/img/viii-en.jpg",
       "de": "iure/img/viii-de.jpg",
       "uk": "iure/img/viii-uk.jpg",
-      "ar": "iure/img/viii-ar.jpg"
+      "ar": "iure/img/viii-ar.jpg",
+      "pt": "iure/img/viii-pt.jpg"
      },
      "toc": {
       "es": [
@@ -13760,6 +13766,24 @@
         "",
         "3. مدّة الابتداء"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. A competência para admitir ao noviciado e à profissão"
+       ],
+       [
+        "",
+        "2. A intimidade das candidatas: relatórios pessoais e recurso a peritos"
+       ],
+       [
+        "",
+        "3. A duração do noviciado"
+       ]
       ]
      },
      "excerpt": {
@@ -13769,7 +13793,8 @@
       "en": "This study brings together three canonical questions that arise in the life of a religious institute when the way of receiving and forming candidates is reviewed. The first is who is competent to admit to the novitiate, to temporary profession and to perpetual profession, and what advantages and disadvantages there would be in reserving these admissions to the superior general and her council (§ 1). The second is respect for the privacy of candidates in the drafting and use of personal reports and in recourse to experts (§ 2). The third is the length of the novitiate: whether it is advisable to require two years instead of the minimum of one (§ 3).\n\nAs an example of proper law, the Constitutions of the Servants of the Lord and the Virgin of Matará (SSVM) are cited. Alongside the canons of the 1983 Code, the corresponding canons of the Code of Canons of the Eastern Churches (CCEO, 1990) are given, which show how the Church’s other codification resolves the same questions.",
       "de": "Diese Studie behandelt drei kanonische Fragen, die sich im Leben eines Ordensinstituts stellen, wenn die Art und Weise überprüft wird, wie Kandidatinnen aufgenommen und ausgebildet werden. Die erste lautet, wem die Zulassung zum Noviziat, zur zeitlichen und zur ewigen Profess zusteht und welche Vor- und Nachteile es hätte, diese Zulassungen der Generaloberin und ihrem Rat vorzubehalten (§ 1). Die zweite betrifft die Achtung der Intimsphäre der Kandidatinnen bei der Abfassung und Verwendung persönlicher Berichte und bei der Hinzuziehung von Sachverständigen (§ 2). Die dritte ist die Dauer des Noviziats: ob es ratsam ist, zwei Jahre statt des Mindestmaßes von einem Jahr zu verlangen (§ 3).\n\nAls Beispiel für Eigenrecht werden die Konstitutionen der Dienerinnen des Herrn und der Jungfrau von Matará (SSVM) angeführt. Neben den Canones des Codex von 1983 werden die entsprechenden Canones des Gesetzbuches der Katholischen Ostkirchen (CCEO, 1990) wiedergegeben, die zeigen, wie die andere Kodifikation der Kirche dieselben Fragen löst.",
       "uk": "У цьому дослідженні зібрано три канонічні питання, що постають у житті чернечого інституту, коли переглядають спосіб приймати й формувати кандидаток. Перше: кому належить допускати до новіціату, до тимчасової професії та до вічної професії і які переваги й недоліки мало б застереження цих допусків за Генеральною настоятелькою та її радою (§ 1). Друге: повага до приватності кандидаток під час укладання й використання особових звітів і залучення експертів (§ 2). Третє: тривалість новіціату, тобто чи варто вимагати двох років замість мінімального одного (§ 3).\n\nЯк приклад власного права наводяться Конституції Служебниць Господа і Діви Марії з Матару (SSVM). Поряд із канонами Кодексу 1983 року подано відповідні канони Кодексу канонів Східних Церков (CCEO, 1990), які показують, як ті самі питання розв’язує інша кодифікація Церкви.",
-      "ar": "تجمع هذه الدراسة ثلاث مسائل قانونية تُطرح في حياة معهد رهباني حين يُعاد النظر في طريقة استقبال المرشّحات وتنشئتهنّ. الأولى: لمن تعود صلاحية القبول في الابتداء، وفي النذر المؤقّت، وفي النذر الدائم، وما مزايا حصر هذا القبول في الرئيسة العامّة ومجلسها وما مساوئه (§ 1). والثانية: احترام خصوصية المرشّحات في إعداد التقارير الشخصية واستعمالها وفي الاستعانة بالخبراء (§ 2). والثالثة: مدّة الابتداء، وهل يُستحسن اشتراط سنتين بدلًا من الحدّ الأدنى، أي سنة واحدة (§ 3).\n\nونورد مثالًا على الحقّ الخاصّ قوانينَ (دستورَ) رهبنة خادمات الرب وعذراء ماتارا (SSVM). وإلى جانب قوانين مجموعة 1983 نذكر القوانين المقابلة في مجموعة قوانين الكنائس الشرقية (CCEO، 1990)، التي تتيح أن نرى كيف تعالج التقنينةُ الأخرى في الكنيسة المسائلَ نفسها."
+      "ar": "تجمع هذه الدراسة ثلاث مسائل قانونية تُطرح في حياة معهد رهباني حين يُعاد النظر في طريقة استقبال المرشّحات وتنشئتهنّ. الأولى: لمن تعود صلاحية القبول في الابتداء، وفي النذر المؤقّت، وفي النذر الدائم، وما مزايا حصر هذا القبول في الرئيسة العامّة ومجلسها وما مساوئه (§ 1). والثانية: احترام خصوصية المرشّحات في إعداد التقارير الشخصية واستعمالها وفي الاستعانة بالخبراء (§ 2). والثالثة: مدّة الابتداء، وهل يُستحسن اشتراط سنتين بدلًا من الحدّ الأدنى، أي سنة واحدة (§ 3).\n\nونورد مثالًا على الحقّ الخاصّ قوانينَ (دستورَ) رهبنة خادمات الرب وعذراء ماتارا (SSVM). وإلى جانب قوانين مجموعة 1983 نذكر القوانين المقابلة في مجموعة قوانين الكنائس الشرقية (CCEO، 1990)، التي تتيح أن نرى كيف تعالج التقنينةُ الأخرى في الكنيسة المسائلَ نفسها.",
+      "pt": "Este estudo reúne três questões canônicas que se apresentam na vida de um instituto religioso quando se revê o modo de receber e formar as candidatas. A primeira é a quem compete admitir ao noviciado, à profissão temporária e à profissão perpétua, e que vantagens e desvantagens teria reservar essas admissões à superiora geral e ao seu conselho (§ 1). A segunda é o respeito à intimidade das candidatas na elaboração e no uso dos relatórios pessoais e no recurso a peritos (§ 2). A terceira é a duração do noviciado: se convém exigir dois anos em vez do mínimo de um (§ 3).\n\nComo exemplo de direito próprio citam-se as Constituições das Servidoras do Senhor e da Virgem de Matará (SSVM). Junto aos cânones do Código de 1983 recolhem-se os cânones correspondentes do Código dos Cânones das Igrejas Orientais (CCEO, 1990), que permitem ver como a outra codificação da Igreja resolve as mesmas questões."
      },
      "about": {
       "es": [
