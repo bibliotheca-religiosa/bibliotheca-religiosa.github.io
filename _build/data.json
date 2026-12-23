@@ -27450,7 +27450,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "directorios",
@@ -27461,7 +27462,8 @@
       "en": "directory-third-order",
       "de": "direktorium-dritter-orden",
       "uk": "dyrektorii-tretoho-ordenu",
-      "ar": "dalil-al-rahbana-al-thalitha"
+      "ar": "dalil-al-rahbana-al-thalitha",
+      "pt": "diretorio-da-terceira-ordem"
      },
      "title": {
       "es": "Directorio de Tercera Orden",
@@ -27470,7 +27472,8 @@
       "en": "Directory of the Third Order",
       "de": "Direktorium des Dritten Ordens",
       "uk": "Директорій Третього ордену",
-      "ar": "دليل الرهبنة الثالثة"
+      "ar": "دليل الرهبنة الثالثة",
+      "pt": "Diretório da Terceira Ordem"
      },
      "subtitle": {
       "es": "",
@@ -27479,7 +27482,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "ar": ""
+      "ar": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Tercera-Orden-ES.pdf",
@@ -27488,7 +27492,8 @@
       "en": "documenta/pdf/Directory-of-the-Third-Order-EN.pdf",
       "de": "documenta/pdf/Direktorium-des-Dritten-Ordens-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-Tretoho-ordenu-UK.pdf",
-      "ar": "documenta/pdf/Dalil-al-rahbana-al-thalitha-AR.pdf"
+      "ar": "documenta/pdf/Dalil-al-rahbana-al-thalitha-AR.pdf",
+      "pt": "documenta/pdf/Diretorio-da-Terceira-Ordem-PT.pdf"
      },
      "pages": {
       "es": 237,
@@ -27497,7 +27502,8 @@
       "en": 242,
       "de": 261,
       "uk": 237,
-      "ar": 182
+      "ar": 182,
+      "pt": 238
      },
      "cover": {
       "es": "documenta/img/directorio-tercera-orden-es.jpg",
@@ -27506,7 +27512,8 @@
       "en": "documenta/img/directorio-tercera-orden-en.jpg",
       "de": "documenta/img/directorio-tercera-orden-de.jpg",
       "uk": "documenta/img/directorio-tercera-orden-uk.jpg",
-      "ar": "documenta/img/directorio-tercera-orden-ar.jpg"
+      "ar": "documenta/img/directorio-tercera-orden-ar.jpg",
+      "pt": "documenta/img/directorio-tercera-orden-pt.jpg"
      },
      "toc": {
       "es": [
@@ -27970,6 +27977,72 @@
         "",
         "ملحق 1"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. Natureza e fim"
+       ],
+       [
+        "",
+        "2. Espiritualidade: o mistério do verbo"
+       ],
+       [
+        "",
+        "O mistério do verbo encarnado"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "3. A vocação"
+       ],
+       [
+        "",
+        "4. Vida fraterna"
+       ],
+       [
+        "",
+        "5. Apostolado"
+       ],
+       [
+        "",
+        "6. Formação"
+       ],
+       [
+        "",
+        "7. Governo"
+       ],
+       [
+        "",
+        "Apêndice. normas complementares"
+       ],
+       [
+        "",
+        "1. Especificações sobre a natureza da terceira ordem secular"
+       ],
+       [
+        "",
+        "2. Os membros da terceira ordem secular e a família do verbo encarnado"
+       ],
+       [
+        "",
+        "3. A família do verbo encarnado e os membros da terceira ordem secular"
+       ],
+       [
+        "",
+        "Ritual"
+       ],
+       [
+        "",
+        "Apêndice 1"
+       ]
       ]
      },
      "excerpt": {
@@ -27979,7 +28052,8 @@
       "en": "In order to respond to the many and varied “vocations, that is, to the different spiritual and apostolic paths which concern each one of the lay faithful,” as the Church and the Pope insistently urge us, we bring into being the Third Order Secular, or lay order, of the Religious Family of the Incarnate Word.",
       "de": "Um auf die vielen und verschiedenen „Berufungen, das heißt auf die verschiedenen geistlichen und apostolischen Wege, die jeden einzelnen der Laien betreffen“, zu antworten, wie die Kirche und der Papst uns eindringlich auffordern, rufen wir den Säkularen Dritten Orden oder Laienorden der Ordensfamilie des Inkarnierten Wortes ins Leben.",
       "uk": "Щоб відповісти на численні й різні «покликання, тобто на різні духовні та апостольські шляхи, які стосуються кожного окремого мирянина», як настійно закликають нас Церква і Папа, ми засновуємо Третій світський орден, або Мирянський орден, Чернечої родини Воплоченого Слова.",
-      "ar": "لكي نجيب عن «الدعوات» الكثيرة المتنوّعة، «أي عن الطرق الروحيّة والرسوليّة المختلفة التي تخصّ كلّ واحد من العلمانيّين».، كما تحثّنا الكنيسة والبابا بإلحاح، ننشئ الرهبنة الثالثة العلمانيّة أو رهبنة العلمانيّين في العائلة الرهبانيّة للكلمة المتجسّد."
+      "ar": "لكي نجيب عن «الدعوات» الكثيرة المتنوّعة، «أي عن الطرق الروحيّة والرسوليّة المختلفة التي تخصّ كلّ واحد من العلمانيّين».، كما تحثّنا الكنيسة والبابا بإلحاح، ننشئ الرهبنة الثالثة العلمانيّة أو رهبنة العلمانيّين في العائلة الرهبانيّة للكلمة المتجسّد.",
+      "pt": "A fim de dar uma resposta às múltiplas e multiformes “vocações, isto é, aos diversos caminhos espirituais e apostólicos que dizem respeito a cada um dos fiéis leigos”, tal como nos urgem insistentemente a Igreja e o Papa, damos origem à Terceira Ordem Secular ou ordem laical da Família Religiosa do Verbo Encarnado."
      },
      "year": {
       "first": 2016,
