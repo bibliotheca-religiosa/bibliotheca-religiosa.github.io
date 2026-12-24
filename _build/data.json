@@ -1938,32 +1938,38 @@
      "slug": {
       "es": "una-tarde-con-el-p-gumpel",
       "it": "un-pomeriggio-con-il-p-peter-gumpel",
-      "fr": "un-apres-midi-avec-le-p-peter-gumpel"
+      "fr": "un-apres-midi-avec-le-p-peter-gumpel",
+      "en": "an-afternoon-with-fr-peter-gumpel"
      },
      "title": {
       "es": "Una tarde con el P. Peter Gumpel, S.J.",
       "it": "Un pomeriggio con il P. Peter Gumpel, S.J.",
-      "fr": "Un après-midi avec le P. Peter Gumpel, S.J."
+      "fr": "Un après-midi avec le P. Peter Gumpel, S.J.",
+      "en": "An Afternoon with Fr. Peter Gumpel, S.J."
      },
      "subtitle": {
       "es": "Notas de una entrevista sobre el capítulo VI de <i>Lumen gentium</i> (Roma, 2018)",
       "it": "Appunti di un colloquio sul capitolo VI della <i>Lumen gentium</i> (Roma, 2018)",
-      "fr": "Notes d’un entretien sur le chapitre VI de <i>Lumen gentium</i> (Rome, 2018)"
+      "fr": "Notes d’un entretien sur le chapitre VI de <i>Lumen gentium</i> (Rome, 2018)",
+      "en": "Notes from a Conversation on Chapter VI of <i>Lumen gentium</i> (Rome, 2018)"
      },
      "pdf": {
       "es": "opuscula/pdf/Una-tarde-con-el-P-Gumpel-ES.pdf",
       "it": "opuscula/pdf/Un-pomeriggio-con-il-P-Gumpel-IT.pdf",
-      "fr": "opuscula/pdf/Un-apres-midi-avec-le-P-Gumpel-FR.pdf"
+      "fr": "opuscula/pdf/Un-apres-midi-avec-le-P-Gumpel-FR.pdf",
+      "en": "opuscula/pdf/An-Afternoon-with-Fr-Peter-Gumpel-EN.pdf"
      },
      "pages": {
       "es": 27,
       "it": 27,
-      "fr": 28
+      "fr": 28,
+      "en": 28
      },
      "cover": {
       "es": "opuscula/img/gumpel-es.jpg",
       "it": "opuscula/img/gumpel-it.jpg",
-      "fr": "opuscula/img/gumpel-fr.jpg"
+      "fr": "opuscula/img/gumpel-fr.jpg",
+      "en": "opuscula/img/gumpel-en.jpg"
      },
      "toc": {
       "es": [
@@ -2067,12 +2073,47 @@
         "",
         "Au revoir"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Foreword"
+       ],
+       [
+        "",
+        "1. Father Gumpel and Father Molinari"
+       ],
+       [
+        "",
+        "2. At the Service of the Popes during the Council"
+       ],
+       [
+        "",
+        "3. How the Chapter on Religious Was Saved"
+       ],
+       [
+        "",
+        "4. My Questions on Religious Life in the Code"
+       ],
+       [
+        "",
+        "5. Two Missions"
+       ],
+       [
+        "",
+        "6. The Cause of Pius XII"
+       ],
+       [
+        "",
+        "Farewell"
+       ]
       ]
      },
      "excerpt": {
       "es": "El 14 de diciembre de 2018 fui a ver al padre Peter Gumpel, de la Compañía de Jesús, a la casa de Roma donde vivía con otros jesuitas ancianos y enfermos. Yo estaba escribiendo mi tesis doctoral en derecho canónico sobre la eclesialidad de la vida religiosa, bajo la dirección del P. Andrea D’Auria, en la Pontificia Universidad Urbaniana. Había leído el libro que el padre Gumpel escribió con el padre Paolo Molinari sobre el capítulo VI de la constitución <i>Lumen gentium</i>, «De religiosis», y quería preguntarle cómo se había llegado a ese texto. Fue el postulador general de la Compañía, el P. Pascual Cebollada, quien me sugirió que hablara con él.\n\nEl padre había cumplido noventa y cinco años un mes antes. Oía poco, y tuve que hablarle despacio y en voz alta, pero su memoria estaba intacta. Me recibió con mucha amabilidad. La conversación duró algo más de dos horas y se interrumpió dos veces: primero vino un sacerdote a confesarse; después, las personas que cuidaban la casa, que tenían a su cargo una veintena de enfermos, a arreglarle la habitación. Él las trataba con mucha delicadeza.",
       "it": "Il 14 dicembre 2018 andai a trovare padre Peter Gumpel, della Compagnia di Gesù, nella casa di Roma dove viveva con altri gesuiti anziani e malati. Stavo scrivendo la mia tesi di dottorato in diritto canonico sull’ecclesialità della vita religiosa, sotto la direzione di don Andrea D’Auria, alla Pontificia Università Urbaniana. Avevo letto il libro che padre Gumpel scrisse con padre Paolo Molinari sul capitolo VI della costituzione <i>Lumen gentium</i>, «De religiosis», e volevo chiedergli come si era arrivati a quel testo. Fu il postulatore generale della Compagnia, padre Pascual Cebollada, a suggerirmi di parlare con lui.\n\nIl padre aveva compiuto novantacinque anni un mese prima. Sentiva poco, e dovetti parlargli piano e a voce alta, ma la sua memoria era intatta. Mi accolse con molta gentilezza. La conversazione durò poco più di due ore e fu interrotta due volte: prima venne un sacerdote a confessarsi; poi le persone che curavano la casa, che avevano a carico una ventina di malati, a rifargli la stanza. Lui le trattava con molta delicatezza.",
-      "fr": "Le 14 décembre 2018, je suis allée voir le père Peter Gumpel, de la Compagnie de Jésus, dans la maison de Rome où il vivait avec d’autres jésuites âgés et malades. Je rédigeais ma thèse de doctorat en droit canonique sur l’ecclésialité de la vie religieuse, sous la direction de l’abbé Andrea D’Auria, à l’Université pontificale Urbanienne. J’avais lu le livre que le père Gumpel a écrit avec le père Paolo Molinari sur le chapitre VI de la constitution <i>Lumen gentium</i>, « De religiosis », et je voulais lui demander comment on était arrivé à ce texte. C’est le postulateur général de la Compagnie, le père Pascual Cebollada, qui m’a suggéré de lui parler.\n\nLe père avait eu quatre-vingt-quinze ans un mois plus tôt. Il entendait mal, et j’ai dû lui parler lentement et à voix haute, mais sa mémoire était intacte. Il m’a reçue avec beaucoup d’amabilité. La conversation a duré un peu plus de deux heures et a été interrompue deux fois : d’abord par un prêtre venu se confesser ; ensuite par les personnes qui s’occupaient de la maison, qui avaient à leur charge une vingtaine de malades, venues faire sa chambre. Il les traitait avec beaucoup de délicatesse."
+      "fr": "Le 14 décembre 2018, je suis allée voir le père Peter Gumpel, de la Compagnie de Jésus, dans la maison de Rome où il vivait avec d’autres jésuites âgés et malades. Je rédigeais ma thèse de doctorat en droit canonique sur l’ecclésialité de la vie religieuse, sous la direction de l’abbé Andrea D’Auria, à l’Université pontificale Urbanienne. J’avais lu le livre que le père Gumpel a écrit avec le père Paolo Molinari sur le chapitre VI de la constitution <i>Lumen gentium</i>, « De religiosis », et je voulais lui demander comment on était arrivé à ce texte. C’est le postulateur général de la Compagnie, le père Pascual Cebollada, qui m’a suggéré de lui parler.\n\nLe père avait eu quatre-vingt-quinze ans un mois plus tôt. Il entendait mal, et j’ai dû lui parler lentement et à voix haute, mais sa mémoire était intacte. Il m’a reçue avec beaucoup d’amabilité. La conversation a duré un peu plus de deux heures et a été interrompue deux fois : d’abord par un prêtre venu se confesser ; ensuite par les personnes qui s’occupaient de la maison, qui avaient à leur charge une vingtaine de malades, venues faire sa chambre. Il les traitait avec beaucoup de délicatesse.",
+      "en": "On 14 December 2018 I went to see Father Peter Gumpel, of the Society of Jesus, at the house in Rome where he lived with other elderly and infirm Jesuits. I was writing my doctoral thesis in canon law on the ecclesial character of religious life, under the direction of Fr. Andrea D’Auria, at the Pontifical Urbaniana University. I had read the book that Father Gumpel wrote with Father Paolo Molinari on Chapter VI of the Constitution <i>Lumen gentium</i>, “De religiosis”, and I wanted to ask him how that text had come about. It was the Postulator General of the Society, Fr. Pascual Cebollada, who suggested that I speak with him.\n\nFather Gumpel had turned ninety-five a month earlier. He was hard of hearing, and I had to speak slowly and loudly, but his memory was intact. He received me very kindly. The conversation lasted a little over two hours and was interrupted twice: first a priest came to make his confession; then the staff who looked after the house, who had some twenty sick men in their care, came to tidy his room. He treated them with great gentleness."
      },
      "about": {
       "es": [
@@ -2089,6 +2130,11 @@
        "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
        "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
        "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
       ]
      },
      "year": {
