@@ -489,11 +489,19 @@ def build_circulares(lang):
         for x in g['letters']:
             years.setdefault(x['iso'][:4], []).append(x)
         ys = []
+
+        def lbase(x):
+            # carta publicada como item propio (fuera del volumen): enlace a su visor
+            if not x.get('item'):
+                return base, fl
+            xi = next(i for i in c['items'] if i['cover'].get('es', '').endswith(x['item'] + '-es.jpg'))
+            xfl = lang if has(xi, lang) else xi['orig']
+            return rel(d, item_path(c, xi, xfl)), xfl
         for y, xs in years.items():
             li = ''.join(
                 f'<li class="cl" data-t="{x["tema"]}"><span class="cd">{e(cc_date(x, lang))}</span> '
-                f'<a href="{base}hojear/#{x.get("pg", {}).get(fl, x["page"])}" lang="{fl}">{e(x.get("t", {}).get(fl, x["title"]))}</a> '
-                f'<span class="ct">{temas[x["tema"]][lang]}</span> <span class="cp">{CC["p"][lang]} {x.get("pg", {}).get(fl, x["page"])}</span></li>'
+                f'<a href="{lbase(x)[0]}hojear/#{x.get("pg", {}).get(lbase(x)[1], x["page"])}" lang="{lbase(x)[1]}">{e(x.get("t", {}).get(lbase(x)[1], x["title"]))}</a> '
+                f'<span class="ct">{temas[x["tema"]][lang]}</span> <span class="cp">{CC["p"][lang]} {x.get("pg", {}).get(lbase(x)[1], x["page"])}</span></li>'
                 for x in xs)
             ys.append(f'<section class="cy"><h3>{y}</h3><ol class="cletters">{li}</ol></section>')
         head = f'{e(g["name"])} <span class="cgy">\u00b7 {CC["sg"][lang]} \u00b7 {g["years"]}</span>'

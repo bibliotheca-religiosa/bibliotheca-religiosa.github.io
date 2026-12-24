@@ -2765,13 +2765,19 @@
 "it": "Consacrazione dell’Istituto al Sacro Cuore",
 "fr": "Consécration de l’Institut au Sacré-Cœur",
 "en": "Consecration of the Institute to the Sacred Heart",
-"de": "Weihe des Instituts an das Heiligste Herz Jesu"
+"de": "Weihe des Instituts an das Heiligste Herz Jesu",
+"pt": "Consagração do Instituto ao Sagrado Coração",
+"uk": "Посвята Інституту Пресвятому Серцю Ісуса",
+"ar": "تكريس الرهبنة لقلب يسوع الأقدس"
 },
 "pg": {
 "it": 8,
 "fr": 8,
 "en": 8,
-"de": 8
+"de": 8,
+"pt": 8,
+"uk": 8,
+"ar": 8
 }
 },
 {
@@ -2785,13 +2791,19 @@
 "it": "Novena in preparazione al centenario delle apparizioni della Vergine Maria a Fatima",
 "fr": "Neuvaine en préparation au centenaire des apparitions de la Vierge Marie à Fatima",
 "en": "Novena in preparation for the centenary of the apparitions of the Virgin Mary at Fatima",
-"de": "Novene zur Vorbereitung auf die Hundertjahrfeier der Erscheinungen der Jungfrau Maria in Fatima"
+"de": "Novene zur Vorbereitung auf die Hundertjahrfeier der Erscheinungen der Jungfrau Maria in Fatima",
+"pt": "Novena em preparação para o centenário das aparições da Virgem Maria em Fátima",
+"uk": "Новена на підготовку до сторіччя об’явлень Діви Марії у Фатімі",
+"ar": "تساعيّة استعدادًا للذكرى المئويّة لظهورات العذراء مريم في فاطمة"
 },
 "pg": {
 "it": 8,
 "fr": 8,
 "en": 8,
-"de": 8
+"de": 8,
+"pt": 8,
+"uk": 8,
+"ar": 8
 }
 },
 {
@@ -2805,13 +2817,19 @@
 "it": "In occasione della canonizzazione della Beata Madre Teresa di Calcutta",
 "fr": "À l’occasion de la canonisation de la bienheureuse Mère Teresa de Calcutta",
 "en": "On the occasion of the canonization of Blessed Mother Teresa of Calcutta",
-"de": "Aus Anlass der Heiligsprechung der seligen Mutter Teresa von Kalkutta"
+"de": "Aus Anlass der Heiligsprechung der seligen Mutter Teresa von Kalkutta",
+"pt": "Por ocasião da canonização da Beata Madre Teresa de Calcutá",
+"uk": "З нагоди канонізації блаженної Матері Терези з Калькутти",
+"ar": "بمناسبة إعلان قداسة الطوباويّة الأمّ تريزا دي كلكتا"
 },
 "pg": {
 "it": 9,
 "fr": 9,
 "en": 9,
-"de": 9
+"de": 9,
+"pt": 9,
+"uk": 9,
+"ar": 9
 }
 },
 {
@@ -2825,13 +2843,19 @@
 "it": "In occasione della festa dell’Esaltazione della Croce",
 "fr": "À l’occasion de la fête de l’Exaltation de la Croix",
 "en": "On the occasion of the feast of the Exaltation of the Cross",
-"de": "Aus Anlass des Festes der Kreuzerhöhung"
+"de": "Aus Anlass des Festes der Kreuzerhöhung",
+"pt": "Por ocasião da festa da Exaltação da Cruz",
+"uk": "З нагоди свята Воздвиження Хреста",
+"ar": "بمناسبة عيد ارتفاع الصليب"
 },
 "pg": {
 "it": 12,
 "fr": 13,
 "en": 13,
-"de": 13
+"de": 13,
+"pt": 12,
+"uk": 12,
+"ar": 11
 }
 },
 {
@@ -2845,13 +2869,19 @@
 "it": "Conclusioni del IV Capitolo Generale Ordinario",
 "fr": "Conclusions du IVe Chapitre général ordinaire",
 "en": "Conclusions of the IV Ordinary General Chapter",
-"de": "Schlussfolgerungen des IV. Ordentlichen Generalkapitels"
+"de": "Schlussfolgerungen des IV. Ordentlichen Generalkapitels",
+"pt": "Conclusões do IV Capítulo Geral Ordinário",
+"uk": "Висновки IV Звичайної Генеральної Капітули",
+"ar": "خلاصات المجمع العامّ العاديّ الرابع"
 },
 "pg": {
 "it": 16,
 "fr": 16,
 "en": 16,
-"de": 17
+"de": 17,
+"pt": 16,
+"uk": 16,
+"ar": 14
 }
 },
 {
@@ -2865,13 +2895,19 @@
 "it": "Valutazione del lavoro con le vocazioni",
 "fr": "Évaluation du travail avec les vocations",
 "en": "Evaluation of the work with vocations",
-"de": "Bewertung der Arbeit mit den Berufungen"
+"de": "Bewertung der Arbeit mit den Berufungen",
+"pt": "Avaliação do trabalho com as vocações",
+"uk": "Оцінка праці з покликаннями",
+"ar": "تقييم العمل مع الدعوات"
 },
 "pg": {
 "it": 17,
 "fr": 17,
 "en": 17,
-"de": 17
+"de": 17,
+"pt": 17,
+"uk": 17,
+"ar": 15
 }
 },
 {
@@ -2885,13 +2921,19 @@
 "it": "Disponibilità per le missioni in Medio Oriente",
 "fr": "Volontaires pour les missions du Moyen-Orient",
 "en": "Volunteers for the missions in the Middle East",
-"de": "Freiwillige für die Missionen im Nahen Osten"
+"de": "Freiwillige für die Missionen im Nahen Osten",
+"pt": "Oferecimento para as missões no Oriente Médio",
+"uk": "Добровольці для місій на Близькому Сході",
+"ar": "متطوّعات للرسالات في الشرق الأوسط"
 },
 "pg": {
 "it": 18,
 "fr": 19,
 "en": 18,
-"de": 19
+"de": 19,
+"pt": 18,
+"uk": 18,
+"ar": 16
 }
 },
 {
@@ -2905,13 +2947,19 @@
 "it": "Saluto alle sorelle contemplative",
 "fr": "Salut aux sœurs contemplatives",
 "en": "Greeting to the contemplative sisters",
-"de": "Gruß an die kontemplativen Schwestern"
+"de": "Gruß an die kontemplativen Schwestern",
+"pt": "Saudação às irmãs contemplativas",
+"uk": "Привітання споглядальним сестрам",
+"ar": "تحيّة إلى الأخوات المتأمّلات"
 },
 "pg": {
 "it": 19,
 "fr": 20,
 "en": 19,
-"de": 20
+"de": 20,
+"pt": 19,
+"uk": 19,
+"ar": 16
 }
 },
 {
@@ -2925,13 +2973,19 @@
 "it": "In occasione della festa di San Giovanni Paolo II",
 "fr": "À l’occasion de la fête de saint Jean-Paul II",
 "en": "On the occasion of the feast of Saint John Paul II",
-"de": "Aus Anlass des Festes des hl. Johannes Paul II."
+"de": "Aus Anlass des Festes des hl. Johannes Paul II.",
+"pt": "Por ocasião da festa de São João Paulo II",
+"uk": "З нагоди свята святого Івана Павла II",
+"ar": "بمناسبة عيد القدّيس يوحنّا بولس الثاني"
 },
 "pg": {
 "it": 21,
 "fr": 22,
 "en": 21,
-"de": 22
+"de": 22,
+"pt": 21,
+"uk": 21,
+"ar": 18
 }
 },
 {
@@ -2945,13 +2999,19 @@
 "it": "Commemorazione dei fedeli defunti",
 "fr": "Commémoraison des fidèles défunts",
 "en": "Commemoration of the faithful departed",
-"de": "Gedächtnis aller verstorbenen Gläubigen"
+"de": "Gedächtnis aller verstorbenen Gläubigen",
+"pt": "Comemoração dos fiéis defuntos",
+"uk": "Поминання всіх вірних покійних",
+"ar": "تذكار جميع المؤمنين الراقدين"
 },
 "pg": {
 "it": 23,
 "fr": 24,
 "en": 23,
-"de": 24
+"de": 24,
+"pt": 23,
+"uk": 23,
+"ar": 19
 }
 },
 {
@@ -2965,13 +3025,19 @@
 "it": "Alle sorelle contemplative: richiesta di preghiere per un’intenzione particolare del Consiglio Generale",
 "fr": "Aux sœurs contemplatives : demande de prières pour une intention particulière du Conseil général",
 "en": "To the contemplative sisters: request for prayers for a particular intention of the General Council",
-"de": "An die kontemplativen Schwestern: Bitte um Gebet in einem besonderen Anliegen des Generalrates"
+"de": "An die kontemplativen Schwestern: Bitte um Gebet in einem besonderen Anliegen des Generalrates",
+"pt": "Às irmãs contemplativas: pedido de orações por uma intenção particular do Conselho Geral",
+"uk": "Споглядальним сестрам: прохання про молитву в особливому намірі Генеральної ради",
+"ar": "إلى الأخوات المتأمّلات: طلب صلاة لنيّة خاصّة للمجلس العامّ"
 },
 "pg": {
 "it": 24,
 "fr": 25,
 "en": 25,
-"de": 26
+"de": 26,
+"pt": 24,
+"uk": 24,
+"ar": 20
 }
 },
 {
@@ -2985,13 +3051,19 @@
 "it": "Rendimento di grazie 2016",
 "fr": "Action de grâce 2016",
 "en": "Thanksgiving 2016",
-"de": "Danksagung 2016"
+"de": "Danksagung 2016",
+"pt": "Ação de graças 2016",
+"uk": "Подяка 2016",
+"ar": "شكر 2016"
 },
 "pg": {
 "it": 25,
 "fr": 26,
 "en": 25,
-"de": 27
+"de": 27,
+"pt": 25,
+"uk": 25,
+"ar": 21
 }
 },
 {
@@ -3005,13 +3077,19 @@
 "it": "Convocazione dei Capitoli provinciali",
 "fr": "Convocation des Chapitres provinciaux",
 "en": "Convocation of the Provincial Chapters",
-"de": "Einberufung der Provinzkapitel"
+"de": "Einberufung der Provinzkapitel",
+"pt": "Convocação dos Capítulos provinciais",
+"uk": "Скликання Провінційних Капітул",
+"ar": "الدعوة إلى عقد المجامع الإقليميّة"
 },
 "pg": {
 "it": 32,
 "fr": 33,
 "en": 32,
-"de": 34
+"de": 34,
+"pt": 32,
+"uk": 32,
+"ar": 26
 }
 },
 {
@@ -3025,13 +3103,19 @@
 "it": "Novena di adorazione perpetua in occasione della festa della Presentazione di Gesù Bambino",
 "fr": "Neuvaine d’adoration perpétuelle à l’occasion de la fête de la Présentation de l’Enfant Jésus",
 "en": "Novena of perpetual adoration on the occasion of the feast of the Presentation of the Child Jesus",
-"de": "Novene der ewigen Anbetung zum Fest der Darstellung des Herrn"
+"de": "Novene der ewigen Anbetung zum Fest der Darstellung des Herrn",
+"pt": "Novena de adoração perpétua por ocasião da festa da Apresentação do Menino Jesus",
+"uk": "Новена вічної адорації на свято Стрітення Господнього",
+"ar": "تساعيّة سجود دائم لعيد تقدمة الربّ"
 },
 "pg": {
 "it": 33,
 "fr": 34,
 "en": 33,
-"de": 35
+"de": 35,
+"pt": 33,
+"uk": 33,
+"ar": 26
 }
 },
 {
@@ -3045,13 +3129,19 @@
 "it": "La pratica della lectio divina",
 "fr": "La pratique de la lectio divina",
 "en": "The practice of lectio divina",
-"de": "Die Übung der Lectio divina"
+"de": "Die Übung der Lectio divina",
+"pt": "Prática da lectio divina",
+"uk": "Практика lectio divina",
+"ar": "ممارسة القراءة الإلهيّة (Lectio divina)"
 },
 "pg": {
 "it": 35,
 "fr": 36,
 "en": 35,
-"de": 37
+"de": 37,
+"pt": 35,
+"uk": 35,
+"ar": 28
 }
 },
 {
@@ -3065,13 +3155,19 @@
 "it": "Progetto di educazione umanista per le nostre scuole",
 "fr": "Projet d’éducation humaniste pour nos écoles",
 "en": "Project of humanistic education for our schools",
-"de": "Humanistisches Bildungsprojekt für unsere Schulen"
+"de": "Humanistisches Bildungsprojekt für unsere Schulen",
+"pt": "Projeto de educação humanista para os nossos colégios",
+"uk": "Проєкт гуманістичної освіти для наших шкіл",
+"ar": "مشروع تربية إنسانيّة لمدارسنا"
 },
 "pg": {
 "it": 48,
 "fr": 48,
 "en": 49,
-"de": 50
+"de": 50,
+"pt": 46,
+"uk": 47,
+"ar": 39
 }
 },
 {
@@ -3085,13 +3181,19 @@
 "it": "In occasione della solennità di San Giuseppe",
 "fr": "À l’occasion de la solennité de saint Joseph",
 "en": "On the occasion of the solemnity of Saint Joseph",
-"de": "Aus Anlass des Hochfestes des hl. Josef"
+"de": "Aus Anlass des Hochfestes des hl. Josef",
+"pt": "Por ocasião da solenidade de São José",
+"uk": "З нагоди урочистості святого Йосифа",
+"ar": "بمناسبة عيد القدّيس يوسف"
 },
 "pg": {
 "it": 50,
 "fr": 50,
 "en": 50,
-"de": 52
+"de": 52,
+"pt": 48,
+"uk": 49,
+"ar": 40
 }
 },
 {
@@ -3105,13 +3207,19 @@
 "it": "In occasione della solennità dell’Annunciazione del Signore",
 "fr": "À l’occasion de la solennité de l’Annonciation du Seigneur",
 "en": "On the occasion of the solemnity of the Annunciation of the Lord",
-"de": "Aus Anlass des Hochfestes der Verkündigung des Herrn"
+"de": "Aus Anlass des Hochfestes der Verkündigung des Herrn",
+"pt": "Por ocasião da solenidade da Anunciação do Senhor",
+"uk": "З нагоди урочистості Благовіщення Господнього",
+"ar": "بمناسبة عيد بشارة الربّ"
 },
 "pg": {
 "it": 54,
 "fr": 55,
 "en": 54,
-"de": 56
+"de": 56,
+"pt": 52,
+"uk": 53,
+"ar": 43
 }
 },
 {
@@ -3125,13 +3233,19 @@
 "it": "Novena di adorazione perpetua in occasione della solennità di Nostra Signora di Luján",
 "fr": "Neuvaine d’adoration perpétuelle à l’occasion de la solennité de Notre-Dame de Luján",
 "en": "Novena of perpetual adoration on the occasion of the solemnity of Our Lady of Luján",
-"de": "Novene der ewigen Anbetung zum Hochfest Unserer Lieben Frau von Luján"
+"de": "Novene der ewigen Anbetung zum Hochfest Unserer Lieben Frau von Luján",
+"pt": "Novena de adoração perpétua por ocasião da solenidade de Nossa Senhora de Luján",
+"uk": "Новена вічної адорації на урочистість Богородиці Луханської",
+"ar": "تساعيّة سجود دائم لعيد سيّدة لوخان"
 },
 "pg": {
 "it": 56,
 "fr": 56,
 "en": 56,
-"de": 58
+"de": 58,
+"pt": 54,
+"uk": 55,
+"ar": 44
 }
 },
 {
@@ -3145,13 +3259,19 @@
 "it": "Sulle intenzioni dei monasteri",
 "fr": "Sur les intentions des monastères",
 "en": "On the intentions of the monasteries",
-"de": "Über die Anliegen der Klöster"
+"de": "Über die Anliegen der Klöster",
+"pt": "Sobre as intenções dos mosteiros",
+"uk": "Про наміри монастирів",
+"ar": "في نيّات الأديار"
 },
 "pg": {
 "it": 59,
 "fr": 59,
 "en": 59,
-"de": 61
+"de": 61,
+"pt": 57,
+"uk": 58,
+"ar": 46
 }
 },
 {
@@ -3165,13 +3285,19 @@
 "it": "Sulla predicazione degli Esercizi Spirituali",
 "fr": "Sur la prédication des Exercices spirituels",
 "en": "On the preaching of the Spiritual Exercises",
-"de": "Über die Predigt der Geistlichen Übungen"
+"de": "Über die Predigt der Geistlichen Übungen",
+"pt": "Sobre a pregação de Exercícios Espirituais",
+"uk": "Про проповідь Духовних вправ",
+"ar": "في الوعظ بالرياضات الروحيّة"
 },
 "pg": {
 "it": 63,
 "fr": 64,
 "en": 63,
-"de": 66
+"de": 66,
+"pt": 61,
+"uk": 62,
+"ar": 50
 }
 },
 {
@@ -3185,13 +3311,19 @@
 "it": "Sulla rinnovazione dei voti",
 "fr": "Sur la rénovation des vœux",
 "en": "On the renewal of vows",
-"de": "Über die Erneuerung der Gelübde"
+"de": "Über die Erneuerung der Gelübde",
+"pt": "Sobre a renovação dos votos",
+"uk": "Про оновлення обітів",
+"ar": "في تجديد النذور"
 },
 "pg": {
 "it": 68,
 "fr": 68,
 "en": 68,
-"de": 71
+"de": 71,
+"pt": 66,
+"uk": 66,
+"ar": 53
 }
 },
 {
@@ -3205,13 +3337,19 @@
 "it": "Sulla formazione delle formatrici",
 "fr": "Sur la formation des formatrices",
 "en": "On the formation of formators",
-"de": "Über die Formung der Formatorinnen"
+"de": "Über die Formung der Formatorinnen",
+"pt": "Sobre a formação de formadoras",
+"uk": "Про формацію форматорок",
+"ar": "في تنشئة المنشِّئات"
 },
 "pg": {
 "it": 72,
 "fr": 73,
 "en": 73,
-"de": 76
+"de": 76,
+"pt": 71,
+"uk": 71,
+"ar": 57
 }
 },
 {
@@ -3225,13 +3363,19 @@
 "it": "Sull’anno canonico e sui tempi di ammissione alla prima professione religiosa e alle rinnovazioni",
 "fr": "Sur l’année canonique et les délais d’admission à la première profession religieuse et aux rénovations",
 "en": "On the canonical year and the times of admission to first religious profession and to renewals",
-"de": "Über das kanonische Jahr und die Fristen für die Zulassung zur ersten Ordensprofess und zu den Erneuerungen"
+"de": "Über das kanonische Jahr und die Fristen für die Zulassung zur ersten Ordensprofess und zu den Erneuerungen",
+"pt": "Sobre o ano canônico e o tempo de admissão à primeira profissão religiosa e às renovações",
+"uk": "Про канонічний рік і терміни допуску до першої чернечої професії та до оновлень",
+"ar": "في السنة القانونيّة ومُهَل القبول للنذر الرهبانيّ الأوّل وللتجديدات"
 },
 "pg": {
 "it": 81,
 "fr": 82,
 "en": 82,
-"de": 85
+"de": 85,
+"pt": 80,
+"uk": 80,
+"ar": 65
 }
 },
 {
@@ -3245,13 +3389,19 @@
 "it": "Sul lavoro con le vocazioni",
 "fr": "Sur le travail avec les vocations",
 "en": "On the work with vocations",
-"de": "Über die Arbeit mit den Berufungen"
+"de": "Über die Arbeit mit den Berufungen",
+"pt": "Sobre o trabalho com as vocações",
+"uk": "Про працю з покликаннями",
+"ar": "في العمل مع الدعوات"
 },
 "pg": {
 "it": 87,
 "fr": 89,
 "en": 88,
-"de": 92
+"de": 92,
+"pt": 86,
+"uk": 86,
+"ar": 70
 }
 },
 {
@@ -3265,13 +3415,19 @@
 "it": "Rendimento di grazie 2017",
 "fr": "Action de grâce 2017",
 "en": "Thanksgiving 2017",
-"de": "Danksagung 2017"
+"de": "Danksagung 2017",
+"pt": "Ação de graças 2017",
+"uk": "Подяка 2017",
+"ar": "شكر 2017"
 },
 "pg": {
 "it": 89,
 "fr": 91,
 "en": 90,
-"de": 94
+"de": 94,
+"pt": 88,
+"uk": 88,
+"ar": 71
 }
 },
 {
@@ -3285,13 +3441,19 @@
 "it": "Trentina di adorazione perpetua in onore di San Giuseppe per i 30 anni di fondazione",
 "fr": "Trentain d’adoration perpétuelle en l’honneur de saint Joseph pour le 30e anniversaire de la fondation",
 "en": "Thirty days of perpetual adoration in honor of Saint Joseph for the 30th anniversary of the foundation",
-"de": "Dreißigtägige ewige Anbetung zu Ehren des hl. Josef zum 30. Gründungsjubiläum"
+"de": "Dreißigtägige ewige Anbetung zu Ehren des hl. Josef zum 30. Gründungsjubiläum",
+"pt": "Trintena de adoração perpétua em honra de São José pelos 30 anos de fundação",
+"uk": "Тридцятиденна вічна адорація на честь св. Йосифа з нагоди 30-річчя заснування",
+"ar": "سجود دائم ثلاثين يومًا إكرامًا للقدّيس يوسف في الذكرى الثلاثين للتأسيس"
 },
 "pg": {
 "it": 98,
 "fr": 100,
 "en": 99,
-"de": 104
+"de": 104,
+"pt": 97,
+"uk": 97,
+"ar": 78
 }
 },
 {
@@ -3305,13 +3467,19 @@
 "it": "Ave Crux, spes unica! Festa dell’Esaltazione della Santa Croce",
 "fr": "Ave Crux, spes unica ! Fête de l’Exaltation de la Sainte Croix",
 "en": "Ave Crux, spes unica! Feast of the Exaltation of the Holy Cross",
-"de": "Ave Crux, spes unica! Fest der Kreuzerhöhung"
+"de": "Ave Crux, spes unica! Fest der Kreuzerhöhung",
+"pt": "Ave Crux, spes unica! Festa da Exaltação da Santa Cruz",
+"uk": "Ave Crux, spes unica! Свято Воздвиження Хреста",
+"ar": "Ave Crux, spes unica! عيد ارتفاع الصليب"
 },
 "pg": {
 "it": 100,
 "fr": 102,
 "en": 101,
-"de": 106
+"de": 106,
+"pt": 99,
+"uk": 99,
+"ar": 79
 }
 },
 {
@@ -3325,13 +3493,19 @@
 "it": "Sul progetto delle 40 ore di adorazione",
 "fr": "Sur le projet des 40 heures d’adoration",
 "en": "On the project of the 40 hours of adoration",
-"de": "Über das Projekt der 40 Stunden Anbetung"
+"de": "Über das Projekt der 40 Stunden Anbetung",
+"pt": "Sobre o projeto das 40 horas de adoração",
+"uk": "Про проєкт 40 годин адорації",
+"ar": "في مشروع الأربعين ساعة سجود"
 },
 "pg": {
 "it": 102,
 "fr": 104,
 "en": 103,
-"de": 108
+"de": 108,
+"pt": 101,
+"uk": 101,
+"ar": 81
 }
 },
 {
@@ -3345,13 +3519,19 @@
 "it": "Nel 20° anniversario della professione dei voti di María de Todos los Santos Fix",
 "fr": "Pour le 20e anniversaire de la profession des vœux de María de Tous les Saints Fix",
 "en": "On the 20th anniversary of the profession of vows of María de Todos los Santos Fix",
-"de": "Zum 20. Jahrestag der Gelübdeablegung von María de Todos los Santos Fix"
+"de": "Zum 20. Jahrestag der Gelübdeablegung von María de Todos los Santos Fix",
+"pt": "No 20.º aniversário da profissão de votos de María de Todos los Santos Fix",
+"uk": "До 20-ї річниці складення обітів María de Todos los Santos Fix",
+"ar": "في الذكرى العشرين لإبراز نذور María de Todos los Santos Fix"
 },
 "pg": {
 "it": 104,
 "fr": 106,
 "en": 106,
-"de": 111
+"de": 111,
+"pt": 103,
+"uk": 103,
+"ar": 82
 }
 },
 {
@@ -3365,13 +3545,19 @@
 "it": "Rendimento di grazie 2018: «Ricordate il passato con gratitudine, vivete il presente con entusiasmo e guardate al futuro con fiducia»",
 "fr": "Action de grâce 2018 : « Faites mémoire du passé avec gratitude, vivez le présent avec enthousiasme et regardez l’avenir avec confiance »",
 "en": "Thanksgiving 2018: “Remember the past with gratitude, live the present with enthusiasm and look to the future with confidence”",
-"de": "Danksagung 2018: „Erinnert euch dankbar an die Vergangenheit, lebt die Gegenwart mit Begeisterung und blickt mit Vertrauen in die Zukunft“"
+"de": "Danksagung 2018: „Erinnert euch dankbar an die Vergangenheit, lebt die Gegenwart mit Begeisterung und blickt mit Vertrauen in die Zukunft“",
+"pt": "Ação de graças 2018: «Recordai o passado com gratidão, vivei o presente com entusiasmo e olhai para o futuro com confiança»",
+"uk": "Подяка 2018: «Згадуйте з вдячністю минуле, живіть теперішнім з запалом і дивіться з довір’ям у майбутнє»",
+"ar": "شكر 2018: «اذكروا الماضي بشكر، وعيشوا الحاضر بحماسة، وانظروا إلى المستقبل بثقة»"
 },
 "pg": {
 "it": 111,
 "fr": 114,
 "en": 113,
-"de": 118
+"de": 118,
+"pt": 110,
+"uk": 110,
+"ar": 88
 }
 },
 {
@@ -3385,13 +3571,19 @@
 "it": "Sulla formazione permanente",
 "fr": "Sur la formation permanente",
 "en": "On ongoing formation",
-"de": "Über die ständige Weiterbildung"
+"de": "Über die ständige Weiterbildung",
+"pt": "Sobre a formação permanente",
+"uk": "Про постійну формацію",
+"ar": "في التنشئة الدائمة"
 },
 "pg": {
 "it": 123,
 "fr": 125,
 "en": 124,
-"de": 130
+"de": 130,
+"pt": 121,
+"uk": 121,
+"ar": 96
 }
 },
 {
@@ -3405,13 +3597,19 @@
 "it": "Solennità di San Giuseppe",
 "fr": "Solennité de saint Joseph",
 "en": "Solemnity of Saint Joseph",
-"de": "Hochfest des hl. Josef"
+"de": "Hochfest des hl. Josef",
+"pt": "Solenidade de São José",
+"uk": "Урочистість св. Йосифа",
+"ar": "عيد القدّيس يوسف"
 },
 "pg": {
 "it": 127,
 "fr": 129,
 "en": 128,
-"de": 134
+"de": 134,
+"pt": 125,
+"uk": 125,
+"ar": 99
 }
 },
 {
@@ -3425,13 +3623,19 @@
 "it": "Lettera alle Serve per i sacerdoti dell’IVE",
 "fr": "Lettre aux Servantes au sujet des prêtres de l’IVE",
 "en": "Letter to the Servants for the priests of the IVE",
-"de": "Brief an die Dienerinnen über die Priester des IVE"
+"de": "Brief an die Dienerinnen über die Priester des IVE",
+"pt": "Carta às Servidoras pelos sacerdotes do IVE",
+"uk": "Лист до Служебниць про священиків ІВС",
+"ar": "رسالة إلى الخادمات في كهنة الـIVE"
 },
 "pg": {
 "it": 129,
 "fr": 131,
 "en": 130,
-"de": 136
+"de": 136,
+"pt": 127,
+"uk": 127,
+"ar": 101
 }
 },
 {
@@ -3445,13 +3649,19 @@
 "it": "Lettera alle Serve per santa Caterina da Siena",
 "fr": "Lettre aux Servantes au sujet de sainte Catherine de Sienne",
 "en": "Letter to the Servants for Saint Catherine of Siena",
-"de": "Brief an die Dienerinnen über die hl. Katharina von Siena"
+"de": "Brief an die Dienerinnen über die hl. Katharina von Siena",
+"pt": "Carta às Servidoras sobre Santa Catarina de Sena",
+"uk": "Лист до Служебниць про св. Катерину Сієнську",
+"ar": "رسالة إلى الخادمات في القدّيسة كاترينا السيينيّة"
 },
 "pg": {
 "it": 134,
 "fr": 136,
 "en": 135,
-"de": 141
+"de": 141,
+"pt": 132,
+"uk": 131,
+"ar": 104
 }
 },
 {
@@ -3465,13 +3675,19 @@
 "it": "Solennità di Nostra Signora di Luján",
 "fr": "Solennité de Notre-Dame de Luján",
 "en": "Solemnity of Our Lady of Luján",
-"de": "Hochfest Unserer Lieben Frau von Luján"
+"de": "Hochfest Unserer Lieben Frau von Luján",
+"pt": "Solenidade de Nossa Senhora de Luján",
+"uk": "Урочистість Богородиці з Лухану",
+"ar": "عيد سيّدة لوخان"
 },
 "pg": {
 "it": 140,
 "fr": 143,
 "en": 141,
-"de": 149
+"de": 149,
+"pt": 138,
+"uk": 138,
+"ar": 109
 }
 },
 {
@@ -3485,13 +3701,19 @@
 "it": "Santi e martiri: nuovi patroni per le comunità contemplative",
 "fr": "Saints et martyrs : nouveaux patrons pour les communautés contemplatives",
 "en": "Saints and martyrs: new patrons for the contemplative communities",
-"de": "Heilige und Märtyrer: neue Patrone für die kontemplativen Gemeinschaften"
+"de": "Heilige und Märtyrer: neue Patrone für die kontemplativen Gemeinschaften",
+"pt": "Santos e mártires: novos padroeiros para as comunidades contemplativas",
+"uk": "Святі і мученики: нові покровителі для споглядальних спільнот",
+"ar": "قدّيسون وشهداء: شفعاء جدد للجماعات التأمّليّة"
 },
 "pg": {
 "it": 143,
 "fr": 145,
 "en": 144,
-"de": 152
+"de": 152,
+"pt": 141,
+"uk": 141,
+"ar": 111
 }
 },
 {
@@ -3505,13 +3727,19 @@
 "it": "«La preghiera è l’unica cosa che vince Dio»",
 "fr": "« La prière est la seule chose qui triomphe de Dieu »",
 "en": "“Prayer is the only thing that conquers God”",
-"de": "„Das Gebet ist das Einzige, was Gott besiegt“"
+"de": "„Das Gebet ist das Einzige, was Gott besiegt“",
+"pt": "«A oração é a única coisa que vence a Deus»",
+"uk": "«Молитва — єдине, що перемагає Бога»",
+"ar": "«الصلاة هي الشيء الوحيد الذي يغلب الله»"
 },
 "pg": {
 "it": 152,
 "fr": 155,
 "en": 153,
-"de": 161
+"de": 161,
+"pt": 150,
+"uk": 149,
+"ar": 118
 }
 },
 {
@@ -3525,13 +3753,19 @@
 "it": "Sugli Esercizi Spirituali",
 "fr": "Sur les Exercices spirituels",
 "en": "On the Spiritual Exercises",
-"de": "Über die Geistlichen Übungen"
+"de": "Über die Geistlichen Übungen",
+"pt": "Sobre os Exercícios Espirituais",
+"uk": "Про Духовні вправи",
+"ar": "في الرياضات الروحيّة"
 },
 "pg": {
 "it": 154,
 "fr": 157,
 "en": 155,
-"de": 164
+"de": 164,
+"pt": 152,
+"uk": 152,
+"ar": 119
 }
 },
 {
@@ -3545,13 +3779,19 @@
 "it": "Solennità dell’Esaltazione della Santa Croce",
 "fr": "Solennité de l’Exaltation de la Sainte Croix",
 "en": "Solemnity of the Exaltation of the Holy Cross",
-"de": "Hochfest der Kreuzerhöhung"
+"de": "Hochfest der Kreuzerhöhung",
+"pt": "Solenidade da Exaltação da Santa Cruz",
+"uk": "Урочистість Воздвиження Хреста",
+"ar": "عيد ارتفاع الصليب"
 },
 "pg": {
 "it": 158,
 "fr": 161,
 "en": 159,
-"de": 168
+"de": 168,
+"pt": 156,
+"uk": 155,
+"ar": 122
 }
 },
 {
@@ -3565,13 +3805,19 @@
 "it": "Inizio dell’anno dedicato alla figura di santa Caterina da Siena",
 "fr": "Début de l’année consacrée à la figure de sainte Catherine de Sienne",
 "en": "Beginning of the year dedicated to the figure of Saint Catherine of Siena",
-"de": "Beginn des der Gestalt der hl. Katharina von Siena gewidmeten Jahres"
+"de": "Beginn des der Gestalt der hl. Katharina von Siena gewidmeten Jahres",
+"pt": "Início do ano dedicado à figura de Santa Catarina de Sena",
+"uk": "Початок року, присвяченого постаті св. Катерини Сієнської",
+"ar": "بدء السنة المخصّصة لشخص القدّيسة كاترينا السيينيّة"
 },
 "pg": {
 "it": 161,
 "fr": 164,
 "en": 162,
-"de": 171
+"de": 171,
+"pt": 159,
+"uk": 158,
+"ar": 124
 }
 },
 {
@@ -3585,14 +3831,31 @@
 "it": "Rendimento di grazie 2019",
 "fr": "Action de grâce 2019",
 "en": "Thanksgiving 2019",
-"de": "Danksagung 2019"
+"de": "Danksagung 2019",
+"pt": "Ação de graças 2019",
+"uk": "Подяка 2019",
+"ar": "شكر 2019"
 },
 "pg": {
 "it": 169,
 "fr": 173,
 "en": 170,
-"de": 180
+"de": 180,
+"pt": 167,
+"uk": 166,
+"ar": 131
 }
+},
+{
+"iso": "2024-03-24",
+"prec": "d",
+"approx": false,
+"title": "Veinte años de la aprobación diocesana",
+"tema": "ref",
+"page": 9,
+"t": {},
+"pg": {},
+"item": "carta-20-anos-aprobacion"
 }
 ]
 }
