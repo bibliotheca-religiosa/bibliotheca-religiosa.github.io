@@ -1941,7 +1941,8 @@
       "fr": "un-apres-midi-avec-le-p-peter-gumpel",
       "en": "an-afternoon-with-fr-peter-gumpel",
       "de": "ein-nachmittag-mit-p-peter-gumpel",
-      "pt": "uma-tarde-com-o-p-peter-gumpel"
+      "pt": "uma-tarde-com-o-p-peter-gumpel",
+      "uk": "poobiddia-z-o-peterom-gumpelem"
      },
      "title": {
       "es": "Una tarde con el P. Peter Gumpel, S.J.",
@@ -1949,7 +1950,8 @@
       "fr": "Un après-midi avec le P. Peter Gumpel, S.J.",
       "en": "An Afternoon with Fr. Peter Gumpel, S.J.",
       "de": "Ein Nachmittag mit P. Peter Gumpel SJ",
-      "pt": "Uma tarde com o P. Peter Gumpel, S.J."
+      "pt": "Uma tarde com o P. Peter Gumpel, S.J.",
+      "uk": "Пообіддя з о. Петером Ґумпелем, ТІ"
      },
      "subtitle": {
       "es": "Notas de una entrevista sobre el capítulo VI de <i>Lumen gentium</i> (Roma, 2018)",
@@ -1957,7 +1959,8 @@
       "fr": "Notes d’un entretien sur le chapitre VI de <i>Lumen gentium</i> (Rome, 2018)",
       "en": "Notes from a Conversation on Chapter VI of <i>Lumen gentium</i> (Rome, 2018)",
       "de": "Notizen eines Gesprächs über das VI. Kapitel von <i>Lumen gentium</i> (Rom 2018)",
-      "pt": "Notas de uma entrevista sobre o capítulo VI da <i>Lumen gentium</i> (Roma, 2018)"
+      "pt": "Notas de uma entrevista sobre o capítulo VI da <i>Lumen gentium</i> (Roma, 2018)",
+      "uk": "Нотатки з розмови про VI розділ <i>Lumen gentium</i> (Рим, 2018)"
      },
      "pdf": {
       "es": "opuscula/pdf/Una-tarde-con-el-P-Gumpel-ES.pdf",
@@ -1965,7 +1968,8 @@
       "fr": "opuscula/pdf/Un-apres-midi-avec-le-P-Gumpel-FR.pdf",
       "en": "opuscula/pdf/An-Afternoon-with-Fr-Peter-Gumpel-EN.pdf",
       "de": "opuscula/pdf/Ein-Nachmittag-mit-P-Peter-Gumpel-DE.pdf",
-      "pt": "opuscula/pdf/Uma-tarde-com-o-P-Peter-Gumpel-PT.pdf"
+      "pt": "opuscula/pdf/Uma-tarde-com-o-P-Peter-Gumpel-PT.pdf",
+      "uk": "opuscula/pdf/Poobiddia-z-o-Peterom-Gumpelem-UK.pdf"
      },
      "pages": {
       "es": 27,
@@ -1973,7 +1977,8 @@
       "fr": 28,
       "en": 28,
       "de": 29,
-      "pt": 27
+      "pt": 27,
+      "uk": 27
      },
      "cover": {
       "es": "opuscula/img/gumpel-es.jpg",
@@ -1981,7 +1986,8 @@
       "fr": "opuscula/img/gumpel-fr.jpg",
       "en": "opuscula/img/gumpel-en.jpg",
       "de": "opuscula/img/gumpel-de.jpg",
-      "pt": "opuscula/img/gumpel-pt.jpg"
+      "pt": "opuscula/img/gumpel-pt.jpg",
+      "uk": "opuscula/img/gumpel-uk.jpg"
      },
      "toc": {
       "es": [
@@ -2187,6 +2193,40 @@
         "",
         "Despedida"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступне слово"
+       ],
+       [
+        "",
+        "1. Отець Ґумпель і отець Молінарі"
+       ],
+       [
+        "",
+        "2. На службі пап під час Собору"
+       ],
+       [
+        "",
+        "3. Як було врятовано розділ про ченців"
+       ],
+       [
+        "",
+        "4. Мої запитання про чернече життя в Кодексі"
+       ],
+       [
+        "",
+        "5. Дві місії"
+       ],
+       [
+        "",
+        "6. Справа Пія XII"
+       ],
+       [
+        "",
+        "Прощання"
+       ]
       ]
      },
      "excerpt": {
@@ -2195,7 +2235,8 @@
       "fr": "Le 14 décembre 2018, je suis allée voir le père Peter Gumpel, de la Compagnie de Jésus, dans la maison de Rome où il vivait avec d’autres jésuites âgés et malades. Je rédigeais ma thèse de doctorat en droit canonique sur l’ecclésialité de la vie religieuse, sous la direction de l’abbé Andrea D’Auria, à l’Université pontificale Urbanienne. J’avais lu le livre que le père Gumpel a écrit avec le père Paolo Molinari sur le chapitre VI de la constitution <i>Lumen gentium</i>, « De religiosis », et je voulais lui demander comment on était arrivé à ce texte. C’est le postulateur général de la Compagnie, le père Pascual Cebollada, qui m’a suggéré de lui parler.\n\nLe père avait eu quatre-vingt-quinze ans un mois plus tôt. Il entendait mal, et j’ai dû lui parler lentement et à voix haute, mais sa mémoire était intacte. Il m’a reçue avec beaucoup d’amabilité. La conversation a duré un peu plus de deux heures et a été interrompue deux fois : d’abord par un prêtre venu se confesser ; ensuite par les personnes qui s’occupaient de la maison, qui avaient à leur charge une vingtaine de malades, venues faire sa chambre. Il les traitait avec beaucoup de délicatesse.",
       "en": "On 14 December 2018 I went to see Father Peter Gumpel, of the Society of Jesus, at the house in Rome where he lived with other elderly and infirm Jesuits. I was writing my doctoral thesis in canon law on the ecclesial character of religious life, under the direction of Fr. Andrea D’Auria, at the Pontifical Urbaniana University. I had read the book that Father Gumpel wrote with Father Paolo Molinari on Chapter VI of the Constitution <i>Lumen gentium</i>, “De religiosis”, and I wanted to ask him how that text had come about. It was the Postulator General of the Society, Fr. Pascual Cebollada, who suggested that I speak with him.\n\nFather Gumpel had turned ninety-five a month earlier. He was hard of hearing, and I had to speak slowly and loudly, but his memory was intact. He received me very kindly. The conversation lasted a little over two hours and was interrupted twice: first a priest came to make his confession; then the staff who looked after the house, who had some twenty sick men in their care, came to tidy his room. He treated them with great gentleness.",
       "de": "Am 14. Dezember 2018 besuchte ich Pater Peter Gumpel aus der Gesellschaft Jesu in dem römischen Haus, in dem er mit anderen alten und kranken Jesuiten lebte. Ich schrieb damals an der Päpstlichen Universität Urbaniana unter der Leitung von Don Andrea D’Auria meine kirchenrechtliche Dissertation über die Kirchlichkeit des Ordenslebens. Ich hatte das Buch gelesen, das Pater Gumpel zusammen mit Pater Paolo Molinari über das VI. Kapitel der Konstitution <i>Lumen gentium</i>, „De religiosis“, geschrieben hat, und wollte ihn fragen, wie dieser Text zustande gekommen war. Der Generalpostulator der Gesellschaft, P. Pascual Cebollada, hatte mir geraten, mit ihm zu sprechen.\n\nDer Pater war einen Monat zuvor fünfundneunzig Jahre alt geworden. Er hörte schlecht, und ich musste langsam und laut sprechen, aber sein Gedächtnis war ungetrübt. Er empfing mich sehr freundlich. Das Gespräch dauerte etwas mehr als zwei Stunden und wurde zweimal unterbrochen: zuerst kam ein Priester zur Beichte; dann kamen die Pflegekräfte des Hauses, die etwa zwanzig Kranke zu versorgen hatten, um sein Zimmer zu richten. Er behandelte sie mit großer Rücksicht.",
-      "pt": "No dia 14 de dezembro de 2018 visitei o padre Peter Gumpel, da Companhia de Jesus, na casa de Roma onde vivia com outros jesuítas idosos e doentes. Eu preparava a tese de doutorado em direito canônico sobre a eclesialidade da vida religiosa, sob a orientação do P. Andrea D’Auria, na Pontifícia Universidade Urbaniana. Tinha lido o livro que o padre Gumpel escreveu com o padre Paolo Molinari sobre o capítulo VI da constituição <i>Lumen gentium</i>, «De religiosis», e queria perguntar-lhe como esse texto havia nascido. Quem me aconselhou a falar com ele foi o postulador geral da Companhia, o P. Pascual Cebollada.\n\nO padre tinha completado noventa e cinco anos um mês antes. Ouvia mal e era preciso falar-lhe devagar e alto, mas conservava a memória intacta. Recebeu-me com muita amabilidade. A conversa durou pouco mais de duas horas e foi interrompida duas vezes: primeiro chegou um sacerdote para se confessar; depois, as pessoas que atendiam a casa, que tinham a seu cargo uns vinte doentes, vieram arrumar o quarto dele. Tratou-as com muita delicadeza."
+      "pt": "No dia 14 de dezembro de 2018 visitei o padre Peter Gumpel, da Companhia de Jesus, na casa de Roma onde vivia com outros jesuítas idosos e doentes. Eu preparava a tese de doutorado em direito canônico sobre a eclesialidade da vida religiosa, sob a orientação do P. Andrea D’Auria, na Pontifícia Universidade Urbaniana. Tinha lido o livro que o padre Gumpel escreveu com o padre Paolo Molinari sobre o capítulo VI da constituição <i>Lumen gentium</i>, «De religiosis», e queria perguntar-lhe como esse texto havia nascido. Quem me aconselhou a falar com ele foi o postulador geral da Companhia, o P. Pascual Cebollada.\n\nO padre tinha completado noventa e cinco anos um mês antes. Ouvia mal e era preciso falar-lhe devagar e alto, mas conservava a memória intacta. Recebeu-me com muita amabilidade. A conversa durou pouco mais de duas horas e foi interrompida duas vezes: primeiro chegou um sacerdote para se confessar; depois, as pessoas que atendiam a casa, que tinham a seu cargo uns vinte doentes, vieram arrumar o quarto dele. Tratou-as com muita delicadeza.",
+      "uk": "14 грудня 2018 року я відвідала отця Петера Ґумпеля з Товариства Ісуса у римському домі, де він жив разом з іншими літніми й хворими єзуїтами. Я тоді писала докторську дисертацію з канонічного права про церковність чернечого життя під керівництвом о. Андреа Д’Аурії в Папському Урбаніанському університеті. Я прочитала книжку, яку отець Ґумпель написав разом з отцем Паоло Молінарі про VI розділ конституції <i>Lumen gentium</i>, «De religiosis», і хотіла запитати його, як постав цей текст. Поговорити з ним мені порадив генеральний постулятор Товариства о. Паскуаль Себольяда.\n\nМісяць перед тим отцеві виповнилося дев’яносто п’ять років. Він недочував, і говорити до нього треба було повільно й голосно, але пам’ять зберіг неушкодженою. Прийняв мене дуже привітно. Розмова тривала трохи більше ніж дві години й двічі переривалася: спершу прийшов священник на сповідь; потім працівники, які доглядали дім і мали під опікою зо двадцять хворих, прийшли прибрати в його кімнаті. Він поводився з ними дуже делікатно."
      },
      "about": {
       "es": [
@@ -2227,6 +2268,11 @@
        "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
        "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
        "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
+      ],
+      "uk": [
+       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
+       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
+       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
