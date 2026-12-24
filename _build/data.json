@@ -37043,6 +37043,49 @@
      }
     },
     {
+     "num": "XLIa",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+     },
+     "orig": "es",
+     "type": "cartas",
+     "slug": {
+      "es": "carta-20-anos-aprobacion"
+     },
+     "title": {
+      "es": "Veinte años de la aprobación diocesana"
+     },
+     "subtitle": {
+      "es": "Carta circular de la M. María Corredentora · Roma, 24 de marzo de 2024"
+     },
+     "pdf": {
+      "es": "documenta/pdf/Carta-M-Maria-Corredentora-20-anos-aprobacion-diocesana-2024-ES.pdf"
+     },
+     "pages": {
+      "es": 16
+     },
+     "cover": {
+      "es": "documenta/img/carta-20-anos-aprobacion-es.jpg"
+     },
+     "toc": {
+      "es": []
+     },
+     "excerpt": {
+      "es": "Veinte años atrás “nacimos canónicamente en la Iglesia por un acto soberano y en algún sentido creador de un sucesor de los apóstoles”. Un 24 de marzo, en las primeras vísperas de la Solemnidad del Verbo Encarnado, recibíamos la aprobación diocesana de manos de Mons. Andrea Maria Erba (†), obispo de la diócesis de Velletri-Segni."
+     },
+     "year": {
+      "first": 2024,
+      "this": 2026
+     }
+    },
+    {
      "num": "XLII",
      "author": {
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
