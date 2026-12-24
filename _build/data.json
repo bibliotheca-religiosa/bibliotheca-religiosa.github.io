@@ -16953,7 +16953,8 @@
       "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
      },
      "orig": "es",
      "type": "constituciones",
@@ -16964,7 +16965,8 @@
       "en": "constitutions-ssvm",
       "de": "konstitutionen-ssvm",
       "uk": "konstytutsii-ssvm",
-      "ar": "dasatir-ssvm"
+      "ar": "dasatir-ssvm",
+      "pt": "constituicoes-ssvm"
      },
      "title": {
       "es": "Constituciones y Directorio de Espiritualidad",
@@ -16973,7 +16975,8 @@
       "en": "Constitutions and Directory of Spirituality",
       "de": "Konstitutionen und Direktorium der Spiritualität",
       "uk": "Конституції та Директорій духовності",
-      "ar": "الدساتير ودليل الروحانيّة"
+      "ar": "الدساتير ودليل الروحانيّة",
+      "pt": "Constituições e Diretório de Espiritualidade"
      },
      "subtitle": {
       "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará",
@@ -16982,7 +16985,8 @@
       "en": "of the Institute of the Servants of the Lord and of the Virgin of Matará",
       "de": "des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інституту Служебниць Господа і Діви Марії з Матару",
-      "ar": "لرهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "لرهبنة خادمات الربّ وعذراء ماتارا",
+      "pt": "do Instituto das Servidoras do Senhor e da Virgem de Matará"
      },
      "pdf": {
       "es": "documenta/pdf/Constituciones-SSVM-ES.pdf",
@@ -16991,7 +16995,8 @@
       "en": "documenta/pdf/Constitutions-SSVM-EN.pdf",
       "de": "documenta/pdf/Konstitutionen-SSVM-DE.pdf",
       "uk": "documenta/pdf/Konstytutsii-SSVM-UK.pdf",
-      "ar": "documenta/pdf/Dasatir-SSVM-AR.pdf"
+      "ar": "documenta/pdf/Dasatir-SSVM-AR.pdf",
+      "pt": "documenta/pdf/Constituicoes-SSVM-PT.pdf"
      },
      "pages": {
       "es": 275,
@@ -17000,7 +17005,8 @@
       "en": 255,
       "de": 276,
       "uk": 251,
-      "ar": 191
+      "ar": 191,
+      "pt": 248
      },
      "cover": {
       "es": "documenta/img/constituciones-es.jpg",
@@ -17009,7 +17015,8 @@
       "en": "documenta/img/constituciones-en.jpg",
       "de": "documenta/img/constituciones-de.jpg",
       "uk": "documenta/img/constituciones-uk.jpg",
-      "ar": "documenta/img/constituciones-ar.jpg"
+      "ar": "documenta/img/constituciones-ar.jpg",
+      "pt": "documenta/img/constituciones-pt.jpg"
      },
      "toc": {
       "es": [
@@ -17365,6 +17372,56 @@
         "",
         "دليل الروحانيّة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Parte i — Introdução"
+       ],
+       [
+        "",
+        "Parte II — Natureza e fim do instituto"
+       ],
+       [
+        "",
+        "Parte III — Espiritualidade"
+       ],
+       [
+        "",
+        "Parte IV — Vida consagrada"
+       ],
+       [
+        "",
+        "Parte v — Vida comunitária"
+       ],
+       [
+        "",
+        "Parte vi — Apostolado"
+       ],
+       [
+        "",
+        "Parte vii — Formação dos membros"
+       ],
+       [
+        "",
+        "Parte viii — Governo do instituto"
+       ],
+       [
+        "",
+        "Parte ix — Administração de bens"
+       ],
+       [
+        "",
+        "Parte x — Separação do instituto"
+       ],
+       [
+        "",
+        "Parte xi — A obrigação de observar as constituições"
+       ],
+       [
+        "",
+        "Diretório de espiritualidade"
+       ]
       ]
      },
      "excerpt": {
@@ -17374,7 +17431,8 @@
       "en": "We profess that God is the Lord and Father of all things, the beginning and end of everything; that His Son, Our Lord Jesus Christ, was made flesh, died, and rose from the dead to save all men; and that the Holy Spirit is the Lord and giver of life. For the glory of the Holy Trinity, for a greater manifestation of the Incarnate Word, and for the honor of the Church founded by Christ which “subsists in the Catholic Church which is governed by the successor of Peter and by the bishops in communion with him,” we want to give “testimony that the world can neither be transfigured nor offered to God without the spirit of the beatitudes.” We ask the Blessed Virgin Mary to grant us the grace to persevere in this purpose until death.",
       "de": "Wir bekennen, dass Gott der Herr und Vater aller Dinge ist, ihr Ursprung und ihr Ziel; dass sein Sohn Jesus Christus, unser Herr, Mensch geworden, gestorben und auferstanden ist, um alle Menschen zu retten; dass der Heilige Geist Herr ist und lebendig macht; und zur Ehre der Heiligsten Dreifaltigkeit, zur größeren Offenbarung des Inkarnierten Wortes und zur Ehre der von Christus gegründeten Kirche, die „verwirklicht ist in der katholischen Kirche, die vom Nachfolger Petri und von den Bischöfen in Gemeinschaft mit ihm geleitet wird“, wollen wir das „Zeugnis dafür geben, dass die Welt nicht ohne den Geist der Seligpreisungen verwandelt und Gott dargebracht werden kann“. Wir bitten die allerseligste Jungfrau Maria, uns die Gnade zu erlangen, in diesem Vorsatz bis zum Tod auszuharren.",
       "uk": "Визнаємо, що Бог є Господом і Отцем усіх речей, їхнім початком і їхньою метою; що Його Син Ісус Христос, наш Господь, став людиною, помер і воскрес, щоб спасти всіх людей; що Святий Дух є Господом і Животворцем; і на славу Пресвятої Трійці, для більшого об’явлення Воплоченого Слова і на славу Церкви, заснованої Христом, яка «перебуває в Католицькій Церкві, якою керують наступник Петра і єпископи в сопричасті з ним», хочемо давати «свідчення, що світ не можна перемінити і принести в жертву Богові без духу блаженств». Просимо Пресвяту Діву Марію виблагати нам благодать витривати в цьому намірі аж до смерті.",
-      "ar": "نعترف بأنّ الله هو ربّ جميع الأشياء وأبوها، مبدأها وغايتها؛ وبأنّ ابنه يسوع المسيح ربّنا صار إنسانًا ومات وقام ليخلّص جميع البشر؛ وبأنّ الروح القدس ربّ ومحيٍ؛ ولمجد الثالوث الأقدس، ولإظهار الكلمة المتجسّد إظهارًا أعظم، ولمجد الكنيسة التي أسّسها المسيح، وهي «تقوم في الكنيسة الكاثوليكيّة التي يسوسها خليفة بطرس والأساقفة الذين في الشركة معه».، نريد أن «نشهد بأنّ العالم لا يمكن أن يتحوّل ويُقدَّم لله من دون روح التطويبات».. ونسأل العذراء مريم الكلّيّة القداسة أن تنال لنا نعمة الثبات في هذا العزم حتّى الموت."
+      "ar": "نعترف بأنّ الله هو ربّ جميع الأشياء وأبوها، مبدأها وغايتها؛ وبأنّ ابنه يسوع المسيح ربّنا صار إنسانًا ومات وقام ليخلّص جميع البشر؛ وبأنّ الروح القدس ربّ ومحيٍ؛ ولمجد الثالوث الأقدس، ولإظهار الكلمة المتجسّد إظهارًا أعظم، ولمجد الكنيسة التي أسّسها المسيح، وهي «تقوم في الكنيسة الكاثوليكيّة التي يسوسها خليفة بطرس والأساقفة الذين في الشركة معه».، نريد أن «نشهد بأنّ العالم لا يمكن أن يتحوّل ويُقدَّم لله من دون روح التطويبات».. ونسأل العذراء مريم الكلّيّة القداسة أن تنال لنا نعمة الثبات في هذا العزم حتّى الموت.",
+      "pt": "Confessamos que Deus é o Senhor e Pai de todas as coisas, princípio e fim de todas elas, que o seu Filho Jesus Cristo Nosso Senhor se encarnou, morreu e ressuscitou para salvar todos os homens, que o Espírito Santo é Senhor e fonte de vida e que, para glória da Santíssima Trindade, maior manifestação do Verbo Encarnado e honra da Igreja fundada por Cristo, que “subsiste na Igreja Católica governada pelo sucessor de Pedro e pelos Bispos em comunhão com ele”, queremos dar o “testemunho de que o mundo não pode ser transformado nem oferecido a Deus sem o espírito das bem-aventuranças”. Pedimos à Santíssima Virgem Maria que nos alcance a graça de perseverar neste propósito até a morte."
      },
      "year": {
       "first": 2004,
