@@ -15740,7 +15740,8 @@
       "en": "the-nature-of-consecrated-life",
       "de": "die-natur-des-geweihten-lebens",
       "uk": "pryroda-bohoposviachenoho-zhyttia",
-      "ar": "tabiat-al-hayat-al-mukarrasa"
+      "ar": "tabiat-al-hayat-al-mukarrasa",
+      "pt": "a-natureza-da-vida-consagrada"
      },
      "title": {
       "it": "La natura della vita consacrata",
@@ -15749,7 +15750,8 @@
       "en": "The Nature of Consecrated Life",
       "de": "Die Natur des geweihten Lebens",
       "uk": "Природа богопосвяченого життя",
-      "ar": "طبيعة الحياة المكرّسة"
+      "ar": "طبيعة الحياة المكرّسة",
+      "pt": "A natureza da vida consagrada"
      },
      "subtitle": {
       "it": "Uno studio teologico-giuridico sull’ecclesialità della vita consacrata (can. 207, CIC 1983) · Versione provvisoria (dicembre 2026)",
@@ -15758,7 +15760,8 @@
       "en": "A Theological-Juridical Study on the Ecclesiality of Consecrated Life (can. 207, CIC 1983) · Provisional version (December 2026)",
       "de": "Eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens (can. 207, CIC 1983) · Vorläufige Fassung (Dezember 2026)",
       "uk": "Богословсько-правове дослідження церковності богопосвяченого життя (кан. 207, CIC 1983) · Попередня версія (грудень 2026)",
-      "ar": "دراسة لاهوتيّة-قانونيّة في كنسيّة الحياة المكرّسة (ق. 207، مجموعة 1983) · صيغة أوّليّة (كانون الأوّل/ديسمبر 2026)"
+      "ar": "دراسة لاهوتيّة-قانونيّة في كنسيّة الحياة المكرّسة (ق. 207، مجموعة 1983) · صيغة أوّليّة (كانون الأوّل/ديسمبر 2026)",
+      "pt": "Estudo teológico-jurídico sobre a eclesialidade da vida consagrada (cân. 207, CIC 1983) · Versão provisória (dezembro de 2026)"
      },
      "preface": {
       "it": "Presentazione di P. Domingo Andrés Gutiérrez",
@@ -15767,7 +15770,8 @@
       "en": "Presentation by Fr Domingo Andrés Gutiérrez (in Spanish)",
       "de": "Vorstellung von P. Domingo Andrés Gutiérrez (auf Spanisch)",
       "uk": "Представлення о. Домінго Андреса Гутьєрреса (іспанською)",
-      "ar": "تقديم الأب Domingo Andrés Gutiérrez (بالإسبانيّة)"
+      "ar": "تقديم الأب Domingo Andrés Gutiérrez (بالإسبانيّة)",
+      "pt": "Apresentação do Pe. Domingo Andrés Gutiérrez (em espanhol)"
      },
      "pdf": {
       "it": "libri/pdf/La-natura-della-vita-consacrata-IT-provvisoria.pdf",
@@ -15776,7 +15780,8 @@
       "en": "libri/pdf/The-Nature-of-Consecrated-Life-EN-provisional.pdf",
       "de": "libri/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf",
       "uk": "libri/pdf/Pryroda-bohoposviachenoho-zhyttia-UK.pdf",
-      "ar": "libri/pdf/Tabiat-al-hayat-al-mukarrasa-AR.pdf"
+      "ar": "libri/pdf/Tabiat-al-hayat-al-mukarrasa-AR.pdf",
+      "pt": "libri/pdf/A-natureza-da-vida-consagrada-PT-provisoria.pdf"
      },
      "pages": {
       "it": 904,
@@ -15785,7 +15790,8 @@
       "en": 916,
       "de": 992,
       "uk": 893,
-      "ar": 721
+      "ar": 721,
+      "pt": 908
      },
      "cover": {
       "it": "libri/img/i-it.jpg",
@@ -15794,7 +15800,8 @@
       "en": "libri/img/i-en.jpg",
       "de": "libri/img/i-de.jpg",
       "uk": "libri/img/i-uk.jpg",
-      "ar": "libri/img/i-ar.jpg"
+      "ar": "libri/img/i-ar.jpg",
+      "pt": "libri/img/i-pt.jpg"
      },
      "toc": {
       "it": [
@@ -16034,6 +16041,40 @@
         "",
         "خلاصات عامّة"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "Parte primeira",
+        "A eclesialidade do “estado religioso” e dos outros estados jurídicos de perfeição na época pré-conciliar"
+       ],
+       [
+        "Capítulo I",
+        "O <i>Codex Iuris Canonici</i> de 1917"
+       ],
+       [
+        "Capítulo II",
+        "O Magistério de Pio XII"
+       ],
+       [
+        "Parte segunda",
+        "A eclesialidade do “estado religioso” ou do “estado de vida consagrada” no Concílio Vaticano II e no CIC 1983"
+       ],
+       [
+        "Capítulo I",
+        "A eclesialidade do “estado religioso” no Concílio Vaticano II"
+       ],
+       [
+        "Capítulo II",
+        "A eclesialidade do “estado de vida consagrada” no <i>Codex Iuris Canonici</i> de 1983"
+       ],
+       [
+        "",
+        "Conclusões gerais"
+       ]
       ]
      },
      "excerpt": {
@@ -16043,7 +16084,8 @@
       "en": "<i>Operari sequitur esse</i>. The work presents a theological-juridical study on the ecclesiality of consecrated life. Ecclesiality is closely linked to the essence, to the nature of consecrated life, and is defined by it. The study of all the canonical and theological sources of can. 207, CIC 1983, and the comparison with the Code of Canons of the Eastern Churches allow us to understand in depth and to define clearly – and therefore to live in full awareness – what we call “consecrated life through the evangelical counsels”.",
       "de": "<i>Operari sequitur esse</i>. Das Werk legt eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens vor. Die Kirchlichkeit ist eng mit dem Wesen, mit der Natur des geweihten Lebens verbunden und wird von ihr bestimmt. Die Untersuchung aller kanonischen und theologischen Quellen des can. 207 CIC 1983 und der Vergleich mit dem Kodex der Canones der Ostkirchen erlauben es, das, was wir „geweihtes Leben durch die evangelischen Räte“ nennen, tief zu verstehen und klar zu bestimmen – und es daher in vollem Bewusstsein zu leben.",
       "uk": "<i>Operari sequitur esse</i>. Праця подає богословсько-правове дослідження церковності богопосвяченого життя. Церковність тісно пов’язана із суттю, з природою богопосвяченого життя, і нею визначається. Вивчення всіх канонічних і богословських джерел кан. 207 CIC 1983 і порівняння з Кодексом канонів Східних Церков дають змогу глибоко зрозуміти і ясно визначити – а отже, і жити в повній свідомості – те, що ми називаємо «богопосвяченим життям через євангельські поради».",
-      "ar": "<i>Operari sequitur esse</i>. يقدّم هذا العمل دراسة لاهوتيّة وقانونيّة لكنسيّة الحياة المكرّسة. والكنسيّة مرتبطة ارتباطًا وثيقًا بجوهر الحياة المكرّسة وطبيعتها، وهي تتحدّد بها. ودراسة جميع المصادر القانونيّة واللاهوتيّة للقانون 207 من مجموعة 1983، مع المقارنة بمجموعة قوانين الكنائس الشرقيّة، تتيح لنا أن نفهم بعمق وأن نحدّد بوضوح – ومن ثَمّ أن نعيش بوعي كامل – ما نسمّيه «الحياة المكرّسة بواسطة المشورات الإنجيليّة»."
+      "ar": "<i>Operari sequitur esse</i>. يقدّم هذا العمل دراسة لاهوتيّة وقانونيّة لكنسيّة الحياة المكرّسة. والكنسيّة مرتبطة ارتباطًا وثيقًا بجوهر الحياة المكرّسة وطبيعتها، وهي تتحدّد بها. ودراسة جميع المصادر القانونيّة واللاهوتيّة للقانون 207 من مجموعة 1983، مع المقارنة بمجموعة قوانين الكنائس الشرقيّة، تتيح لنا أن نفهم بعمق وأن نحدّد بوضوح – ومن ثَمّ أن نعيش بوعي كامل – ما نسمّيه «الحياة المكرّسة بواسطة المشورات الإنجيليّة».",
+      "pt": "<i>Operari sequitur esse</i>. A obra apresenta um estudo teológico-jurídico sobre a eclesialidade da vida consagrada. A eclesialidade está estreitamente relacionada com a essência, com a natureza da vida consagrada, e é definida por ela. O estudo de todas as fontes canônicas e teológicas do cân. 207, CIC 1983, e a comparação com o Código dos Cânones das Igrejas Orientais permitem-nos compreender em profundidade e definir com nitidez – e, portanto, viver com plena consciência – aquilo a que chamamos a “vida consagrada mediante os conselhos evangélicos”."
      },
      "about": {
       "it": [
@@ -16103,7 +16145,8 @@
       "en": "The first edition was published by Editrice del Verbo Incarnato (ED.IVI), Rome 2021.",
       "de": "Die Erstausgabe ist bei der Editrice del Verbo Incarnato (ED.IVI), Rom 2021, erschienen.",
       "uk": "Перше видання вийшло в Editrice del Verbo Incarnato (ED.IVI), Рим 2021.",
-      "ar": "صدرت الطبعة الأولى عن <bdi>Editrice del Verbo Incarnato (ED.IVI)</bdi>، روما 2021."
+      "ar": "صدرت الطبعة الأولى عن <bdi>Editrice del Verbo Incarnato (ED.IVI)</bdi>، روما 2021.",
+      "pt": "A primeira edição foi publicada pela Editrice del Verbo Incarnato (ED.IVI), Roma 2021."
      },
      "pdfview": true
     },
