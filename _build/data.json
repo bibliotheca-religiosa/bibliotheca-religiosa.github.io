@@ -2095,7 +2095,20 @@
       "first": "2026",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "opuscula/hojas/un-apres-midi-avec-le-p-peter-gumpel/es",
+       "n": 25
+      },
+      "it": {
+       "dir": "opuscula/hojas/un-apres-midi-avec-le-p-peter-gumpel/it",
+       "n": 25
+      },
+      "fr": {
+       "dir": "opuscula/hojas/un-apres-midi-avec-le-p-peter-gumpel/fr",
+       "n": 26
+      }
+     }
     },
     {
      "num": "VI",
@@ -13361,11 +13374,11 @@
       "pt": "iure/pdf/Foro-interno-e-foro-externo-PT.pdf"
      },
      "pages": {
-      "es": "36",
+      "es": "35",
       "it": "35",
-      "fr": "37",
-      "en": "37",
-      "de": "38",
+      "fr": "36",
+      "en": "36",
+      "de": "37",
       "uk": "36",
       "ar": "31",
       "pt": "35"
@@ -13743,26 +13756,6 @@
       "this": "2026"
      },
      "leaves": {
-      "it": {
-       "dir": "iure/hojas/for-interne-et-for-externe/it",
-       "n": 33
-      },
-      "fr": {
-       "dir": "iure/hojas/for-interne-et-for-externe/fr",
-       "n": 35
-      },
-      "en": {
-       "dir": "iure/hojas/for-interne-et-for-externe/en",
-       "n": 35
-      },
-      "de": {
-       "dir": "iure/hojas/for-interne-et-for-externe/de",
-       "n": 36
-      },
-      "es": {
-       "dir": "iure/hojas/for-interne-et-for-externe/es",
-       "n": 34
-      },
       "uk": {
        "dir": "iure/hojas/for-interne-et-for-externe/uk",
        "n": 34
@@ -13774,6 +13767,26 @@
       "pt": {
        "dir": "iure/hojas/for-interne-et-for-externe/pt",
        "n": 33
+      },
+      "es": {
+       "dir": "iure/hojas/for-interne-et-for-externe/es",
+       "n": 33
+      },
+      "it": {
+       "dir": "iure/hojas/for-interne-et-for-externe/it",
+       "n": 33
+      },
+      "fr": {
+       "dir": "iure/hojas/for-interne-et-for-externe/fr",
+       "n": 34
+      },
+      "en": {
+       "dir": "iure/hojas/for-interne-et-for-externe/en",
+       "n": 34
+      },
+      "de": {
+       "dir": "iure/hojas/for-interne-et-for-externe/de",
+       "n": 35
       }
      }
     },
@@ -15321,7 +15334,12 @@
       "first": "2026",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/la-vida-eremitica-en-la-iglesia/es",
+       "n": 39
+      }
+     }
     },
     {
      "num": "VIII",
@@ -15854,7 +15872,12 @@
       "first": "2026",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "iure/hojas/la-eclesialidad-de-nuestro-carisma/es",
+       "n": 54
+      }
+     }
     }
    ]
   },
@@ -16284,7 +16307,24 @@
       "x": "Instaurare omnia in Christo",
       "ref": "Eph 1:10"
      },
-     "leaves": {},
+     "leaves": {
+      "es": {
+       "dir": "libri/hojas/la-nature-de-la-vie-consacree/es",
+       "n": 920
+      },
+      "it": {
+       "dir": "libri/hojas/la-nature-de-la-vie-consacree/it",
+       "n": 902
+      },
+      "fr": {
+       "dir": "libri/hojas/la-nature-de-la-vie-consacree/fr",
+       "n": 924
+      },
+      "en": {
+       "dir": "libri/hojas/la-nature-de-la-vie-consacree/en",
+       "n": 914
+      }
+     },
      "year": {
       "first": 2021,
       "this": 2026
@@ -17112,7 +17152,24 @@
       "first": "2025",
       "this": "2026"
      },
-     "leaves": {}
+     "leaves": {
+      "es": {
+       "dir": "libri/hojas/les-familles-spirituelles-dans-l-eglise/es",
+       "n": 359
+      },
+      "it": {
+       "dir": "libri/hojas/les-familles-spirituelles-dans-l-eglise/it",
+       "n": 351
+      },
+      "fr": {
+       "dir": "libri/hojas/les-familles-spirituelles-dans-l-eglise/fr",
+       "n": 357
+      },
+      "en": {
+       "dir": "libri/hojas/les-familles-spirituelles-dans-l-eglise/en",
+       "n": 355
+      }
+     }
     }
    ]
   },
