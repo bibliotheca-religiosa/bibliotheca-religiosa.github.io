@@ -34562,6 +34562,49 @@
      }
     },
     {
+     "num": "XXXIX-I",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+     },
+     "orig": "es",
+     "type": "conclusiones",
+     "slug": {
+      "es": "boletin-i-cgo"
+     },
+     "title": {
+      "es": "Boletín oficial del I Capítulo General Ordinario"
+     },
+     "subtitle": {
+      "es": "Comunicados capitulares, 1-25 de julio de 1998"
+     },
+     "pdf": {
+      "es": "documenta/pdf/Boletin-I-Capitulo-General-Ordinario-1998-ES.pdf"
+     },
+     "pages": {
+      "es": 82
+     },
+     "cover": {
+      "es": "documenta/img/boletin-i-cgo-es.jpg"
+     },
+     "toc": {
+      "es": []
+     },
+     "excerpt": {
+      "es": "Nota de la edición. El texto procede de una copia escaneada del Boletín oficial que conserva solo las páginas 25-61 del original, con los Comunicados Capitulares 1-19 (1-25 de julio de 1998). Faltan las páginas 1-24; las notas 1-29 debían de estar en ellas, y por eso aquí la numeración de las notas empieza en el 30. La página 38 aparece dos veces en el escaneo y se reproduce una sola vez. Se han corregido los errores de lectura del escaneo sin cambiar el texto."
+     },
+     "year": {
+      "first": 1998,
+      "this": 2026
+     }
+    },
+    {
      "num": "XXXIX-II",
      "author": {
       "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
