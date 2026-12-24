@@ -15704,6 +15704,65 @@
        "n": 34
       }
      }
+    },
+    {
+     "num": "XI",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
+      "es": "la-eclesialidad-de-nuestro-carisma"
+     },
+     "title": {
+      "es": "La eclesialidad de nuestro Carisma"
+     },
+     "subtitle": {
+      "es": "El decreto de erección canónica y aprobación de las Constituciones del Instituto Servidoras del Señor y de la Virgen de Matará. Reflexión canónica en el 20.º aniversario (2004-2024)"
+     },
+     "pdf": {
+      "es": "iure/pdf/La-eclesialidad-de-nuestro-Carisma-ES.pdf"
+     },
+     "pages": {
+      "es": 56
+     },
+     "cover": {
+      "es": "iure/img/eclesialidad-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Introducción"
+       ],
+       [
+        "",
+        "La erección canónica"
+       ],
+       [
+        "",
+        "La aprobación de las Constituciones"
+       ],
+       [
+        "",
+        "Eclesialidad del carisma: autonomía del instituto y dependencia de la jerarquía"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Con número de protocolo [Prot. VSC 09/2003], el 24 de marzo de 2004, fue firmado por el Obispo de la Diócesis de Velletri-Segni (Italia), Mons. Andrea Maria Erba, el decreto de erección canónica del instituto religioso femenino de las “Servidoras del Señor y de la Virgen de Matará”. Celebramos este año el 20 aniversario de este documento.\n\nEste documento tiene una importancia fundamental en la vida de nuestro instituto y de la Iglesia. Es, sobre todo, una importancia teológica, más allá de la importancia canónica. Se trata del momento en el cual se “encuentran” los dones carismáticos y jerárquicos, originados por el mismo Espíritu Santo y cuya finalidad es la misma: la gloria de Dios y la edificación de la Iglesia."
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2026",
+      "this": "2026"
+     },
+     "leaves": {}
     }
    ]
   },
