@@ -37201,6 +37201,86 @@
       "first": "2002–2021",
       "this": 2026
      }
+    },
+    {
+     "num": "XLIIa",
+     "author": {
+      "es": "Instituto Servidoras del Señor y de la Virgen de Matará",
+      "it": "Istituto Serve del Signore e della Vergine di Matará",
+      "fr": "Institut des Servantes du Seigneur et de la Vierge de Matará",
+      "en": "Institute of the Servants of the Lord and of the Virgin of Matará",
+      "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
+      "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+     },
+     "orig": "es",
+     "type": "boletin",
+     "slug": {
+      "es": "boletin-2025"
+     },
+     "title": {
+      "es": "Boletín 2025 (aproximado)"
+     },
+     "subtitle": {
+      "es": "Datos estadísticos del Instituto · No oficial"
+     },
+     "pdf": {
+      "es": "documenta/pdf/Boletin-2025-aproximado-SSVM-ES.pdf"
+     },
+     "pages": {
+      "es": 22
+     },
+     "cover": {
+      "es": "documenta/img/boletin-2025-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Estadísticas generales (mayo de 2025)"
+       ],
+       [
+        "",
+        "Comunidades (marzo de 2025)"
+       ],
+       [
+        "",
+        "Casas de formación y formadoras (2025)"
+       ],
+       [
+        "",
+        "Títulos académicos (mayo de 2025)"
+       ],
+       [
+        "",
+        "Hermanas apostólicas que pasaron a la vida contemplativa (desde el Capítulo General de 2016)"
+       ],
+       [
+        "",
+        "Hermanas con permiso para ausentarse de la casa religiosa"
+       ],
+       [
+        "",
+        "Perseverancia y salidas (1990-2025)"
+       ],
+       [
+        "",
+        "Visita apostólica: participación de las hermanas"
+       ],
+       [
+        "",
+        "Cifras por verificar"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Total de miembros del Instituto: 1.607 (profesas, novicias y postulantes; sin contar las aspirantes)."
+     },
+     "year": {
+      "first": "2025",
+      "this": 2026
+     }
     }
    ]
   }
