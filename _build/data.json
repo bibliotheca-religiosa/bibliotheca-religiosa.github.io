@@ -10584,13 +10584,17 @@
       "es": "opuscula/pdf/La-fuerza-virginizante-ES.pdf"
      },
      "pages": {
-      "es": 36
+      "es": 37
      },
      "cover": {
       "es": "opuscula/img/virginizante-es.jpg"
      },
      "toc": {
       "es": [
+       [
+        "",
+        "Presentación"
+       ],
        [
         "",
         "1. Una palabra nueva para una idea antigua"
@@ -10658,7 +10662,7 @@
       ]
      },
      "excerpt": {
-      "es": "El adjetivo «virginizante» no está en los diccionarios. Con él se quiere decir que la virginidad de María no se queda en ella: la contagia. Quien se acerca a la Virgen se vuelve más puro. A unos les da el deseo de la virginidad, a otros la castidad de su estado, y a los que han caído, las ganas de levantarse.\n\nLa expresión «fuerza virginizante de María» la tomo del título de unas páginas de <i>Ars participandi para religiosos</i>. Allí se atribuye la idea al beato Ramón Llull, a partir de un estudio de Juan María Cascante. He ido a los textos, y conviene distinguir: el adjetivo no aparece en Llull ni en las páginas de Cascante, pero la idea sí, y con una claridad que sorprende. Dice Llull:"
+      "es": "El adjetivo «virginizante» no está en los diccionarios. Con él se quiere decir que la virginidad de María no se queda en ella: la contagia. Quien se acerca a la Virgen se vuelve más puro. A unos les da el deseo de la virginidad, a otros la castidad de su estado, y a los que han caído, las ganas de levantarse.\n\nLa expresión «fuerza virginizante de María» la tomo del título de unas páginas de <i>Ars participandi</i>. Allí se atribuye la idea al beato Ramón Llull, a partir de un estudio de Juan María Cascante. He ido a los textos, y conviene distinguir: el adjetivo no aparece en Llull ni en las páginas de Cascante, pero la idea sí, y con una claridad que sorprende. Dice Llull:"
      },
      "about": {
       "es": [
