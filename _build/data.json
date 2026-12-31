@@ -38376,6 +38376,78 @@
       "first": "San Rafael, julio de 2004",
       "this": 2026
      }
+    },
+    {
+     "num": "XLVI",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "fundador",
+     "slug": {
+      "es": "servidoras-tomo-iv"
+     },
+     "title": {
+      "es": "Las Servidoras · Tomo IV"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Las-Servidoras-IV-ES.pdf"
+     },
+     "pages": {
+      "es": 280
+     },
+     "cover": {
+      "es": "documenta/img/servidoras-tomo-iv-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Primera Parte — Jesucristo"
+       ],
+       [
+        "",
+        "Segunda Parte — La Virgen y los Santos"
+       ],
+       [
+        "",
+        "Tercera Parte — Vida Consagrada"
+       ],
+       [
+        "",
+        "Cuarta Parte — Los Desafíos de la Evangelización Actual"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Índice de materias"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El Autor de este nuevo libro, P. Carlos Miguel Buela, es el fundador del Instituto «Servidoras del Señor y de la Virgen de Matará», rama femenina de la familia religiosa del «Verbo Encarnado». Se trata de la cuarta obra que el Autor y fundador dedica de modo particular a las religiosas. Todos ellos llevan por título «Las Servidoras»."
+     },
+     "year": {
+      "first": "Roma, 2012",
+      "this": 2026
+     }
     }
    ]
   }
