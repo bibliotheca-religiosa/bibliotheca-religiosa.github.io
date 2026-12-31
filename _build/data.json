@@ -38245,27 +38245,33 @@
      "type": "fundador",
      "slug": {
       "es": "servidoras-tomo-i",
-      "it": "servidoras-tomo-i"
+      "it": "servidoras-tomo-i",
+      "fr": "servidoras-tomo-i"
      },
      "title": {
       "es": "Las Servidoras · Tomo I",
-      "it": "Le Serve · Tomo I"
+      "it": "Le Serve · Tomo I",
+      "fr": "Les Servantes · Tome I"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-I-ES.pdf",
-      "it": "documenta/pdf/Le-Serve-I-IT.pdf"
+      "it": "documenta/pdf/Le-Serve-I-IT.pdf",
+      "fr": "documenta/pdf/Les-Servantes-I-FR.pdf"
      },
      "pages": {
       "es": 330,
-      "it": 328
+      "it": 328,
+      "fr": 338
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-i-es.jpg",
-      "it": "documenta/img/servidoras-tomo-i-it.jpg"
+      "it": "documenta/img/servidoras-tomo-i-it.jpg",
+      "fr": "documenta/img/servidoras-tomo-i-fr.jpg"
      },
      "toc": {
       "es": [
@@ -38319,11 +38325,38 @@
         "",
         "Indice delle materie"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Prologue à la deuxième édition"
+       ],
+       [
+        "",
+        "Première Partie — Consacrées pour servir"
+       ],
+       [
+        "",
+        "Deuxième partie — Vie des Servantes"
+       ],
+       [
+        "",
+        "Troisième partie — Les Servantes dans l’attente de leur Seigneur"
+       ],
+       [
+        "",
+        "Épilogue"
+       ],
+       [
+        "",
+        "Index des matières"
+       ]
       ]
      },
      "excerpt": {
       "es": "El 19 de marzo de 1988, fiesta de San José, se iniciaba la experiencia religiosa de la rama femenina del Instituto del Verbo Encarnado. Éste había comenzado cuatro años atrás, el 25 de marzo de 1984.",
-      "it": "Il 19 marzo 1988, festa di San Giuseppe, aveva inizio l’esperienza religiosa del ramo femminile dell’Istituto del Verbo Incarnato. Questo era cominciato quattro anni prima, il 25 marzo 1984."
+      "it": "Il 19 marzo 1988, festa di San Giuseppe, aveva inizio l’esperienza religiosa del ramo femminile dell’Istituto del Verbo Incarnato. Questo era cominciato quattro anni prima, il 25 marzo 1984.",
+      "fr": "Le 19 mars 1988, fête de saint Joseph, commençait l’expérience religieuse de la branche féminine de l’Institut du Verbe Incarné. Celui-ci avait commencé quatre ans plus tôt, le 25 mars 1984."
      },
      "year": {
       "first": "San Rafael, 1997. Segunda edición corregida y aumentada: Segni, 2007",
