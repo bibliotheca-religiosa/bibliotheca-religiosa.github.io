@@ -38228,6 +38228,74 @@
       "first": "2025",
       "this": 2026
      }
+    },
+    {
+     "num": "XLIII",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "fundador",
+     "slug": {
+      "es": "servidoras-tomo-i"
+     },
+     "title": {
+      "es": "Las Servidoras · Tomo I"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Las-Servidoras-I-ES.pdf"
+     },
+     "pages": {
+      "es": 331
+     },
+     "cover": {
+      "es": "documenta/img/servidoras-tomo-i-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Prólogo a la segunda edición"
+       ],
+       [
+        "",
+        "Primera Parte — Consagradas para servir"
+       ],
+       [
+        "",
+        "Segunda Parte — Vida de las Servidoras"
+       ],
+       [
+        "",
+        "Tercera Parte — Las Servidoras en espera de su Señor"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Índice de materias"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El 19 de marzo de 1988, fiesta de San José, se iniciaba la experiencia religiosa de la rama femenina del Instituto del Verbo Encarnado. Éste había comenzado cuatro años atrás, el 25 de marzo de 1984."
+     },
+     "year": {
+      "first": "San Rafael, 1997. Segunda edición corregida y aumentada: Segni, 2007",
+      "this": 2026
+     }
     }
    ]
   }
