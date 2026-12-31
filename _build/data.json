@@ -38296,6 +38296,86 @@
       "first": "San Rafael, 1997. Segunda edición corregida y aumentada: Segni, 2007",
       "this": 2026
      }
+    },
+    {
+     "num": "XLIV",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "fundador",
+     "slug": {
+      "es": "servidoras-tomo-ii"
+     },
+     "title": {
+      "es": "Las Servidoras · Tomo II"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Las-Servidoras-II-ES.pdf"
+     },
+     "pages": {
+      "es": 478
+     },
+     "cover": {
+      "es": "documenta/img/servidoras-tomo-ii-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Primera Parte — Santísima Trinidad"
+       ],
+       [
+        "",
+        "Segunda Parte — Jesucristo"
+       ],
+       [
+        "",
+        "Tercera Parte — Los santos"
+       ],
+       [
+        "",
+        "Cuarta Parte — Esposas del Verbo"
+       ],
+       [
+        "",
+        "Quinta Parte — El cántico nuevo"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Abreviaturas bíblicas"
+       ],
+       [
+        "",
+        "Índice temático"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El Autor de este libro, segundo tomo de «Las Servidoras», R. P. Carlos Miguel Buela, es el Fundador y actual Superior General del Instituto del Verbo Encarnado –248 sacerdotes y 300 seminaristas– y de su Rama femenina Servidoras del Señor y de la Virgen de Matará –600 religiosas–, además de ser autor de «Sacerdotes para siempre», «Modernos Ataques contra la Familia», «Jóvenes hacia el tercer Milenio», «El Catecismo de los Jóvenes», «El Libro de la Pasión»; «R. P. Julio Meinvielle», «Fátima ¡Y el Sol bailó!», «María de Luján, el Misterio de la Mujer que espera»; y colaborador de la revista «Diálogo». Con esta trayectoria sacerdotal e intelectual ya queda suficientemente presentado para los que aún no lo conocen."
+     },
+     "year": {
+      "first": "San Rafael, julio de 2004",
+      "this": 2026
+     }
     }
    ]
   }
