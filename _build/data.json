@@ -38247,37 +38247,43 @@
       "es": "servidoras-tomo-i",
       "it": "servidoras-tomo-i",
       "fr": "servidoras-tomo-i",
-      "en": "servidoras-tomo-i"
+      "en": "servidoras-tomo-i",
+      "de": "servidoras-tomo-i"
      },
      "title": {
       "es": "Las Servidoras · Tomo I",
       "it": "Le Serve · Tomo I",
       "fr": "Les Servantes · Tome I",
-      "en": "The Servants · Volume I"
+      "en": "The Servants · Volume I",
+      "de": "Die Dienerinnen · Band I"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-I-ES.pdf",
       "it": "documenta/pdf/Le-Serve-I-IT.pdf",
       "fr": "documenta/pdf/Les-Servantes-I-FR.pdf",
-      "en": "documenta/pdf/The-Servants-I-EN.pdf"
+      "en": "documenta/pdf/The-Servants-I-EN.pdf",
+      "de": "documenta/pdf/Die-Dienerinnen-I-DE.pdf"
      },
      "pages": {
       "es": 330,
       "it": 328,
       "fr": 338,
-      "en": 334
+      "en": 334,
+      "de": 358
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-i-es.jpg",
       "it": "documenta/img/servidoras-tomo-i-it.jpg",
       "fr": "documenta/img/servidoras-tomo-i-fr.jpg",
-      "en": "documenta/img/servidoras-tomo-i-en.jpg"
+      "en": "documenta/img/servidoras-tomo-i-en.jpg",
+      "de": "documenta/img/servidoras-tomo-i-de.jpg"
      },
      "toc": {
       "es": [
@@ -38383,13 +38389,40 @@
         "",
         "Analytical Index"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Vorwort zur zweiten Auflage"
+       ],
+       [
+        "",
+        "Erster Teil — Geweiht, um zu dienen"
+       ],
+       [
+        "",
+        "Zweiter Teil — Leben der Dienerinnen"
+       ],
+       [
+        "",
+        "Dritter Teil — Die Dienerinnen in Erwartung ihres Herrn"
+       ],
+       [
+        "",
+        "Epilog"
+       ],
+       [
+        "",
+        "Sachregister"
+       ]
       ]
      },
      "excerpt": {
       "es": "El 19 de marzo de 1988, fiesta de San José, se iniciaba la experiencia religiosa de la rama femenina del Instituto del Verbo Encarnado. Éste había comenzado cuatro años atrás, el 25 de marzo de 1984.",
       "it": "Il 19 marzo 1988, festa di San Giuseppe, aveva inizio l’esperienza religiosa del ramo femminile dell’Istituto del Verbo Incarnato. Questo era cominciato quattro anni prima, il 25 marzo 1984.",
       "fr": "Le 19 mars 1988, fête de saint Joseph, commençait l’expérience religieuse de la branche féminine de l’Institut du Verbe Incarné. Celui-ci avait commencé quatre ans plus tôt, le 25 mars 1984.",
-      "en": "On March 19, 1988, the feast of Saint Joseph, the religious experience of the female branch of the Institute of the Incarnate Word began. The Institute itself had begun four years earlier, on March 25, 1984."
+      "en": "On March 19, 1988, the feast of Saint Joseph, the religious experience of the female branch of the Institute of the Incarnate Word began. The Institute itself had begun four years earlier, on March 25, 1984.",
+      "de": "Am 19. März 1988, dem Fest des heiligen Josef, begann die religiöse Erfahrung des weiblichen Zweiges des Instituts des fleischgewordenen Wortes. Dieses hatte vier Jahre zuvor, am 25. März 1984, seinen Anfang genommen."
      },
      "year": {
       "first": "San Rafael, 1997. Segunda edición corregida y aumentada: Segni, 2007",
