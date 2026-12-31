@@ -38584,6 +38584,82 @@
       "first": "Roma, 19 de marzo de 2024",
       "this": 2026
      }
+    },
+    {
+     "num": "XLVIII",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "fundador",
+     "slug": {
+      "es": "ars-participandi-religiosos"
+     },
+     "title": {
+      "es": "Ars participandi para Religiosos"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Ars-participandi-para-Religiosos-ES.pdf"
+     },
+     "pages": {
+      "es": 774
+     },
+     "cover": {
+      "es": "documenta/img/ars-participandi-religiosos-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Algunas siglas y abreviaturas"
+       ],
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Primera Parte — Preparación remota"
+       ],
+       [
+        "",
+        "Temas principales — Introducción"
+       ],
+       [
+        "",
+        "Segunda Parte — Preparación próxima"
+       ],
+       [
+        "",
+        "Participación de los Religiosos y de las Religiosas"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Índice de materias"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "SC Constitución Dogmática sobre la Sagrada Liturgia <i>Sacrosanctum Concilium</i>, 1963."
+     },
+     "year": {
+      "first": "Roma, mayo de 2018",
+      "this": 2026
+     }
     }
    ]
   }
