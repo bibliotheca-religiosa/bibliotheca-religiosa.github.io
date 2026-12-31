@@ -38250,7 +38250,8 @@
       "en": "servidoras-tomo-i",
       "de": "servidoras-tomo-i",
       "uk": "servidoras-tomo-i",
-      "pt": "servidoras-tomo-i"
+      "pt": "servidoras-tomo-i",
+      "ar": "servidoras-tomo-i"
      },
      "title": {
       "es": "Las Servidoras · Tomo I",
@@ -38259,7 +38260,8 @@
       "en": "The Servants · Volume I",
       "de": "Die Dienerinnen · Band I",
       "uk": "Служебниці · Том I",
-      "pt": "As Servidoras · Tomo I"
+      "pt": "As Servidoras · Tomo I",
+      "ar": "الخادمات · المجلّد I"
      },
      "subtitle": {
       "es": "",
@@ -38268,7 +38270,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "pt": ""
+      "pt": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-I-ES.pdf",
@@ -38277,7 +38280,8 @@
       "en": "documenta/pdf/The-Servants-I-EN.pdf",
       "de": "documenta/pdf/Die-Dienerinnen-I-DE.pdf",
       "uk": "documenta/pdf/Sluzhebnytsi-I-UK.pdf",
-      "pt": "documenta/pdf/As-Servidoras-I-PT.pdf"
+      "pt": "documenta/pdf/As-Servidoras-I-PT.pdf",
+      "ar": "documenta/pdf/Al-Khadimat-I-AR.pdf"
      },
      "pages": {
       "es": 330,
@@ -38286,7 +38290,8 @@
       "en": 334,
       "de": 358,
       "uk": 326,
-      "pt": 326
+      "pt": 326,
+      "ar": 261
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-i-es.jpg",
@@ -38295,7 +38300,8 @@
       "en": "documenta/img/servidoras-tomo-i-en.jpg",
       "de": "documenta/img/servidoras-tomo-i-de.jpg",
       "uk": "documenta/img/servidoras-tomo-i-uk.jpg",
-      "pt": "documenta/img/servidoras-tomo-i-pt.jpg"
+      "pt": "documenta/img/servidoras-tomo-i-pt.jpg",
+      "ar": "documenta/img/servidoras-tomo-i-ar.jpg"
      },
      "toc": {
       "es": [
@@ -38479,6 +38485,32 @@
         "",
         "Índice Analítico"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة الطبعة الثانية"
+       ],
+       [
+        "",
+        "القسم الأوّل — مكرّسات للخدمة"
+       ],
+       [
+        "",
+        "القسم الثاني — حياة الخادمات"
+       ],
+       [
+        "",
+        "القسم الثالث — الخادمات في انتظار ربّهنّ"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "",
+        "الفهرس التحليليّ"
+       ]
       ]
      },
      "excerpt": {
@@ -38488,7 +38520,8 @@
       "en": "On March 19, 1988, the feast of Saint Joseph, the religious experience of the female branch of the Institute of the Incarnate Word began. The Institute itself had begun four years earlier, on March 25, 1984.",
       "de": "Am 19. März 1988, dem Fest des heiligen Josef, begann die religiöse Erfahrung des weiblichen Zweiges des Instituts des fleischgewordenen Wortes. Dieses hatte vier Jahre zuvor, am 25. März 1984, seinen Anfang genommen.",
       "uk": "19 березня 1988 року, на свято святого Йосифа, розпочинався чернечий досвід жіночої гілки Інституту Воплоченого Слова. Він сам почався чотирма роками раніше, 25 березня 1984 року.",
-      "pt": "No dia 19 de março de 1988, festa de São José, iniciava-se a experiência religiosa do ramo feminino do Instituto do Verbo Encarnado. Este havia começado quatro anos antes, no dia 25 de março de 1984."
+      "pt": "No dia 19 de março de 1988, festa de São José, iniciava-se a experiência religiosa do ramo feminino do Instituto do Verbo Encarnado. Este havia começado quatro anos antes, no dia 25 de março de 1984.",
+      "ar": "في 19 آذار/مارس 1988، عيد القدّيس يوسف، بدأت الخبرة الرهبانيّة للفرع النسائيّ في رهبنة الكلمة المتجسّد. وكانت هذه الرهبنة قد بدأت قبل أربع سنوات، في 25 آذار/مارس 1984."
      },
      "year": {
       "first": "San Rafael, 1997. Segunda edición corregida y aumentada: Segni, 2007",
