@@ -38249,6 +38249,7 @@
       "fr": "servidoras-tomo-i",
       "en": "servidoras-tomo-i",
       "de": "servidoras-tomo-i",
+      "uk": "servidoras-tomo-i",
       "pt": "servidoras-tomo-i"
      },
      "title": {
@@ -38257,6 +38258,7 @@
       "fr": "Les Servantes · Tome I",
       "en": "The Servants · Volume I",
       "de": "Die Dienerinnen · Band I",
+      "uk": "Служебниці · Том I",
       "pt": "As Servidoras · Tomo I"
      },
      "subtitle": {
@@ -38265,6 +38267,7 @@
       "fr": "",
       "en": "",
       "de": "",
+      "uk": "",
       "pt": ""
      },
      "pdf": {
@@ -38273,6 +38276,7 @@
       "fr": "documenta/pdf/Les-Servantes-I-FR.pdf",
       "en": "documenta/pdf/The-Servants-I-EN.pdf",
       "de": "documenta/pdf/Die-Dienerinnen-I-DE.pdf",
+      "uk": "documenta/pdf/Sluzhebnytsi-I-UK.pdf",
       "pt": "documenta/pdf/As-Servidoras-I-PT.pdf"
      },
      "pages": {
@@ -38281,6 +38285,7 @@
       "fr": 338,
       "en": 334,
       "de": 358,
+      "uk": 326,
       "pt": 326
      },
      "cover": {
@@ -38289,6 +38294,7 @@
       "fr": "documenta/img/servidoras-tomo-i-fr.jpg",
       "en": "documenta/img/servidoras-tomo-i-en.jpg",
       "de": "documenta/img/servidoras-tomo-i-de.jpg",
+      "uk": "documenta/img/servidoras-tomo-i-uk.jpg",
       "pt": "documenta/img/servidoras-tomo-i-pt.jpg"
      },
      "toc": {
@@ -38422,6 +38428,32 @@
         "Sachregister"
        ]
       ],
+      "uk": [
+       [
+        "",
+        "Передмова до другого видання"
+       ],
+       [
+        "",
+        "Частина перша — Посвячені, щоб служити"
+       ],
+       [
+        "",
+        "Частина друга — Життя Служебниць"
+       ],
+       [
+        "",
+        "Частина третя — Служебниці в очікуванні свого Господа"
+       ],
+       [
+        "",
+        "Епілог"
+       ],
+       [
+        "",
+        "Аналітичний покажчик"
+       ]
+      ],
       "pt": [
        [
         "",
@@ -38455,6 +38487,7 @@
       "fr": "Le 19 mars 1988, fête de saint Joseph, commençait l’expérience religieuse de la branche féminine de l’Institut du Verbe Incarné. Celui-ci avait commencé quatre ans plus tôt, le 25 mars 1984.",
       "en": "On March 19, 1988, the feast of Saint Joseph, the religious experience of the female branch of the Institute of the Incarnate Word began. The Institute itself had begun four years earlier, on March 25, 1984.",
       "de": "Am 19. März 1988, dem Fest des heiligen Josef, begann die religiöse Erfahrung des weiblichen Zweiges des Instituts des fleischgewordenen Wortes. Dieses hatte vier Jahre zuvor, am 25. März 1984, seinen Anfang genommen.",
+      "uk": "19 березня 1988 року, на свято святого Йосифа, розпочинався чернечий досвід жіночої гілки Інституту Воплоченого Слова. Він сам почався чотирма роками раніше, 25 березня 1984 року.",
       "pt": "No dia 19 de março de 1988, festa de São José, iniciava-se a experiência religiosa do ramo feminino do Instituto do Verbo Encarnado. Este havia começado quatro anos antes, no dia 25 de março de 1984."
      },
      "year": {
