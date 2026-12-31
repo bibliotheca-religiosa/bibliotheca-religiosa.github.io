@@ -105,7 +105,8 @@ T = {
    'otros': {'es': 'Otros documentos', 'it': 'Altri documenti', 'fr': 'Autres documents', 'en': 'Other documents', 'de': 'Weitere Dokumente'},
    'conclusiones': {'es': 'Conclusiones de los Capítulos', 'it': 'Conclusioni dei Capitoli', 'fr': 'Conclusions des Chapitres', 'en': 'Conclusions of the Chapters', 'de': 'Beschlüsse der Kapitel'},
    'cartas': {'es': 'Cartas circulares', 'it': 'Lettere circolari', 'fr': 'Lettres circulaires', 'en': 'Circular letters', 'de': 'Rundschreiben'},
-   'boletin': {'es': 'Boletín Oficial', 'it': 'Bollettino Ufficiale', 'fr': 'Bulletin officiel', 'en': 'Official Bulletin', 'de': 'Amtsblatt'}},
+   'boletin': {'es': 'Boletín Oficial', 'it': 'Bollettino Ufficiale', 'fr': 'Bulletin officiel', 'en': 'Official Bulletin', 'de': 'Amtsblatt'},
+   'fundador': {'es': 'Escritos del fundador', 'it': 'Scritti del fondatore', 'fr': 'Écrits du fondateur', 'en': 'Writings of the founder', 'de': 'Schriften des Gründers'}},
  'cover': {'de': 'Umschlag von', 'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
 }
 
@@ -169,6 +170,7 @@ DOCTYPES_PT_UK = {
  'conclusiones': ('Conclusões dos Capítulos', 'Рішення Капітул'),
  'cartas': ('Cartas circulares', 'Циркулярні листи'),
  'boletin': ('Boletim Oficial', 'Офіційний бюлетень'),
+ 'fundador': ('Escritos do fundador', 'Писання засновника'),
 }
 for k, (pt, uk) in T_PT_UK.items():
     T[k]['pt'], T[k]['uk'] = pt, uk
@@ -231,7 +233,7 @@ T_AR = {
 DOCTYPES_AR = {
  'constituciones': 'الدستور', 'directorios': 'الأدلّة', 'reglamentos': 'الأنظمة', 'instructivo': 'التعليمات العملية',
  'lineamientos': 'الخطوط التوجيهية', 'ratio': 'Ratio', 'praxis': 'Praxis', 'otros': 'وثائق أخرى',
- 'conclusiones': 'مقرّرات المجامع العامة', 'cartas': 'الرسائل الدورية', 'boletin': 'النشرة الرسمية',
+ 'conclusiones': 'مقرّرات المجامع العامة', 'cartas': 'الرسائل الدورية', 'boletin': 'النشرة الرسمية', 'fundador': 'كتابات المؤسِّس',
 }
 for k, v in T_AR.items():
     T[k]['ar'] = v
