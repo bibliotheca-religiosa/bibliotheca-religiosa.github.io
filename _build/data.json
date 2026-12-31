@@ -16227,6 +16227,101 @@
        "n": 54
       }
      }
+    },
+    {
+     "num": "XII",
+     "author": "María Vergine dei Tramonti Simmermacher, SSVM",
+     "orig": "es",
+     "pdfview": true,
+     "slug": {
+      "es": "la-consagracion-en-los-rituales-de-la-profesion"
+     },
+     "title": {
+      "es": "La consagración en los rituales de la profesión religiosa"
+     },
+     "subtitle": {
+      "es": "Estudio canónico y litúrgico de los ritos latino, bizantino y copto"
+     },
+     "pdf": {
+      "es": "iure/pdf/La-consagracion-en-los-rituales-de-la-profesion-ES.pdf"
+     },
+     "pages": {
+      "es": 119
+     },
+     "cover": {
+      "es": "iure/img/xii-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Presentación"
+       ],
+       [
+        "",
+        "1. Los textos que se comparan"
+       ],
+       [
+        "",
+        "2. Qué significa consagrar"
+       ],
+       [
+        "",
+        "3. Los elementos esenciales en los dos Códigos"
+       ],
+       [
+        "",
+        "4. El rito romano"
+       ],
+       [
+        "",
+        "5. El rito bizantino de las Servidoras"
+       ],
+       [
+        "",
+        "6. El rito copto"
+       ],
+       [
+        "",
+        "7. Los tres ritos en paralelo"
+       ],
+       [
+        "",
+        "8. La consagración total en cada rito"
+       ],
+       [
+        "",
+        "9. Cuestiones abiertas"
+       ],
+       [
+        "",
+        "Conclusión"
+       ],
+       [
+        "",
+        "Bibliografía"
+       ],
+       [
+        "",
+        "Apéndice"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El Código dice que los religiosos, por la profesión, «se consagran a Dios por el ministerio de la Iglesia». El canon enuncia un hecho y nombra a quien interviene en él, pero no describe cómo ocurre. Eso lo muestra el rito. En él una persona es llamada, responde, promete, y la Iglesia recibe lo que promete y ora sobre ella. Por eso el ritual de la profesión es también una fuente para el canonista: allí se ve qué entiende la Iglesia por consagrar a una persona.\n\nEste opúsculo compara los rituales que tenemos a mano: el romano, en su edición latina y en tres traducciones; el que usan en Ucrania las Servidoras del Señor y de la Virgen de Matará, en rito bizantino; y un ritual copto para la profesión de los monjes. La pregunta es la misma para los tres. ¿Cómo se verifican en cada uno los elementos que el Código latino y el Código de los Cánones de las Iglesias Orientales consideran propios de la vida religiosa, y cómo expresa cada uno la consagración total de la persona?"
+     },
+     "about": {
+      "es": [
+       "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
+       "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
+       "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ]
+     },
+     "year": {
+      "first": "2026",
+      "this": "2026"
+     },
+     "leaves": {}
     }
    ]
   },
