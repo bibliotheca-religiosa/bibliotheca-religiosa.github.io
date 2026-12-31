@@ -38696,27 +38696,33 @@
      "type": "fundador",
      "slug": {
       "es": "servidoras-tomo-iv",
-      "it": "servidoras-tomo-iv"
+      "it": "servidoras-tomo-iv",
+      "fr": "servidoras-tomo-iv"
      },
      "title": {
       "es": "Las Servidoras · Tomo IV",
-      "it": "Le Serve · Tomo IV"
+      "it": "Le Serve · Tomo IV",
+      "fr": "Les Servantes · Tome IV"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-IV-ES.pdf",
-      "it": "documenta/pdf/Le-Serve-IV-IT.pdf"
+      "it": "documenta/pdf/Le-Serve-IV-IT.pdf",
+      "fr": "documenta/pdf/Les-Servantes-IV-FR.pdf"
      },
      "pages": {
-      "es": 279,
-      "it": 279
+      "es": 282,
+      "it": 279,
+      "fr": 289
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-iv-es.jpg",
-      "it": "documenta/img/servidoras-tomo-iv-it.jpg"
+      "it": "documenta/img/servidoras-tomo-iv-it.jpg",
+      "fr": "documenta/img/servidoras-tomo-iv-fr.jpg"
      },
      "toc": {
       "es": [
@@ -38778,11 +38784,42 @@
         "",
         "Indice delle materie"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Prologue"
+       ],
+       [
+        "",
+        "Première Partie — Jésus-Christ"
+       ],
+       [
+        "",
+        "Deuxième Partie — La Vierge et les Saints"
+       ],
+       [
+        "",
+        "Troisième Partie — Vie Consacrée"
+       ],
+       [
+        "",
+        "Quatrième Partie — Les Défis de l’Évangélisation actuelle"
+       ],
+       [
+        "",
+        "Épilogue"
+       ],
+       [
+        "",
+        "Index des matières"
+       ]
       ]
      },
      "excerpt": {
       "es": "El Autor de este nuevo libro, P. Carlos Miguel Buela, es el fundador del Instituto «Servidoras del Señor y de la Virgen de Matará», rama femenina de la familia religiosa del «Verbo Encarnado». Se trata de la cuarta obra que el Autor y fundador dedica de modo particular a las religiosas. Todos ellos llevan por título «Las Servidoras».",
-      "it": "L’Autore di questo nuovo libro, P. Carlos Miguel Buela, è il fondatore dell’Istituto «Serve del Signore e della Vergine di Matará», ramo femminile della famiglia religiosa del «Verbo Incarnato». Si tratta della quarta opera che l’Autore e fondatore dedica in modo particolare alle religiose. Tutte portano per titolo «Le Serve»."
+      "it": "L’Autore di questo nuovo libro, P. Carlos Miguel Buela, è il fondatore dell’Istituto «Serve del Signore e della Vergine di Matará», ramo femminile della famiglia religiosa del «Verbo Incarnato». Si tratta della quarta opera che l’Autore e fondatore dedica in modo particolare alle religiose. Tutte portano per titolo «Le Serve».",
+      "fr": "L’auteur de ce nouveau livre, le P. Carlos Miguel Buela, est le fondateur de l’Institut « Servantes du Seigneur et de la Vierge de Matará », branche féminine de la famille religieuse du « Verbe Incarné ». Il s’agit du quatrième ouvrage que l’auteur et fondateur dédie de manière particulière aux religieuses. Tous portent le titre « Les Servantes »."
      },
      "year": {
       "first": "Roma, 2012",
