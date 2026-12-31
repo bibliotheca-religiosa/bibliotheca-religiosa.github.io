@@ -38623,22 +38623,28 @@
      "orig": "es",
      "type": "fundador",
      "slug": {
-      "es": "servidoras-tomo-iii"
+      "es": "servidoras-tomo-iii",
+      "it": "servidoras-tomo-iii"
      },
      "title": {
-      "es": "Las Servidoras · Tomo III"
+      "es": "Las Servidoras · Tomo III",
+      "it": "Le Serve · Tomo III"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Las-Servidoras-III-ES.pdf"
+      "es": "documenta/pdf/Las-Servidoras-III-ES.pdf",
+      "it": "documenta/pdf/Le-Serve-III-IT.pdf"
      },
      "pages": {
-      "es": 286
+      "es": 286,
+      "it": 282
      },
      "cover": {
-      "es": "documenta/img/servidoras-tomo-iii-es.jpg"
+      "es": "documenta/img/servidoras-tomo-iii-es.jpg",
+      "it": "documenta/img/servidoras-tomo-iii-it.jpg"
      },
      "toc": {
       "es": [
@@ -38670,10 +38676,41 @@
         "",
         "Índice de materias"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Prologo"
+       ],
+       [
+        "",
+        "Parte Prima — Gesù Cristo"
+       ],
+       [
+        "",
+        "Parte Seconda — La Vergine e i Santi"
+       ],
+       [
+        "",
+        "Parte Terza — Vita Consacrata"
+       ],
+       [
+        "",
+        "Parte Quarta — Le Sfide dell’Evangelizzazione Attuale"
+       ],
+       [
+        "",
+        "Epilogo"
+       ],
+       [
+        "",
+        "Indice tematico"
+       ]
       ]
      },
      "excerpt": {
-      "es": "En esta Solemnidad de San José, en la que se cumplen veinte años de la fundación de las Servidoras del Señor y de la Virgen de Matará, saludo con afecto a todas las religiosas, novicias, postulantes, aspirantes y sus familiares y felicito especialmente a todas aquellas religiosas que realizan sus votos perpetuos y a ellas les deseo que sean Esposas según el corazón de Cristo."
+      "es": "En esta Solemnidad de San José, en la que se cumplen veinte años de la fundación de las Servidoras del Señor y de la Virgen de Matará, saludo con afecto a todas las religiosas, novicias, postulantes, aspirantes y sus familiares y felicito especialmente a todas aquellas religiosas que realizan sus votos perpetuos y a ellas les deseo que sean Esposas según el corazón de Cristo.",
+      "it": "In questa Solennità di San Giuseppe, nella quale si compiono vent’anni dalla fondazione delle Serve del Signore e della Vergine di Matará, saluto con affetto tutte le religiose, novizie, postulanti, aspiranti e i loro familiari, e mi congratulo specialmente con tutte quelle religiose che emettono i loro voti perpetui e a loro auguro di essere Spose secondo il cuore di Cristo."
      },
      "year": {
       "first": "Segni, julio de 2010",
