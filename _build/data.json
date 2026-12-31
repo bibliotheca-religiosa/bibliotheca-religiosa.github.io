@@ -38244,22 +38244,28 @@
      "orig": "es",
      "type": "fundador",
      "slug": {
-      "es": "servidoras-tomo-i"
+      "es": "servidoras-tomo-i",
+      "it": "servidoras-tomo-i"
      },
      "title": {
-      "es": "Las Servidoras · Tomo I"
+      "es": "Las Servidoras · Tomo I",
+      "it": "Le Serve · Tomo I"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Las-Servidoras-I-ES.pdf"
+      "es": "documenta/pdf/Las-Servidoras-I-ES.pdf",
+      "it": "documenta/pdf/Le-Serve-I-IT.pdf"
      },
      "pages": {
-      "es": 330
+      "es": 330,
+      "it": 328
      },
      "cover": {
-      "es": "documenta/img/servidoras-tomo-i-es.jpg"
+      "es": "documenta/img/servidoras-tomo-i-es.jpg",
+      "it": "documenta/img/servidoras-tomo-i-it.jpg"
      },
      "toc": {
       "es": [
@@ -38287,10 +38293,37 @@
         "",
         "Índice de materias"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Prologo alla seconda edizione"
+       ],
+       [
+        "",
+        "Prima Parte — Consacrate per servire"
+       ],
+       [
+        "",
+        "Seconda Parte — Vita delle Serve"
+       ],
+       [
+        "",
+        "Terza Parte — Le Serve in attesa del loro Signore"
+       ],
+       [
+        "",
+        "Epilogo"
+       ],
+       [
+        "",
+        "Indice delle materie"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El 19 de marzo de 1988, fiesta de San José, se iniciaba la experiencia religiosa de la rama femenina del Instituto del Verbo Encarnado. Éste había comenzado cuatro años atrás, el 25 de marzo de 1984."
+      "es": "El 19 de marzo de 1988, fiesta de San José, se iniciaba la experiencia religiosa de la rama femenina del Instituto del Verbo Encarnado. Éste había comenzado cuatro años atrás, el 25 de marzo de 1984.",
+      "it": "Il 19 marzo 1988, festa di San Giuseppe, aveva inizio l’esperienza religiosa del ramo femminile dell’Istituto del Verbo Incarnato. Questo era cominciato quattro anni prima, il 25 marzo 1984."
      },
      "year": {
       "first": "San Rafael, 1997. Segunda edición corregida y aumentada: Segni, 2007",
