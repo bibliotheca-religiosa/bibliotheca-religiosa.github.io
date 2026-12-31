@@ -38700,6 +38700,7 @@
       "fr": "servidoras-tomo-iv",
       "en": "servidoras-tomo-iv",
       "de": "servidoras-tomo-iv",
+      "uk": "servidoras-tomo-iv",
       "pt": "servidoras-tomo-iv"
      },
      "title": {
@@ -38708,6 +38709,7 @@
       "fr": "Les Servantes · Tome IV",
       "en": "The Servants · Volume IV",
       "de": "Die Dienerinnen · Band IV",
+      "uk": "Служебниці · Том IV",
       "pt": "As Servidoras · Tomo IV"
      },
      "subtitle": {
@@ -38716,6 +38718,7 @@
       "fr": "",
       "en": "",
       "de": "",
+      "uk": "",
       "pt": ""
      },
      "pdf": {
@@ -38724,6 +38727,7 @@
       "fr": "documenta/pdf/Les-Servantes-IV-FR.pdf",
       "en": "documenta/pdf/The-Servants-IV-EN.pdf",
       "de": "documenta/pdf/Die-Dienerinnen-IV-DE.pdf",
+      "uk": "documenta/pdf/Sluzhebnytsi-IV-UK.pdf",
       "pt": "documenta/pdf/As-Servidoras-IV-PT.pdf"
      },
      "pages": {
@@ -38732,6 +38736,7 @@
       "fr": 289,
       "en": 285,
       "de": 305,
+      "uk": 275,
       "pt": 275
      },
      "cover": {
@@ -38740,6 +38745,7 @@
       "fr": "documenta/img/servidoras-tomo-iv-fr.jpg",
       "en": "documenta/img/servidoras-tomo-iv-en.jpg",
       "de": "documenta/img/servidoras-tomo-iv-de.jpg",
+      "uk": "documenta/img/servidoras-tomo-iv-uk.jpg",
       "pt": "documenta/img/servidoras-tomo-iv-pt.jpg"
      },
      "toc": {
@@ -38893,6 +38899,36 @@
         "Sachregister"
        ]
       ],
+      "uk": [
+       [
+        "",
+        "Пролог"
+       ],
+       [
+        "",
+        "Частина перша — Ісус Христос"
+       ],
+       [
+        "",
+        "Частина друга — Діва Марія і святі"
+       ],
+       [
+        "",
+        "Частина третя — Богопосвячене життя"
+       ],
+       [
+        "",
+        "Частина четверта — Виклики сучасної євангелізації"
+       ],
+       [
+        "",
+        "Епілог"
+       ],
+       [
+        "",
+        "Аналітичний покажчик"
+       ]
+      ],
       "pt": [
        [
         "",
@@ -38930,6 +38966,7 @@
       "fr": "L’auteur de ce nouveau livre, le P. Carlos Miguel Buela, est le fondateur de l’Institut « Servantes du Seigneur et de la Vierge de Matará », branche féminine de la famille religieuse du « Verbe Incarné ». Il s’agit du quatrième ouvrage que l’auteur et fondateur dédie de manière particulière aux religieuses. Tous portent le titre « Les Servantes ».",
       "en": "The Author of this new book, Fr. Carlos Miguel Buela, is the founder of the Institute “Servants of the Lord and the Virgin of Matará,” the female branch of the religious family of the “Incarnate Word.” This is the fourth work that the Author and founder dedicates in a particular way to the women religious. All of them bear the title “The Servants.”",
       "de": "Der Autor dieses neuen Buches, P. Carlos Miguel Buela, ist der Gründer des Instituts „Dienerinnen des Herrn und der Jungfrau von Matará“, des weiblichen Zweiges der Ordensfamilie des „Fleischgewordenen Wortes“. Es handelt sich um das vierte Werk, das der Autor und Gründer in besonderer Weise den Ordensfrauen widmet. Sie alle tragen den Titel „Die Dienerinnen“.",
+      "uk": "Автор цієї нової книги, отець Карлос Мігель Буела, – засновник Інституту «Служебниці Господа і Діви Марії з Матару», жіночої гілки чернечої родини «Воплоченого Слова». Це четвертий твір, який автор і засновник присвячує особливо черницям. Усі вони мають назву «Служебниці».",
       "pt": "O Autor deste novo livro, P. Carlos Miguel Buela, é o fundador do Instituto “Servidoras do Senhor e da Virgem de Matará”, ramo feminino da família religiosa do “Verbo Encarnado”. Trata-se da quarta obra que o Autor e fundador dedica de modo particular às religiosas. Todas elas levam por título “As Servidoras”."
      },
      "year": {
