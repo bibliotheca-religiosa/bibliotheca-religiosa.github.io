@@ -38324,7 +38324,7 @@
       "es": "documenta/pdf/Las-Servidoras-II-ES.pdf"
      },
      "pages": {
-      "es": 478
+      "es": 477
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-ii-es.jpg"
@@ -38378,6 +38378,78 @@
      }
     },
     {
+     "num": "XLV",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "fundador",
+     "slug": {
+      "es": "servidoras-tomo-iii"
+     },
+     "title": {
+      "es": "Las Servidoras · Tomo III"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Las-Servidoras-III-ES.pdf"
+     },
+     "pages": {
+      "es": 286
+     },
+     "cover": {
+      "es": "documenta/img/servidoras-tomo-iii-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Primera Parte — Jesucristo"
+       ],
+       [
+        "",
+        "Segunda Parte — La Virgen y Los Santos"
+       ],
+       [
+        "",
+        "Tercera Parte — Vida Consagrada"
+       ],
+       [
+        "",
+        "Cuarta Parte — Los Desafíos de la Evangelización Actual"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Índice de materias"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "En esta Solemnidad de San José, en la que se cumplen veinte años de la fundación de las Servidoras del Señor y de la Virgen de Matará, saludo con afecto a todas las religiosas, novicias, postulantes, aspirantes y sus familiares y felicito especialmente a todas aquellas religiosas que realizan sus votos perpetuos y a ellas les deseo que sean Esposas según el corazón de Cristo."
+     },
+     "year": {
+      "first": "Segni, julio de 2010",
+      "this": 2026
+     }
+    },
+    {
      "num": "XLVI",
      "author": {
       "es": "P. Carlos Miguel Buela, IVE",
@@ -38404,7 +38476,7 @@
       "es": "documenta/pdf/Las-Servidoras-IV-ES.pdf"
      },
      "pages": {
-      "es": 280
+      "es": 279
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-iv-es.jpg"
@@ -38446,6 +38518,70 @@
      },
      "year": {
       "first": "Roma, 2012",
+      "this": 2026
+     }
+    },
+    {
+     "num": "XLVII",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "fundador",
+     "slug": {
+      "es": "servidoras-tomo-v"
+     },
+     "title": {
+      "es": "Las Servidoras · Tomo V"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Las-Servidoras-V-ES.pdf"
+     },
+     "pages": {
+      "es": 375
+     },
+     "cover": {
+      "es": "documenta/img/servidoras-tomo-v-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Presentación"
+       ],
+       [
+        "",
+        "Primera Parte — Jesucristo"
+       ],
+       [
+        "",
+        "Segunda Parte — La Virgen María y los Santos"
+       ],
+       [
+        "",
+        "Tercera Parte — La vida consagrada"
+       ],
+       [
+        "",
+        "Cuarta Parte — Pastoral"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "El volumen V de “Las Servidoras” recoge escritos del Padre Carlos Miguel Buela, Fundador del Instituto religioso clerical del Verbo Encarnado y del Instituto religioso de las Servidoras del Señor y de la Virgen de Matará, fallecido el 23 de abril de 2023. Los textos del presente volumen tratan diferentes temas y fueron escritos en diversas épocas de su vida."
+     },
+     "year": {
+      "first": "Roma, 19 de marzo de 2024",
       "this": 2026
      }
     }
