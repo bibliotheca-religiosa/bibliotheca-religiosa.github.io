@@ -10572,22 +10572,28 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "la-fuerza-virginizante"
+      "es": "la-fuerza-virginizante",
+      "it": "la-forza-verginizzante"
      },
      "title": {
-      "es": "La fuerza virginizante"
+      "es": "La fuerza virginizante",
+      "it": "La forza verginizzante"
      },
      "subtitle": {
-      "es": "De María, de los santos y de las vírgenes de Cristo"
+      "es": "De María, de los santos y de las vírgenes de Cristo",
+      "it": "Di Maria, dei santi e delle vergini di Cristo"
      },
      "pdf": {
-      "es": "opuscula/pdf/La-fuerza-virginizante-ES.pdf"
+      "es": "opuscula/pdf/La-fuerza-virginizante-ES.pdf",
+      "it": "opuscula/pdf/La-forza-verginizzante-IT.pdf"
      },
      "pages": {
-      "es": 49
+      "es": 49,
+      "it": 50
      },
      "cover": {
-      "es": "opuscula/img/virginizante-es.jpg"
+      "es": "opuscula/img/virginizante-es.jpg",
+      "it": "opuscula/img/virginizante-it.jpg"
      },
      "toc": {
       "es": [
@@ -10667,16 +10673,100 @@
         "",
         "Bibliografía"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Presentazione"
+       ],
+       [
+        "",
+        "1. Una parola nuova per un’idea antica"
+       ],
+       [
+        "",
+        "2. La Madre vergine del Figlio vergine"
+       ],
+       [
+        "",
+        "3. Il fondamento nella Scrittura"
+       ],
+       [
+        "",
+        "4. La forza verginizzante di Maria"
+       ],
+       [
+        "",
+        "5. Maria, forma della vita cristiana"
+       ],
+       [
+        "",
+        "6. «Farà meglio»"
+       ],
+       [
+        "",
+        "7. Verginità e matrimonio: inseparabili"
+       ],
+       [
+        "",
+        "8. Verginità e redenzione"
+       ],
+       [
+        "",
+        "9. La Vergine e la Chiesa"
+       ],
+       [
+        "",
+        "10. Vergine delle vergini"
+       ],
+       [
+        "",
+        "11. Vittima e altare"
+       ],
+       [
+        "",
+        "12. La verginità e il martirio"
+       ],
+       [
+        "",
+        "13. La forza verginizzante nei santi"
+       ],
+       [
+        "",
+        "14. Nella consacrazione delle vergini e nella vita religiosa"
+       ],
+       [
+        "",
+        "15. La forza della verginità nella società moderna"
+       ],
+       [
+        "",
+        "16. Come si custodisce e come si comunica"
+       ],
+       [
+        "",
+        "17. Preghiera solenne di sant’Ambrogio"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El adjetivo «virginizante» no está en los diccionarios. Con él se quiere decir que la virginidad de María no se queda en ella: la contagia. Quien se acerca a la Virgen se vuelve más puro. A unos les da el deseo de la virginidad, a otros la castidad de su estado, y a los que han caído, las ganas de levantarse.\n\nLa expresión «fuerza virginizante de María» la tomo del título de unas páginas de <i>Ars participandi</i>. Allí se atribuye la idea al beato Ramón Llull, a partir de un estudio de Juan María Cascante. He ido a los textos, y conviene distinguir: el adjetivo no aparece en el beato Llull ni en las páginas de Cascante, pero la idea sí, y con una claridad que sorprende. Dice el beato Ramón Llull: «La virginidad de Nuestra Señora es fuente y luz y cumplimiento de todas las virginidades en todos aquellos y aquellas que la aman; y no solamente la virginidad de Nuestra Señora ilumina e informa la virginidad en los vírgenes y en las vírgenes, sino que se convierte en castidad en todos aquellos y aquellas que son castos por amor de Nuestra Señora»."
+      "es": "El adjetivo «virginizante» no está en los diccionarios. Con él se quiere decir que la virginidad de María no se queda en ella: la contagia. Quien se acerca a la Virgen se vuelve más puro. A unos les da el deseo de la virginidad, a otros la castidad de su estado, y a los que han caído, las ganas de levantarse.\n\nLa expresión «fuerza virginizante de María» la tomo del título de unas páginas de <i>Ars participandi</i>. Allí se atribuye la idea al beato Ramón Llull, a partir de un estudio de Juan María Cascante. He ido a los textos, y conviene distinguir: el adjetivo no aparece en el beato Llull ni en las páginas de Cascante, pero la idea sí, y con una claridad que sorprende. Dice el beato Ramón Llull: «La virginidad de Nuestra Señora es fuente y luz y cumplimiento de todas las virginidades en todos aquellos y aquellas que la aman; y no solamente la virginidad de Nuestra Señora ilumina e informa la virginidad en los vírgenes y en las vírgenes, sino que se convierte en castidad en todos aquellos y aquellas que son castos por amor de Nuestra Señora».",
+      "it": "L’aggettivo «verginizzante» non si trova nei dizionari. Con esso si vuol dire che la verginità di Maria non resta chiusa in lei: lei la contagia. Chi si avvicina alla Vergine diventa più puro. Agli uni dà il desiderio della verginità, ad altri la castità del loro stato, e a quelli che sono caduti la voglia di rialzarsi.\n\nL’espressione «forza verginizzante di Maria» la prendo dal titolo di alcune pagine di <i>Ars participandi</i>. Lì l’idea è attribuita al beato Raimondo Lullo, sulla base di uno studio di Juan María Cascante. Sono andata ai testi, e conviene distinguere: l’aggettivo non compare nel beato Lullo né nelle pagine di Cascante, ma l’idea sì, e con una chiarezza che sorprende. Dice il beato Raimondo Lullo: «La verginità di Nostra Signora è fonte e luce e compimento di tutte le verginità in tutti quelli e quelle che la amano; e non soltanto la verginità di Nostra Signora illumina e informa la verginità nei vergini e nelle vergini, ma si converte in castità in tutti quelli e quelle che sono casti per amore di Nostra Signora»."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
