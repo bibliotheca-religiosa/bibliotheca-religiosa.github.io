@@ -1977,7 +1977,8 @@
       "de": "ein-nachmittag-mit-p-peter-gumpel",
       "pt": "uma-tarde-com-o-p-peter-gumpel",
       "uk": "poobiddia-z-o-peterom-gumpelem",
-      "ar": "asr-maa-al-ab-peter-gumpel"
+      "ar": "asr-maa-al-ab-peter-gumpel",
+      "zh": "yu-peter-gumpel-shenfu-gongdu-de-yige-xiawu"
      },
      "title": {
       "es": "Una tarde con el P. Peter Gumpel, S.J.",
@@ -1987,7 +1988,8 @@
       "de": "Ein Nachmittag mit P. Peter Gumpel SJ",
       "pt": "Uma tarde com o P. Peter Gumpel, S.J.",
       "uk": "Пообіддя з о. Петером Ґумпелем, ТІ",
-      "ar": "عصرٌ مع الأب بيتر غومبل اليسوعيّ"
+      "ar": "عصرٌ مع الأب بيتر غومبل اليسوعيّ",
+      "zh": "与Peter Gumpel神父共度的一个下午"
      },
      "subtitle": {
       "es": "Notas de una entrevista sobre el capítulo VI de <i>Lumen gentium</i> (Roma, 2018)",
@@ -1997,7 +1999,8 @@
       "de": "Notizen eines Gesprächs über das VI. Kapitel von <i>Lumen gentium</i> (Rom 2018)",
       "pt": "Notas de uma entrevista sobre o capítulo VI da <i>Lumen gentium</i> (Roma, 2018)",
       "uk": "Нотатки з розмови про VI розділ <i>Lumen gentium</i> (Рим, 2018)",
-      "ar": "ملاحظات من مقابلة حول الفصل السادس من الدستور «نور الأمم» (روما، 2018)"
+      "ar": "ملاحظات من مقابلة حول الفصل السادس من الدستور «نور الأمم» (روما، 2018)",
+      "zh": "关于<i>Lumen gentium</i>第六章的一次访谈笔记（罗马，2018年）"
      },
      "pdf": {
       "es": "opuscula/pdf/Una-tarde-con-el-P-Gumpel-ES.pdf",
@@ -2007,7 +2010,8 @@
       "de": "opuscula/pdf/Ein-Nachmittag-mit-P-Peter-Gumpel-DE.pdf",
       "pt": "opuscula/pdf/Uma-tarde-com-o-P-Peter-Gumpel-PT.pdf",
       "uk": "opuscula/pdf/Poobiddia-z-o-Peterom-Gumpelem-UK.pdf",
-      "ar": "opuscula/pdf/Asr-maa-al-ab-Peter-Gumpel-AR.pdf"
+      "ar": "opuscula/pdf/Asr-maa-al-ab-Peter-Gumpel-AR.pdf",
+      "zh": "opuscula/pdf/Yu-Peter-Gumpel-shenfu-gongdu-de-yige-xiawu-ZH.pdf"
      },
      "pages": {
       "es": 27,
@@ -2017,7 +2021,8 @@
       "de": 29,
       "pt": 27,
       "uk": 27,
-      "ar": 23
+      "ar": 23,
+      "zh": 25
      },
      "cover": {
       "es": "opuscula/img/gumpel-es.jpg",
@@ -2027,7 +2032,8 @@
       "de": "opuscula/img/gumpel-de.jpg",
       "pt": "opuscula/img/gumpel-pt.jpg",
       "uk": "opuscula/img/gumpel-uk.jpg",
-      "ar": "opuscula/img/gumpel-ar.jpg"
+      "ar": "opuscula/img/gumpel-ar.jpg",
+      "zh": "opuscula/img/v-zh.jpg"
      },
      "toc": {
       "es": [
@@ -2301,6 +2307,40 @@
         "",
         "الوداع"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "介绍"
+       ],
+       [
+        "",
+        "1. Gumpel神父和Molinari神父"
+       ],
+       [
+        "",
+        "2. 在大公会议期间为教宗们服务"
+       ],
+       [
+        "",
+        "3. 关于会士的一章怎样得救"
+       ],
+       [
+        "",
+        "4. 我关于《法典》中修会生活的问题"
+       ],
+       [
+        "",
+        "5. 两次使命"
+       ],
+       [
+        "",
+        "6. 庇护十二世的案件"
+       ],
+       [
+        "",
+        "告别"
+       ]
       ]
      },
      "excerpt": {
@@ -2311,7 +2351,8 @@
       "de": "Am 14. Dezember 2018 besuchte ich Pater Peter Gumpel aus der Gesellschaft Jesu in dem römischen Haus, in dem er mit anderen alten und kranken Jesuiten lebte. Ich schrieb damals an der Päpstlichen Universität Urbaniana unter der Leitung von Don Andrea D’Auria meine kirchenrechtliche Dissertation über die Kirchlichkeit des Ordenslebens. Ich hatte das Buch gelesen, das Pater Gumpel zusammen mit Pater Paolo Molinari über das VI. Kapitel der Konstitution <i>Lumen gentium</i>, „De religiosis“, geschrieben hat, und wollte ihn fragen, wie dieser Text zustande gekommen war. Der Generalpostulator der Gesellschaft, P. Pascual Cebollada, hatte mir geraten, mit ihm zu sprechen.\n\nDer Pater war einen Monat zuvor fünfundneunzig Jahre alt geworden. Er hörte schlecht, und ich musste langsam und laut sprechen, aber sein Gedächtnis war ungetrübt. Er empfing mich sehr freundlich. Das Gespräch dauerte etwas mehr als zwei Stunden und wurde zweimal unterbrochen: zuerst kam ein Priester zur Beichte; dann kamen die Pflegekräfte des Hauses, die etwa zwanzig Kranke zu versorgen hatten, um sein Zimmer zu richten. Er behandelte sie mit großer Rücksicht.",
       "pt": "No dia 14 de dezembro de 2018 visitei o padre Peter Gumpel, da Companhia de Jesus, na casa de Roma onde vivia com outros jesuítas idosos e doentes. Eu preparava a tese de doutorado em direito canônico sobre a eclesialidade da vida religiosa, sob a orientação do P. Andrea D’Auria, na Pontifícia Universidade Urbaniana. Tinha lido o livro que o padre Gumpel escreveu com o padre Paolo Molinari sobre o capítulo VI da constituição <i>Lumen gentium</i>, «De religiosis», e queria perguntar-lhe como esse texto havia nascido. Quem me aconselhou a falar com ele foi o postulador geral da Companhia, o P. Pascual Cebollada.\n\nO padre tinha completado noventa e cinco anos um mês antes. Ouvia mal e era preciso falar-lhe devagar e alto, mas conservava a memória intacta. Recebeu-me com muita amabilidade. A conversa durou pouco mais de duas horas e foi interrompida duas vezes: primeiro chegou um sacerdote para se confessar; depois, as pessoas que atendiam a casa, que tinham a seu cargo uns vinte doentes, vieram arrumar o quarto dele. Tratou-as com muita delicadeza.",
       "uk": "14 грудня 2018 року я відвідала отця Петера Ґумпеля з Товариства Ісуса у римському домі, де він жив разом з іншими літніми й хворими єзуїтами. Я тоді писала докторську дисертацію з канонічного права про церковність чернечого життя під керівництвом о. Андреа Д’Аурії в Папському Урбаніанському університеті. Я прочитала книжку, яку отець Ґумпель написав разом з отцем Паоло Молінарі про VI розділ конституції <i>Lumen gentium</i>, «De religiosis», і хотіла запитати його, як постав цей текст. Поговорити з ним мені порадив генеральний постулятор Товариства о. Паскуаль Себольяда.\n\nМісяць перед тим отцеві виповнилося дев’яносто п’ять років. Він недочував, і говорити до нього треба було повільно й голосно, але пам’ять зберіг неушкодженою. Прийняв мене дуже привітно. Розмова тривала трохи більше ніж дві години й двічі переривалася: спершу прийшов священник на сповідь; потім працівники, які доглядали дім і мали під опікою зо двадцять хворих, прийшли прибрати в його кімнаті. Він поводився з ними дуже делікатно.",
-      "ar": "في 14 كانون الأوّل (ديسمبر) 2018 زرتُ الأب بيتر غومبل، من الرهبنة اليسوعيّة، في البيت الذي كان يقيم فيه في روما مع يسوعيّين آخرين من المسنّين والمرضى. كنتُ أُعدّ أطروحة الدكتوراه في الحقّ القانوني عن الطابع الكنسيّ للحياة الرهبانيّة، بإشراف الأب أندريا داوريا، في جامعة أوربانيانا الحبريّة. وكنتُ قد قرأتُ الكتاب الذي وضعه الأب غومبل مع الأب باولو موليناري عن الفصل السادس من الدستور <bdi><i>Lumen gentium</i></bdi> («نور الأمم»)، وعنوانه <bdi><i>De religiosis</i></bdi>، وأردتُ أن أسأله كيف وُلد ذلك النصّ. والذي أشار عليّ بأن أتحدّث إليه هو طالب الدعاوى العامّ في الرهبنة، الأب باسكوال ثيبويادا.\n\nكان الأب قد أتمّ الخامسة والتسعين قبل شهر. كان سمعه ضعيفًا، ولا بدّ من مخاطبته ببطء وبصوت مرتفع، لكنّ ذاكرته كانت سليمة تمامًا. استقبلني بلطف كبير. دام الحديث أكثر من ساعتين بقليل، وانقطع مرّتين: جاء أوّلًا كاهن ليعترف؛ ثمّ جاء العاملون في البيت، وكانوا يعتنون بنحو عشرين مريضًا، ليرتّبوا غرفته. وقد عاملهم برقّة كبيرة."
+      "ar": "في 14 كانون الأوّل (ديسمبر) 2018 زرتُ الأب بيتر غومبل، من الرهبنة اليسوعيّة، في البيت الذي كان يقيم فيه في روما مع يسوعيّين آخرين من المسنّين والمرضى. كنتُ أُعدّ أطروحة الدكتوراه في الحقّ القانوني عن الطابع الكنسيّ للحياة الرهبانيّة، بإشراف الأب أندريا داوريا، في جامعة أوربانيانا الحبريّة. وكنتُ قد قرأتُ الكتاب الذي وضعه الأب غومبل مع الأب باولو موليناري عن الفصل السادس من الدستور <bdi><i>Lumen gentium</i></bdi> («نور الأمم»)، وعنوانه <bdi><i>De religiosis</i></bdi>، وأردتُ أن أسأله كيف وُلد ذلك النصّ. والذي أشار عليّ بأن أتحدّث إليه هو طالب الدعاوى العامّ في الرهبنة، الأب باسكوال ثيبويادا.\n\nكان الأب قد أتمّ الخامسة والتسعين قبل شهر. كان سمعه ضعيفًا، ولا بدّ من مخاطبته ببطء وبصوت مرتفع، لكنّ ذاكرته كانت سليمة تمامًا. استقبلني بلطف كبير. دام الحديث أكثر من ساعتين بقليل، وانقطع مرّتين: جاء أوّلًا كاهن ليعترف؛ ثمّ جاء العاملون في البيت، وكانوا يعتنون بنحو عشرين مريضًا، ليرتّبوا غرفته. وقد عاملهم برقّة كبيرة.",
+      "zh": "2018年12月14日，我去看望耶稣会的Peter Gumpel神父，在罗马的一座会院中，他与其他年老和患病的耶稣会士住在那里。我那时正在宗座传信大学，在Andrea D’Auria神父的指导下，写我的教会法博士论文，论修会生活的教会性。我读过Gumpel神父与Paolo Molinari神父合写的书，它论《教会宪章》（<i>Lumen gentium</i>）的第六章“论会士”，而我愿意问他，人们怎样达到了那文本。是耶稣会的总申请人Pascual Cebollada神父，建议我与他谈话。\n\n神父在一个月以前满了九十五岁。他听力不好，我必须慢慢地并高声地对他说话，但他的记忆是完好的。他以很大的和蔼接待了我。谈话持续了两个多小时，并中断了两次：首先，来了一位司铎办告解；以后，来了照顾会院的人，她们负责二十来位病人，来给他整理房间。他对待她们很体贴。"
      },
      "about": {
       "es": [
@@ -2353,6 +2394,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -2371,6 +2417,10 @@
       "fr": {
        "dir": "opuscula/hojas/un-apres-midi-avec-le-p-peter-gumpel/fr",
        "n": 26
+      },
+      "zh": {
+       "dir": "opuscula/hojas/un-apres-midi-avec-le-p-peter-gumpel/zh",
+       "n": 23
       }
      }
     },
