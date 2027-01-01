@@ -35887,7 +35887,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -35899,7 +35900,8 @@
       "de": "schlussfolgerungen-ii-generalkapitel",
       "uk": "vysnovky-ii-heneralnoi-kapituly",
       "ar": "khulasat-al-majma-al-amm-al-thani",
-      "pt": "conclusoes-ii-capitulo-geral"
+      "pt": "conclusoes-ii-capitulo-geral",
+      "zh": "di-er-jie-zonghui-daibiao-dahui"
      },
      "title": {
       "es": "Conclusiones del II Capítulo General Ordinario",
@@ -35909,7 +35911,8 @@
       "de": "Schlussfolgerungen des II. Ordentlichen Generalkapitels",
       "uk": "Висновки II Звичайної Генеральної Капітули",
       "ar": "خلاصات المجمع العامّ العاديّ الثاني",
-      "pt": "Conclusões do II Capítulo Geral Ordinário"
+      "pt": "Conclusões do II Capítulo Geral Ordinário",
+      "zh": "第二届常规总会代表大会总结"
      },
      "subtitle": {
       "es": "",
@@ -35919,7 +35922,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-II-Capitulo-General-Ordinario-ES.pdf",
@@ -35929,7 +35933,8 @@
       "de": "documenta/pdf/Schlussfolgerungen-des-II-Ordentlichen-Generalkapitels-DE.pdf",
       "uk": "documenta/pdf/Vysnovky-II-Zvychainoi-Heneralnoi-Kapituly-UK.pdf",
       "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-thani-AR.pdf",
-      "pt": "documenta/pdf/Conclusoes-do-II-Capitulo-Geral-PT.pdf"
+      "pt": "documenta/pdf/Conclusoes-do-II-Capitulo-Geral-PT.pdf",
+      "zh": "documenta/pdf/Di-er-jie-zonghui-daibiao-dahui-zongjie-ZH.pdf"
      },
      "pages": {
       "es": 41,
@@ -35939,7 +35944,8 @@
       "de": 43,
       "uk": 40,
       "ar": 31,
-      "pt": 40
+      "pt": 40,
+      "zh": 35
      },
      "cover": {
       "es": "documenta/img/conclusiones-ii-cgo-es.jpg",
@@ -35949,7 +35955,8 @@
       "de": "documenta/img/conclusiones-ii-cgo-de.jpg",
       "uk": "documenta/img/conclusiones-ii-cgo-uk.jpg",
       "ar": "documenta/img/conclusiones-ii-cgo-ar.jpg",
-      "pt": "documenta/img/conclusiones-ii-cgo-pt.jpg"
+      "pt": "documenta/img/conclusiones-ii-cgo-pt.jpg",
+      "zh": "documenta/img/conclusiones-ii-cgo-zh.jpg"
      },
      "toc": {
       "es": [
@@ -36319,6 +36326,52 @@
         "",
         "J. economia"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "第二届常规总会代表大会总结"
+       ],
+       [
+        "",
+        "A. 修会生活"
+       ],
+       [
+        "",
+        "B. 《会宪》"
+       ],
+       [
+        "",
+        "C. 培育"
+       ],
+       [
+        "",
+        "D. 理智培育"
+       ],
+       [
+        "",
+        "E. 礼仪"
+       ],
+       [
+        "",
+        "F. 默观生活"
+       ],
+       [
+        "",
+        "G. 使命和使徒工作"
+       ],
+       [
+        "",
+        "H. 传播"
+       ],
+       [
+        "",
+        "I. 治理"
+       ],
+       [
+        "",
+        "J. 经济"
+       ]
       ]
      },
      "excerpt": {
@@ -36329,7 +36382,8 @@
       "de": "Das Ziel, auf das das Ordensleben hinstrebt, ist die Vereinigung mit Gott. Das unablässige Suchen dieser Vereinigung ist in gewissem Sinn unser eigentlichstes „Amt“. Alles andere ist ihm untergeordnet: die Gelübde, das Gemeinschaftsleben, das Leben des Gebets und der Buße, das Apostolat, die tägliche Arbeit, die Aufgaben der Leitung. Alles muss uns zur vollkommenen Vereinigung mit Gott führen, zur Vollkommenheit der Liebe.",
       "uk": "Мета, до якої прямує чернече життя, – це єднання з Богом. Невпинне шукання цього єднання є, в певному сенсі, нашим найвласнішим «обов’язком». Усе інше підпорядковане цьому: обіти, спільнотне життя, життя молитви і покаяння, апостольство, щоденна праця, функції управління. Усе має вести нас до досконалого єднання з Богом, до досконалості любові.",
       "ar": "الغاية التي تتّجه إليها الحياة الرهبانيّة هي الاتّحاد بالله. والسعي المتواصل إلى هذا الاتّحاد هو، بمعنى ما، «حرفتنا» الأخصّ. وكلّ ما عداه تابع له: النذور، والحياة الجماعيّة، وحياة الصلاة والتوبة، والرسالة، والعمل اليوميّ، ووظائف الحكم. كلّ شيء يجب أن يقودنا إلى الاتّحاد الكامل بالله، إلى كمال المحبّة.",
-      "pt": "O fim para o qual tende a vida religiosa é a união com Deus. A busca incessante desta união é, em certo sentido, o nosso “ofício” mais próprio. Tudo o mais está subordinado a isso: os votos, a vida comunitária, a vida de oração e de penitência, o apostolado, o trabalho cotidiano, as funções de governo. Tudo deve levar-nos à perfeita união com Deus, à perfeição da caridade."
+      "pt": "O fim para o qual tende a vida religiosa é a união com Deus. A busca incessante desta união é, em certo sentido, o nosso “ofício” mais próprio. Tudo o mais está subordinado a isso: os votos, a vida comunitária, a vida de oração e de penitência, o apostolado, o trabalho cotidiano, as funções de governo. Tudo deve levar-nos à perfeita união com Deus, à perfeição da caridade.",
+      "zh": "修会生活所趋向的目的，是与天主结合。不断寻求这一结合，在某种意义上，就是我们最固有的“职业”。其他一切都从属于它：圣愿、团体生活、祈祷和补赎的生活、使徒工作、日常的劳动、治理的职能。一切都应引领我们达到与天主的圆满结合，达到爱德的⁠成⁠全。"
      },
      "year": {
       "first": 2004,
@@ -36346,7 +36400,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -36358,7 +36413,8 @@
       "de": "schlussfolgerungen-iii-generalkapitel",
       "uk": "vysnovky-iii-heneralnoi-kapituly",
       "ar": "khulasat-al-majma-al-amm-al-thalith",
-      "pt": "conclusoes-iii-capitulo-geral"
+      "pt": "conclusoes-iii-capitulo-geral",
+      "zh": "di-san-jie-zonghui-daibiao-dahui"
      },
      "title": {
       "es": "Conclusiones del III Capítulo General Ordinario",
@@ -36368,7 +36424,8 @@
       "de": "Schlussfolgerungen des III. Ordentlichen Generalkapitels",
       "uk": "Висновки III Звичайної Генеральної Капітули",
       "ar": "خلاصات المجمع العامّ العاديّ الثالث",
-      "pt": "Conclusões do III Capítulo Geral Ordinário"
+      "pt": "Conclusões do III Capítulo Geral Ordinário",
+      "zh": "第三届常规总会代表大会总结"
      },
      "subtitle": {
       "es": "",
@@ -36378,7 +36435,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-III-Capitulo-General-Ordinario-ES.pdf",
@@ -36388,7 +36446,8 @@
       "de": "documenta/pdf/Schlussfolgerungen-des-III-Ordentlichen-Generalkapitels-DE.pdf",
       "uk": "documenta/pdf/Vysnovky-III-Zvychainoi-Heneralnoi-Kapituly-UK.pdf",
       "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-thalith-AR.pdf",
-      "pt": "documenta/pdf/Conclusoes-do-III-Capitulo-Geral-Ordinario-PT.pdf"
+      "pt": "documenta/pdf/Conclusoes-do-III-Capitulo-Geral-Ordinario-PT.pdf",
+      "zh": "documenta/pdf/Di-san-jie-zonghui-daibiao-dahui-zongjie-ZH.pdf"
      },
      "pages": {
       "es": 45,
@@ -36398,7 +36457,8 @@
       "de": 49,
       "uk": 43,
       "ar": 34,
-      "pt": 44
+      "pt": 44,
+      "zh": 39
      },
      "cover": {
       "es": "documenta/img/conclusiones-iii-cgo-es.jpg",
@@ -36408,7 +36468,8 @@
       "de": "documenta/img/conclusiones-iii-cgo-de.jpg",
       "uk": "documenta/img/conclusiones-iii-cgo-uk.jpg",
       "ar": "documenta/img/conclusiones-iii-cgo-ar.jpg",
-      "pt": "documenta/img/conclusiones-iii-cgo-pt.jpg"
+      "pt": "documenta/img/conclusiones-iii-cgo-pt.jpg",
+      "zh": "documenta/img/conclusiones-iii-cgo-zh.jpg"
      },
      "toc": {
       "es": [
@@ -37034,6 +37095,80 @@
         "",
         "Secretaria e arquivos"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "上主及玛塔拉圣母婢女会 — 2010年第三届常规总会代表大会总结"
+       ],
+       [
+        "",
+        "修会生活"
+       ],
+       [
+        "",
+        "传教中的修会生活"
+       ],
+       [
+        "",
+        "本修会的遗产"
+       ],
+       [
+        "",
+        "《会宪》和《指南》"
+       ],
+       [
+        "",
+        "治理"
+       ],
+       [
+        "",
+        "培育"
+       ],
+       [
+        "",
+        "理智培育"
+       ],
+       [
+        "",
+        "礼仪"
+       ],
+       [
+        "",
+        "默观生活"
+       ],
+       [
+        "",
+        "东方礼"
+       ],
+       [
+        "",
+        "第三会"
+       ],
+       [
+        "",
+        "使命和使徒工作"
+       ],
+       [
+        "",
+        "慈善事业"
+       ],
+       [
+        "",
+        "向万民传教"
+       ],
+       [
+        "",
+        "传播"
+       ],
+       [
+        "",
+        "经济和行政管理"
+       ],
+       [
+        "",
+        "秘书处和档案"
+       ]
       ]
      },
      "excerpt": {
@@ -37044,7 +37179,8 @@
       "de": "Gott wollte, dass unser Institut ein Ordensinstitut sei und nicht eine Gesellschaft des apostolischen Lebens oder ein Säkularinstitut; deshalb ist es unser Wunsch, die evangelischen Räte und das Gemeinschaftsleben zu leben. Die Weise, wie wir die evangelischen Räte leben müssen, ist nicht der freien Auslegung überlassen, sondern sie ist in unseren Konstitutionen beschrieben und entspricht dem Charisma, das die ganze Wirklichkeit einer Kongregation prägt, auch die Gelübde.",
       "uk": "Бог захотів, щоб наш Інститут був Чернечим Інститутом, а не товариством апостольського життя чи секулярним Інститутом; тому ми бажаємо жити євангельськими порадами і спільнотним життям. Спосіб, у який ми повинні жити євангельськими порадами, не підлягає вільному тлумаченню, а описаний у наших Конституціях і відповідає харизмі, яка забарвлює всю дійсність конгрегації, а також обіти.",
       "ar": "أراد الله أن تكون رهبنتنا معهدًا رهبانيًّا لا جمعيّة حياة رسوليّة ولا مؤسّسة علمانيّة، ولذلك نرغب في أن نعيش المشورات الإنجيليّة والحياة الجماعيّة. والطريقة التي يجب أن نعيش بها المشورات الإنجيليّة ليست متروكة للتفسير الحرّ، بل هي موصوفة في دساتيرنا وهي بحسب الموهبة التي تلوّن واقع الرهبنة كلّه والنذور أيضًا.",
-      "pt": "Deus quis que o nosso Instituto fosse um Instituto Religioso, e não uma sociedade de vida apostólica ou um Instituto secular; é por isso que é nosso desejo viver os conselhos evangélicos e a vida comunitária. O modo como devemos viver os conselhos evangélicos não é de livre interpretação, mas está descrito nas nossas Constituições e é segundo o carisma, o qual dá cor a toda a realidade de uma congregação e também aos votos."
+      "pt": "Deus quis que o nosso Instituto fosse um Instituto Religioso, e não uma sociedade de vida apostólica ou um Instituto secular; é por isso que é nosso desejo viver os conselhos evangélicos e a vida comunitária. O modo como devemos viver os conselhos evangélicos não é de livre interpretação, mas está descrito nas nossas Constituições e é segundo o carisma, o qual dá cor a toda a realidade de uma congregação e também aos votos.",
+      "zh": "天主愿意我们的修会是一个修会（Instituto Religioso），而不是使徒生活团或俗世会，因此，我们的愿望是度福音劝谕和团体生活。我们应如何度福音劝谕，不是可以自由解释的，而是在我们的《会宪》中有所描述，并且是按照神恩的，神恩为一个修会的全部现实，也为圣愿，赋予⁠色⁠彩。"
      },
      "year": {
       "first": 2010,
@@ -37101,7 +37237,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "conclusiones",
@@ -37113,7 +37250,8 @@
       "de": "schlussfolgerungen-iv-generalkapitel",
       "uk": "vysnovky-iv-heneralnoi-kapituly",
       "ar": "khulasat-al-majma-al-amm-al-rabi",
-      "pt": "conclusoes-iv-capitulo-geral"
+      "pt": "conclusoes-iv-capitulo-geral",
+      "zh": "di-si-jie-zonghui-daibiao-dahui"
      },
      "title": {
       "es": "Conclusiones del IV Capítulo General Ordinario",
@@ -37123,7 +37261,8 @@
       "de": "Schlussfolgerungen des IV. Ordentlichen Generalkapitels",
       "uk": "Висновки IV Звичайної Генеральної Капітули",
       "ar": "خلاصات المجمع العامّ العاديّ الرابع",
-      "pt": "Conclusões do IV Capítulo Geral Ordinário"
+      "pt": "Conclusões do IV Capítulo Geral Ordinário",
+      "zh": "第四届常规总会代表大会总结"
      },
      "subtitle": {
       "es": "",
@@ -37133,7 +37272,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Conclusiones-del-IV-Capitulo-General-Ordinario-ES.pdf",
@@ -37143,7 +37283,8 @@
       "de": "documenta/pdf/Schlussfolgerungen-des-IV-Ordentlichen-Generalkapitels-DE.pdf",
       "uk": "documenta/pdf/Vysnovky-IV-Zvychainoi-Heneralnoi-Kapituly-UK.pdf",
       "ar": "documenta/pdf/Khulasat-al-majma-al-amm-al-rabi-AR.pdf",
-      "pt": "documenta/pdf/Conclusoes-do-IV-Capitulo-Geral-PT.pdf"
+      "pt": "documenta/pdf/Conclusoes-do-IV-Capitulo-Geral-PT.pdf",
+      "zh": "documenta/pdf/Di-si-jie-zonghui-daibiao-dahui-zongjie-ZH.pdf"
      },
      "pages": {
       "es": 41,
@@ -37153,7 +37294,8 @@
       "de": 39,
       "uk": 36,
       "ar": 29,
-      "pt": 36
+      "pt": 36,
+      "zh": 33
      },
      "cover": {
       "es": "documenta/img/conclusiones-iv-cgo-es.jpg",
@@ -37163,7 +37305,8 @@
       "de": "documenta/img/conclusiones-iv-cgo-de.jpg",
       "uk": "documenta/img/conclusiones-iv-cgo-uk.jpg",
       "ar": "documenta/img/conclusiones-iv-cgo-ar.jpg",
-      "pt": "documenta/img/conclusiones-iv-cgo-pt.jpg"
+      "pt": "documenta/img/conclusiones-iv-cgo-pt.jpg",
+      "zh": "documenta/img/conclusiones-iv-cgo-zh.jpg"
      },
      "toc": {
       "es": [
@@ -37637,6 +37780,64 @@
         "",
         "Expansão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "上主及玛塔拉圣母婢女会 — 2016年第四届常规总会代表大会总结"
+       ],
+       [
+        "",
+        "修会生活"
+       ],
+       [
+        "",
+        "培育院"
+       ],
+       [
+        "",
+        "圣召工作和神操"
+       ],
+       [
+        "",
+        "持续培育"
+       ],
+       [
+        "",
+        "治理"
+       ],
+       [
+        "",
+        "本修会的遗产"
+       ],
+       [
+        "",
+        "合一"
+       ],
+       [
+        "",
+        "默观生活"
+       ],
+       [
+        "",
+        "使命和使徒工作"
+       ],
+       [
+        "",
+        "传播工具"
+       ],
+       [
+        "",
+        "经济和行政管理"
+       ],
+       [
+        "",
+        "秘书处和档案"
+       ],
+       [
+        "",
+        "扩展"
+       ]
       ]
      },
      "excerpt": {
@@ -37647,7 +37848,8 @@
       "de": "Das geweihte Leben nährt sich aus einem soliden geistlichen Leben. Jedes Institut und jede Gemeinschaft müssen Schulen echter evangelischer Spiritualität sein, der Einheit mit der Heiligsten Dreifaltigkeit. Unsere Weise, die vier Gelübde zu leben, ist in den Konstitutionen umrissen.",
       "uk": "Богопосвячене життя живиться міцним духовним життям. Кожен Інститут і кожна спільнота повинні бути школами справжньої євангельської духовності, єдності з Пресвятою Трійцею. Наш спосіб жити чотирма обітами окреслено в Конституціях.",
       "ar": "تتغذّى الحياة المكرّسة من حياة روحيّة متينة. وعلى كلّ معهد وكلّ جماعة أن يكونا مدرستَين للروحانيّة الإنجيليّة الأصيلة وللاتّحاد بالثالوث الأقدس. وطريقتنا في عيش النذور الأربعة مرسومة في الدساتير.",
-      "pt": "A vida consagrada nutre-se de uma sólida vida espiritual. Cada Instituto e comunidade devem ser escolas de autêntica espiritualidade evangélica, de unidade com a Santíssima Trindade. O nosso modo de viver os quatro votos está delineado nas Constituições."
+      "pt": "A vida consagrada nutre-se de uma sólida vida espiritual. Cada Instituto e comunidade devem ser escolas de autêntica espiritualidade evangélica, de unidade com a Santíssima Trindade. O nosso modo de viver os quatro votos está delineado nas Constituições.",
+      "zh": "献身生活从坚实的神修生活中得到滋养。每一修会和团体，都应是真正的福音灵修的学校，是与至圣圣三合一的学校。我们实践四愿的方式，在《会宪》中已有勾画。"
      },
      "year": {
       "first": 2016,
