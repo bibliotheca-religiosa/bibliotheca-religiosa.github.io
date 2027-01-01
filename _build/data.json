@@ -11846,22 +11846,28 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "formar-para-el-fin"
+      "es": "formar-para-el-fin",
+      "it": "formare-per-il-fine"
      },
      "title": {
-      "es": "Formar para el fin"
+      "es": "Formar para el fin",
+      "it": "Formare per il fine"
      },
      "subtitle": {
-      "es": "La formación en la vida religiosa, en el Magisterio de la Iglesia y en el derecho propio de las Servidoras"
+      "es": "La formación en la vida religiosa, en el Magisterio de la Iglesia y en el derecho propio de las Servidoras",
+      "it": "La formazione nella vita religiosa, nel Magistero della Chiesa e nel diritto proprio delle Serve"
      },
      "pdf": {
-      "es": "opuscula/pdf/Formar-para-el-fin-ES.pdf"
+      "es": "opuscula/pdf/Formar-para-el-fin-ES.pdf",
+      "it": "opuscula/pdf/Formare-per-il-fine-IT.pdf"
      },
      "pages": {
-      "es": 80
+      "es": 80,
+      "it": 80
      },
      "cover": {
-      "es": "opuscula/img/formar-para-el-fin-es.jpg"
+      "es": "opuscula/img/formar-para-el-fin-es.jpg",
+      "it": "opuscula/img/formar-para-el-fin-it.jpg"
      },
      "toc": {
       "es": [
@@ -11941,16 +11947,100 @@
         "",
         "Bibliografía"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Presentazione"
+       ],
+       [
+        "",
+        "Prima parte. La formazione nel Magistero della Chiesa"
+       ],
+       [
+        "",
+        "1. Che cosa è formare"
+       ],
+       [
+        "",
+        "2. La formazione è nell’ordine dei mezzi"
+       ],
+       [
+        "",
+        "3. Un diritto e un dovere: dare i mezzi"
+       ],
+       [
+        "",
+        "4. Tutta la persona"
+       ],
+       [
+        "",
+        "5. Lo studio e l’università"
+       ],
+       [
+        "",
+        "6. Le tappe"
+       ],
+       [
+        "",
+        "7. Tutta la vita"
+       ],
+       [
+        "",
+        "8. Chi forma e come"
+       ],
+       [
+        "",
+        "Seconda parte. La formazione nel diritto proprio delle Serve"
+       ],
+       [
+        "",
+        "9. Il fine delle Serve e la loro formazione"
+       ],
+       [
+        "",
+        "10. La religiosa che si vuole formare"
+       ],
+       [
+        "",
+        "11. Dall’aspirantato ai voti perpetui"
+       ],
+       [
+        "",
+        "12. Gli studi delle Serve"
+       ],
+       [
+        "",
+        "13. «Formare scuola»"
+       ],
+       [
+        "",
+        "14. La formazione permanente nel diritto proprio"
+       ],
+       [
+        "",
+        "15. Alcuni criteri"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El decreto <i>Perfectae caritatis</i> dice que la renovación de los institutos «depende principalmente de la formación de sus miembros». La frase se cita a menudo, casi siempre para encarecer la formación. Pocas veces se explica por qué es verdadera. Este opúsculo intenta dar esa explicación y sacar de ella algunas consecuencias para la vida de las Servidoras del Señor y de la Virgen de Matará.\n\nLa tesis es sencilla. La formación pertenece al orden de los medios. Se ordena al fin de la vida religiosa, que es la unión con Cristo en la caridad, y al fin propio del instituto, que el Espíritu Santo inspiró al fundador y que la Iglesia ha reconocido. De ahí le viene su importancia, y de ahí le viene también su medida. Un medio se juzga por el fin al que sirve. Si el fin es grande, el medio no puede ser pobre; y el instituto que se compromete ante la Iglesia a cumplir ese fin queda obligado a dar a sus miembros lo que necesitan para alcanzarlo."
+      "es": "El decreto <i>Perfectae caritatis</i> dice que la renovación de los institutos «depende principalmente de la formación de sus miembros». La frase se cita a menudo, casi siempre para encarecer la formación. Pocas veces se explica por qué es verdadera. Este opúsculo intenta dar esa explicación y sacar de ella algunas consecuencias para la vida de las Servidoras del Señor y de la Virgen de Matará.\n\nLa tesis es sencilla. La formación pertenece al orden de los medios. Se ordena al fin de la vida religiosa, que es la unión con Cristo en la caridad, y al fin propio del instituto, que el Espíritu Santo inspiró al fundador y que la Iglesia ha reconocido. De ahí le viene su importancia, y de ahí le viene también su medida. Un medio se juzga por el fin al que sirve. Si el fin es grande, el medio no puede ser pobre; y el instituto que se compromete ante la Iglesia a cumplir ese fin queda obligado a dar a sus miembros lo que necesitan para alcanzarlo.",
+      "it": "Il decreto <i>Perfectae caritatis</i> dice che il rinnovamento degli istituti «dipende principalmente dalla formazione dei loro membri». La frase si cita spesso, quasi sempre per raccomandare la formazione. Poche volte si spiega perché è vera. Questo opuscolo cerca di dare quella spiegazione e di trarne alcune conseguenze per la vita delle Serve del Signore e della Vergine di Matará.\n\nLa tesi è semplice. La formazione appartiene all’ordine dei mezzi. È ordinata al fine della vita religiosa, che è l’unione con Cristo nella carità, e al fine proprio dell’istituto, che lo Spirito Santo ha ispirato al fondatore e che la Chiesa ha riconosciuto. Da qui le viene la sua importanza, e da qui le viene anche la sua misura. Un mezzo si giudica dal fine a cui serve. Se il fine è grande, il mezzo non può essere povero; e l’istituto che si impegna davanti alla Chiesa a compiere quel fine resta obbligato a dare ai suoi membri ciò di cui hanno bisogno per raggiungerlo."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
