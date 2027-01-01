@@ -39852,7 +39852,8 @@
       "en": "servidoras-tomo-v",
       "de": "servidoras-tomo-v",
       "uk": "servidoras-tomo-v",
-      "pt": "servidoras-tomo-v"
+      "pt": "servidoras-tomo-v",
+      "ar": "servidoras-tomo-v"
      },
      "title": {
       "es": "Las Servidoras · Tomo V",
@@ -39861,7 +39862,8 @@
       "en": "The Servants · Volume V",
       "de": "Die Dienerinnen · Band V",
       "uk": "Служебниці · Том V",
-      "pt": "As Servidoras · Tomo V"
+      "pt": "As Servidoras · Tomo V",
+      "ar": "الخادمات · المجلّد V"
      },
      "subtitle": {
       "es": "",
@@ -39870,7 +39872,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "pt": ""
+      "pt": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-V-ES.pdf",
@@ -39879,7 +39882,8 @@
       "en": "documenta/pdf/The-Servants-V-EN.pdf",
       "de": "documenta/pdf/Die-Dienerinnen-V-DE.pdf",
       "uk": "documenta/pdf/Sluzhebnytsi-V-UK.pdf",
-      "pt": "documenta/pdf/As-Servidoras-V-PT.pdf"
+      "pt": "documenta/pdf/As-Servidoras-V-PT.pdf",
+      "ar": "documenta/pdf/Al-Khadimat-V-AR.pdf"
      },
      "pages": {
       "es": 375,
@@ -39888,7 +39892,8 @@
       "en": 379,
       "de": 405,
       "uk": 373,
-      "pt": 370
+      "pt": 370,
+      "ar": 302
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-v-es.jpg",
@@ -39897,7 +39902,8 @@
       "en": "documenta/img/servidoras-tomo-v-en.jpg",
       "de": "documenta/img/servidoras-tomo-v-de.jpg",
       "uk": "documenta/img/servidoras-tomo-v-uk.jpg",
-      "pt": "documenta/img/servidoras-tomo-v-pt.jpg"
+      "pt": "documenta/img/servidoras-tomo-v-pt.jpg",
+      "ar": "documenta/img/servidoras-tomo-v-ar.jpg"
      },
      "toc": {
       "es": [
@@ -40053,6 +40059,28 @@
         "",
         "Quarta Parte — Pastoral"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "تقديم"
+       ],
+       [
+        "",
+        "القسم الأوّل — يسوع المسيح"
+       ],
+       [
+        "",
+        "القسم الثاني — العذراء مريم والقدّيسون"
+       ],
+       [
+        "",
+        "القسم الثالث — الحياة المكرّسة"
+       ],
+       [
+        "",
+        "القسم الرابع — الرعويّات"
+       ]
       ]
      },
      "excerpt": {
@@ -40062,7 +40090,8 @@
       "en": "Volume V of “The Servants” gathers writings of Father Carlos Miguel Buela, Founder of the clerical religious Institute of the Incarnate Word and of the religious Institute of the Servants of the Lord and of the Virgin of Matará, who died on April 23, 2023. The texts of the present volume deal with different themes and were written at various times of his life.",
       "de": "Der Band V von „Die Dienerinnen“ sammelt Schriften von Pater Carlos Miguel Buela, dem am 23. April 2023 verstorbenen Gründer des klerikalen Ordensinstituts vom Fleischgewordenen Wort und des Ordensinstituts der Dienerinnen des Herrn und der Jungfrau von Matará. Die Texte des vorliegenden Bandes behandeln verschiedene Themen und wurden in verschiedenen Zeiten seines Lebens geschrieben.",
       "uk": "Том V «Служебниць» містить твори отця Carlos Miguel Buela, Засновника чернечого клерикального Інституту Воплоченого Слова і чернечого Інституту Служебниць Господа і Діви Марії з Матару, який помер 23 квітня 2023 року. Тексти цього тому торкаються різних тем і були написані в різні періоди його життя.",
-      "pt": "O volume V de “As Servidoras” reúne escritos do Padre Carlos Miguel Buela, Fundador do Instituto religioso clerical do Verbo Encarnado e do Instituto religioso das Servidoras do Senhor e da Virgem de Matará, falecido em 23 de abril de 2023. Os textos do presente volume tratam de diferentes temas e foram escritos em diversas épocas de sua vida."
+      "pt": "O volume V de “As Servidoras” reúne escritos do Padre Carlos Miguel Buela, Fundador do Instituto religioso clerical do Verbo Encarnado e do Instituto religioso das Servidoras do Senhor e da Virgem de Matará, falecido em 23 de abril de 2023. Os textos do presente volume tratam de diferentes temas e foram escritos em diversas épocas de sua vida.",
+      "ar": "يجمع المجلّد الخامس من «الخادمات» كتابات الأب Carlos Miguel Buela، مؤسّس الرهبنة الكهنوتيّة للكلمة المتجسّد ورهبنة خادمات الربّ وعذراء ماتارا، المتوفّى في 23 نيسان/أبريل 2023. تتناول نصوص هذا المجلّد موضوعات مختلفة، وقد كُتبت في أزمنة متنوّعة من حياته."
      },
      "year": {
       "first": "Roma, 19 de marzo de 2024",
