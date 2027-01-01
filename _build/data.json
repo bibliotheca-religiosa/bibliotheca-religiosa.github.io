@@ -10694,7 +10694,8 @@
     "de": "Kurze Schriften über das Ordensleben im Licht der Überlieferung der Kirche, des heiligen Thomas und des Lehramts.",
     "pt": "Escritos breves sobre a vida religiosa, à luz da tradição da Igreja, de santo Tomás e do Magistério.",
     "uk": "Короткі твори про чернече життя у світлі передання Церкви, святого Томи та Учительського уряду.",
-    "ar": "كتابات قصيرة عن الحياة الرهبانية، في ضوء تقليد الكنيسة والقديس توما الأكويني والسلطة التعليمية الكنسية."
+    "ar": "كتابات قصيرة عن الحياة الرهبانية، في ضوء تقليد الكنيسة والقديس توما الأكويني والسلطة التعليمية الكنسية.",
+    "zh": "有关修会生活的短篇著作，以教会的传承、圣多玛斯及教会训导为依据。"
    },
    "short": "De Vita Religiosa"
   },
@@ -10716,7 +10717,8 @@
     "de": "Kurze Schriften über die Heiligen: ihr Leben, ihre Lehre und ihr Platz in der Überlieferung der Kirche.",
     "pt": "Escritos breves sobre os santos: sua vida, sua doutrina e seu lugar na tradição da Igreja.",
     "uk": "Короткі твори про святих: їхнє життя, їхнє вчення та їхнє місце в переданні Церкви.",
-    "ar": "كتابات قصيرة عن القدّيسين: حياتهم وتعليمهم ومكانتهم في تقليد الكنيسة."
+    "ar": "كتابات قصيرة عن القدّيسين: حياتهم وتعليمهم ومكانتهم في تقليد الكنيسة.",
+    "zh": "有关圣人的短篇著作：他们的生平、教导以及在教会传承中的地位。"
    },
    "items": [
     {
@@ -12977,7 +12979,8 @@
     "de": "Kurze Studien zum Kirchenrecht und zur Ekklesiologie: die Gewalt in der Kirche, ihre Quellen und ihre Ausübung.",
     "pt": "Estudos breves de direito canônico e de eclesiologia: o poder na Igreja, suas fontes e seu exercício.",
     "uk": "Короткі студії з канонічного права та еклезіології: влада в Церкві, її джерела та її здійснення.",
-    "ar": "دراسات قصيرة في الحقّ القانوني وعلم الكنيسة: السلطة في الكنيسة ومصادرها وممارستها."
+    "ar": "دراسات قصيرة في الحقّ القانوني وعلم الكنيسة: السلطة في الكنيسة ومصادرها وممارستها.",
+    "zh": "教会法及教会学的短篇研究：教会内的权力、其根源及其行使。"
    },
    "items": [
     {
@@ -16344,7 +16347,8 @@
     "de": "Umfangreichere Werke: Dissertationen, Monographien und Handbücher zum Ordensleben und zum Kirchenrecht.",
     "pt": "Obras extensas: teses, monografias e manuais sobre a vida religiosa e o direito canônico.",
     "uk": "Більші праці: дисертації, монографії та посібники про чернече життя і канонічне право.",
-    "ar": "مؤلفات مطوّلة: أطروحات ودراسات وكتب مرجعية في الحياة الرهبانية والقانون الكنسي."
+    "ar": "مؤلفات مطوّلة: أطروحات ودراسات وكتب مرجعية في الحياة الرهبانية والقانون الكنسي.",
+    "zh": "篇幅较长的著作：有关修会生活及教会法的论文、专著和手册。"
    },
    "items": [
     {
@@ -17931,7 +17935,8 @@
     "de": "Texte des Eigenrechts des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará: Konstitutionen, Direktorien, Ordnungen und weitere Dokumente, im Originaltext und in Übersetzung.",
     "pt": "Textos do direito próprio do Instituto Servidoras do Senhor e da Virgem de Matará: Constituições, diretórios, regulamentos e outros documentos, no texto original e em tradução.",
     "uk": "Тексти власного права Інституту Служебниць Господа і Діви Марії з Матару: Конституції, директорії, регламенти та інші документи, в оригіналі та в перекладі.",
-    "ar": "نصوص الحقّ الخاصّ برهبنة خادمات الرب وعذراء ماتارا: الدستور والأدلّة والأنظمة ووثائق أخرى، بنصّها الأصلي وفي ترجمة."
+    "ar": "نصوص الحقّ الخاصّ برهبنة خادمات الرب وعذراء ماتارا: الدستور والأدلّة والأنظمة ووثائق أخرى، بنصّها الأصلي وفي ترجمة.",
+    "zh": "上主及玛塔拉圣母婢女会本会法文献：《会宪》、指南、规章及其他文献，载有原文及译文。"
    },
    "items": [
     {
@@ -31753,7 +31758,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -31765,7 +31771,8 @@
       "de": "reglement-jahresbriefe",
       "uk": "rehlament-richni-lysty",
       "ar": "nizam-al-rasail-al-sanawiyya",
-      "pt": "regulamento-cartas-anuas"
+      "pt": "regulamento-cartas-anuas",
+      "zh": "niandu-shuxin-guizhang"
      },
      "title": {
       "es": "Reglamento para Cartas Annuas",
@@ -31775,7 +31782,8 @@
       "de": "Reglement für die Jahresbriefe",
       "uk": "Регламент річних листів",
       "ar": "نظام الرسائل السنويّة",
-      "pt": "Regulamento para as Cartas Ânuas"
+      "pt": "Regulamento para as Cartas Ânuas",
+      "zh": "年度书信规章"
      },
      "subtitle": {
       "es": "",
@@ -31785,7 +31793,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-Cartas-Annuas-ES.pdf",
@@ -31795,7 +31804,8 @@
       "de": "documenta/pdf/Reglement-fuer-die-Jahresbriefe-DE.pdf",
       "uk": "documenta/pdf/Rehlament-richnykh-lystiv-UK.pdf",
       "ar": "documenta/pdf/Nizam-al-rasail-al-sanawiyya-AR.pdf",
-      "pt": "documenta/pdf/Regulamento-das-cartas-anuas-PT.pdf"
+      "pt": "documenta/pdf/Regulamento-das-cartas-anuas-PT.pdf",
+      "zh": "documenta/pdf/Niandu-shuxin-guizhang-ZH.pdf"
      },
      "pages": {
       "es": 12,
@@ -31805,7 +31815,8 @@
       "de": 13,
       "uk": 13,
       "ar": 12,
-      "pt": 13
+      "pt": 13,
+      "zh": 12
      },
      "cover": {
       "es": "documenta/img/reglamento-cartas-annuas-es.jpg",
@@ -31815,7 +31826,8 @@
       "de": "documenta/img/reglamento-cartas-annuas-de.jpg",
       "uk": "documenta/img/reglamento-cartas-annuas-uk.jpg",
       "ar": "documenta/img/reglamento-cartas-annuas-ar.jpg",
-      "pt": "documenta/img/reglamento-cartas-annuas-pt.jpg"
+      "pt": "documenta/img/reglamento-cartas-annuas-pt.jpg",
+      "zh": "documenta/img/reglamento-cartas-annuas-zh.jpg"
      },
      "toc": {
       "es": [],
@@ -31825,7 +31837,8 @@
       "de": [],
       "uk": [],
       "ar": [],
-      "pt": []
+      "pt": [],
+      "zh": []
      },
      "excerpt": {
       "es": "Viendo el crecimiento que Dios Nuestro Señor está dando a nuestro Instituto, y la variadísima actividad que están desarrollando nuestras hermanas en sus distintos destinos, parece conveniente dejar establecido cada año lo que han hecho ese año, de modo que por medio de estas Cartas puedan ser edificadas las almas, y se dé gloria a Dios Nuestro Señor, como decía San Ignacio de Loyola al instituir esta costumbre en la Compañía de Jesús: “Y así os exhorto, como soy tenido a mayor gloria de Dios Nuestro Señor, y os ruego por sólo su amor y reverencia, os enmendéis en vuestro escribir, preciándoos dello, y deseando edificar a vuestros hermanos y a los otros prójimos con vuestras letras, que la hora que en esto gastáredes, vaya sobre mí, que será bien gasta en el Señor”. Esto mismo se aplica a nuestras religiosas.",
@@ -31835,7 +31848,8 @@
       "de": "Angesichts des Wachstums, das Gott unser Herr unserem Institut schenkt, und der überaus vielfältigen Tätigkeit, die unsere Schwestern an ihren verschiedenen Einsatzorten entfalten, scheint es angebracht, jedes Jahr festzuhalten, was sie in diesem Jahr getan haben, damit durch diese Briefe die Seelen erbaut werden und Gott unserem Herrn Ehre gegeben wird, wie der heilige Ignatius von Loyola sagte, als er diesen Brauch in der Gesellschaft Jesu einführte: „Und so ermahne ich euch, wie ich es zur größeren Ehre Gottes unseres Herrn schuldig bin, und bitte euch allein um seiner Liebe und Ehrfurcht willen, euch in eurem Schreiben zu bessern, es wertzuschätzen und mit euren Briefen eure Brüder und die anderen Nächsten erbauen zu wollen; die Zeit, die ihr darauf verwendet, mag auf meine Rechnung gehen, denn sie wird im Herrn gut verwendet sein“. Dasselbe gilt für unsere Ordensfrauen.",
       "uk": "Бачачи зростання, яке Бог, наш Господь, дає нашому Інститутові, і вельми різноманітну діяльність, яку провадять наші сестри у своїх різних призначеннях, видається доцільним щороку записувати те, що вони зробили того року, щоб через ці Листи могли будуватися душі і щоб давалася слава Богові, нашому Господеві, як казав святий Ігнатій з Лойоли, запроваджуючи цей звичай у Товаристві Ісуса: «І тому закликаю вас, як я зобов’язаний задля більшої слави Бога, нашого Господа, і прошу вас лише з любові й пошани до Нього, виправитися у вашому писанні, дорожачи ним і прагнучи будувати ваших братів та інших ближніх вашими листами, щоб час, який ви на це витратите, був на мою відповідальність, бо він буде добре витрачений у Господі». Те саме стосується наших черниць.",
       "ar": "إذ نرى النموّ الذي يهبه الله ربّنا لرهبنتنا، والنشاط البالغ التنوّع الذي تقوم به أخواتنا في مختلف أماكن تعيينهنّ، يبدو من المناسب أن يُثبَّت كلّ سنة ما عملنه في تلك السنة، حتّى تُبنى النفوس بهذه الرسائل ويُمجَّد الله ربّنا، كما قال القدّيس إغناطيوس دي لويولا حين أنشأ هذه العادة في الرهبنة اليسوعيّة: «ولذلك أحثّكم، كما يجب عليّ لمجد الله ربّنا الأعظم، وأرجوكم حبًّا به وإجلالًا له وحده، أن تُصلحوا طريقة كتابتكم، معتزّين بذلك، وراغبين في أن تبنوا إخوتكم وسائر القريب برسائلكم، ولتكن الساعة التي تصرفونها في هذا على حسابي، فإنّها تكون قد صُرفت حسنًا في الربّ». وهذا عينه ينطبق على راهباتنا.",
-      "pt": "Vendo o crescimento que Deus Nosso Senhor está dando ao nosso Instituto e a variadíssima atividade que as nossas irmãs estão desenvolvendo nos seus diferentes destinos, parece conveniente deixar registrado cada ano o que fizeram nesse ano, de modo que por meio destas Cartas as almas possam ser edificadas e se dê glória a Deus Nosso Senhor, como dizia Santo Inácio de Loyola ao instituir este costume na Companhia de Jesus: “E assim vos exorto, como sou obrigado para maior glória de Deus Nosso Senhor, e vos rogo somente pelo seu amor e reverência, que vos emendeis no vosso escrever, prezando-o e desejando edificar os vossos irmãos e os outros próximos com as vossas cartas; e que a hora que nisto gastardes fique por minha conta, pois será bem gasta no Senhor”. Isto mesmo se aplica às nossas religiosas."
+      "pt": "Vendo o crescimento que Deus Nosso Senhor está dando ao nosso Instituto e a variadíssima atividade que as nossas irmãs estão desenvolvendo nos seus diferentes destinos, parece conveniente deixar registrado cada ano o que fizeram nesse ano, de modo que por meio destas Cartas as almas possam ser edificadas e se dê glória a Deus Nosso Senhor, como dizia Santo Inácio de Loyola ao instituir este costume na Companhia de Jesus: “E assim vos exorto, como sou obrigado para maior glória de Deus Nosso Senhor, e vos rogo somente pelo seu amor e reverência, que vos emendeis no vosso escrever, prezando-o e desejando edificar os vossos irmãos e os outros próximos com as vossas cartas; e que a hora que nisto gastardes fique por minha conta, pois será bem gasta no Senhor”. Isto mesmo se aplica às nossas religiosas.",
+      "zh": "鉴于天主我等主赐予本修会的成长，以及我们的修女们在各自的派遣地所展开的极其多样的活动，看来宜于每年把该年所做的事记录下来，好使人灵能借着这些书信得到建树，并使光荣归于天主我等主，正如圣依纳爵·罗耀拉在耶稣会内创立这一惯例时所说的：“因此，我为了天主我等主的更大光荣而有此责任，我劝勉你们，并且只为了祂的爱和对祂的敬畏恳求你们，要改进你们的书写，以此为重，并渴望以你们的书信建树你们的弟兄和其他近人；你们花在这上面的时间，就算在我的账上，因为在主内这是善用的时间”。这同样适用于我们的修女。"
      },
      "year": {
       "first": 2016,
@@ -32023,7 +32037,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -32035,7 +32050,8 @@
       "de": "reglement-fahrzeuge",
       "uk": "rehlament-transportni-zasoby",
       "ar": "nizam-istimal-al-markabat",
-      "pt": "regulamento-uso-veiculos"
+      "pt": "regulamento-uso-veiculos",
+      "zh": "cheliang-shiyong-guizhang"
      },
      "title": {
       "es": "Reglamento para el uso de vehículos",
@@ -32045,7 +32061,8 @@
       "de": "Reglement für die Benutzung von Fahrzeugen",
       "uk": "Регламент користування транспортними засобами",
       "ar": "نظام استعمال المركبات",
-      "pt": "Regulamento para o uso de veículos"
+      "pt": "Regulamento para o uso de veículos",
+      "zh": "车辆使用规章"
      },
      "subtitle": {
       "es": "",
@@ -32055,7 +32072,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-vehiculos-ES.pdf",
@@ -32065,7 +32083,8 @@
       "de": "documenta/pdf/Reglement-fuer-die-Benutzung-von-Fahrzeugen-DE.pdf",
       "uk": "documenta/pdf/Rehlament-korystuvannia-transportnymy-zasobamy-UK.pdf",
       "ar": "documenta/pdf/Nizam-istimal-al-markabat-AR.pdf",
-      "pt": "documenta/pdf/Regulamento-para-o-uso-de-veiculos-PT.pdf"
+      "pt": "documenta/pdf/Regulamento-para-o-uso-de-veiculos-PT.pdf",
+      "zh": "documenta/pdf/Cheliang-shiyong-guizhang-ZH.pdf"
      },
      "pages": {
       "es": 12,
@@ -32075,7 +32094,8 @@
       "de": 12,
       "uk": 12,
       "ar": 11,
-      "pt": 12
+      "pt": 12,
+      "zh": 11
      },
      "cover": {
       "es": "documenta/img/reglamento-vehiculos-es.jpg",
@@ -32085,7 +32105,8 @@
       "de": "documenta/img/reglamento-vehiculos-de.jpg",
       "uk": "documenta/img/reglamento-vehiculos-uk.jpg",
       "ar": "documenta/img/reglamento-vehiculos-ar.jpg",
-      "pt": "documenta/img/reglamento-vehiculos-pt.jpg"
+      "pt": "documenta/img/reglamento-vehiculos-pt.jpg",
+      "zh": "documenta/img/reglamento-vehiculos-zh.jpg"
      },
      "toc": {
       "es": [
@@ -32203,6 +32224,20 @@
         "",
         "Normas relativas às coisas transportadas"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "有关车辆的规范"
+       ],
+       [
+        "",
+        "有关驾驶人的规范"
+       ],
+       [
+        "",
+        "有关运送物品的规范"
+       ]
       ]
      },
      "excerpt": {
@@ -32213,7 +32248,8 @@
       "de": "Angesichts der wachsenden Zahl der Mitglieder des Instituts und der damit einhergehenden Zunahme der Reisen und Fahrzeuge erscheint es notwendig, einige Normen festzulegen, um die Sicherheit zu gewährleisten und so weit wie möglich zu vermeiden, dass Mitglieder des Instituts oder Dritte in Unfälle verwickelt werden. Zugleich soll vermieden werden, dass das Institut oder eines seiner Mitglieder in Rechtsstreitigkeiten dieser Art hineingezogen wird.",
       "uk": "З огляду на зростання кількості членів Інституту, а отже, і збільшення кількості поїздок і транспортних засобів, видається необхідним установити деякі норми, щоб гарантувати безпеку й уникнути, наскільки це можливо, того, щоб члени Інституту або треті особи постраждали в аваріях. Водночас ідеться про те, щоб Інститут або хтось із його членів не опинилися заплутаними в правових справах такого роду.",
       "ar": "نظرًا إلى تزايد عدد أعضاء الرهبنة، وما يتبعه من تكاثر الأسفار والمركبات، ظهرت الحاجة إلى وضع بعض القواعد لضمان السلامة وتجنيب أعضاء الرهبنة أو الغير، قدر الإمكان، أضرار الحوادث. ويُراد في الوقت نفسه تجنّب تورّط الرهبنة أو أحد أعضائها في مسائل قانونيّة من هذا النوع.",
-      "pt": "Dado o número crescente dos membros do Instituto e, por conseguinte, a multiplicação das viagens e dos veículos, mostra-se necessário estabelecer algumas normas para garantir a segurança e evitar, na medida do possível, que os membros do Instituto ou terceiros sejam atingidos por acidentes. Ao mesmo tempo, quer-se evitar que o Instituto ou algum dos seus membros fiquem envolvidos em questões legais desta espécie."
+      "pt": "Dado o número crescente dos membros do Instituto e, por conseguinte, a multiplicação das viagens e dos veículos, mostra-se necessário estabelecer algumas normas para garantir a segurança e evitar, na medida do possível, que os membros do Instituto ou terceiros sejam atingidos por acidentes. Ao mesmo tempo, quer-se evitar que o Instituto ou algum dos seus membros fiquem envolvidos em questões legais desta espécie.",
+      "zh": "鉴于本修会成员人数日益增长，旅行和车辆也随之增多，有必要订立若干规范，以保障安全，并尽可能避免本修会成员或第三者因交通事故而受害。同时，也要避免本修会或其任何成员卷入此类法律纠纷。"
      },
      "year": {
       "first": 2016,
@@ -34900,7 +34936,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "otros",
@@ -34912,7 +34949,8 @@
       "de": "instruktion-lokalrat",
       "uk": "instruktsiia-mistseva-rada",
       "ar": "talimat-fi-al-majlis-al-mahalli",
-      "pt": "instrucao-conselho-local"
+      "pt": "instrucao-conselho-local",
+      "zh": "difang-canyihui-xunling"
      },
      "title": {
       "es": "Instrucción sobre el Consejo Local",
@@ -34922,7 +34960,8 @@
       "de": "Instruktion über den Lokalrat",
       "uk": "Інструкція про Місцеву раду",
       "ar": "تعليمات في المجلس المحلّيّ",
-      "pt": "Instrução sobre o Conselho Local"
+      "pt": "Instrução sobre o Conselho Local",
+      "zh": "地方参议会训令"
      },
      "subtitle": {
       "es": "",
@@ -34932,7 +34971,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-el-Consejo-Local-ES.pdf",
@@ -34942,7 +34982,8 @@
       "de": "documenta/pdf/Instruktion-ueber-den-Lokalrat-DE.pdf",
       "uk": "documenta/pdf/Instruktsiia-pro-mistsevu-radu-UK.pdf",
       "ar": "documenta/pdf/Talimat-fi-al-majlis-al-mahalli-AR.pdf",
-      "pt": "documenta/pdf/Instrucao-sobre-o-Conselho-Local-PT.pdf"
+      "pt": "documenta/pdf/Instrucao-sobre-o-Conselho-Local-PT.pdf",
+      "zh": "documenta/pdf/Difang-canyihui-xunling-ZH.pdf"
      },
      "pages": {
       "es": 15,
@@ -34952,7 +34993,8 @@
       "de": 16,
       "uk": 15,
       "ar": 14,
-      "pt": 15
+      "pt": 15,
+      "zh": 14
      },
      "cover": {
       "es": "documenta/img/instruccion-consejo-local-es.jpg",
@@ -34962,7 +35004,8 @@
       "de": "documenta/img/instruccion-consejo-local-de.jpg",
       "uk": "documenta/img/instruccion-consejo-local-uk.jpg",
       "ar": "documenta/img/instruccion-consejo-local-ar.jpg",
-      "pt": "documenta/img/instruccion-consejo-local-pt.jpg"
+      "pt": "documenta/img/instruccion-consejo-local-pt.jpg",
+      "zh": "documenta/img/instruccion-consejo-local-zh.jpg"
      },
      "toc": {
       "es": [
@@ -35188,6 +35231,48 @@
         "",
         "Regulamento local"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 论地方参议会的理由"
+       ],
+       [
+        "",
+        "2. 论地方参议会的成员"
+       ],
+       [
+        "",
+        "降生圣言会的地方顾问"
+       ],
+       [
+        "",
+        "3. 论地方参议会的职能"
+       ],
+       [
+        "",
+        "团体的日常生活"
+       ],
+       [
+        "",
+        "礼仪生活"
+       ],
+       [
+        "",
+        "牧灵行动的方向"
+       ],
+       [
+        "",
+        "持续培育"
+       ],
+       [
+        "",
+        "会院的经济"
+       ],
+       [
+        "",
+        "地方规则"
+       ]
       ]
      },
      "excerpt": {
@@ -35198,7 +35283,8 @@
       "de": "Der Codex des kanonischen Rechtes betont die besondere Rolle des Oberen und fordert zugleich die Verantwortung aller Mitglieder für das Leben des Instituts und ihre Beteiligung ein.",
       "uk": "Кодекс канонічного права, утверджуючи особливу роль Настоятеля, водночас вимагає і відповідальності всіх членів за життя Інституту та їхньої участі в ньому.",
       "ar": "إنّ مجموعة الحقّ القانونيّ، فيما تؤكّد الدور الخاصّ بالرئيس، تطالب أيضًا بمسؤوليّة جميع الأعضاء عن حياة المعهد وبالمشاركة.",
-      "pt": "O Código de Direito Canônico, ao mesmo tempo que reivindica o papel específico do Superior, reclama também a responsabilidade de todos os membros na vida do Instituto e na participação."
+      "pt": "O Código de Direito Canônico, ao mesmo tempo que reivindica o papel específico do Superior, reclama também a responsabilidade de todos os membros na vida do Instituto e na participação.",
+      "zh": "应当注意，设置参议会的规定涉及所有上司，因此也包括地方上司。《法典》在第627条1项中嘱咐，上司应依照会宪的规定设置自己的参议会，并在执行职务时运用其协助。"
      },
      "year": {
       "first": 2016,
