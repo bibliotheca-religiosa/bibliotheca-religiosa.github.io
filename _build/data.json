@@ -17921,22 +17921,64 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "la-consagracion-en-los-rituales-de-la-profesion"
+      "es": "la-consagracion-en-los-rituales-de-la-profesion",
+      "it": "la-consacrazione-nei-rituali-della-professione-religiosa",
+      "fr": "la-consecration-dans-les-rituels-de-la-profession-religieuse",
+      "en": "consecration-in-the-rituals-of-religious-profession",
+      "de": "die-weihe-in-den-ritualien-der-ordensprofess",
+      "pt": "a-consagracao-nos-rituais-da-profissao-religiosa",
+      "uk": "posviachennia-v-obriadakh-chernechoi-profesii",
+      "ar": "al-takris-fi-rutab-al-nadhr-al-rahbani"
      },
      "title": {
-      "es": "La consagración en los rituales de la profesión religiosa"
+      "es": "La consagración en los rituales de la profesión religiosa",
+      "it": "La consacrazione nei rituali della professione religiosa",
+      "fr": "La consécration dans les rituels de la profession religieuse",
+      "en": "Consecration in the Rituals of Religious Profession",
+      "de": "Die Weihe in den Ritualien der Ordensprofess",
+      "pt": "A consagração nos rituais da profissão religiosa",
+      "uk": "Посвячення в обрядах чернечої професії",
+      "ar": "التكريس في رتب النذر الرهبانيّ"
      },
      "subtitle": {
-      "es": "Estudio canónico y litúrgico de los ritos latino, bizantino y copto"
+      "es": "Estudio canónico y litúrgico de los ritos latino, bizantino y copto",
+      "it": "Studio canonico e liturgico dei riti latino, bizantino e copto",
+      "fr": "Étude canonique et liturgique des rites latin, byzantin et copte",
+      "en": "A Canonical and Liturgical Study of the Latin, Byzantine and Coptic Rites",
+      "de": "Kanonistische und liturgische Studie zum lateinischen, byzantinischen und koptischen Ritus",
+      "pt": "Estudo canônico e litúrgico dos ritos latino, bizantino e copta",
+      "uk": "Канонічне і літургійне дослідження латинського, візантійського та коптського обрядів",
+      "ar": "دراسة قانونيّة وليتورجيّة في الطقوس اللاتينيّ والبيزنطيّ والقبطيّ"
      },
      "pdf": {
-      "es": "iure/pdf/La-consagracion-en-los-rituales-de-la-profesion-ES.pdf"
+      "es": "iure/pdf/La-consagracion-en-los-rituales-de-la-profesion-ES.pdf",
+      "it": "iure/pdf/La-consacrazione-nei-rituali-della-professione-IT.pdf",
+      "fr": "iure/pdf/La-consecration-dans-les-rituels-de-la-profession-FR.pdf",
+      "en": "iure/pdf/Consecration-in-the-Rituals-of-Religious-Profession-EN.pdf",
+      "de": "iure/pdf/Die-Weihe-in-den-Ritualien-der-Ordensprofess-DE.pdf",
+      "pt": "iure/pdf/A-consagracao-nos-rituais-da-profissao-PT.pdf",
+      "uk": "iure/pdf/Posviachennia-v-obriadakh-chernechoi-profesii-UK.pdf",
+      "ar": "iure/pdf/Al-takris-fi-rutab-al-nadhr-al-rahbani-AR.pdf"
      },
      "pages": {
-      "es": 119
+      "es": 119,
+      "it": 119,
+      "fr": 120,
+      "en": 120,
+      "de": 123,
+      "pt": 119,
+      "uk": 120,
+      "ar": 112
      },
      "cover": {
-      "es": "iure/img/xii-es.jpg"
+      "es": "iure/img/xii-es.jpg",
+      "it": "iure/img/xii-it.jpg",
+      "fr": "iure/img/xii-fr.jpg",
+      "en": "iure/img/xii-en.jpg",
+      "de": "iure/img/xii-de.jpg",
+      "pt": "iure/img/xii-pt.jpg",
+      "uk": "iure/img/xii-uk.jpg",
+      "ar": "iure/img/xii-ar.jpg"
      },
      "toc": {
       "es": [
@@ -17992,16 +18034,436 @@
         "",
         "Apéndice"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Presentazione"
+       ],
+       [
+        "",
+        "1. I testi messi a confronto"
+       ],
+       [
+        "",
+        "2. Che cosa significa consacrare"
+       ],
+       [
+        "",
+        "3. Gli elementi essenziali nei due Codici"
+       ],
+       [
+        "",
+        "4. Il rito romano"
+       ],
+       [
+        "",
+        "5. Il rito bizantino delle Serve"
+       ],
+       [
+        "",
+        "6. Il rito copto"
+       ],
+       [
+        "",
+        "7. I tre riti in parallelo"
+       ],
+       [
+        "",
+        "8. La consacrazione totale in ciascun rito"
+       ],
+       [
+        "",
+        "9. Questioni aperte"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ],
+       [
+        "",
+        "Appendice"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Présentation"
+       ],
+       [
+        "",
+        "1. Les textes comparés"
+       ],
+       [
+        "",
+        "2. Ce que signifie consacrer"
+       ],
+       [
+        "",
+        "3. Les éléments essentiels dans les deux Codes"
+       ],
+       [
+        "",
+        "4. Le rite romain"
+       ],
+       [
+        "",
+        "5. Le rite byzantin des Servantes"
+       ],
+       [
+        "",
+        "6. Le rite copte"
+       ],
+       [
+        "",
+        "7. Les trois rites en parallèle"
+       ],
+       [
+        "",
+        "8. La consécration totale dans chaque rite"
+       ],
+       [
+        "",
+        "9. Questions ouvertes"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Bibliographie"
+       ],
+       [
+        "",
+        "Appendice"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Presentation"
+       ],
+       [
+        "",
+        "1. The Texts Compared"
+       ],
+       [
+        "",
+        "2. What It Means to Consecrate"
+       ],
+       [
+        "",
+        "3. The Essential Elements in the Two Codes"
+       ],
+       [
+        "",
+        "4. The Roman Rite"
+       ],
+       [
+        "",
+        "5. The Byzantine Rite of the Servants"
+       ],
+       [
+        "",
+        "6. The Coptic Rite"
+       ],
+       [
+        "",
+        "7. The Three Rites in Parallel"
+       ],
+       [
+        "",
+        "8. Total Consecration in Each Rite"
+       ],
+       [
+        "",
+        "9. Open Questions"
+       ],
+       [
+        "",
+        "Conclusion"
+       ],
+       [
+        "",
+        "Bibliography"
+       ],
+       [
+        "",
+        "Appendix"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Zur Einführung"
+       ],
+       [
+        "",
+        "1. Die verglichenen Texte"
+       ],
+       [
+        "",
+        "2. Was weihen bedeutet"
+       ],
+       [
+        "",
+        "3. Die wesentlichen Elemente in den beiden Codices"
+       ],
+       [
+        "",
+        "4. Der römische Ritus"
+       ],
+       [
+        "",
+        "5. Der byzantinische Ritus der Dienerinnen"
+       ],
+       [
+        "",
+        "6. Der koptische Ritus"
+       ],
+       [
+        "",
+        "7. Die drei Riten nebeneinander"
+       ],
+       [
+        "",
+        "8. Die Ganzweihe in jedem Ritus"
+       ],
+       [
+        "",
+        "9. Offene Fragen"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Literatur"
+       ],
+       [
+        "",
+        "Anhang"
+       ]
+      ],
+      "pt": [
+       [
+        "",
+        "Apresentação"
+       ],
+       [
+        "",
+        "1. Os textos que se comparam"
+       ],
+       [
+        "",
+        "2. O que significa consagrar"
+       ],
+       [
+        "",
+        "3. Os elementos essenciais nos dois Códigos"
+       ],
+       [
+        "",
+        "4. O rito romano"
+       ],
+       [
+        "",
+        "5. O rito bizantino das Servas"
+       ],
+       [
+        "",
+        "6. O rito copta"
+       ],
+       [
+        "",
+        "7. Os três ritos em paralelo"
+       ],
+       [
+        "",
+        "8. A consagração total em cada rito"
+       ],
+       [
+        "",
+        "9. Questões abertas"
+       ],
+       [
+        "",
+        "Conclusão"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ],
+       [
+        "",
+        "Apêndice"
+       ]
+      ],
+      "uk": [
+       [
+        "",
+        "Передмова"
+       ],
+       [
+        "",
+        "1. Тексти, які порівнюємо"
+       ],
+       [
+        "",
+        "2. Що означає посвятити"
+       ],
+       [
+        "",
+        "3. Суттєві елементи у двох Кодексах"
+       ],
+       [
+        "",
+        "4. Римський обряд"
+       ],
+       [
+        "",
+        "5. Візантійський обряд Служебниць"
+       ],
+       [
+        "",
+        "6. Коптський обряд"
+       ],
+       [
+        "",
+        "7. Три обряди поруч"
+       ],
+       [
+        "",
+        "8. Цілковите посвячення в кожному обряді"
+       ],
+       [
+        "",
+        "9. Відкриті питання"
+       ],
+       [
+        "",
+        "Закінчення"
+       ],
+       [
+        "",
+        "Бібліографія"
+       ],
+       [
+        "",
+        "Додаток"
+       ]
+      ],
+      "ar": [
+       [
+        "",
+        "تقديم"
+       ],
+       [
+        "",
+        "1. النصوص المقارَنة"
+       ],
+       [
+        "",
+        "2. ما معنى التكريس"
+       ],
+       [
+        "",
+        "3. العناصر الجوهريّة في المجموعتين"
+       ],
+       [
+        "",
+        "4. الطقس الرومانيّ"
+       ],
+       [
+        "",
+        "5. الرتبة البيزنطيّة لخادمات الربّ"
+       ],
+       [
+        "",
+        "6. الرتبة القبطيّة"
+       ],
+       [
+        "",
+        "7. الطقوس الثلاثة جنبًا إلى جنب"
+       ],
+       [
+        "",
+        "8. التكريس الكلّيّ في كلّ رتبة"
+       ],
+       [
+        "",
+        "9. مسائل مفتوحة"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "",
+        "المراجع"
+       ],
+       [
+        "",
+        "ملحق"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El Código dice que los religiosos, por la profesión, «se consagran a Dios por el ministerio de la Iglesia». El canon enuncia un hecho y nombra a quien interviene en él, pero no describe cómo ocurre. Eso lo muestra el rito. En él una persona es llamada, responde, promete, y la Iglesia recibe lo que promete y ora sobre ella. Por eso el ritual de la profesión es también una fuente para el canonista: allí se ve qué entiende la Iglesia por consagrar a una persona.\n\nEste opúsculo compara los rituales que tenemos a mano: el romano, en su edición latina y en tres traducciones; el que usan en Ucrania las Servidoras del Señor y de la Virgen de Matará, en rito bizantino; y un ritual copto para la profesión de los monjes. La pregunta es la misma para los tres. ¿Cómo se verifican en cada uno los elementos que el Código latino y el Código de los Cánones de las Iglesias Orientales consideran propios de la vida religiosa, y cómo expresa cada uno la consagración total de la persona?"
+      "es": "El Código dice que los religiosos, por la profesión, «se consagran a Dios por el ministerio de la Iglesia». El canon enuncia un hecho y nombra a quien interviene en él, pero no describe cómo ocurre. Eso lo muestra el rito. En él una persona es llamada, responde, promete, y la Iglesia recibe lo que promete y ora sobre ella. Por eso el ritual de la profesión es también una fuente para el canonista: allí se ve qué entiende la Iglesia por consagrar a una persona.\n\nEste opúsculo compara los rituales que tenemos a mano: el romano, en su edición latina y en tres traducciones; el que usan en Ucrania las Servidoras del Señor y de la Virgen de Matará, en rito bizantino; y un ritual copto para la profesión de los monjes. La pregunta es la misma para los tres. ¿Cómo se verifican en cada uno los elementos que el Código latino y el Código de los Cánones de las Iglesias Orientales consideran propios de la vida religiosa, y cómo expresa cada uno la consagración total de la persona?",
+      "it": "Il Codice dice che i religiosi, con la professione, «sono consacrati a Dio mediante il ministero della Chiesa». Il canone enuncia un fatto e nomina chi vi interviene, ma non descrive come avviene. Questo lo mostra il rito. In esso una persona è chiamata, risponde, promette, e la Chiesa riceve ciò che promette e prega su di lei. Per questo il rituale della professione è una fonte anche per il canonista: vi si vede che cosa la Chiesa intende per consacrare una persona.\n\nQuesto opuscolo confronta i rituali che abbiamo a disposizione: quello romano, nella sua edizione latina e in tre traduzioni; quello che usano in Ucraina le Serve del Signore e della Vergine di Matará, in rito bizantino; e un rituale copto per la professione dei monaci. La domanda è la stessa per tutti e tre. Come si verificano in ciascuno gli elementi che il Codice latino e il Codice dei Canoni delle Chiese Orientali considerano propri della vita religiosa, e come esprime ciascuno la consacrazione totale della persona?",
+      "fr": "Le Code dit que les religieux, par la profession, « sont consacrés à Dieu par le ministère de l’Église ». Le canon énonce un fait et nomme celle qui y intervient, mais il ne décrit pas comment il se produit. C’est le rite qui le montre. Une personne y est appelée, répond, promet, et l’Église reçoit ce qu’elle promet et prie sur elle. C’est pourquoi le rituel de la profession est aussi une source pour le canoniste : on y voit ce que l’Église entend par consacrer une personne.\n\nCet opuscule compare les rituels dont nous disposons : le rituel romain, dans son édition latine et dans trois traductions ; celui qu’utilisent en Ukraine les Servantes du Seigneur et de la Vierge de Matará, en rite byzantin ; et un rituel copte pour la profession des moines. La question est la même pour les trois. Comment se vérifient en chacun les éléments que le Code latin et le Code des canons des Églises orientales considèrent comme propres à la vie religieuse, et comment chacun exprime-t-il la consécration totale de la personne ?",
+      "en": "The Code says that religious, by their profession, “are consecrated to God through the ministry of the Church.” The canon states a fact and names the one who intervenes in it, but it does not describe how it comes about. The rite shows this. In it a person is called, answers and promises, and the Church receives what is promised and prays over that person. The ritual of profession is therefore a source for the canonist as well: there one sees what the Church means by consecrating a person.\n\nThis booklet compares the rituals we have at hand: the Roman one, in its Latin edition and in three translations; the one used in Ukraine by the Servants of the Lord and of the Virgin of Matará, in the Byzantine rite; and a Coptic ritual for the profession of monks. The question is the same for all three. How are the elements that the Latin Code and the Code of Canons of the Eastern Churches consider proper to religious life verified in each of them, and how does each express the total consecration of the person?",
+      "de": "Der Codex sagt, dass die Ordensleute durch die Profess „Gott durch den Dienst der Kirche geweiht“ werden. Der Canon spricht eine Tatsache aus und nennt, wer daran mitwirkt, aber er beschreibt nicht, wie sie geschieht. Das zeigt der Ritus. In ihm wird eine Person gerufen, antwortet und verspricht, und die Kirche nimmt entgegen, was sie verspricht, und betet über sie. Deshalb ist das Rituale der Profess auch für den Kanonisten eine Quelle: Dort sieht man, was die Kirche darunter versteht, eine Person zu weihen.\n\nDiese Schrift vergleicht die Ritualien, die uns zur Verfügung stehen: das römische in seiner lateinischen Ausgabe und in drei Übersetzungen; dasjenige, das die Dienerinnen des Herrn und der Jungfrau von Matará in der Ukraine im byzantinischen Ritus verwenden; und ein koptisches Rituale für die Profess der Mönche. Die Frage ist für alle drei dieselbe. Wie finden sich in jedem die Elemente wieder, die der lateinische Codex und der Codex der Canones der Orientalischen Kirchen als dem Ordensleben eigen ansehen, und wie drückt jedes die Ganzweihe der Person aus?",
+      "pt": "O Código diz que os religiosos, pela profissão, “consagram-se a Deus pelo ministério da Igreja”. O cânon enuncia um fato e nomeia quem nele intervém, mas não descreve como ocorre. Isso o rito mostra. Nele uma pessoa é chamada, responde, promete, e a Igreja recebe o que ela promete e ora sobre ela. Por isso o ritual da profissão é também uma fonte para o canonista: ali se vê o que a Igreja entende por consagrar uma pessoa.\n\nEste opúsculo compara os rituais que temos à mão: o romano, na sua edição latina e em três traduções; o que usam na Ucrânia as Servas do Senhor e da Virgem de Matará, em rito bizantino; e um ritual copta para a profissão dos monges. A pergunta é a mesma para os três. Como se verificam em cada um os elementos que o Código latino e o Código dos Cânones das Igrejas Orientais consideram próprios da vida religiosa, e como expressa cada um a consagração total da pessoa?",
+      "uk": "Кодекс каже, що через професію ченці «бувають посвячені Богові через служіння Церкви». Канон стверджує факт і називає ту, що бере в ньому участь, але не описує, як це відбувається. Це показує обряд. У ньому особу кличуть, вона відповідає й обіцяє, а Церква приймає її обіцянку і молиться над нею. Тому ритуал професії є джерелом і для каноніста: там видно, що Церква розуміє під посвяченням особи.\n\nЦя книжечка порівнює ритуали, які ми маємо під рукою: римський, у латинському виданні й у трьох перекладах; той, яким у візантійському обряді користуються в Україні Сестри Служебниці Господа і Діви Марії з Матару; і коптський ритуал професії монахів. Питання для всіх трьох одне. Як у кожному з них виявляються елементи, які латинський Кодекс і Кодекс канонів Східних Церков вважають властивими чернечому життю, і як кожен виражає цілковите посвячення особи?",
+      "ar": "تقول مجموعة الحقّ القانونيّ إنّ الرهبان، بالإبراز، «يُكرَّسون لله بخدمة الكنيسة». يقرّر القانون الواقع ويسمّي من يتدخّل فيه، لكنّه لا يصف كيف يحدث. أمّا الرتبة فتُظهره. فيها يُدعى شخص، فيجيب ويَعِد، وتقبل الكنيسة وعده وتصلّي عليه. لذلك كان كتاب رتبة النذر مصدرًا لدارس القانون أيضًا: ففيه يُرى ما تفهمه الكنيسة من تكريس الشخص.\n\nيقارن هذا الكتيّب بين الرتب التي بين أيدينا: الرتبة الرومانيّة، في طبعتها اللاتينيّة وفي ثلاث من ترجماتها؛ والرتبة التي تستعملها خادمات الربّ وعذراء ماتارا في أوكرانيا بالطقس البيزنطيّ؛ ورتبة نذر الرهبان القبطيّة. والسؤال واحد للثلاث. كيف تظهر في كلّ منها العناصر التي تعدّها المجموعة اللاتينيّة ومجموعة قوانين الكنائس الشرقيّة خاصّة بالحياة الرهبانيّة، وكيف تعبّر كلّ منها عن تكريس الشخص تكريسًا كلّيًّا؟"
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
+      ],
+      "pt": [
+       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
+       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
+       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
+      ],
+      "uk": [
+       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
+       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
+       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
+      ],
+      "ar": [
+       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
+       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
+       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
       ]
      },
      "year": {
