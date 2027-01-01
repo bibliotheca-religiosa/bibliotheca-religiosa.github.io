@@ -21253,32 +21253,38 @@
      "slug": {
       "es": "derecho-y-teologia-de-la-vida-consagrada",
       "it": "diritto-e-teologia-della-vita-consacrata",
-      "fr": "droit-et-theologie-de-la-vie-consacree"
+      "fr": "droit-et-theologie-de-la-vie-consacree",
+      "en": "law-and-theology-of-consecrated-life"
      },
      "title": {
       "es": "Derecho y teología de la vida consagrada",
       "it": "Diritto e teologia della vita consacrata",
-      "fr": "Droit et théologie de la vie consacrée"
+      "fr": "Droit et théologie de la vie consacrée",
+      "en": "Law and Theology of Consecrated Life"
      },
      "subtitle": {
       "es": "Manual para las Servidoras · borrador provisional",
       "it": "Manuale per le Serve del Signore · bozza provvisoria",
-      "fr": "Manuel pour les Servantes du Seigneur · ébauche provisoire"
+      "fr": "Manuel pour les Servantes du Seigneur · ébauche provisoire",
+      "en": "A Manual for the Servants of the Lord · provisional draft"
      },
      "pdf": {
       "es": "libri/pdf/Derecho-y-teologia-de-la-vida-consagrada-ES-provisional.pdf",
       "it": "libri/pdf/Diritto-e-teologia-della-vita-consacrata-IT-provvisorio.pdf",
-      "fr": "libri/pdf/Droit-et-theologie-de-la-vie-consacree-FR-provisoire.pdf"
+      "fr": "libri/pdf/Droit-et-theologie-de-la-vie-consacree-FR-provisoire.pdf",
+      "en": "libri/pdf/Law-and-Theology-of-Consecrated-Life-EN-provisional.pdf"
      },
      "pages": {
       "es": 659,
       "it": 653,
-      "fr": 671
+      "fr": 671,
+      "en": 669
      },
      "cover": {
       "es": "libri/img/iii-es.jpg",
       "it": "libri/img/iii-it.jpg",
-      "fr": "libri/img/iii-fr.jpg"
+      "fr": "libri/img/iii-fr.jpg",
+      "en": "libri/img/iii-en.jpg"
      },
      "toc": {
       "es": [
@@ -22054,12 +22060,271 @@
         "",
         "F. Documents de l’Église sur la vie consacrée"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Part I. Theological Foundations of Consecrated Life"
+       ],
+       [
+        "",
+        "1. A Brief History of Consecrated Life"
+       ],
+       [
+        "",
+        "2. Consecrated Life in the Mystery of the Church"
+       ],
+       [
+        "",
+        "3. The “Religious” in Saint Thomas"
+       ],
+       [
+        "",
+        "4. Consecration"
+       ],
+       [
+        "",
+        "5. Vocation"
+       ],
+       [
+        "",
+        "6. The Evangelical Counsels and the Vows"
+       ],
+       [
+        "",
+        "7. The Perfection of Charity and the States of Life"
+       ],
+       [
+        "",
+        "8. The Rule and the Constitutions"
+       ],
+       [
+        "",
+        "Part II. Introduction to Canon Law"
+       ],
+       [
+        "",
+        "9. Canon Law"
+       ],
+       [
+        "",
+        "10. A Brief History of Canon Law"
+       ],
+       [
+        "",
+        "11. The 1983 Code of Canon Law"
+       ],
+       [
+        "",
+        "12. The Second Vatican Council and the Reform of the Code"
+       ],
+       [
+        "",
+        "13. The Code of Canons of the Eastern Churches"
+       ],
+       [
+        "",
+        "14. How to Read a Canon"
+       ],
+       [
+        "",
+        "Part III. Consecrated Life in the Code: Common Norms"
+       ],
+       [
+        "",
+        "15. The Place of Consecrated Life in the Code"
+       ],
+       [
+        "",
+        "16. The Forms of Consecrated Life"
+       ],
+       [
+        "",
+        "17. Consecrated Life in the Church"
+       ],
+       [
+        "",
+        "18. The Notion of Consecrated Life"
+       ],
+       [
+        "",
+        "19. The State of Consecrated Life"
+       ],
+       [
+        "",
+        "20. The Evangelical Counsels"
+       ],
+       [
+        "",
+        "21. The Variety of Institutes and Their Patrimony"
+       ],
+       [
+        "",
+        "22. Erection, Modification and Suppression of Institutes"
+       ],
+       [
+        "",
+        "23. Just Autonomy and the Fundamental Code"
+       ],
+       [
+        "",
+        "24. Institutes and the Supreme Authority of the Church"
+       ],
+       [
+        "",
+        "25. Power, Admission, Fraternal Life and the Equality of Institutes"
+       ],
+       [
+        "",
+        "Part IV. Religious Institutes"
+       ],
+       [
+        "",
+        "26. Essential Elements of the Religious Institute"
+       ],
+       [
+        "",
+        "27. Religious Houses"
+       ],
+       [
+        "",
+        "28. The Power of Superiors"
+       ],
+       [
+        "",
+        "29. Authority as Service"
+       ],
+       [
+        "",
+        "30. Superiors"
+       ],
+       [
+        "",
+        "31. Councils"
+       ],
+       [
+        "",
+        "32. Chapters"
+       ],
+       [
+        "",
+        "33. Canonical Visitation and Freedom of Conscience"
+       ],
+       [
+        "",
+        "34. Temporal Goods and Their Administration"
+       ],
+       [
+        "",
+        "35. Admission to the Novitiate"
+       ],
+       [
+        "",
+        "36. The Novitiate"
+       ],
+       [
+        "",
+        "37. Religious Profession"
+       ],
+       [
+        "",
+        "38. The Formation of Religious"
+       ],
+       [
+        "",
+        "39. The Following of Christ and the Life of Prayer"
+       ],
+       [
+        "",
+        "40. Residence in the Religious House and Absence"
+       ],
+       [
+        "",
+        "41. The Means of Communication, Enclosure and the Habit"
+       ],
+       [
+        "",
+        "42. Poverty and Other Obligations of Religious"
+       ],
+       [
+        "",
+        "43. The Apostolate of Institutes"
+       ],
+       [
+        "",
+        "44. Transfer to Another Institute"
+       ],
+       [
+        "",
+        "45. Exclaustration"
+       ],
+       [
+        "",
+        "46. Departure from the Institute"
+       ],
+       [
+        "",
+        "47. Readmission"
+       ],
+       [
+        "",
+        "48. Dismissal"
+       ],
+       [
+        "",
+        "Part V. Consecrated Life in the Code of the Eastern Churches"
+       ],
+       [
+        "",
+        "49. The Eastern Code and Consecrated Life"
+       ],
+       [
+        "",
+        "50. Title XII of the Eastern Code"
+       ],
+       [
+        "",
+        "51. The Two Codes Compared"
+       ],
+       [
+        "",
+        "52. The Servants in the Eastern Churches"
+       ],
+       [
+        "",
+        "Appendices"
+       ],
+       [
+        "",
+        "A. Practical Assignment"
+       ],
+       [
+        "",
+        "B. Forms and Models of Proper Law"
+       ],
+       [
+        "",
+        "C. Table of Correspondences CIC – CCEO"
+       ],
+       [
+        "",
+        "D. Selected Texts"
+       ],
+       [
+        "",
+        "E. Bibliography"
+       ],
+       [
+        "",
+        "F. Documents of the Church on Consecrated Life"
+       ]
       ]
      },
      "excerpt": {
       "es": "Este capítulo recorre la historia de las formas de vida consagrada y el camino doctrinal que llevó del Concilio Vaticano II a la exhortación *Vita consecrata*. No pretende ser una historia completa. Busca dar el marco que hace falta para entender los capítulos siguientes: por qué el Código de 1983 habla de «vida consagrada» y no solo de «religiosos», por qué hay formas tan diversas, y qué cuestiones quedaron abiertas después del Concilio.",
       "it": "Questo capitolo percorre la storia delle forme di vita consacrata e il cammino dottrinale che portò dal Concilio Vaticano II all’esortazione *Vita consecrata*. Non pretende di essere una storia completa. Vuole offrire il quadro necessario per capire i capitoli seguenti: perché il Codice del 1983 parla di «vita consacrata» e non soltanto di «religiosi», perché vi sono forme tanto diverse, e quali questioni rimasero aperte dopo il Concilio.",
-      "fr": "Ce chapitre parcourt l’histoire des formes de vie consacrée et le chemin doctrinal qui a conduit du concile Vatican II à l’exhortation *Vita consecrata*. Il ne prétend pas être une histoire complète. Il cherche à donner le cadre nécessaire pour comprendre les chapitres suivants : pourquoi le Code de 1983 parle de « vie consacrée » et non plus seulement de « religieux », pourquoi il existe des formes si diverses, et quelles questions sont restées ouvertes après le Concile."
+      "fr": "Ce chapitre parcourt l’histoire des formes de vie consacrée et le chemin doctrinal qui a conduit du concile Vatican II à l’exhortation *Vita consecrata*. Il ne prétend pas être une histoire complète. Il cherche à donner le cadre nécessaire pour comprendre les chapitres suivants : pourquoi le Code de 1983 parle de « vie consacrée » et non plus seulement de « religieux », pourquoi il existe des formes si diverses, et quelles questions sont restées ouvertes après le Concile.",
+      "en": "This chapter goes through the history of the forms of consecrated life and the doctrinal path that led from the Second Vatican Council to the exhortation *Vita consecrata*. It does not claim to be a complete history. It seeks to give the framework needed to understand the chapters that follow: why the 1983 Code speaks of “consecrated life” and not only of “religious,” why there are such diverse forms, and what questions were left open after the Council."
      },
      "about": {
       "es": [
@@ -22076,6 +22341,11 @@
        "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
        "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
        "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
       ]
      },
      "year": {
