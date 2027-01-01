@@ -871,8 +871,12 @@ def build_item(lang, c, it):
         return
     d = 3
     lab = T.get(it.get('toclabel', 'chapter'), T['chapter'])[lang]
+    def nlab(n):  # chino: 第一部分, 第2章
+        if lang == 'zh':
+            return '第' + {'I': '一', 'II': '二', 'III': '三', 'IV': '四', 'V': '五', 'VI': '六', 'VII': '七', 'VIII': '八', 'IX': '九', 'X': '十'}.get(n, n) + lab
+        return lab + ' ' + n
     toc = '\n'.join(
-        (f'<li class="sub">{t}</li>' if lv else f'<li><span class="tn">{n if " " in n or n in ("Excursus", "Exkurs", "Екскурс", "Excurso", "استطراد") else lab + " " + n}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
+        (f'<li class="sub">{t}</li>' if lv else f'<li><span class="tn">{n if " " in n or n in ("Excursus", "Exkurs", "Екскурс", "Excurso", "استطراد") else nlab(n)}</span>{t}</li>' if n else f'<li class="plain">{t}</li>')
         for (n, t), lv in zip(it['toc'][lang], levels(it['toc'][lang])))
     others = '\n'.join(
         f'<li><a href="{rel(d, it["pdf"][l])}" download lang="{l}">{LNAME[l]}</a> · '

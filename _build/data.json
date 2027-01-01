@@ -1636,7 +1636,8 @@
       "de": "die-freiheit-des-glaeubigen",
       "uk": "svoboda-virnoho",
       "ar": "hurriyyat-al-mumin",
-      "pt": "a-liberdade-do-fiel"
+      "pt": "a-liberdade-do-fiel",
+      "zh": "xintu-xuanze-shengzhao"
      },
      "title": {
       "it": "La libertà del fedele nella scelta della vocazione (can. 219)",
@@ -1646,7 +1647,8 @@
       "de": "Die Freiheit des Gläubigen bei der Wahl der Berufung (can. 219)",
       "uk": "Свобода вірного у виборі покликання (кан. 219)",
       "ar": "حرّيّة المؤمن في اختيار الدعوة (ق. 219)",
-      "pt": "A liberdade do fiel na escolha da vocação (cân. 219)"
+      "pt": "A liberdade do fiel na escolha da vocação (cân. 219)",
+      "zh": "信徒选择圣召的自由（第219条）"
      },
      "subtitle": {
       "it": "e l’ammissione al Noviziato (cann. 597, 641-645)",
@@ -1656,7 +1658,8 @@
       "de": "und die Zulassung zum Noviziat (cann. 597, 641-645)",
       "uk": "і допуск до новіціату (кан. 597, 641–645)",
       "ar": "والقبول في الابتداء (ق. 597، 641–645)",
-      "pt": "e a admissão ao noviciado (cânn. 597, 641–645)"
+      "pt": "e a admissão ao noviciado (cânn. 597, 641–645)",
+      "zh": "与准许进入初学院（第597、641–645条）"
      },
      "pdf": {
       "it": "opuscula/pdf/La-liberta-del-fedele-IT.pdf",
@@ -1666,7 +1669,8 @@
       "de": "opuscula/pdf/Die-Freiheit-des-Glaeubigen-DE.pdf",
       "uk": "opuscula/pdf/Svoboda-virnoho-UK.pdf",
       "ar": "opuscula/pdf/Hurriyyat-al-mumin-AR.pdf",
-      "pt": "opuscula/pdf/A-liberdade-do-fiel-PT.pdf"
+      "pt": "opuscula/pdf/A-liberdade-do-fiel-PT.pdf",
+      "zh": "opuscula/pdf/Xintu-xuanze-shengzhao-ZH.pdf"
      },
      "pages": {
       "it": 58,
@@ -1676,7 +1680,8 @@
       "de": 63,
       "uk": 58,
       "ar": "48",
-      "pt": 58
+      "pt": 58,
+      "zh": 54
      },
      "cover": {
       "it": "opuscula/img/iv-it.jpg",
@@ -1686,7 +1691,8 @@
       "de": "opuscula/img/iv-de.jpg",
       "uk": "opuscula/img/iv-uk.jpg",
       "ar": "opuscula/img/iv-ar.jpg",
-      "pt": "opuscula/img/iv-pt.jpg"
+      "pt": "opuscula/img/iv-pt.jpg",
+      "zh": "opuscula/img/iv-zh.jpg"
      },
      "toc": {
       "it": [
@@ -1832,6 +1838,24 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "导言"
+       ],
+       [
+        "I",
+        "准许中权利与义务的保护"
+       ],
+       [
+        "II",
+        "对有关准许之条文的诠释"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -1842,7 +1866,8 @@
       "de": "Die vorliegende Studie will den Schutz der Freiheit des Gläubigen bei der Wahl des Lebensstandes untersuchen, von dem can. 219 handelt, insbesondere im besonderen Augenblick der Zulassung zum Noviziat (gemäß cann. 597, 641-645). Wir beziehen uns vor allem auf die Ordensinstitute, da dies der vollständigste rechtliche Typus im Codex ist, ohne jedoch den analogen Bezug auszuschließen, der sich auf andere Formen des geweihten Lebens herstellen ließe.",
       "uk": "Це дослідження має на меті розглянути охорону свободи вірного у виборі стану життя, про яку говорить кан. 219, зокрема в окремий момент допуску до новіціату (згідно з кан. 597, 641–645). Ми говоритимемо насамперед про чернечі інститути, бо це найповніший юридичний тип у Кодексі, не виключаючи, однак, аналогічного застосування до інших форм богопосвяченого життя.",
       "ar": "تهدف هذه الدراسة إلى بحث صون حرّيّة المؤمن في اختيار حالة الحياة، التي يتناولها ق. 219، ولا سيّما في اللحظة الخاصّة بالقبول في الابتداء (بحسب ق. 597، 641-645). وسنشير أوّلًا إلى المؤسّسات الرهبانيّة، لأنّها النمط القانونيّ الأكمل في المجموعة، من غير أن نستبعد الإشارة المماثلة التي يمكن أن تُطبَّق على أشكال أخرى من الحياة المكرّسة.",
-      "pt": "Este estudo propõe-se examinar a tutela da liberdade do fiel na escolha do estado de vida, de que trata o cân. 219, em particular no momento específico da admissão ao noviciado (segundo os cânn. 597, 641-645). Referir-nos-emos antes de tudo aos institutos religiosos, visto que é esta a tipologia jurídica mais completa no Código, sem excluir por isso a referência análoga que se poderia fazer a outras formas de vida consagrada."
+      "pt": "Este estudo propõe-se examinar a tutela da liberdade do fiel na escolha do estado de vida, de que trata o cân. 219, em particular no momento específico da admissão ao noviciado (segundo os cânn. 597, 641-645). Referir-nos-emos antes de tudo aos institutos religiosos, visto que é esta a tipologia jurídica mais completa no Código, sem excluir por isso a referência análoga que se poderia fazer a outras formas de vida consagrada.",
+      "zh": "本研究旨在考察第219条所述信徒选择生活身份之自由的保护，特别是在准许进入初学院的特定时刻（按照第597、641-645条）。我们将首先涉及修会，因为这是《法典》中最完备的法律类型，但并不排除对其他献身生活方式可作的类似参照。"
      },
      "about": {
       "es": [
@@ -1884,6 +1909,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "motto": {
@@ -1922,6 +1952,10 @@
       "pt": {
        "dir": "opuscula/hojas/la-liberte-du-fidele/pt",
        "n": 56
+      },
+      "zh": {
+       "dir": "opuscula/hojas/la-liberte-du-fidele/zh",
+       "n": 52
       }
      },
      "toclabel": "part",
@@ -16011,7 +16045,8 @@
       "first": "2024",
       "this": "2026"
      },
-     "pdfview": true
+     "pdfview": true,
+     "leaves": {}
     },
     {
      "num": "IV",
