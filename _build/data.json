@@ -11852,7 +11852,8 @@
       "en": "formation-ordered-to-the-end",
       "de": "ausbildung-auf-das-ziel-hin",
       "pt": "formar-para-o-fim",
-      "uk": "formuvaty-zadlia-mety"
+      "uk": "formuvaty-zadlia-mety",
+      "ar": "at-tanshia-min-ajl-al-ghaya"
      },
      "title": {
       "es": "Formar para el fin",
@@ -11861,7 +11862,8 @@
       "en": "Formation Ordered to the End",
       "de": "Ausbildung auf das Ziel hin",
       "pt": "Formar para o fim",
-      "uk": "Формувати задля мети"
+      "uk": "Формувати задля мети",
+      "ar": "التنشئة من أجل الغاية"
      },
      "subtitle": {
       "es": "La formación en la vida religiosa, en el Magisterio de la Iglesia y en el derecho propio de las Servidoras",
@@ -11870,7 +11872,8 @@
       "en": "Formation in Religious Life in the Magisterium of the Church and in the Proper Law of the Servants",
       "de": "Die Ausbildung im Ordensleben nach dem Lehramt der Kirche und dem Eigenrecht der Dienerinnen",
       "pt": "A formação na vida religiosa, no Magistério da Igreja e no direito próprio das Servidoras",
-      "uk": "Формація в чернечому житті в Учительстві Церкви та у власному праві Служебниць"
+      "uk": "Формація в чернечому житті в Учительстві Церкви та у власному праві Служебниць",
+      "ar": "التنشئة في الحياة الرهبانيّة في تعليم الكنيسة وفي القانون الخاصّ بالخادمات"
      },
      "pdf": {
       "es": "opuscula/pdf/Formar-para-el-fin-ES.pdf",
@@ -11879,7 +11882,8 @@
       "en": "opuscula/pdf/Formation-Ordered-to-the-End-EN.pdf",
       "de": "opuscula/pdf/Ausbildung-auf-das-Ziel-hin-DE.pdf",
       "pt": "opuscula/pdf/Formar-para-o-fim-PT.pdf",
-      "uk": "opuscula/pdf/Formuvaty-zadlia-mety-UK.pdf"
+      "uk": "opuscula/pdf/Formuvaty-zadlia-mety-UK.pdf",
+      "ar": "opuscula/pdf/At-tanshia-min-ajl-al-ghaya-AR.pdf"
      },
      "pages": {
       "es": 80,
@@ -11888,7 +11892,8 @@
       "en": 80,
       "de": 85,
       "pt": 80,
-      "uk": 80
+      "uk": 80,
+      "ar": 71
      },
      "cover": {
       "es": "opuscula/img/formar-para-el-fin-es.jpg",
@@ -11897,7 +11902,8 @@
       "en": "opuscula/img/formar-para-el-fin-en.jpg",
       "de": "opuscula/img/formar-para-el-fin-de.jpg",
       "pt": "opuscula/img/formar-para-el-fin-pt.jpg",
-      "uk": "opuscula/img/formar-para-el-fin-uk.jpg"
+      "uk": "opuscula/img/formar-para-el-fin-uk.jpg",
+      "ar": "opuscula/img/formar-para-el-fin-ar.jpg"
      },
      "toc": {
       "es": [
@@ -12445,6 +12451,84 @@
         "",
         "Бібліографія"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "تقديم"
+       ],
+       [
+        "",
+        "القسم الأوّل. التنشئة في تعليم الكنيسة"
+       ],
+       [
+        "",
+        "1. ما معنى أن ننشّئ"
+       ],
+       [
+        "",
+        "2. التنشئة من نظام الوسائل"
+       ],
+       [
+        "",
+        "3. حقّ وواجب: إعطاء الوسائل"
+       ],
+       [
+        "",
+        "4. الشخص كلّه"
+       ],
+       [
+        "",
+        "5. الدرس والجامعة"
+       ],
+       [
+        "",
+        "6. المراحل"
+       ],
+       [
+        "",
+        "7. الحياة كلّها"
+       ],
+       [
+        "",
+        "8. مَن ينشّئ، وكيف"
+       ],
+       [
+        "",
+        "القسم الثاني. التنشئة في القانون الخاصّ بالخادمات"
+       ],
+       [
+        "",
+        "9. غاية الخادمات وتنشئتهنّ"
+       ],
+       [
+        "",
+        "10. الراهبة التي يُراد تنشئتها"
+       ],
+       [
+        "",
+        "11. من بيت المتطلّعات إلى النذور المؤبّدة"
+       ],
+       [
+        "",
+        "12. دروس الخادمات"
+       ],
+       [
+        "",
+        "13. «تكوين مدرسة»"
+       ],
+       [
+        "",
+        "14. التنشئة الدائمة في القانون الخاصّ"
+       ],
+       [
+        "",
+        "15. بعض المعايير"
+       ],
+       [
+        "",
+        "المراجع"
+       ]
       ]
      },
      "excerpt": {
@@ -12454,7 +12538,8 @@
       "en": "The decree <i>Perfectae caritatis</i> says that the renewal of institutes “depends principally on the formation of their members.” The sentence is often quoted, almost always to recommend formation. It is seldom explained why it is true. This booklet tries to give that explanation and to draw from it some consequences for the life of the Servants of the Lord and the Virgin of Matará.\n\nThe thesis is simple. Formation belongs to the order of means. It is ordered to the end of religious life, which is union with Christ in charity, and to the proper end of the institute, which the Holy Spirit inspired in the founder and the Church has recognized. From this comes its importance, and from this too comes its measure. A means is judged by the end it serves. If the end is great, the means cannot be poor; and the institute that commits itself before the Church to fulfill that end is bound to give its members what they need in order to reach it.",
       "de": "Das Dekret <i>Perfectae caritatis</i> sagt, dass die Erneuerung der Institute „hauptsächlich von der Ausbildung ihrer Mitglieder abhängt“. Der Satz wird oft zitiert, fast immer, um die Ausbildung zu empfehlen. Selten wird erklärt, warum er wahr ist. Diese kleine Schrift versucht, diese Erklärung zu geben und daraus einige Folgerungen für das Leben der Dienerinnen des Herrn und der Jungfrau von Matará zu ziehen.\n\nDie These ist einfach. Die Ausbildung gehört zur Ordnung der Mittel. Sie ist auf das Ziel des Ordenslebens hingeordnet, die Vereinigung mit Christus in der Liebe, und auf das eigene Ziel des Instituts, das der Heilige Geist dem Gründer eingegeben und das die Kirche anerkannt hat. Daher kommt ihre Bedeutung, und daher kommt auch ihr Maß. Ein Mittel wird nach dem Ziel beurteilt, dem es dient. Ist das Ziel groß, so kann das Mittel nicht armselig sein; und das Institut, das sich vor der Kirche verpflichtet, dieses Ziel zu erfüllen, ist gehalten, seinen Mitgliedern zu geben, was sie brauchen, um es zu erreichen.",
       "pt": "O decreto <i>Perfectae caritatis</i> diz que a renovação dos institutos “depende principalmente da formação dos seus membros”. A frase costuma ser citada, quase sempre para recomendar a formação. Poucas vezes se explica por que é verdadeira. Este opúsculo procura dar essa explicação e tirar dela algumas consequências para a vida das Servidoras do Senhor e da Virgem de Matará.\n\nA tese é simples. A formação pertence à ordem dos meios. Ordena-se ao fim da vida religiosa, que é a união com Cristo na caridade, e ao fim próprio do instituto, que o Espírito Santo inspirou ao fundador e a Igreja reconheceu. Daí lhe vem a importância, e daí lhe vem também a medida. Um meio se julga pelo fim a que serve. Se o fim é grande, o meio não pode ser pobre; e o instituto que se compromete diante da Igreja a cumprir esse fim fica obrigado a dar aos seus membros aquilo de que precisam para alcançá-lo.",
-      "uk": "Декрет <i>Perfectae caritatis</i> каже, що оновлення інститутів «залежить насамперед від формації їхніх членів». Це речення цитують часто, майже завжди для того, щоб порадити дбати про формацію. Рідко пояснюють, чому воно правдиве. Ця невелика праця намагається дати таке пояснення й вивести з нього кілька наслідків для життя Служебниць Господа і Пречистої Діви Марії з Матара.\n\nТеза проста. Формація належить до порядку засобів. Вона спрямована до мети чернечого життя, якою є з’єднання з Христом у любові, і до власної мети інституту, яку Святий Дух надихнув засновникові, а Церква визнала. Звідси її важливість, і звідси також її міра. Про засіб судять за метою, якій він служить. Якщо мета велика, засіб не може бути вбогим; а інститут, який зобов’язується перед Церквою цю мету здійснювати, мусить дати своїм членам те, що їм потрібно, аби її досягти."
+      "uk": "Декрет <i>Perfectae caritatis</i> каже, що оновлення інститутів «залежить насамперед від формації їхніх членів». Це речення цитують часто, майже завжди для того, щоб порадити дбати про формацію. Рідко пояснюють, чому воно правдиве. Ця невелика праця намагається дати таке пояснення й вивести з нього кілька наслідків для життя Служебниць Господа і Пречистої Діви Марії з Матара.\n\nТеза проста. Формація належить до порядку засобів. Вона спрямована до мети чернечого життя, якою є з’єднання з Христом у любові, і до власної мети інституту, яку Святий Дух надихнув засновникові, а Церква визнала. Звідси її важливість, і звідси також її міра. Про засіб судять за метою, якій він служить. Якщо мета велика, засіб не може бути вбогим; а інститут, який зобов’язується перед Церквою цю мету здійснювати, мусить дати своїм членам те, що їм потрібно, аби її досягти.",
+      "ar": "يقول القرار <i>Perfectae caritatis</i> إنّ تجديد المعاهد «يتوقّف خصوصًا على تنشئة أعضائها». كثيرًا ما يُستشهَد بهذه العبارة، ودائمًا تقريبًا للتوصية بالتنشئة. وقلّما يُشرَح لماذا هي صحيحة. يحاول هذا الكتيّب أن يقدّم هذا الشرح وأن يستخلص منه بعض النتائج لحياة خادمات الربّ وعذراء ماتارا.\n\nالأطروحة بسيطة. التنشئة من نظام الوسائل. إنّها موجَّهة إلى غاية الحياة الرهبانيّة، وهي الاتّحاد بالمسيح في المحبّة، وإلى الغاية الخاصّة بالمعهد، التي ألهمها الروح القدس للمؤسّس واعترفت بها الكنيسة. من هنا تأتيها أهمّيّتها، ومن هنا يأتيها مقياسها أيضًا. الوسيلة يُحكَم عليها بالغاية التي تخدمها. فإن كانت الغاية عظيمة، لا يمكن أن تكون الوسيلة هزيلة؛ والمعهد الذي يلتزم أمام الكنيسة بتحقيق هذه الغاية ملزَم بأن يعطي أعضاءه ما يحتاجون إليه لبلوغها."
      },
      "about": {
       "es": [
@@ -12491,6 +12576,11 @@
        "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
        "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
        "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
+      ],
+      "ar": [
+       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
+       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
+       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
       ]
      },
      "year": {
