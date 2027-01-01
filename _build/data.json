@@ -37664,7 +37664,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "cartas",
@@ -37673,42 +37674,48 @@
       "it": "lettere-circolari-anima-christi",
       "fr": "lettres-circulaires-anima-christi",
       "en": "circular-letters-anima-christi",
-      "de": "rundschreiben-anima-christi"
+      "de": "rundschreiben-anima-christi",
+      "pt": "cartas-circulares-anima-christi"
      },
      "title": {
       "es": "Cartas circulares de la M. María de Anima Christi",
       "it": "Lettere circolari della M. María de Anima Christi",
       "fr": "Lettres circulaires de la M. María de Anima Christi",
       "en": "Circular Letters of M. María de Anima Christi",
-      "de": "Rundschreiben der M. María de Anima Christi"
+      "de": "Rundschreiben der M. María de Anima Christi",
+      "pt": "Cartas circulares da M. María de Anima Christi"
      },
      "subtitle": {
       "es": "Superiora General · 1998–2014",
       "it": "Superiora Generale · 1998–2014",
       "fr": "Supérieure générale · 1998–2014",
       "en": "Superior General · 1998–2014",
-      "de": "Generaloberin · 1998–2014"
+      "de": "Generaloberin · 1998–2014",
+      "pt": "Superiora Geral · 1998–2014"
      },
      "pdf": {
       "es": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-ES.pdf",
       "it": "documenta/pdf/Lettere-circolari-M-Maria-de-Anima-Christi-1998-2014-IT.pdf",
       "fr": "documenta/pdf/Lettres-circulaires-M-Maria-de-Anima-Christi-1998-2014-FR.pdf",
       "en": "documenta/pdf/Circular-Letters-M-Maria-de-Anima-Christi-1998-2014-EN.pdf",
-      "de": "documenta/pdf/Rundschreiben-M-Maria-de-Anima-Christi-1998-2014-DE.pdf"
+      "de": "documenta/pdf/Rundschreiben-M-Maria-de-Anima-Christi-1998-2014-DE.pdf",
+      "pt": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-PT.pdf"
      },
      "pages": {
       "es": 548,
       "it": 540,
       "fr": 569,
       "en": 555,
-      "de": 612
+      "de": 612,
+      "pt": 557
      },
      "cover": {
       "es": "documenta/img/cartas-circulares-anima-christi-es.jpg",
       "it": "documenta/img/cartas-circulares-anima-christi-it.jpg",
       "fr": "documenta/img/cartas-circulares-anima-christi-fr.jpg",
       "en": "documenta/img/cartas-circulares-anima-christi-en.jpg",
-      "de": "documenta/img/cartas-circulares-anima-christi-de.jpg"
+      "de": "documenta/img/cartas-circulares-anima-christi-de.jpg",
+      "pt": "documenta/img/cartas-circulares-anima-christi-pt.jpg"
      },
      "toc": {
       "es": [
@@ -38060,6 +38067,76 @@
         "",
         "2014"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "1998"
+       ],
+       [
+        "",
+        "1999"
+       ],
+       [
+        "",
+        "2000"
+       ],
+       [
+        "",
+        "2001"
+       ],
+       [
+        "",
+        "2002"
+       ],
+       [
+        "",
+        "2003"
+       ],
+       [
+        "",
+        "2004"
+       ],
+       [
+        "",
+        "2005"
+       ],
+       [
+        "",
+        "2006"
+       ],
+       [
+        "",
+        "2007"
+       ],
+       [
+        "",
+        "2008"
+       ],
+       [
+        "",
+        "2009"
+       ],
+       [
+        "",
+        "2010"
+       ],
+       [
+        "",
+        "2011"
+       ],
+       [
+        "",
+        "2012"
+       ],
+       [
+        "",
+        "2013"
+       ],
+       [
+        "",
+        "2014"
+       ]
       ]
      },
      "excerpt": {
@@ -38067,7 +38144,8 @@
       "it": "in seguito a una consultazione che mi è stata fatta, mi è parso importante chiarire un punto sul trasferimento di una sorella da un monastero all’altro, come pure dare alcuni criteri circa le richieste di permesso per uscire dalla clausura.",
       "fr": "À la suite d’une consultation qui m’a été faite, il m’a paru important de clarifier un point concernant le transfert d’une sœur d’un monastère à un autre, et aussi de donner quelques critères au sujet des demandes de permission pour sortir de la clôture.",
       "en": "Following a question that was put to me, it seemed important to me to clarify a point about the transfer of a sister from one monastery to another, and also to give some criteria regarding requests for permission to leave the enclosure.",
-      "de": "aufgrund einer Anfrage, die man an mich gerichtet hat, schien es mir wichtig, einen Punkt über die Versetzung einer Schwester von einem Kloster in ein anderes zu klären und auch einige Kriterien für die Gesuche um Erlaubnis zum Verlassen der Klausur zu geben."
+      "de": "aufgrund einer Anfrage, die man an mich gerichtet hat, schien es mir wichtig, einen Punkt über die Versetzung einer Schwester von einem Kloster in ein anderes zu klären und auch einige Kriterien für die Gesuche um Erlaubnis zum Verlassen der Klausur zu geben.",
+      "pt": "Com base numa consulta que me fizeram, pareceu-me importante esclarecer um ponto sobre a transferência de uma irmã de um mosteiro para outro, bem como dar alguns critérios acerca dos pedidos de permissão para sair da clausura."
      },
      "year": {
       "first": "1998-2014",
