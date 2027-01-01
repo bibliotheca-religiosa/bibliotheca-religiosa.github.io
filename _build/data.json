@@ -44150,6 +44150,7 @@
       "fr": "reminiscences",
       "en": "reminiscences",
       "de": "erinnerungen",
+      "uk": "spohady",
       "pt": "reminiscencias"
      },
      "title": {
@@ -44158,6 +44159,7 @@
       "fr": "Réminiscences",
       "en": "Reminiscences",
       "de": "Erinnerungen",
+      "uk": "Спогади",
       "pt": "Reminiscências"
      },
      "subtitle": {
@@ -44166,6 +44168,7 @@
       "fr": "",
       "en": "",
       "de": "",
+      "uk": "",
       "pt": ""
      },
      "pdf": {
@@ -44174,6 +44177,7 @@
       "fr": "documenta/pdf/Reminiscencias-I-FR.pdf",
       "en": "documenta/pdf/Reminiscencias-I-EN.pdf",
       "de": "documenta/pdf/Reminiscencias-I-DE.pdf",
+      "uk": "documenta/pdf/Reminiscencias-I-UK.pdf",
       "pt": "documenta/pdf/Reminiscencias-I-PT.pdf"
      },
      "pages": {
@@ -44182,6 +44186,7 @@
       "fr": 155,
       "en": 153,
       "de": 159,
+      "uk": 151,
       "pt": 147
      },
      "cover": {
@@ -44190,6 +44195,7 @@
       "fr": "documenta/img/reminiscencias-fr.jpg",
       "en": "documenta/img/reminiscencias-en.jpg",
       "de": "documenta/img/reminiscencias-de.jpg",
+      "uk": "documenta/img/reminiscencias-uk.jpg",
       "pt": "documenta/img/reminiscencias-pt.jpg"
      },
      "toc": {
@@ -44403,6 +44409,48 @@
         "Schluss"
        ]
       ],
+      "uk": [
+       [
+        "",
+        "Примітка до цього видання"
+       ],
+       [
+        "",
+        "Перша частина"
+       ],
+       [
+        "",
+        "Друга частина"
+       ],
+       [
+        "",
+        "Третя частина"
+       ],
+       [
+        "",
+        "Четверта частина"
+       ],
+       [
+        "",
+        "Апендикс: криза Служебниць"
+       ],
+       [
+        "",
+        "Розділ перший: криза 1990 року"
+       ],
+       [
+        "",
+        "Розділ другий: криза 1991 року"
+       ],
+       [
+        "",
+        "Розділ третій: криза 1992 року"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
+      ],
       "pt": [
        [
         "",
@@ -44452,6 +44500,7 @@
       "fr": "Ce volume reproduit intégralement le texte que le P. Carlos Miguel Buela signa à la Villa de Luján le 29 juin 1994, pour qu’il fût lu au IIe Chapitre général ordinaire. Il fut imprimé cette même année « ad usum privatum ». Au n. 1, l’auteur laisse au Chapitre général la décision de le publier ou de le tenir réservé.",
       "en": "This volume reproduces in full the text that Fr. Carlos Miguel Buela signed at the Villa de Luján on June 29, 1994, to be read at the Second Ordinary General Chapter. It was printed that same year “ad usum privatum.” In n. 1 the author leaves to the General Chapter the decision whether to publish it or to hold it in reserve.",
       "de": "Dieser Band gibt vollständig den Text wieder, den P. Carlos Miguel Buela am 29. Juni 1994 in der Villa de Luján unterzeichnet hat, damit er auf dem II. Ordentlichen Generalkapitel gelesen werde. Er wurde im selben Jahr „ad usum privatum“ gedruckt. In Nr. 1 überlässt der Verfasser dem Generalkapitel die Entscheidung, ob er veröffentlicht oder unter Verschluss gehalten werden soll.",
+      "uk": "Цей том повністю відтворює текст, який о. Carlos Miguel Buela підписав у Вілья-де-Лухан 29 червня 1994 року для прочитання на II Звичайному Генеральному Капітулі. Того самого року його було надруковано «ad usum privatum». У № 1 автор залишає Генеральному Капітулові рішення, чи опублікувати його, чи зберігати нерозголошеним.",
       "pt": "Este volume reproduz por inteiro o texto que o Pe. Carlos Miguel Buela assinou na Villa de Luján em 29 de junho de 1994, para ser lido no II Capítulo Geral Ordinário. Foi impresso nesse mesmo ano «ad usum privatum». No n. 1 o autor deixa ao Capítulo Geral a decisão de publicá-lo ou de mantê-lo em reserva."
      },
      "year": {
