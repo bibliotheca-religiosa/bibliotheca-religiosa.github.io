@@ -29380,7 +29380,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -29392,7 +29393,8 @@
       "de": "direktorium-oestlicher-zweig",
       "uk": "dyrektorii-skhidnoi-hilky",
       "ar": "dalil-al-far-al-sharqi",
-      "pt": "diretorio-ramo-oriental"
+      "pt": "diretorio-ramo-oriental",
+      "zh": "dongfang-zhixi-zhinan"
      },
      "title": {
       "es": "Directorio de la Rama oriental",
@@ -29402,7 +29404,8 @@
       "de": "Direktorium des östlichen Zweiges",
       "uk": "Директорій Східної гілки",
       "ar": "دليل الفرع الشرقيّ",
-      "pt": "Diretório do Ramo Oriental"
+      "pt": "Diretório do Ramo Oriental",
+      "zh": "东方支系指南"
      },
      "subtitle": {
       "es": "",
@@ -29412,7 +29415,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-la-Rama-oriental-ES.pdf",
@@ -29422,7 +29426,8 @@
       "de": "documenta/pdf/Direktorium-des-oestlichen-Zweiges-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-skhidnoi-hilky-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-far-al-sharqi-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-do-Ramo-Oriental-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-do-Ramo-Oriental-PT.pdf",
+      "zh": "documenta/pdf/Dongfang-zhixi-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 84,
@@ -29432,7 +29437,8 @@
       "de": 89,
       "uk": 83,
       "ar": 68,
-      "pt": 83
+      "pt": 83,
+      "zh": 78
      },
      "cover": {
       "es": "documenta/img/directorio-rama-oriental-es.jpg",
@@ -29442,7 +29448,8 @@
       "de": "documenta/img/directorio-rama-oriental-de.jpg",
       "uk": "documenta/img/directorio-rama-oriental-uk.jpg",
       "ar": "documenta/img/directorio-rama-oriental-ar.jpg",
-      "pt": "documenta/img/directorio-rama-oriental-pt.jpg"
+      "pt": "documenta/img/directorio-rama-oriental-pt.jpg",
+      "zh": "documenta/img/directorio-rama-oriental-zh.jpg"
      },
      "toc": {
       "es": [
@@ -31592,6 +31599,276 @@
         "",
         "Relação com os exarcas"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "说明"
+       ],
+       [
+        "",
+        "东方天主教会的组织"
+       ],
+       [
+        "",
+        "宗主教教会"
+       ],
+       [
+        "",
+        "大总主教教会"
+       ],
+       [
+        "",
+        "sui iuris都主教教会"
+       ],
+       [
+        "",
+        "其他sui iuris东方教会"
+       ],
+       [
+        "",
+        "有自己圣统的教会"
+       ],
+       [
+        "",
+        "没有自己圣统的教会"
+       ],
+       [
+        "",
+        "与罗马教宗的一些合一的历史概述"
+       ],
+       [
+        "",
+        "里昂大公会议"
+       ],
+       [
+        "",
+        "佛罗伦萨大公会议"
+       ],
+       [
+        "",
+        "布列斯特合一"
+       ],
+       [
+        "",
+        "乌日霍罗德合一"
+       ],
+       [
+        "",
+        "科普特教会的合一"
+       ],
+       [
+        "",
+        "礼仪、礼和教会"
+       ],
+       [
+        "",
+        "各礼的起源"
+       ],
+       [
+        "",
+        "各教会的起源"
+       ],
+       [
+        "",
+        "不同的礼和东方天主教会"
+       ],
+       [
+        "",
+        "安提约基雅礼"
+       ],
+       [
+        "",
+        "西叙利亚礼"
+       ],
+       [
+        "",
+        "东叙利亚礼"
+       ],
+       [
+        "",
+        "拜占庭礼系"
+       ],
+       [
+        "",
+        "亚美尼亚礼"
+       ],
+       [
+        "",
+        "拜占庭礼"
+       ],
+       [
+        "",
+        "亚历山大里亚礼系"
+       ],
+       [
+        "",
+        "科普特礼仪"
+       ],
+       [
+        "",
+        "拜占庭礼仪"
+       ],
+       [
+        "",
+        "圣济利禄和圣默多狄的巨大福传"
+       ],
+       [
+        "",
+        "马龙尼礼仪"
+       ],
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 神学原则"
+       ],
+       [
+        "",
+        "2. 法典纪律和礼仪敬礼"
+       ],
+       [
+        "",
+        "归属"
+       ],
+       [
+        "",
+        "礼的遵守"
+       ],
+       [
+        "",
+        "保存和珍视自己的礼"
+       ],
+       [
+        "",
+        "法律地位"
+       ],
+       [
+        "",
+        "设立和撤销"
+       ],
+       [
+        "",
+        "高级上司和地方教长"
+       ],
+       [
+        "",
+        "默观生活会院"
+       ],
+       [
+        "",
+        "关于培育会院"
+       ],
+       [
+        "",
+        "备修院"
+       ],
+       [
+        "",
+        "望会期"
+       ],
+       [
+        "",
+        "初学院"
+       ],
+       [
+        "",
+        "研读院"
+       ],
+       [
+        "",
+        "按照斯利皮枢机，研究圣多玛斯为培育的重要性"
+       ],
+       [
+        "",
+        "东方教会修女的持续培育"
+       ],
+       [
+        "",
+        "修会发愿"
+       ],
+       [
+        "",
+        "公愿"
+       ],
+       [
+        "",
+        "暂愿"
+       ],
+       [
+        "",
+        "终身愿"
+       ],
+       [
+        "",
+        "禁地"
+       ],
+       [
+        "",
+        "会服"
+       ],
+       [
+        "",
+        "转会"
+       ],
+       [
+        "",
+        "院外居住和离开"
+       ],
+       [
+        "",
+        "从本修会开除"
+       ],
+       [
+        "",
+        "3. 牧灵方面和圣事纪律"
+       ],
+       [
+        "",
+        "合同"
+       ],
+       [
+        "",
+        "自己的神恩"
+       ],
+       [
+        "",
+        "职务的选择"
+       ],
+       [
+        "",
+        "关于达到与天主教会圆满共融的非天主教已受洗者"
+       ],
+       [
+        "",
+        "大规模的移民：托付给拉丁堂区主任牧灵照料的东方信徒"
+       ],
+       [
+        "",
+        "在东方地域与拉丁信徒的使徒工作"
+       ],
+       [
+        "",
+        "在拉丁地域与东方信徒的使徒工作"
+       ],
+       [
+        "",
+        "与宗主教和大总主教的关系"
+       ],
+       [
+        "",
+        "与sui iuris都主教的关系"
+       ],
+       [
+        "",
+        "与东方教区主教的关系"
+       ],
+       [
+        "",
+        "与督主教的关系"
+       ]
       ]
      },
      "excerpt": {
@@ -31602,7 +31879,8 @@
       "de": "Dieses Direktorium enthält eine lange Präambel, die nicht im eigentlichen Sinn zum normativen Teil gehört, die aber wichtig ist, um die östliche Welt zu verstehen.",
       "uk": "Цей Директорій містить довгу преамбулу, яка власне не належить до нормативної частини, але важлива, щоб зрозуміти східний світ.",
       "ar": "يتألّف هذا الدليل من تمهيد طويل لا يدخل بالمعنى الدقيق في الأحكام، لكنّه مهمّ لفهم العالم الشرقيّ.",
-      "pt": "Este Diretório consta de um longo preâmbulo que não faz parte propriamente da normativa, mas que é importante para entender o mundo oriental."
+      "pt": "Este Diretório consta de um longo preâmbulo que não faz parte propriamente da normativa, mas que é importante para entender o mundo oriental.",
+      "zh": "“天主的上智安排，使宗徒们和他们的继承人在不同地区所建立的各种教会，随着时间的推移，聚集成为许多稳定的、有机地联合的团体；它们在保全信仰的统一和普世教会唯一的、天主所立的体制之下，拥有自己的纪律、自己的礼仪，以及自己的神学和灵修⁠遗⁠产。"
      },
      "year": {
       "first": 2016,
@@ -36609,7 +36887,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "otros",
@@ -36621,7 +36900,8 @@
       "de": "monastische-regel",
       "uk": "monastyrskyi-ustav",
       "ar": "al-qanun-al-rahbani",
-      "pt": "regra-monastica"
+      "pt": "regra-monastica",
+      "zh": "yinxiu-guize"
      },
      "title": {
       "es": "Regla Monástica",
@@ -36631,7 +36911,8 @@
       "de": "Monastische Regel",
       "uk": "Монастирський устав",
       "ar": "القانون الرهبانيّ",
-      "pt": "Regra Monástica"
+      "pt": "Regra Monástica",
+      "zh": "隐修规则"
      },
      "subtitle": {
       "es": "",
@@ -36641,7 +36922,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Regla-Monastica-ES.pdf",
@@ -36651,7 +36933,8 @@
       "de": "documenta/pdf/Monastische-Regel-DE.pdf",
       "uk": "documenta/pdf/Monastyrskyi-ustav-UK.pdf",
       "ar": "documenta/pdf/Al-qanun-al-rahbani-AR.pdf",
-      "pt": "documenta/pdf/Regra-Monastica-PT.pdf"
+      "pt": "documenta/pdf/Regra-Monastica-PT.pdf",
+      "zh": "documenta/pdf/Yinxiu-guize-ZH.pdf"
      },
      "pages": {
       "es": 105,
@@ -36661,7 +36944,8 @@
       "de": 106,
       "uk": 99,
       "ar": 78,
-      "pt": 99
+      "pt": 99,
+      "zh": 92
      },
      "cover": {
       "es": "documenta/img/regla-monastica-es.jpg",
@@ -36671,7 +36955,8 @@
       "de": "documenta/img/regla-monastica-de.jpg",
       "uk": "documenta/img/regla-monastica-uk.jpg",
       "ar": "documenta/img/regla-monastica-ar.jpg",
-      "pt": "documenta/img/regla-monastica-pt.jpg"
+      "pt": "documenta/img/regla-monastica-pt.jpg",
+      "zh": "documenta/img/regla-monastica-zh.jpg"
      },
      "toc": {
       "es": [
@@ -37981,6 +38266,168 @@
         "",
         "Plano de formação para a vida monástica (para as irmãs que já terminaram a formação inicial)"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 默观生活的本质和目的"
+       ],
+       [
+        "",
+        "灵修"
+       ],
+       [
+        "",
+        "1. 祈祷生活"
+       ],
+       [
+        "",
+        "2. 补赎"
+       ],
+       [
+        "",
+        "3. 静默的生活"
+       ],
+       [
+        "",
+        "4. 斗室"
+       ],
+       [
+        "",
+        "团体生活"
+       ],
+       [
+        "",
+        "1. 团体的组织结构"
+       ],
+       [
+        "",
+        "2. 工作"
+       ],
+       [
+        "",
+        "3. 餐厅"
+       ],
+       [
+        "",
+        "4. 休闲"
+       ],
+       [
+        "",
+        "5. 使徒工作"
+       ],
+       [
+        "",
+        "培育"
+       ],
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 本质"
+       ],
+       [
+        "",
+        "2. 培育的路程"
+       ],
+       [
+        "",
+        "3. 研究和默观生活"
+       ],
+       [
+        "",
+        "4. 默观修女和文化"
+       ],
+       [
+        "",
+        "禁地"
+       ],
+       [
+        "",
+        "1. 禁地的概念和意义"
+       ],
+       [
+        "",
+        "2. 一般规则"
+       ],
+       [
+        "",
+        "成员的进入、准许和离开"
+       ],
+       [
+        "",
+        "1. 进入隐修院"
+       ],
+       [
+        "",
+        "2. 最终准许"
+       ],
+       [
+        "",
+        "3. 离开隐修生活"
+       ],
+       [
+        "",
+        "治理"
+       ],
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 关于上司"
+       ],
+       [
+        "",
+        "2. 关于代表大会"
+       ],
+       [
+        "",
+        "3. 关于隐修院的治理"
+       ],
+       [
+        "",
+        "关于代表"
+       ],
+       [
+        "",
+        "附件"
+       ],
+       [
+        "",
+        "应留意的事"
+       ],
+       [
+        "",
+        "关于在Ssvm隐修院中庆祝节庆和庆节之方式的规章"
+       ],
+       [
+        "",
+        "禁地。关于外出准许的通函"
+       ],
+       [
+        "",
+        "规章范本"
+       ],
+       [
+        "",
+        "准许进入默观生活的礼节。上主及玛塔拉圣母婢女会"
+       ],
+       [
+        "",
+        "为初学和隐修研读期的Ratio studiorum"
+       ],
+       [
+        "",
+        "为隐修生活的培育计划（为已经结束初期培育的修女们）"
+       ]
       ]
      },
      "excerpt": {
@@ -37991,7 +38438,8 @@
       "de": "Das ganze Leben der Ordensleute muss auf die Kontemplation hingeordnet sein, Contra impugnantes Dei cultum et religionem, Kap. II, Nr. 20, Marietti, Turin 1972, 11. als ein wesentliches Element der christlichen Vollkommenheit; dennoch „… ist es notwendig, dass einige Gläubige diesen kontemplativen Zug der Kirche dadurch zum Ausdruck bringen, dass sie auf besondere Weise leben und sich wirklich in die Einsamkeit zurückziehen …“, Venite seorsum, 15.08.1969, 1. Im Folgenden: Venite seorsum.. In dieser Sicht sind die kontemplativen Nonnen Zeuginnen des Transzendenten, denn sie verkünden mit ihrer Berufung und ihrer Lebensweise, dass Gott alles ist und alles in allem sein soll. Sie stehen an der Spitze der Bewegung, in der die ganze Schöpfung zum Schöpfer zurückkehrt, und sie haben es eilig, sie zu vollenden, indem sie auf alles verzichten und unmittelbar auf das Ziel zugehen.",
       "uk": "Усе життя ченців має бути спрямоване до споглядання як складового елемента християнської досконалості; однак «…потрібно, щоб деякі вірні виражали цю споглядальну ознаку Церкви, живучи особливим способом, справді зосереджуючись у самоті…». У цій перспективі споглядальні монахині — свідки трансцендентного, бо проголошують своїм покликанням і способом життя, що Бог є всім і має бути всім у всьому. Вони в авангарді руху повернення всього створіння до Творця і поспішають довести його до кінця, зрікаючись усього і прямуючи безпосередньо до Мети.",
       "ar": "يجب أن تتّجه حياة الرهبان كلّها إلى التأمّل، الفصل 2، العدد 20، Marietti، تورينو 1972، 11. بما هو عنصر مقوِّم للكمال المسيحيّ؛ غير أنّه «…من الضروريّ أن يعبّر بعض المؤمنين عن هذه السمة التأمّليّة في الكنيسة بعيشهم على نحو خاصّ، مختلين فعلًا في العزلة…»، 15/8/1969، 1. في ما يلي: Venite seorsum.. وفي هذا المنظور، الراهبات التأمّليّات شاهدات للمتعالي، إذ يعلنّ بدعوتهنّ ونمط حياتهنّ أنّ الله هو كلّ شيء وأنّه يجب أن يكون الكلّ في الكلّ. إنّهنّ في طليعة حركة عودة الخليقة كلّها إلى الخالق، ويستعجلن إتمامها بالتخلّي عن كلّ شيء والتوجّه مباشرةً إلى الغاية.",
-      "pt": "Toda a vida dos religiosos deve ordenar-se à contemplação como elemento constitutivo da perfeição cristã; no entanto, “…é necessário que alguns fiéis exprimam esta nota contemplativa da Igreja vivendo de modo peculiar, recolhendo-se realmente na solidão…”. Nesta perspectiva, as monjas contemplativas são testemunhas do transcendente, pois proclamam com a sua vocação e gênero de vida que Deus é tudo e que deve ser tudo em todos. Elas estão na vanguarda do movimento de retorno de toda a criação ao Criador e têm pressa de levá-lo a termo, renunciando a tudo e apontando diretamente para o Fim."
+      "pt": "Toda a vida dos religiosos deve ordenar-se à contemplação como elemento constitutivo da perfeição cristã; no entanto, “…é necessário que alguns fiéis exprimam esta nota contemplativa da Igreja vivendo de modo peculiar, recolhendo-se realmente na solidão…”. Nesta perspectiva, as monjas contemplativas são testemunhas do transcendente, pois proclamam com a sua vocação e gênero de vida que Deus é tudo e que deve ser tudo em todos. Elas estão na vanguarda do movimento de retorno de toda a criação ao Criador e têm pressa de levá-lo a termo, renunciando a tudo e apontando diretamente para o Fim.",
+      "zh": "会士的整个生活，应导向默观⁠，以它为基督徒成全的构成因素；然而，“……必须有一些信徒表达教会的这默观的特点，以特别的方式生活，真正退隐于独处中……”⁠。在这前景中，默观隐修女是超越者的见证人，因为她们以自己的圣召和生活方式宣布，天主是一切，并应是一切中的一切⁠。她们站在整个受造界返回造物主之运动的先锋，并急于把它带到终点，放弃一切，并直接指向⁠终⁠向。"
      },
      "year": {
       "first": 2016,
