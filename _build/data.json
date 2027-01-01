@@ -20905,7 +20905,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -20917,7 +20918,8 @@
       "de": "direktorium-aspirantat",
       "uk": "dyrektorii-aspirantatu",
       "ar": "dalil-bayt-al-mutatalliat",
-      "pt": "diretorio-aspirantado"
+      "pt": "diretorio-aspirantado",
+      "zh": "beixiuyuan-zhinan"
      },
      "title": {
       "es": "Directorio de Aspirantado",
@@ -20927,7 +20929,8 @@
       "de": "Direktorium des Aspirantats",
       "uk": "Директорій Аспірантату",
       "ar": "دليل بيت المتطلّعات",
-      "pt": "Diretório do Aspirantado"
+      "pt": "Diretório do Aspirantado",
+      "zh": "备修院指南"
      },
      "subtitle": {
       "es": "",
@@ -20937,7 +20940,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Aspirantado-ES.pdf",
@@ -20947,7 +20951,8 @@
       "de": "documenta/pdf/Direktorium-des-Aspirantats-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-aspirantatu-UK.pdf",
       "ar": "documenta/pdf/Dalil-bayt-al-mutatalliat-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-do-Aspirantado-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-do-Aspirantado-PT.pdf",
+      "zh": "documenta/pdf/Beixiuyuan-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 65,
@@ -20957,7 +20962,8 @@
       "de": 70,
       "uk": 64,
       "ar": 50,
-      "pt": 64
+      "pt": 64,
+      "zh": 58
      },
      "cover": {
       "es": "documenta/img/directorio-aspirantado-es.jpg",
@@ -20967,7 +20973,8 @@
       "de": "documenta/img/directorio-aspirantado-de.jpg",
       "uk": "documenta/img/directorio-aspirantado-uk.jpg",
       "ar": "documenta/img/directorio-aspirantado-ar.jpg",
-      "pt": "documenta/img/directorio-aspirantado-pt.jpg"
+      "pt": "documenta/img/directorio-aspirantado-pt.jpg",
+      "zh": "documenta/img/directorio-aspirantado-zh.jpg"
      },
      "toc": {
       "es": [
@@ -21777,6 +21784,100 @@
         "",
         "Preventivo úteis para as formadoras e colaboradoras"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "备修院的必要和本质"
+       ],
+       [
+        "",
+        "备修院中的培育"
+       ],
+       [
+        "",
+        "1. 神修和礼仪生活"
+       ],
+       [
+        "",
+        "2. 德行的培育"
+       ],
+       [
+        "",
+        "方法"
+       ],
+       [
+        "",
+        "学校"
+       ],
+       [
+        "",
+        "其他理智和文化活动"
+       ],
+       [
+        "",
+        "音乐"
+       ],
+       [
+        "",
+        "戏剧"
+       ],
+       [
+        "",
+        "忽视意志培育的后果"
+       ],
+       [
+        "",
+        "方法"
+       ],
+       [
+        "",
+        "一些应突出的德行"
+       ],
+       [
+        "",
+        "3. 团体生活"
+       ],
+       [
+        "",
+        "4. 使徒工作"
+       ],
+       [
+        "",
+        "备修院的团体"
+       ],
+       [
+        "",
+        "1. 培育者"
+       ],
+       [
+        "",
+        "上司的职务"
+       ],
+       [
+        "",
+        "2. 培育助理（bedeles）"
+       ],
+       [
+        "",
+        "培育助理的一些职务"
+       ],
+       [
+        "",
+        "3. 神修顾问"
+       ],
+       [
+        "",
+        "4. 神师"
+       ],
+       [
+        "",
+        "5. 备修生"
+       ],
+       [
+        "",
+        "6. 对培育者和合作者有用的预防方法的一些原则"
+       ]
       ]
      },
      "excerpt": {
@@ -21787,7 +21888,8 @@
       "de": "Die Kirche hat stets über die Berufungen gewacht. Sie hat um sie gebetet, sie gefördert und geholfen, sie zu unterscheiden und zu stärken.",
       "uk": "Церква завжди пильнувала за покликаннями. Вона молилася, просячи їх, підтримувала їх і допомагала їх розпізнавати і зміцнювати.",
       "ar": "لقد سهرت الكنيسة دائمًا على الدعوات. صلّت طالبةً إيّاها، وشجّعتها وساعدت على تمييزها وتقويتها.",
-      "pt": "A Igreja sempre zelou pelas vocações. Rezou pedindo-as, fomentou-as e ajudou a discerni-las e a fortalecê-las."
+      "pt": "A Igreja sempre zelou pelas vocações. Rezou pedindo-as, fomentou-as e ajudou a discerni-las e a fortalecê-las.",
+      "zh": "教会意识到天主的召叫是白白的，并取决于祂极其自由的旨意，知道圣召能在生命的任何时期苏醒。有成年的、晚来的圣召，但也有早来的。“正如长久的经验所显示，圣召往往在青春期之前的年岁，或在青年时期最初的年岁中，有一个首次显示的时刻”⁠。“这圣召在人生命的不同时期，并以不同的动机显示；它在青年时期、在成熟的年龄，也在儿童中显示；在儿童中，它以某种‘幼芽’的方式出现，并不罕见，与一种特殊的虔敬、对天主和对近人的热切之爱，以及对使徒工作的倾向相连”⁠。教宗圣若望保禄二世肯定，基督的“跟随我”，“大多数的时候，已在青年的时期使人感到，并且有时甚至在童年就被察觉”⁠。在《致儿童书》中，他说：“……人跟随自己圣召的召叫，就赞美主。天主召叫每一个人，祂的声音，已在儿童的灵魂中使人感到：祂召叫度婚姻的生活，或成为司铎；祂召叫度献身生活，或者也许在传教区工作……谁知道呢？亲爱的男孩和女孩，你们要祈祷，为发现什么是你们的圣召，并为以后慷慨地跟随它”⁠。"
      },
      "year": {
       "first": 2016,
@@ -25056,7 +25158,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -25068,7 +25171,8 @@
       "de": "direktorium-missionen-ad-gentes",
       "uk": "dyrektorii-misii-ad-gentes",
       "ar": "dalil-al-risalat-ila-al-umam",
-      "pt": "diretorio-missoes-ad-gentes"
+      "pt": "diretorio-missoes-ad-gentes",
+      "zh": "xiang-wanmin-chuanjiao-zhinan"
      },
      "title": {
       "es": "Directorio de Misiones Ad Gentes",
@@ -25078,7 +25182,8 @@
       "de": "Direktorium der Missionen Ad Gentes",
       "uk": "Директорій місій Ad Gentes",
       "ar": "دليل الرسالات إلى الأمم",
-      "pt": "Diretório de Missões Ad Gentes"
+      "pt": "Diretório de Missões Ad Gentes",
+      "zh": "向万民传教指南"
      },
      "subtitle": {
       "es": "",
@@ -25088,7 +25193,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Misiones-Ad-Gentes-ES.pdf",
@@ -25098,7 +25204,8 @@
       "de": "documenta/pdf/Direktorium-der-Missionen-Ad-Gentes-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-misii-ad-gentes-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-risalat-ila-al-umam-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Missoes-Ad-Gentes-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Missoes-Ad-Gentes-PT.pdf",
+      "zh": "documenta/pdf/Xiang-wanmin-chuanjiao-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 59,
@@ -25108,7 +25215,8 @@
       "de": 63,
       "uk": 57,
       "ar": 44,
-      "pt": 58
+      "pt": 58,
+      "zh": 52
      },
      "cover": {
       "es": "documenta/img/directorio-mision-ad-gentes-es.jpg",
@@ -25118,7 +25226,8 @@
       "de": "documenta/img/directorio-mision-ad-gentes-de.jpg",
       "uk": "documenta/img/directorio-mision-ad-gentes-uk.jpg",
       "ar": "documenta/img/directorio-mision-ad-gentes-ar.jpg",
-      "pt": "documenta/img/directorio-mision-ad-gentes-pt.jpg"
+      "pt": "documenta/img/directorio-mision-ad-gentes-pt.jpg",
+      "zh": "documenta/img/directorio-mision-ad-gentes-zh.jpg"
      },
      "toc": {
       "es": [
@@ -25396,6 +25505,36 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 向万民传教（ad gentes）的性质、起源和目的"
+       ],
+       [
+        "",
+        "2. 圣神，使命的灵魂"
+       ],
+       [
+        "",
+        "3. 福传的对象"
+       ],
+       [
+        "",
+        "4. 首要的目标"
+       ],
+       [
+        "",
+        "5. 传教士"
+       ],
+       [
+        "",
+        "6. 玛利亚，传教士的模范"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -25406,7 +25545,8 @@
       "de": "„Der auferstandene Christus gibt uns, wie die vier Evangelisten berichten, den Sendungsauftrag: Wie mich der Vater gesandt hat, so sende ich euch (Joh 20,21)… Um sich dem missionarischen Abenteuer nicht zu entziehen und viele andere dazu anzutreiben, muss man etwas vom Dichter haben, denn die Völker sind nur von Dichtern bewegt worden, und welcher Dichter ist größer als Jesus Christus! und welches Gedicht größer als sein Ruf: Fahrt hinaus auf den See, Duc in altum! (Lk 5,4)… Es ist eine Einladung, große Werke zu vollbringen, außergewöhnliche Unternehmungen, in denen viel Abenteuer, Schwindel und Gefahr liegt, wo die Wellen das Boot schütteln, das Salzwasser ins Gesicht spritzt, der Bug sich zum ersten Mal einen Weg bahnt, wo es keine Spuren gibt und die einzigen Anhaltspunkte die Sterne sind, wo der Kiel von entgegengesetzten Strudeln erschüttert wird, die geblähten Segel die Wut des […]",
       "uk": "«Воскреслий Христос, як вказують чотири євангелисти, дає нам доручення місії: Як Отець послав мене, так і я посилаю вас (Ів 20,21)… Щоб не ухилятися від місіонерської пригоди і спонукати до неї багатьох інших, треба мати в собі щось від поета, бо народи рухали лише поети, а який поет більший за Ісуса Христа!, і яка поезія більша, ніж його поклик до нас: Відпливи на глибінь, Duc in altum! (Лк 5,4)… Це запрошення здійснювати великі діла, надзвичайні починання, де багато пригоди, запаморочення, небезпеки, де хвилі гойдають човен, солона вода бризкає в обличчя, ніс корабля вперше прокладає собі шлях, де немає слідів, а орієнтирами є лише зорі, де кіль гойдають зустрічні вири, розгорнуті вітрила приймають лють вітру, щогли тріщать… і душа здригається… На глибінь!, далеко від берега і твердої землі, від суто людських думок, розрахункових і холодних, (…) де вода вирує, серце б’ється швидко, де […]",
       "ar": "«المسيح القائم من بين الأموات، كما يبيّن الإنجيليّون الأربعة، يعطينا وصيّة الرسالة: كما أرسلني الآب، كذلك أنا أرسلكم (يو 20: 21)… ولكي لا نتهرّب من المغامرة الإرساليّة، ولكي نحرّك كثيرين غيرنا إليها، لا بدّ من أن يكون فينا شيء من الشاعر، إذ لم يحرّك الشعوبَ إلّا الشعراء، وأيّ شاعر أعظم من يسوع المسيح! وأيّ شعر أعظم من أن يصرخ بنا: سِرْ في العرض! Duc in altum! (لو 5: 4)… إنّها دعوة إلى القيام بأعمال عظيمة، بمشاريع خارقة فيها كثير من المغامرة والدُّوار والخطر، حيث تهزّ الأمواج السفينة، ويرشّ الماء المالح الوجه، وتشقّ المقدّمة طريقها للمرّة الأولى، حيث لا آثار ولا معالم سوى النجوم، حيث تهزّ الدوّامات المتعاكسة قاع السفينة، وتتلقّى الأشرعة المنشورة غضب الريح، وتصرّ الصواري… وترتعد النفس… إلى العرض! بعيدًا عن الشاطئ وعن اليابسة، عن الأفكار البشريّة المحض، الحاسبة والباردة، (…) حيث يغلي الماء، ويخفق القلب مسرعًا، وحيث تعرف النفس نشوات سماويّة وأفراحًا أخّاذة. السير في العرض هو أن نأخذ مأخذ […]",
-      "pt": "“Cristo ressuscitado, como indicam os quatro evangelistas, dá-nos o mandato da missão: Como o Pai me enviou, assim vos envio eu (Jo 20,21)… Para não nos esquivarmos à aventura missionária, e movermos muitos outros a ela, é preciso ter algo de poeta, já que os povos não foram movidos senão pelos poetas, e que poeta maior do que Jesus Cristo!, e que poesia maior do que gritar-nos: Avança para águas mais profundas! Duc in altum! (Lc 5,4)… É um convite a realizar grandes obras, empresas extraordinárias onde há muito de aventura, de vertigem, de perigo, onde as ondas sacodem a barca, a água salgada salpica o rosto, a proa vai abrindo caminho pela primeira vez, onde não há pegadas e as referências são só as estrelas, onde a quilha é sacudida por redemoinhos encontrados, as velas desfraldadas recebem o furor do vento, os mastros rangem… e a alma estremece… Mar adentro!, longe da margem e da […]"
+      "pt": "“Cristo ressuscitado, como indicam os quatro evangelistas, dá-nos o mandato da missão: Como o Pai me enviou, assim vos envio eu (Jo 20,21)… Para não nos esquivarmos à aventura missionária, e movermos muitos outros a ela, é preciso ter algo de poeta, já que os povos não foram movidos senão pelos poetas, e que poeta maior do que Jesus Cristo!, e que poesia maior do que gritar-nos: Avança para águas mais profundas! Duc in altum! (Lc 5,4)… É um convite a realizar grandes obras, empresas extraordinárias onde há muito de aventura, de vertigem, de perigo, onde as ondas sacodem a barca, a água salgada salpica o rosto, a proa vai abrindo caminho pela primeira vez, onde não há pegadas e as referências são só as estrelas, onde a quilha é sacudida por redemoinhos encontrados, as velas desfraldadas recebem o furor do vento, os mastros rangem… e a alma estremece… Mar adentro!, longe da margem e da […]",
+      "zh": "“复活的基督，如四位圣史所指出的，给予我们使命的命令：就如父派遣了我，我也同样派遣你们（若20:21）……为不逃避传教的冒险，并推动许多其他的人投入其中，就必须有一点诗人的气质，因为推动各民族的，从来只有诗人；还有哪一位诗人比耶稣基督更伟大！还有哪一首诗，比祂向我们的呼喊更伟大：划到深处去！Duc in altum！（路5:4）……这是一个邀请，邀请我们实现伟大的工程、非凡的事业，其中有许多冒险、眩晕、危险；在那里，波浪摇撼船只，咸水溅在脸上，船头第一次开辟道路，没有痕迹，参照点只有星辰；在那里，龙骨被对冲的漩涡所震动，张开的帆承受狂风的怒吼，桅杆吱吱作响……而灵魂战栗……划到深处去！远离岸边和陆地，远离仅仅属于人的、精打细算而冷漠的思想，（……）在那里，水在沸腾，心在急跳，灵魂认识天上的陶醉和迷人的喜乐。划到深处，就是认真地、彻底地对待福音的要求：去！变卖你所有的……（玛19:21），是我们不安之心的渴望，它渴求占有无限者，是为天主献出了一切的圣人和殉道者的冲劲。这是渔夫所固有的：谦卑、勤劳的人，不怕危险，警醒，在漫长的守夜中忍耐，恒常地一再出海，明智地把鱼拉上来，被盐和太阳所磨炼。就是准备自己死去，如同麦粒，为在万物中看见基督。因此，我们把圣类思·奥里翁热切的话，作为我们自己的话：‘谁不愿意作耶稣基督和教会的宗徒，谁就是背教者’”⁠。"
      },
      "year": {
       "first": 2015,
@@ -26681,7 +26821,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -26693,7 +26834,8 @@
       "de": "direktorium-oratorium",
       "uk": "dyrektorii-oratoriiu",
       "ar": "dalil-al-uraturiyu",
-      "pt": "diretorio-oratorio"
+      "pt": "diretorio-oratorio",
+      "zh": "qingnian-zhongxin-zhinan"
      },
      "title": {
       "es": "Directorio de Oratorio",
@@ -26703,7 +26845,8 @@
       "de": "Direktorium des Oratoriums",
       "uk": "Директорій Ораторію",
       "ar": "دليل الأوراتوريو",
-      "pt": "Diretório do Oratório"
+      "pt": "Diretório do Oratório",
+      "zh": "青年中心指南"
      },
      "subtitle": {
       "es": "",
@@ -26713,7 +26856,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Oratorio-ES.pdf",
@@ -26723,7 +26867,8 @@
       "de": "documenta/pdf/Direktorium-des-Oratoriums-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-oratoriiu-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-uraturiyu-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-do-Oratorio-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-do-Oratorio-PT.pdf",
+      "zh": "documenta/pdf/Qingnian-zhongxin-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 61,
@@ -26733,7 +26878,8 @@
       "de": 65,
       "uk": 60,
       "ar": 47,
-      "pt": 60
+      "pt": 60,
+      "zh": 57
      },
      "cover": {
       "es": "documenta/img/directorio-oratorio-es.jpg",
@@ -26743,7 +26889,8 @@
       "de": "documenta/img/directorio-oratorio-de.jpg",
       "uk": "documenta/img/directorio-oratorio-uk.jpg",
       "ar": "documenta/img/directorio-oratorio-ar.jpg",
-      "pt": "documenta/img/directorio-oratorio-pt.jpg"
+      "pt": "documenta/img/directorio-oratorio-pt.jpg",
+      "zh": "documenta/img/directorio-oratorio-zh.jpg"
      },
      "toc": {
       "es": [
@@ -27209,6 +27356,64 @@
         "",
         "Bibliografia recomendada para quem exerce o apostolado dos oratórios"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "青年中心"
+       ],
+       [
+        "",
+        "1. 性质"
+       ],
+       [
+        "",
+        "2. 重要性"
+       ],
+       [
+        "",
+        "3. 青年中心的目的"
+       ],
+       [
+        "",
+        "4. 青年中心的环境"
+       ],
+       [
+        "",
+        "基础：永恒的价值"
+       ],
+       [
+        "",
+        "万民四末的教育学"
+       ],
+       [
+        "",
+        "5. 鲍思高神父制度中的游戏"
+       ],
+       [
+        "",
+        "6. 在青年中心工作的人的品质"
+       ],
+       [
+        "",
+        "青年中心的精神"
+       ],
+       [
+        "",
+        "1. 地方和时间"
+       ],
+       [
+        "",
+        "2. 青年中心精神的应用"
+       ],
+       [
+        "",
+        "为实行青年中心使徒工作的人推荐的书目"
+       ]
       ]
      },
      "excerpt": {
@@ -27219,7 +27424,8 @@
       "de": "Unsere Konstitutionen sagen, dass „das Oratorium sehr aktuell bleibt“; aus dem unmittelbar Vorhergehenden versteht man, dass es sich um das Oratorium „nach dem Geist des hl. Philipp Neri und des hl. Johannes Bosco“ handelt. Es war die erste Erziehungseinrichtung des Letzteren und die von größter apostolischer Bedeutung.",
       "uk": "Наші Конституції стверджують, що «Ораторій і далі дуже актуальний»; з того, що сказано безпосередньо перед тим, зрозуміло, що йдеться про Ораторій «за духом святого Філіпа Нері і святого Івана Боско». Це була перша виховна установа останнього і найважливіша з апостольського погляду.",
       "ar": "تؤكّد دساتيرنا أنّ «الأوراتوريو ما زال راهنًا جدًّا»؛ ويُفهَم ممّا قيل قبل ذلك مباشرة أنّ المقصود هو الأوراتوريو «بحسب روح القدّيس فيليبّس نيري والقدّيس يوحنّا بوسكو». كان أوّل مؤسّسة تربويّة لهذا الأخير وأعظمها أهمّيّة رسوليّة؛ ويمكن مقابلة هذه النصوص مع: القدّيس يوحنّا بوسكو، Memorias del Oratorio de S. Francisco de Sales. ووثيقة مهمّة عن أوراتوريو الأعياد في التقليد السالزيانيّ هي مجلّد DON PEDRO RICALDONE, Oratorio Festivo, Catechismo, formazione religiosa, Torino 1940. وله أهمّيّة معتبَرة أيضًا Manuale Direttivo degli Oratori Festivi e delle Scuole di Religione. Appunti, S. Benigno 1903، وهو خلاصة مؤتمر هذه المؤسّسات المنعقد في تورينو يومَي 21 و22 أيّار/مايو 1902، وGli Oratori festivi e le Scuole di Religione. Relazione, proposte e studi, Torino 1911، خلاصة المؤتمر الخامس المنعقد في تورينو يومَي 17-18 أيّار/مايو 1911..",
-      "pt": "Afirmam as nossas Constituições que “continua a ser muito atual o Oratório”; entende-se, pelo que foi dito imediatamente antes, que se trata do Oratório “segundo o espírito de São Filipe Néri e de São João Bosco”. Foi a primeira instituição educativa deste último e a de maior importância apostólica."
+      "pt": "Afirmam as nossas Constituições que “continua a ser muito atual o Oratório”; entende-se, pelo que foi dito imediatamente antes, que se trata do Oratório “segundo o espírito de São Filipe Néri e de São João Bosco”. Foi a primeira instituição educativa deste último e a de maior importância apostólica.",
+      "zh": "我们的《会宪》肯定，“青年中心（Oratorio）仍然是非常现实的”⁠；从紧接在前所说的可知，这是指“按照圣斐理伯·内利和圣若望·鲍思高精神”⁠的青年中心。它是后者的第一个教育机构，也是具有最大使徒重要性的机构⁠。"
      },
      "year": {
       "first": 2016,
