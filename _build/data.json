@@ -2386,7 +2386,8 @@
       "de": "die-problematik-von-can-207",
       "uk": "problematyka-kan-207",
       "ar": "ishkaliyyat-al-qanun-207",
-      "pt": "a-problematica-do-can-207"
+      "pt": "a-problematica-do-can-207",
+      "zh": "lading-fadian-di-207-tiao"
      },
      "title": {
       "it": "La problematica del can. 207 del Codice latino",
@@ -2396,7 +2397,8 @@
       "de": "Die Problematik von can. 207 des lateinischen Codex",
       "uk": "Проблематика кан. 207 латинського Кодексу",
       "ar": "إشكاليّة القانون 207 من المجموعة اللاتينيّة",
-      "pt": "A problemática do cân. 207 do Código latino"
+      "pt": "A problemática do cân. 207 do Código latino",
+      "zh": "拉丁法典第207条的问题"
      },
      "subtitle": {
       "it": "sugli stati di vita nella Chiesa a 25 anni da <i>Vita consecrata</i>",
@@ -2406,7 +2408,8 @@
       "de": "über die Lebensstände in der Kirche, 25 Jahre nach <i>Vita consecrata</i>",
       "uk": "про стани життя в Церкві, через 25 років після <i>Vita consecrata</i>",
       "ar": "في حالات الحياة في الكنيسة، بعد 25 سنة من <bdi><i>Vita consecrata</i></bdi>",
-      "pt": "sobre os estados de vida na Igreja 25 anos depois de <i>Vita consecrata</i>"
+      "pt": "sobre os estados de vida na Igreja 25 anos depois de <i>Vita consecrata</i>",
+      "zh": "论教会内的生活身份，《献身生活》劝谕颁布二十五年后"
      },
      "pdf": {
       "it": "opuscula/pdf/La-problematica-del-can-207-IT.pdf",
@@ -2416,7 +2419,8 @@
       "de": "opuscula/pdf/Die-Problematik-von-can-207-DE.pdf",
       "uk": "opuscula/pdf/Problematyka-kan-207-UK.pdf",
       "ar": "opuscula/pdf/Ishkaliyyat-al-qanun-207-AR.pdf",
-      "pt": "opuscula/pdf/A-problematica-do-can-207-PT.pdf"
+      "pt": "opuscula/pdf/A-problematica-do-can-207-PT.pdf",
+      "zh": "opuscula/pdf/Lading-fadian-di-207-tiao-ZH.pdf"
      },
      "pages": {
       "it": 33,
@@ -2426,7 +2430,8 @@
       "de": 37,
       "uk": 35,
       "ar": "27",
-      "pt": 34
+      "pt": 34,
+      "zh": 30
      },
      "cover": {
       "it": "opuscula/img/vi-it.jpg",
@@ -2436,7 +2441,8 @@
       "de": "opuscula/img/vi-de.jpg",
       "uk": "opuscula/img/vi-uk.jpg",
       "ar": "opuscula/img/vi-ar.jpg",
-      "pt": "opuscula/img/vi-pt.jpg"
+      "pt": "opuscula/img/vi-pt.jpg",
+      "zh": "opuscula/img/vi-zh.jpg"
      },
      "toc": {
       "it": [
@@ -2646,6 +2652,32 @@
         "",
         "6. Considerações conclusivas"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 本文的目的"
+       ],
+       [
+        "",
+        "2. 我们以“献身生活的教会性”所理解的是什么？"
+       ],
+       [
+        "",
+        "3. 1983年《天主教法典》第207条原始资料的简短历史分析"
+       ],
+       [
+        "",
+        "4. 1983年《天主教法典》第207条的问题"
+       ],
+       [
+        "",
+        "5. 法典的三分：教会内的生活身份"
+       ],
+       [
+        "",
+        "6. 结束的考虑"
+       ]
       ]
      },
      "excerpt": {
@@ -2656,7 +2688,8 @@
       "de": "Dieser kurze Beitrag will einige Schwierigkeiten aufzeigen, die sich im CIC 1983 hinsichtlich der Identität der Lebensstände in der Kirche finden, besonders im Hinblick auf den Stand des geweihten Lebens. Es scheint nämlich, dass can. 207 des geltenden Codex eine „gewisse Mehrdeutigkeit“ in der kanonischen (und theologischen) Einteilung der Lebensstände durchscheinen lässt. Tatsächlich war die Kommission zur Revision des Pianisch-Benediktinischen Codex – deren mühevolle Arbeit den neuen Codex von 1983 hervorbrachte – (nach dem Ausdruck der Konsultoren selbst) auf „non parvam difficultatem“ gestoßen, als sie die konziliare Lehre über die Lebensstände in Normen fassen musste, besonders was die Natur und die Kirchlichkeit des „Ordensstandes“ betraf.",
       "uk": "Ця коротка стаття має на меті вказати на деякі труднощі, які можна виявити в CIC 1983 щодо ідентичності станів життя в Церкві, зокрема стану богопосвяченого життя. Здається, справді, що кан. 207 чинного Кодексу виявляє «певну двозначність» в канонічному (і богословському) поділі станів життя. Адже Комісія з перегляду Піо-Бенедиктинського Кодексу, чия важка праця дала новий Кодекс 1983 року, зустріла (за висловом самих консульторів) «<i>non parvam difficultatem</i>», коли мусила перекласти на норми соборову науку про стани життя, особливо щодо природи й еклезіальності «чернечого стану».",
       "ar": "تهدف هذه المقالة القصيرة إلى إبراز بعض الصعوبات التي يمكن ملاحظتها في مجموعة الحقّ القانونيّ لسنة 1983 في ما يخصّ هويّة حالات الحياة في الكنيسة، ولا سيّما حالة الحياة المكرّسة. إذ يبدو أنّ القانون 207 من المجموعة الحاليّة يكشف عن «شيء من الالتباس» في التقسيم القانونيّ (واللاهوتيّ) لحالات الحياة. والواقع أنّ لجنة مراجعة المجموعة البيّو-بندكتيّة، التي أنتج عملُها الشاقّ المجموعةَ الجديدة لسنة 1983، كانت قد واجهت (بحسب تعبير المستشارين أنفسهم) «<bdi><i>non parvam difficultatem</i></bdi>» («صعوبةً غير يسيرة») حين كان عليها أن تترجم إلى قواعد التعليمَ المجمعيّ في حالات الحياة، ولا سيّما في ما يتعلّق بطبيعة “الحالة الرهبانيّة” وكنسيّتها.",
-      "pt": "Este breve artigo propõe-se assinalar algumas dificuldades que se encontram no CIC 1983 quanto à identidade dos estados de vida na Igreja, com particular referência ao estado de vida consagrada. Parece, com efeito, que o cân. 207 do Código vigente deixa transparecer uma “certa ambiguidade” na divisão canônica (e teológica) dos estados de vida. De fato, a Comissão de Revisão do Código pio-beneditino — cujo árduo trabalho produziu o novo Código de 1983 — tinha encontrado (segundo a expressão dos próprios Consultores) “<i>non parvam difficultatem</i>” no momento em que teve de traduzir em normas a doutrina conciliar sobre os estados de vida, especialmente no que se referia à natureza e à eclesialidade do “estado religioso”."
+      "pt": "Este breve artigo propõe-se assinalar algumas dificuldades que se encontram no CIC 1983 quanto à identidade dos estados de vida na Igreja, com particular referência ao estado de vida consagrada. Parece, com efeito, que o cân. 207 do Código vigente deixa transparecer uma “certa ambiguidade” na divisão canônica (e teológica) dos estados de vida. De fato, a Comissão de Revisão do Código pio-beneditino — cujo árduo trabalho produziu o novo Código de 1983 — tinha encontrado (segundo a expressão dos próprios Consultores) “<i>non parvam difficultatem</i>” no momento em que teve de traduzir em normas a doutrina conciliar sobre os estados de vida, especialmente no que se referia à natureza e à eclesialidade do “estado religioso”.",
+      "zh": "这篇短文，旨在指出在1983年《天主教法典》中，关于教会内生活身份之身份特征所能遇到的某些困难，特别涉及献身生活身份。事实上，现行《法典》第207条，在生活身份的法典（和神学）划分中，似乎透露出“某种含糊”。的确，庇护-本笃法典的修订委员会——其艰巨的工作产生了1983年的新法典——在应把大公会议关于生活身份的道理译成规范的时刻，特别在涉及“修会身份”的性质和教会性方面，曾遇到（按照顾问们自己的说法）“<i>non parvam difficultatem</i>”。"
      },
      "about": {
       "es": [
@@ -2698,6 +2731,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "motto": {
@@ -2716,7 +2754,8 @@
       "de": "Erstveröffentlichung: <i>Commentarium pro Religiosis</i> 102 (2021), S. 75-96 (EDIURCLA).",
       "uk": "Уперше опубліковано: <i>Commentarium pro Religiosis</i> 102 (2021), с. 75-96 (EDIURCLA).",
       "ar": "نُشر أوّلًا: <bdi><i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA)</bdi>.",
-      "pt": "Publicado anteriormente em <i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA)."
+      "pt": "Publicado anteriormente em <i>Commentarium pro Religiosis</i> 102 (2021), pp. 75-96 (EDIURCLA).",
+      "zh": "首次发表于<i>Commentarium pro Religiosis</i> 102 (2021)，第75-96页（EDIURCLA）。"
      },
      "leaves": {
       "it": {
@@ -2750,6 +2789,10 @@
       "pt": {
        "dir": "opuscula/hojas/la-problematique-du-can-207/pt",
        "n": 32
+      },
+      "zh": {
+       "dir": "opuscula/hojas/la-problematique-du-can-207/zh",
+       "n": 28
       }
      }
     },
