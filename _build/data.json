@@ -18444,7 +18444,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -18456,7 +18457,8 @@
       "de": "direktorium-verkuendigung-wort",
       "uk": "dyrektorii-proholoshennia-slova",
       "ar": "dalil-ilan-kalimat-allah",
-      "pt": "diretorio-anuncio-palavra"
+      "pt": "diretorio-anuncio-palavra",
+      "zh": "xuanjiang-shengyan-zhinan"
      },
      "title": {
       "es": "Directorio de Anuncio de la Palabra de Dios",
@@ -18466,7 +18468,8 @@
       "de": "Direktorium der Verkündigung des Wortes Gottes",
       "uk": "Директорій проголошення Божого Слова",
       "ar": "دليل إعلان كلمة الله",
-      "pt": "Diretório de Anúncio da Palavra de Deus"
+      "pt": "Diretório de Anúncio da Palavra de Deus",
+      "zh": "宣讲圣言指南"
      },
      "subtitle": {
       "es": "",
@@ -18476,7 +18479,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Anuncio-de-la-Palabra-de-Dios-ES.pdf",
@@ -18486,7 +18490,8 @@
       "de": "documenta/pdf/Direktorium-der-Verkuendigung-des-Wortes-Gottes-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-proholoshennia-Slova-Bozhoho-UK.pdf",
       "ar": "documenta/pdf/Dalil-ilan-kalimat-Allah-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Anuncio-da-Palavra-de-Deus-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Anuncio-da-Palavra-de-Deus-PT.pdf",
+      "zh": "documenta/pdf/Xuanjiang-shengyan-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 48,
@@ -18496,7 +18501,8 @@
       "de": 51,
       "uk": 47,
       "ar": 38,
-      "pt": 47
+      "pt": 47,
+      "zh": 45
      },
      "cover": {
       "es": "documenta/img/directorio-anuncio-palabra-es.jpg",
@@ -18506,7 +18512,8 @@
       "de": "documenta/img/directorio-anuncio-palabra-de.jpg",
       "uk": "documenta/img/directorio-anuncio-palabra-uk.jpg",
       "ar": "documenta/img/directorio-anuncio-palabra-ar.jpg",
-      "pt": "documenta/img/directorio-anuncio-palabra-pt.jpg"
+      "pt": "documenta/img/directorio-anuncio-palabra-pt.jpg",
+      "zh": "documenta/img/directorio-anuncio-palabra-zh.jpg"
      },
      "toc": {
       "es": [
@@ -19108,6 +19115,84 @@
         "",
         "9. Tempos e meios"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 基督徒的讲道"
+       ],
+       [
+        "",
+        "2. 天主的圣言"
+       ],
+       [
+        "",
+        "圣经的真理"
+       ],
+       [
+        "",
+        "圣经的权威"
+       ],
+       [
+        "",
+        "圣经的益处"
+       ],
+       [
+        "",
+        "它光照理智"
+       ],
+       [
+        "",
+        "它燃烧心灵"
+       ],
+       [
+        "",
+        "它给灵魂活力"
+       ],
+       [
+        "",
+        "3. 宣讲的目的"
+       ],
+       [
+        "",
+        "4. 宣讲的价值"
+       ],
+       [
+        "",
+        "5. 宣讲的内容"
+       ],
+       [
+        "",
+        "6. 宣讲者"
+       ],
+       [
+        "",
+        "圣大额我略"
+       ],
+       [
+        "",
+        "圣类思·玛利亚·葛里尼翁·蒙福"
+       ],
+       [
+        "",
+        "圣安多尼·玛利亚·嘉勒"
+       ],
+       [
+        "",
+        "圣庇护十世"
+       ],
+       [
+        "",
+        "7. 宣讲的特征"
+       ],
+       [
+        "",
+        "8. 宣讲的障碍"
+       ],
+       [
+        "",
+        "9. 时机和方法"
+       ]
       ]
      },
      "excerpt": {
@@ -19118,7 +19203,8 @@
       "de": "Benedikt XV. legt in der Enzyklika Humani Generis Redemptionem vier grundlegende Gedanken dar, auf denen der echte Begriff der heiligen Predigt beruht:",
       "uk": "Бенедикт XV в енцикліці Humani Generis Redemptionem викладає чотири основні думки, на яких спирається справжнє поняття священної проповіді:",
       "ar": "بندكتس الخامس عشر في الرسالة العامّة Humani Generis Redemptionem، 15/06/1917. يعرض أربع أفكار أساسيّة، يقوم عليها المفهوم الأصيل للوعظ المقدّس:",
-      "pt": "Bento XV, na encíclica Humani Generis Redemptionem, expõe quatro ideias fundamentais, sobre as quais repousa o conceito genuíno da pregação sagrada:"
+      "pt": "Bento XV, na encíclica Humani Generis Redemptionem, expõe quatro ideias fundamentais, sobre as quais repousa o conceito genuíno da pregação sagrada:",
+      "zh": "本笃十五世在《Humani Generis Redemptionem》通谕⁠中陈述四个基本的思想，神圣讲道的真正概念以它们为⁠依⁠据："
      },
      "year": {
       "first": 2015,
@@ -25378,7 +25464,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -25390,7 +25477,8 @@
       "de": "direktorium-pfarreien",
       "uk": "dyrektorii-parafii",
       "ar": "dalil-al-raaya",
-      "pt": "diretorio-paroquias"
+      "pt": "diretorio-paroquias",
+      "zh": "tangqu-zhinan"
      },
      "title": {
       "es": "Directorio de Parroquias",
@@ -25400,7 +25488,8 @@
       "de": "Direktorium der Pfarreien",
       "uk": "Директорій парафій",
       "ar": "دليل الرعايا",
-      "pt": "Diretório de Paróquias"
+      "pt": "Diretório de Paróquias",
+      "zh": "堂区指南"
      },
      "subtitle": {
       "es": "",
@@ -25410,7 +25499,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Parroquias-ES.pdf",
@@ -25420,7 +25510,8 @@
       "de": "documenta/pdf/Direktorium-der-Pfarreien-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-parafii-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-raaya-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Paroquias-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Paroquias-PT.pdf",
+      "zh": "documenta/pdf/Tangqu-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 55,
@@ -25430,7 +25521,8 @@
       "de": 58,
       "uk": 54,
       "ar": 42,
-      "pt": 53
+      "pt": 53,
+      "zh": 48
      },
      "cover": {
       "es": "documenta/img/directorio-parroquias-es.jpg",
@@ -25440,7 +25532,8 @@
       "de": "documenta/img/directorio-parroquias-de.jpg",
       "uk": "documenta/img/directorio-parroquias-uk.jpg",
       "ar": "documenta/img/directorio-parroquias-ar.jpg",
-      "pt": "documenta/img/directorio-parroquias-pt.jpg"
+      "pt": "documenta/img/directorio-parroquias-pt.jpg",
+      "zh": "documenta/img/directorio-parroquias-zh.jpg"
      },
      "toc": {
       "es": [
@@ -26462,6 +26555,132 @@
         "",
         "Anexo 2. possível guia a ter em conta sobre o trabalho das SSVM numa paróquia"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "导言"
+       ],
+       [
+        "",
+        "1. 在堂区中的修会生活"
+       ],
+       [
+        "",
+        "A. 治理"
+       ],
+       [
+        "",
+        "B. 属下"
+       ],
+       [
+        "",
+        "建设团体"
+       ],
+       [
+        "",
+        "2. 牧灵生活"
+       ],
+       [
+        "",
+        "一切堂区工作都应当为修会精神所渗透"
+       ],
+       [
+        "",
+        "它应当出自与天主的结合，并引导到与天主的结合"
+       ],
+       [
+        "",
+        "它应当在与教会的结合中进行"
+       ],
+       [
+        "",
+        "牧灵的实践"
+       ],
+       [
+        "",
+        "3. 托付给我们的人灵"
+       ],
+       [
+        "",
+        "儿童"
+       ],
+       [
+        "",
+        "青年"
+       ],
+       [
+        "",
+        "成人"
+       ],
+       [
+        "",
+        "老人"
+       ],
+       [
+        "",
+        "献身生活的圣召"
+       ],
+       [
+        "",
+        "夫妇"
+       ],
+       [
+        "",
+        "富人和穷人"
+       ],
+       [
+        "",
+        "有学识的人和无知的人"
+       ],
+       [
+        "",
+        "专业人员"
+       ],
+       [
+        "",
+        "一般的工人"
+       ],
+       [
+        "",
+        "囚犯"
+       ],
+       [
+        "",
+        "病人"
+       ],
+       [
+        "",
+        "罪人"
+       ],
+       [
+        "",
+        "无罪的人"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "",
+        "附件一　修会堂区"
+       ],
+       [
+        "",
+        "主教与上司在组织会士使徒工作上的互相了解"
+       ],
+       [
+        "",
+        "在主教领导下使徒行动中的合作（《天主教法典》，第680条）"
+       ],
+       [
+        "",
+        "事业的托付和职务的授予（《天主教法典》，第681条和第682条）"
+       ],
+       [
+        "",
+        "附件二　关于上主及玛塔拉圣母婢女会在堂区中的工作所应顾及的可能指引"
+       ]
       ]
      },
      "excerpt": {
@@ -26472,7 +26691,8 @@
       "de": "In Nummer 173 der Konstitutionen heißt es: „Auf Bitten der Bischöfe kann die Hilfe in Pfarreien angenommen werden, vorzugsweise in Missionsgebieten oder in bedürftigeren Gebieten.“",
       "uk": "У числі 173 Конституцій читаємо: «Відповідаючи на прохання Єпископів, можна приймати допомогу в парафіях, переважно в місіонерських або найбільш нужденних районах».",
       "ar": "في العدد 173 من الدساتير يُقرأ: «تلبيةً لطلبات الأساقفة، يمكن قبول المعاونة في الرعايا، بالأفضليّة في المناطق الإرساليّة أو الأشدّ حاجة».",
-      "pt": "No número 173 das Constituições lê-se: “Atendendo aos pedidos dos Bispos, poder-se-á aceitar a ajuda em paróquias, preferentemente em zonas missionárias ou mais necessitadas”."
+      "pt": "No número 173 das Constituições lê-se: “Atendendo aos pedidos dos Bispos, poder-se-á aceitar a ajuda em paróquias, preferentemente em zonas missionárias ou mais necessitadas”.",
+      "zh": "在堂区中的协作，在本修会的使徒工作中有极大的重要性。堂区如同个别教会的细胞⁠，它“把在其中的一切人性的差异聚合为一，并把它们插入教会的合一中”⁠。在堂区的使徒工作中，如同在其他一切使徒活动中一样，应当顾及固有的神恩，以丰富普世教会⁠。特别地，我们将在堂区中找到执行我们某些特有使徒工作的特别范围，如“个别的人的圣化……藉着神操的帮助……并且，引导人接受神修辅导”⁠，“一切层次的教育……、平信徒领导人的培育……、社会传播媒体”⁠，“……民间福传……并以其一切形式”⁠，“对穷人、病人和一切类型有需要之人的照顾”⁠等。堂区也是第三会各善会插入并从事使徒工作的优越⁠地⁠方。"
      },
      "year": {
       "first": 2016,
@@ -30475,7 +30695,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -30487,7 +30708,8 @@
       "de": "direktorium-berufungen",
       "uk": "dyrektorii-poklykan",
       "ar": "dalil-al-daawat",
-      "pt": "diretorio-vocacoes"
+      "pt": "diretorio-vocacoes",
+      "zh": "shengzhao-zhinan"
      },
      "title": {
       "es": "Directorio de Vocaciones",
@@ -30497,7 +30719,8 @@
       "de": "Direktorium der Berufungen",
       "uk": "Директорій покликань",
       "ar": "دليل الدعوات",
-      "pt": "Diretório de Vocações"
+      "pt": "Diretório de Vocações",
+      "zh": "圣召指南"
      },
      "subtitle": {
       "es": "",
@@ -30507,7 +30730,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vocaciones-ES.pdf",
@@ -30517,7 +30741,8 @@
       "de": "documenta/pdf/Direktorium-der-Berufungen-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-poklykan-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-daawat-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Vocacoes-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Vocacoes-PT.pdf",
+      "zh": "documenta/pdf/Shengzhao-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 49,
@@ -30527,7 +30752,8 @@
       "de": 52,
       "uk": 49,
       "ar": 38,
-      "pt": 48
+      "pt": 48,
+      "zh": 46
      },
      "cover": {
       "es": "documenta/img/directorio-vocaciones-es.jpg",
@@ -30537,7 +30763,8 @@
       "de": "documenta/img/directorio-vocaciones-de.jpg",
       "uk": "documenta/img/directorio-vocaciones-uk.jpg",
       "ar": "documenta/img/directorio-vocaciones-ar.jpg",
-      "pt": "documenta/img/directorio-vocaciones-pt.jpg"
+      "pt": "documenta/img/directorio-vocaciones-pt.jpg",
+      "zh": "documenta/img/directorio-vocaciones-zh.jpg"
      },
      "toc": {
       "es": [
@@ -30875,6 +31102,48 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "导言"
+       ],
+       [
+        "",
+        "1. 召叫"
+       ],
+       [
+        "",
+        "2. 召叫的本身"
+       ],
+       [
+        "",
+        "3. 天主怎样召叫？"
+       ],
+       [
+        "",
+        "4. 狡猾的反对理由"
+       ],
+       [
+        "",
+        "影响理智的欺骗"
+       ],
+       [
+        "",
+        "更影响意志的欺骗"
+       ],
+       [
+        "",
+        "更影响感情的欺骗"
+       ],
+       [
+        "",
+        "5. 在圣召中的恒心"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -30885,7 +31154,8 @@
       "de": "Die Fülle an Berufungen ist etwas, das unsere Ordensfamilie in ihren ersten Lebensjahren gekennzeichnet hat. Wir müssen uns bewusst sein, dass sie ein ungeschuldetes Geschenk Gottes an unsere Institute ist, und wir müssen uns, soweit es uns gegeben ist, nach den Gründen des göttlichen Wohlgefallens fragen, um mit Treue zu antworten. Wir meinen, es sind:",
       "uk": "Рясність покликань — це те, що характеризувало нашу Чернечу родину в перші роки її життя. Маємо усвідомлювати, що це безкоштовний дар Бога нашим Інститутам, і, наскільки нам дано, маємо питати себе про причини Божого вподобання, щоб відповідати вірно. Вважаємо, що це:",
       "ar": "وفرة الدعوات أمر ميّز عائلتنا الرهبانيّة في سنوات حياتها الأولى. علينا أن نعي أنّها عطيّة مجّانيّة من الله لرهبنتَينا، وفي ما أُعطي لنا، علينا أن نتساءل عن أسباب الرضى الإلهيّ، لنجيب بأمانة. نرى أنّها:",
-      "pt": "A abundância de vocações é algo que caracterizou a nossa Família Religiosa nos primeiros anos de vida. Devemos ser conscientes de que é um dom gratuito de Deus para os nossos Institutos, e, no que nos é dado, temos de nos perguntar as razões do beneplácito divino, para responder com fidelidade. Pensamos que são:"
+      "pt": "A abundância de vocações é algo que caracterizou a nossa Família Religiosa nos primeiros anos de vida. Devemos ser conscientes de que é um dom gratuito de Deus para os nossos Institutos, e, no que nos é dado, temos de nos perguntar as razões do beneplácito divino, para responder com fidelidade. Pensamos que são:",
+      "zh": "圣召的丰富，是在我们修会大家庭最初的年月中成为其特征的事。我们应当意识到，它是天主赐给我们修会的白白的恩赐，并且在我们所能够的范围内，应当询问天主喜悦的理由，以便忠信地答复。我们认为它⁠们⁠是："
      },
      "year": {
       "first": 2016,
