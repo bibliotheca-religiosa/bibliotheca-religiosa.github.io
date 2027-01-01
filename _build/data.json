@@ -14757,14 +14757,14 @@
       "pt": "iure/pdf/Foro-interno-e-foro-externo-PT.pdf"
      },
      "pages": {
-      "es": "35",
-      "it": "35",
-      "fr": "36",
-      "en": "36",
-      "de": "37",
-      "uk": "36",
-      "ar": "31",
-      "pt": "35"
+      "es": "40",
+      "it": "39",
+      "fr": "41",
+      "en": "40",
+      "de": "43",
+      "uk": "40",
+      "ar": "36",
+      "pt": "40"
      },
      "cover": {
       "es": "iure/img/iii-es.jpg",
@@ -15138,40 +15138,7 @@
       "first": "2024",
       "this": "2026"
      },
-     "leaves": {
-      "uk": {
-       "dir": "iure/hojas/for-interne-et-for-externe/uk",
-       "n": 34
-      },
-      "ar": {
-       "dir": "iure/hojas/for-interne-et-for-externe/ar",
-       "n": 29
-      },
-      "pt": {
-       "dir": "iure/hojas/for-interne-et-for-externe/pt",
-       "n": 33
-      },
-      "es": {
-       "dir": "iure/hojas/for-interne-et-for-externe/es",
-       "n": 33
-      },
-      "it": {
-       "dir": "iure/hojas/for-interne-et-for-externe/it",
-       "n": 33
-      },
-      "fr": {
-       "dir": "iure/hojas/for-interne-et-for-externe/fr",
-       "n": 34
-      },
-      "en": {
-       "dir": "iure/hojas/for-interne-et-for-externe/en",
-       "n": 34
-      },
-      "de": {
-       "dir": "iure/hojas/for-interne-et-for-externe/de",
-       "n": 35
-      }
-     }
+     "pdfview": true
     },
     {
      "num": "IV",
