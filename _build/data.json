@@ -41293,6 +41293,90 @@
      }
     },
     {
+     "num": "XLIX",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "reminiscencias",
+     "slug": {
+      "es": "reminiscencias"
+     },
+     "title": {
+      "es": "Reminiscencias"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Reminiscencias-I-ES.pdf"
+     },
+     "pages": {
+      "es": 149
+     },
+     "cover": {
+      "es": "documenta/img/reminiscencias-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Nota a esta edición"
+       ],
+       [
+        "",
+        "Primera parte"
+       ],
+       [
+        "",
+        "Segunda parte"
+       ],
+       [
+        "",
+        "Tercera parte"
+       ],
+       [
+        "",
+        "Cuarta parte"
+       ],
+       [
+        "",
+        "Apéndice: Crisis de las Servidoras"
+       ],
+       [
+        "",
+        "Sección primera: Crisis 1990"
+       ],
+       [
+        "",
+        "Sección segunda: Crisis 1991"
+       ],
+       [
+        "",
+        "Sección tercera: Crisis 1992"
+       ],
+       [
+        "",
+        "Conclusión"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Este volumen reproduce entero el texto que el P. Carlos Miguel Buela firmó en la Villa de Luján el 29 de junio de 1994, para ser leído en el II Capítulo General Ordinario. Se imprimió ese mismo año «ad usum privatum». En el n. 1 el autor deja al Capítulo General la decisión de publicarlo o de tenerlo en reserva."
+     },
+     "year": {
+      "first": "Villa de Luján, 1994 (ad usum privatum)",
+      "this": 2027
+     }
+    },
+    {
      "num": "XLIII",
      "author": {
       "es": "P. Carlos Miguel Buela, IVE",
