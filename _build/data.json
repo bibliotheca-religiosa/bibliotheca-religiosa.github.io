@@ -22119,7 +22119,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "constituciones",
@@ -22131,7 +22132,8 @@
       "de": "konstitutionen-ssvm",
       "uk": "konstytutsii-ssvm",
       "ar": "dasatir-ssvm",
-      "pt": "constituicoes-ssvm"
+      "pt": "constituicoes-ssvm",
+      "zh": "huixian-ssvm"
      },
      "title": {
       "es": "Constituciones y Directorio de Espiritualidad",
@@ -22141,7 +22143,8 @@
       "de": "Konstitutionen und Direktorium der Spiritualität",
       "uk": "Конституції та Директорій духовності",
       "ar": "الدساتير ودليل الروحانيّة",
-      "pt": "Constituições e Diretório de Espiritualidade"
+      "pt": "Constituições e Diretório de Espiritualidade",
+      "zh": "会宪与灵修指南"
      },
      "subtitle": {
       "es": "del Instituto de las Servidoras del Señor y de la Virgen de Matará",
@@ -22151,7 +22154,8 @@
       "de": "des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інституту Служебниць Господа і Діви Марії з Матару",
       "ar": "لرهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "do Instituto das Servidoras do Senhor e da Virgem de Matará"
+      "pt": "do Instituto das Servidoras do Senhor e da Virgem de Matará",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Constituciones-SSVM-ES.pdf",
@@ -22161,7 +22165,8 @@
       "de": "documenta/pdf/Konstitutionen-SSVM-DE.pdf",
       "uk": "documenta/pdf/Konstytutsii-SSVM-UK.pdf",
       "ar": "documenta/pdf/Dasatir-SSVM-AR.pdf",
-      "pt": "documenta/pdf/Constituicoes-SSVM-PT.pdf"
+      "pt": "documenta/pdf/Constituicoes-SSVM-PT.pdf",
+      "zh": "documenta/pdf/Huixian-SSVM-ZH.pdf"
      },
      "pages": {
       "es": 275,
@@ -22171,7 +22176,8 @@
       "de": 276,
       "uk": 251,
       "ar": 191,
-      "pt": 248
+      "pt": 248,
+      "zh": 235
      },
      "cover": {
       "es": "documenta/img/constituciones-es.jpg",
@@ -22181,7 +22187,8 @@
       "de": "documenta/img/constituciones-de.jpg",
       "uk": "documenta/img/constituciones-uk.jpg",
       "ar": "documenta/img/constituciones-ar.jpg",
-      "pt": "documenta/img/constituciones-pt.jpg"
+      "pt": "documenta/img/constituciones-pt.jpg",
+      "zh": "documenta/img/constituciones-zh.jpg"
      },
      "toc": {
       "es": [
@@ -22587,6 +22594,56 @@
         "",
         "Diretório de espiritualidade"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "第一部分 — 导言"
+       ],
+       [
+        "",
+        "第二部分 — 本会的本性和目的"
+       ],
+       [
+        "",
+        "第三部分 — 灵修"
+       ],
+       [
+        "",
+        "第四部分 — 献身生活"
+       ],
+       [
+        "",
+        "第五部分 — 团体生活"
+       ],
+       [
+        "",
+        "第六部分 — 使徒工作"
+       ],
+       [
+        "",
+        "第七部分 — 成员的培育"
+       ],
+       [
+        "",
+        "第八部分 — 本会的治理"
+       ],
+       [
+        "",
+        "第九部分 — 财产的管理"
+       ],
+       [
+        "",
+        "第十部分 — 与本会的分离"
+       ],
+       [
+        "",
+        "第十一部分 — 遵守《会宪》的义务"
+       ],
+       [
+        "",
+        "灵修指南"
+       ]
       ]
      },
      "excerpt": {
@@ -22597,7 +22654,8 @@
       "de": "Wir bekennen, dass Gott der Herr und Vater aller Dinge ist, ihr Ursprung und ihr Ziel; dass sein Sohn Jesus Christus, unser Herr, Mensch geworden, gestorben und auferstanden ist, um alle Menschen zu retten; dass der Heilige Geist Herr ist und lebendig macht; und zur Ehre der Heiligsten Dreifaltigkeit, zur größeren Offenbarung des Inkarnierten Wortes und zur Ehre der von Christus gegründeten Kirche, die „verwirklicht ist in der katholischen Kirche, die vom Nachfolger Petri und von den Bischöfen in Gemeinschaft mit ihm geleitet wird“, wollen wir das „Zeugnis dafür geben, dass die Welt nicht ohne den Geist der Seligpreisungen verwandelt und Gott dargebracht werden kann“. Wir bitten die allerseligste Jungfrau Maria, uns die Gnade zu erlangen, in diesem Vorsatz bis zum Tod auszuharren.",
       "uk": "Визнаємо, що Бог є Господом і Отцем усіх речей, їхнім початком і їхньою метою; що Його Син Ісус Христос, наш Господь, став людиною, помер і воскрес, щоб спасти всіх людей; що Святий Дух є Господом і Животворцем; і на славу Пресвятої Трійці, для більшого об’явлення Воплоченого Слова і на славу Церкви, заснованої Христом, яка «перебуває в Католицькій Церкві, якою керують наступник Петра і єпископи в сопричасті з ним», хочемо давати «свідчення, що світ не можна перемінити і принести в жертву Богові без духу блаженств». Просимо Пресвяту Діву Марію виблагати нам благодать витривати в цьому намірі аж до смерті.",
       "ar": "نعترف بأنّ الله هو ربّ جميع الأشياء وأبوها، مبدأها وغايتها؛ وبأنّ ابنه يسوع المسيح ربّنا صار إنسانًا ومات وقام ليخلّص جميع البشر؛ وبأنّ الروح القدس ربّ ومحيٍ؛ ولمجد الثالوث الأقدس، ولإظهار الكلمة المتجسّد إظهارًا أعظم، ولمجد الكنيسة التي أسّسها المسيح، وهي «تقوم في الكنيسة الكاثوليكيّة التي يسوسها خليفة بطرس والأساقفة الذين في الشركة معه».، نريد أن «نشهد بأنّ العالم لا يمكن أن يتحوّل ويُقدَّم لله من دون روح التطويبات».. ونسأل العذراء مريم الكلّيّة القداسة أن تنال لنا نعمة الثبات في هذا العزم حتّى الموت.",
-      "pt": "Confessamos que Deus é o Senhor e Pai de todas as coisas, princípio e fim de todas elas, que o seu Filho Jesus Cristo Nosso Senhor se encarnou, morreu e ressuscitou para salvar todos os homens, que o Espírito Santo é Senhor e fonte de vida e que, para glória da Santíssima Trindade, maior manifestação do Verbo Encarnado e honra da Igreja fundada por Cristo, que “subsiste na Igreja Católica governada pelo sucessor de Pedro e pelos Bispos em comunhão com ele”, queremos dar o “testemunho de que o mundo não pode ser transformado nem oferecido a Deus sem o espírito das bem-aventuranças”. Pedimos à Santíssima Virgem Maria que nos alcance a graça de perseverar neste propósito até a morte."
+      "pt": "Confessamos que Deus é o Senhor e Pai de todas as coisas, princípio e fim de todas elas, que o seu Filho Jesus Cristo Nosso Senhor se encarnou, morreu e ressuscitou para salvar todos os homens, que o Espírito Santo é Senhor e fonte de vida e que, para glória da Santíssima Trindade, maior manifestação do Verbo Encarnado e honra da Igreja fundada por Cristo, que “subsiste na Igreja Católica governada pelo sucessor de Pedro e pelos Bispos em comunhão com ele”, queremos dar o “testemunho de que o mundo não pode ser transformado nem oferecido a Deus sem o espírito das bem-aventuranças”. Pedimos à Santíssima Virgem Maria que nos alcance a graça de perseverar neste propósito até a morte.",
+      "zh": "［意向］ 我们宣认，天主是万有的主和父，是它们一切的本原和目的；祂的圣子，我们的主耶稣基督，降生、死亡并复活，为拯救一切人；圣神是主及赋予生命者；并且，为了至圣圣三的光荣、降生圣言更大的显示，和基督所建立之教会的尊荣，这教会“存在于由伯多禄的继承人，和与他共融的主教们所治理的天主教会内”⁠，我们愿意“给予见证，就是没有真福的精神，世界不能被改变，也不能奉献给天主”⁠。我们请求至圣童贞玛利亚，为我们获得在这志向中恒心至死的⁠恩⁠宠。"
      },
      "year": {
       "first": 2004,
