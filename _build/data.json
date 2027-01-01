@@ -39108,42 +39108,48 @@
       "it": "servidoras-tomo-ii",
       "fr": "servidoras-tomo-ii",
       "en": "servidoras-tomo-ii",
-      "de": "servidoras-tomo-ii"
+      "de": "servidoras-tomo-ii",
+      "pt": "servidoras-tomo-ii"
      },
      "title": {
       "es": "Las Servidoras · Tomo II",
       "it": "Le Serve · Tomo II",
       "fr": "Les Servantes · Tome II",
       "en": "The Servants · Volume II",
-      "de": "Die Dienerinnen · Band II"
+      "de": "Die Dienerinnen · Band II",
+      "pt": "As Servidoras · Tomo II"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-II-ES.pdf",
       "it": "documenta/pdf/Le-Serve-II-IT.pdf",
       "fr": "documenta/pdf/Les-Servantes-II-FR.pdf",
       "en": "documenta/pdf/The-Servants-II-EN.pdf",
-      "de": "documenta/pdf/Die-Dienerinnen-II-DE.pdf"
+      "de": "documenta/pdf/Die-Dienerinnen-II-DE.pdf",
+      "pt": "documenta/pdf/As-Servidoras-II-PT.pdf"
      },
      "pages": {
       "es": 477,
       "it": 477,
       "fr": 495,
       "en": 489,
-      "de": 527
+      "de": 527,
+      "pt": 467
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-ii-es.jpg",
       "it": "documenta/img/servidoras-tomo-ii-it.jpg",
       "fr": "documenta/img/servidoras-tomo-ii-fr.jpg",
       "en": "documenta/img/servidoras-tomo-ii-en.jpg",
-      "de": "documenta/img/servidoras-tomo-ii-de.jpg"
+      "de": "documenta/img/servidoras-tomo-ii-de.jpg",
+      "pt": "documenta/img/servidoras-tomo-ii-pt.jpg"
      },
      "toc": {
       "es": [
@@ -39335,6 +39341,44 @@
         "",
         "Sachregister"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Primeira Parte — Santíssima Trindade"
+       ],
+       [
+        "",
+        "Segunda Parte — Jesus Cristo"
+       ],
+       [
+        "",
+        "Terceira Parte — Os santos"
+       ],
+       [
+        "",
+        "Quarta Parte — Esposas do Verbo"
+       ],
+       [
+        "",
+        "Quinta Parte — O cântico novo"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Abreviaturas bíblicas"
+       ],
+       [
+        "",
+        "Índice temático"
+       ]
       ]
      },
      "excerpt": {
@@ -39342,7 +39386,8 @@
       "it": "L’Autore di questo libro, secondo tomo di «Le Serve», R. P. Carlos Miguel Buela, è il Fondatore e attuale Superiore Generale dell’Istituto del Verbo Incarnato –248 sacerdoti e 300 seminaristi– e del suo Ramo femminile, le Serve del Signore e della Vergine di Matará –600 religiose–, oltre a essere autore di «Sacerdoti per sempre», «Moderni attacchi contro la famiglia», «Giovani verso il terzo Millennio», «Il Catechismo dei giovani», «Il Libro della Passione»; «R. P. Julio Meinvielle», «Fatima, e il Sole danzò!», «Maria di Luján, il Mistero della Donna che attende»; e collaboratore della rivista «Diálogo». Con questa traiettoria sacerdotale e intellettuale resta già sufficientemente presentato a quanti ancora non lo conoscono.",
       "fr": "L’auteur de ce livre, deuxième tome des « Servantes », le R. P. Carlos Miguel Buela, est le Fondateur et l’actuel Supérieur général de l’Institut du Verbe Incarné –248 prêtres et 300 séminaristes– et de sa branche féminine, les Servantes du Seigneur et de la Vierge de Matará –600 religieuses–, et il est en outre l’auteur de « Sacerdotes para siempre », « Modernos Ataques contra la Familia », « Jóvenes hacia el tercer Milenio », « El Catecismo de los Jóvenes », « El Libro de la Pasión », « R. P. Julio Meinvielle », « Fátima ¡Y el Sol bailó ! », « María de Luján, el Misterio de la Mujer que espera » ; et collaborateur de la revue « Diálogo ». Avec ce parcours sacerdotal et intellectuel, il est déjà suffisamment présenté à ceux qui ne le connaissent pas encore.",
       "en": "The Author of this book, the second volume of “The Servants,” Rev. Fr. Carlos Miguel Buela, is the Founder and current Superior General of the Institute of the Incarnate Word –248 priests and 300 seminarians– and of its feminine Branch, the Servants of the Lord and of the Virgin of Matará –600 religious–, besides being the author of “Sacerdotes para siempre,” “Modernos Ataques contra la Familia,” “Jóvenes hacia el tercer Milenio,” “El Catecismo de los Jóvenes,” “El Libro de la Pasión,” “R. P. Julio Meinvielle,” “Fátima ¡Y el Sol bailó!,” “María de Luján, el Misterio de la Mujer que espera,” and a contributor to the journal “Diálogo.” With this priestly and intellectual career he is sufficiently presented to those who do not yet know him.",
-      "de": "Der Autor dieses Buches, des zweiten Bandes von „Las Servidoras“, P. Carlos Miguel Buela, ist der Gründer und gegenwärtige Generalsuperior des Instituts des Fleischgewordenen Wortes – 248 Priester und 300 Seminaristen – und seines weiblichen Zweiges, der Dienerinnen des Herrn und der Jungfrau von Matará – 600 Ordensfrauen –, außerdem Autor von „Sacerdotes para siempre“, „Modernos Ataques contra la Familia“, „Jóvenes hacia el tercer Milenio“, „El Catecismo de los Jóvenes“, „El Libro de la Pasión“, „R. P. Julio Meinvielle“, „Fátima ¡Y el Sol bailó!“, „María de Luján, el Misterio de la Mujer que espera“ und Mitarbeiter der Zeitschrift „Diálogo“. Mit diesem priesterlichen und geistigen Werdegang ist er für die, die ihn noch nicht kennen, schon hinreichend vorgestellt."
+      "de": "Der Autor dieses Buches, des zweiten Bandes von „Las Servidoras“, P. Carlos Miguel Buela, ist der Gründer und gegenwärtige Generalsuperior des Instituts des Fleischgewordenen Wortes – 248 Priester und 300 Seminaristen – und seines weiblichen Zweiges, der Dienerinnen des Herrn und der Jungfrau von Matará – 600 Ordensfrauen –, außerdem Autor von „Sacerdotes para siempre“, „Modernos Ataques contra la Familia“, „Jóvenes hacia el tercer Milenio“, „El Catecismo de los Jóvenes“, „El Libro de la Pasión“, „R. P. Julio Meinvielle“, „Fátima ¡Y el Sol bailó!“, „María de Luján, el Misterio de la Mujer que espera“ und Mitarbeiter der Zeitschrift „Diálogo“. Mit diesem priesterlichen und geistigen Werdegang ist er für die, die ihn noch nicht kennen, schon hinreichend vorgestellt.",
+      "pt": "O Autor deste livro, segundo tomo de “As Servidoras”, R. P. Carlos Miguel Buela, é o Fundador e atual Superior Geral do Instituto do Verbo Encarnado – 248 sacerdotes e 300 seminaristas – e de seu Ramo feminino Servidoras do Senhor e da Virgem de Matará – 600 religiosas –, além de ser autor de “Sacerdotes para siempre”, “Modernos Ataques contra la Familia”, “Jóvenes hacia el tercer Milenio”, “El Catecismo de los Jóvenes”, “El Libro de la Pasión”; “R. P. Julio Meinvielle”, “Fátima ¡Y el Sol bailó!”, “María de Luján, el Misterio de la Mujer que espera”; e colaborador da revista “Diálogo”. Com esta trajetória sacerdotal e intelectual já fica suficientemente apresentado para os que ainda não o conhecem."
      },
      "year": {
       "first": "San Rafael, julio de 2004",
