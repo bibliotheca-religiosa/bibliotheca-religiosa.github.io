@@ -47671,7 +47671,8 @@
       "en": "ars-participandi-religiosos",
       "de": "ars-participandi-religiosos",
       "uk": "ars-participandi-religiosos",
-      "pt": "ars-participandi-religiosos"
+      "pt": "ars-participandi-religiosos",
+      "ar": "ars-participandi-religiosos"
      },
      "title": {
       "es": "Ars participandi para Religiosos",
@@ -47680,7 +47681,8 @@
       "en": "Ars participandi for Religious",
       "de": "Ars participandi für Ordensleute",
       "uk": "Ars participandi для ченців і черниць",
-      "pt": "Ars participandi para Religiosos"
+      "pt": "Ars participandi para Religiosos",
+      "ar": "Ars participandi للرهبان والراهبات"
      },
      "subtitle": {
       "es": "",
@@ -47689,7 +47691,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "pt": ""
+      "pt": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Ars-participandi-para-Religiosos-ES.pdf",
@@ -47698,7 +47701,8 @@
       "en": "documenta/pdf/Ars-participandi-EN.pdf",
       "de": "documenta/pdf/Ars-participandi-DE.pdf",
       "uk": "documenta/pdf/Ars-participandi-UK.pdf",
-      "pt": "documenta/pdf/Ars-participandi-PT.pdf"
+      "pt": "documenta/pdf/Ars-participandi-PT.pdf",
+      "ar": "documenta/pdf/Ars-participandi-AR.pdf"
      },
      "pages": {
       "es": 774,
@@ -47707,7 +47711,8 @@
       "en": 788,
       "de": 851,
       "uk": 757,
-      "pt": 760
+      "pt": 760,
+      "ar": 593
      },
      "cover": {
       "es": "documenta/img/ars-participandi-religiosos-es.jpg",
@@ -47716,7 +47721,8 @@
       "en": "documenta/img/ars-participandi-religiosos-en.jpg",
       "de": "documenta/img/ars-participandi-religiosos-de.jpg",
       "uk": "documenta/img/ars-participandi-religiosos-uk.jpg",
-      "pt": "documenta/img/ars-participandi-religiosos-pt.jpg"
+      "pt": "documenta/img/ars-participandi-religiosos-pt.jpg",
+      "ar": "documenta/img/ars-participandi-religiosos-ar.jpg"
      },
      "toc": {
       "es": [
@@ -47956,6 +47962,40 @@
         "",
         "Índice de matérias"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "بعض الرموز والمختصرات"
+       ],
+       [
+        "",
+        "تمهيد"
+       ],
+       [
+        "",
+        "القسم الأوّل — التحضير البعيد"
+       ],
+       [
+        "",
+        "الموضوعات الرئيسة — مدخل"
+       ],
+       [
+        "",
+        "القسم الثاني — التحضير القريب"
+       ],
+       [
+        "",
+        "مشاركة الرهبان والراهبات"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "",
+        "الفهرس الموضوعيّ"
+       ]
       ]
      },
      "excerpt": {
@@ -47965,7 +48005,8 @@
       "en": "SC Dogmatic Constitution on the Sacred Liturgy <i>Sacrosanctum Concilium</i>, 1963.",
       "de": "SC Dogmatische Konstitution über die heilige Liturgie <i>Sacrosanctum Concilium</i>, 1963.",
       "uk": "SC Догматична конституція про Святу Літургію <i>Sacrosanctum Concilium</i>, 1963.",
-      "pt": "SC Constituição Dogmática sobre a Sagrada Liturgia <i>Sacrosanctum Concilium</i>, 1963."
+      "pt": "SC Constituição Dogmática sobre a Sagrada Liturgia <i>Sacrosanctum Concilium</i>, 1963.",
+      "ar": "SC الدستور العقائديّ في الليتورجيا المقدّسة <i>Sacrosanctum Concilium</i>، 1963."
      },
      "year": {
       "first": "Roma, mayo de 2018",
