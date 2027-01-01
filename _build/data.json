@@ -44511,7 +44511,8 @@
       "en": "reminiscences",
       "de": "erinnerungen",
       "uk": "spohady",
-      "pt": "reminiscencias"
+      "pt": "reminiscencias",
+      "ar": "dhikrayat"
      },
      "title": {
       "es": "Reminiscencias",
@@ -44520,7 +44521,8 @@
       "en": "Reminiscences",
       "de": "Erinnerungen",
       "uk": "Спогади",
-      "pt": "Reminiscências"
+      "pt": "Reminiscências",
+      "ar": "ذكريات"
      },
      "subtitle": {
       "es": "",
@@ -44529,7 +44531,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "pt": ""
+      "pt": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reminiscencias-I-ES.pdf",
@@ -44538,7 +44541,8 @@
       "en": "documenta/pdf/Reminiscencias-I-EN.pdf",
       "de": "documenta/pdf/Reminiscencias-I-DE.pdf",
       "uk": "documenta/pdf/Reminiscencias-I-UK.pdf",
-      "pt": "documenta/pdf/Reminiscencias-I-PT.pdf"
+      "pt": "documenta/pdf/Reminiscencias-I-PT.pdf",
+      "ar": "documenta/pdf/Reminiscencias-I-AR.pdf"
      },
      "pages": {
       "es": 149,
@@ -44547,7 +44551,8 @@
       "en": 153,
       "de": 159,
       "uk": 151,
-      "pt": 147
+      "pt": 147,
+      "ar": 130
      },
      "cover": {
       "es": "documenta/img/reminiscencias-es.jpg",
@@ -44556,7 +44561,8 @@
       "en": "documenta/img/reminiscencias-en.jpg",
       "de": "documenta/img/reminiscencias-de.jpg",
       "uk": "documenta/img/reminiscencias-uk.jpg",
-      "pt": "documenta/img/reminiscencias-pt.jpg"
+      "pt": "documenta/img/reminiscencias-pt.jpg",
+      "ar": "documenta/img/reminiscencias-ar.jpg"
      },
      "toc": {
       "es": [
@@ -44852,6 +44858,48 @@
         "",
         "Conclusão"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "ملاحظة على هذه الطبعة"
+       ],
+       [
+        "",
+        "الجزء الأوّل"
+       ],
+       [
+        "",
+        "الجزء الثاني"
+       ],
+       [
+        "",
+        "الجزء الثالث"
+       ],
+       [
+        "",
+        "الجزء الرابع"
+       ],
+       [
+        "",
+        "ذيل: أزمة الخادمات"
+       ],
+       [
+        "",
+        "القسم الأوّل: أزمة 1990"
+       ],
+       [
+        "",
+        "القسم الثاني: أزمة 1991"
+       ],
+       [
+        "",
+        "القسم الثالث: أزمة 1992"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
@@ -44861,7 +44909,8 @@
       "en": "This volume reproduces in full the text that Fr. Carlos Miguel Buela signed at the Villa de Luján on June 29, 1994, to be read at the Second Ordinary General Chapter. It was printed that same year “ad usum privatum.” In n. 1 the author leaves to the General Chapter the decision whether to publish it or to hold it in reserve.",
       "de": "Dieser Band gibt vollständig den Text wieder, den P. Carlos Miguel Buela am 29. Juni 1994 in der Villa de Luján unterzeichnet hat, damit er auf dem II. Ordentlichen Generalkapitel gelesen werde. Er wurde im selben Jahr „ad usum privatum“ gedruckt. In Nr. 1 überlässt der Verfasser dem Generalkapitel die Entscheidung, ob er veröffentlicht oder unter Verschluss gehalten werden soll.",
       "uk": "Цей том повністю відтворює текст, який о. Carlos Miguel Buela підписав у Вілья-де-Лухан 29 червня 1994 року для прочитання на II Звичайному Генеральному Капітулі. Того самого року його було надруковано «ad usum privatum». У № 1 автор залишає Генеральному Капітулові рішення, чи опублікувати його, чи зберігати нерозголошеним.",
-      "pt": "Este volume reproduz por inteiro o texto que o Pe. Carlos Miguel Buela assinou na Villa de Luján em 29 de junho de 1994, para ser lido no II Capítulo Geral Ordinário. Foi impresso nesse mesmo ano «ad usum privatum». No n. 1 o autor deixa ao Capítulo Geral a decisão de publicá-lo ou de mantê-lo em reserva."
+      "pt": "Este volume reproduz por inteiro o texto que o Pe. Carlos Miguel Buela assinou na Villa de Luján em 29 de junho de 1994, para ser lido no II Capítulo Geral Ordinário. Foi impresso nesse mesmo ano «ad usum privatum». No n. 1 o autor deixa ao Capítulo Geral a decisão de publicá-lo ou de mantê-lo em reserva.",
+      "ar": "يعيد هذا المجلّد كاملًا النصّ الذي وقّعه الأب Carlos Miguel Buela في فيلا دي لوخان في 29 حزيران/يونيو 1994، ليُقرأ في المجمع العامّ العاديّ الثاني. وقد طُبع في السنة نفسها «ad usum privatum»؜. وفي العدد 1 يترك المؤلّف للمجمع العامّ أن يقرّر نشره أو حفظه."
      },
      "year": {
       "first": "Villa de Luján, 1994 (ad usum privatum)",
