@@ -64,20 +64,29 @@ def segments(lines):
         segs.append((num, join(cur)))
     return [(n, t) for n, t in segs if len(t) > 3]
 
+def _doc(pdf):
+    return [(p, n, t) for p, txt in enumerate(pages_text(os.path.join(ROOT, pdf))[SKIP:], 1)
+            for n, t in segments(clean_lines(txt))]
+
 def main():
-    langs = {}
+    langs, jobs = {}, []
     for c in DATA['collections']:
         if c.get('kind') != 'documenta':
             continue
         for it in c['items']:
+            if it.get('noindex'):               # fuera del buscador y de Google (anexos de las Reminiscencias)
+                continue
             for lang, pdf in it['pdf'].items():
                 L = langs.setdefault(lang, {'docs': [], 'e': []})
-                di = len(L['docs'])
+                jobs.append((L, len(L['docs']), pdf))
                 L['docs'].append([plain(it['title'][lang]), f"{lang}/{c['id']}/{it['slug'][lang]}/"])
-                pages = pages_text(os.path.join(ROOT, pdf))
-                for p, txt in enumerate(pages[SKIP:], 1):
-                    for n, t in segments(clean_lines(txt)):
-                        L['e'].append([di, p, n, t])
+    # un proceso por núcleo; el orden del índice no cambia
+    import multiprocessing, sys, types
+    if __name__ not in sys.modules:             # cargado desde build.py
+        m = types.ModuleType(__name__); m.__dict__.update(globals()); sys.modules[__name__] = m
+    with multiprocessing.get_context('fork').Pool() as pool:
+        for (L, di, _), segs in zip(jobs, pool.imap(_doc, [j[2] for j in jobs])):
+            L['e'].extend([di, p, n, t] for p, n, t in segs)
     os.makedirs(os.path.join(ROOT, 'documenta', 'buscar'), exist_ok=True)
     for lang, L in langs.items():
         path = os.path.join(ROOT, 'documenta', 'buscar', f'index-{lang}.json')

@@ -106,6 +106,7 @@ T = {
    'conclusiones': {'es': 'Conclusiones de los Capítulos', 'it': 'Conclusioni dei Capitoli', 'fr': 'Conclusions des Chapitres', 'en': 'Conclusions of the Chapters', 'de': 'Beschlüsse der Kapitel'},
    'cartas': {'es': 'Cartas circulares', 'it': 'Lettere circolari', 'fr': 'Lettres circulaires', 'en': 'Circular letters', 'de': 'Rundschreiben'},
    'boletin': {'es': 'Boletín Oficial', 'it': 'Bollettino Ufficiale', 'fr': 'Bulletin officiel', 'en': 'Official Bulletin', 'de': 'Amtsblatt'},
+   'reminiscencias': {'es': 'Reminiscencias', 'it': 'Reminiscenze', 'fr': 'Réminiscences', 'en': 'Reminiscences', 'de': 'Reminiszenzen'},
    'fundador': {'es': 'Escritos del fundador', 'it': 'Scritti del fondatore', 'fr': 'Écrits du fondateur', 'en': 'Writings of the founder', 'de': 'Schriften des Gründers'}},
  'cover': {'de': 'Umschlag von', 'es': 'Tapa de', 'it': 'Copertina di', 'fr': 'Couverture de', 'en': 'Cover of'},
 }
@@ -170,6 +171,7 @@ DOCTYPES_PT_UK = {
  'conclusiones': ('Conclusões dos Capítulos', 'Рішення Капітул'),
  'cartas': ('Cartas circulares', 'Циркулярні листи'),
  'boletin': ('Boletim Oficial', 'Офіційний бюлетень'),
+ 'reminiscencias': ('Reminiscências', 'Ремінісценції'),
  'fundador': ('Escritos do fundador', 'Писання засновника'),
 }
 for k, (pt, uk) in T_PT_UK.items():
@@ -233,7 +235,7 @@ T_AR = {
 DOCTYPES_AR = {
  'constituciones': 'الدستور', 'directorios': 'الأدلّة', 'reglamentos': 'الأنظمة', 'instructivo': 'التعليمات العملية',
  'lineamientos': 'الخطوط التوجيهية', 'ratio': 'Ratio', 'praxis': 'Praxis', 'otros': 'وثائق أخرى',
- 'conclusiones': 'مقرّرات المجامع العامة', 'cartas': 'الرسائل الدورية', 'boletin': 'النشرة الرسمية', 'fundador': 'كتابات المؤسِّس',
+ 'conclusiones': 'مقرّرات المجامع العامة', 'cartas': 'الرسائل الدورية', 'boletin': 'النشرة الرسمية', 'reminiscencias': 'ذكريات', 'fundador': 'كتابات المؤسِّس',
 }
 for k, v in T_AR.items():
     T[k]['ar'] = v
@@ -314,7 +316,7 @@ T_ZH = {
 DOCTYPES_ZH = {
  'constituciones': '会宪', 'directorios': '指南', 'reglamentos': '规章', 'instructivo': '工作指引',
  'lineamientos': '准则', 'ratio': 'Ratio', 'praxis': 'Praxis', 'otros': '其他文献',
- 'conclusiones': '大会决议', 'cartas': '通函', 'boletin': '公报', 'fundador': '创会人著作',
+ 'conclusiones': '大会决议', 'cartas': '通函', 'boletin': '公报', 'reminiscencias': '回忆', 'fundador': '创会人著作',
 }
 for k, v in T_ZH.items():
     T[k]['zh'] = v
@@ -337,7 +339,7 @@ def plain(s):
 def rel(depth, path):
     return '../' * depth + path
 
-def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', accent=None):
+def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', accent=None, noindex=False):
     """alts: dict lang -> path (relative to site root) of the same page in each language."""
     p = lambda x: rel(depth, x)
     switch = ' '.join(
@@ -356,7 +358,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
 {og}
-<link rel="canonical" href="{SITE}/{canon}">
+<link rel="canonical" href="{SITE}/{canon}">{chr(10) + '<meta name="robots" content="noindex, nofollow">' if noindex else ''}
 {hreflang}
 <link rel="icon" href="{p('assets/img/favicon.svg')}" type="image/svg+xml">
 <link rel="icon" href="{p('assets/img/favicon.ico')}" sizes="any">
@@ -868,7 +870,7 @@ def build_item(lang, c, it):
     title = f'{plain(it["title"][lang])} · {c["name"]}'
     write(item_path(c, it, lang) + 'index.html',
           page(lang, d, title, plain(it['subtitle'][lang]), body,
-               item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color')))
+               item_alts(c, it), ogimg=it['cover'][lang], canon=item_path(c, it, lang), accent=c.get('color'), noindex=bool(it.get('noindex'))))
 
 def extra_dl(it, lang, d):
     # Descarga adicional opcional (p. ej. facsímil de un manuscrito): it['extra'] = {pdf, pages, label{lang}, note{lang}}
@@ -911,7 +913,7 @@ def build_viewer(lang, c, it):
 <script src="{rel(d, 'assets/hojear.js')}?v={ver('assets/hojear.js')}"></script>'''
     write(item_path(c, it, lang) + 'hojear/index.html',
           page(lang, d, f'{T["browse"][lang]} · {plain(it["title"][lang])}', plain(it['subtitle'][lang]), body,
-               item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/', accent=c.get('color')))
+               item_alts(c, it, 'hojear/'), canon=item_path(c, it, lang) + 'hojear/', accent=c.get('color'), noindex=bool(it.get('noindex'))))
 
 # el índice del buscador se rehace siempre, para que siga a los PDF de los Documenta
 import importlib.util as _ilu
