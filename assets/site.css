@@ -240,6 +240,7 @@ body.home .top { max-width: none; padding-left: max(1.5rem, calc((100% - 65rem) 
   .biglangs { font-size: 1.25rem; gap: .3rem 1.4rem; }
 }
 .others .pend { font-style: italic; color: var(--grey); }
+.brev { display: inline-block; border: 1px solid currentColor; padding: .15rem .7rem; margin: 0 0 1.2rem; font-size: .95rem; }
 .bsub i{font-style:normal}
 
 /* menú: Inicio · OPUSCULA: series */
