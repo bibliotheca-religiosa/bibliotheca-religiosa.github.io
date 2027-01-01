@@ -3410,7 +3410,8 @@
       "de": "die-weihe-gabe-gottes",
       "uk": "posviachennia-dar-boha",
       "ar": "al-takris-atiyyat-allah",
-      "pt": "a-consagracao-dom-de-deus"
+      "pt": "a-consagracao-dom-de-deus",
+      "zh": "zhusheng-tianzhu-de-enci-he-ren-de-fengxian"
      },
      "title": {
       "fr": "La consécration : don de Dieu et don de la personne",
@@ -3420,7 +3421,8 @@
       "de": "Die Weihe: Gabe Gottes und Hingabe der Person",
       "uk": "Посвячення: дар Бога і дар особи",
       "ar": "التكريس: عطيّة الله وعطيّة الشخص",
-      "pt": "A consagração: dom de Deus e dom da pessoa"
+      "pt": "A consagração: dom de Deus e dom da pessoa",
+      "zh": "祝圣：天主的恩赐和人的奉献"
      },
      "subtitle": {
       "fr": "Théologie de la consécration et liturgie de la profession religieuse",
@@ -3430,7 +3432,8 @@
       "de": "Theologie der Weihe und Liturgie der Ordensprofess",
       "uk": "Богослов’я посвячення і літургія чернечої професії",
       "ar": "لاهوت التكريس وليتورجيا النذر الرهبانيّ",
-      "pt": "Teologia da consagração e liturgia da profissão religiosa"
+      "pt": "Teologia da consagração e liturgia da profissão religiosa",
+      "zh": "祝圣神学和修会宣愿的礼仪"
      },
      "pdf": {
       "fr": "opuscula/pdf/La-consecration-don-de-Dieu-FR.pdf",
@@ -3440,7 +3443,8 @@
       "de": "opuscula/pdf/Die-Weihe-Gabe-Gottes-DE.pdf",
       "uk": "opuscula/pdf/Posviachennia-dar-Boha-UK.pdf",
       "ar": "opuscula/pdf/Al-takris-atiyyat-Allah-AR.pdf",
-      "pt": "opuscula/pdf/A-consagracao-dom-de-Deus-PT.pdf"
+      "pt": "opuscula/pdf/A-consagracao-dom-de-Deus-PT.pdf",
+      "zh": "opuscula/pdf/Zhusheng-Tianzhu-de-enci-he-ren-de-fengxian-ZH.pdf"
      },
      "pages": {
       "fr": 56,
@@ -3450,7 +3454,8 @@
       "de": 56,
       "uk": 54,
       "ar": "46",
-      "pt": 52
+      "pt": 52,
+      "zh": 46
      },
      "cover": {
       "fr": "opuscula/img/viii-fr.jpg",
@@ -3460,7 +3465,8 @@
       "de": "opuscula/img/viii-de.jpg",
       "uk": "opuscula/img/viii-uk.jpg",
       "ar": "opuscula/img/viii-ar.jpg",
-      "pt": "opuscula/img/viii-pt.jpg"
+      "pt": "opuscula/img/viii-pt.jpg",
+      "zh": "opuscula/img/viii-zh.jpg"
      },
      "toc": {
       "fr": [
@@ -3862,6 +3868,56 @@
         "",
         "Bibliografia"
        ]
+      ],
+      "zh": [
+       [
+        "第一部分",
+        "基督徒祝圣的基础"
+       ],
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 概念的基础"
+       ],
+       [
+        "",
+        "2. 圣经的基础"
+       ],
+       [
+        "",
+        "3. 神学的发展"
+       ],
+       [
+        "",
+        "4. 结论"
+       ],
+       [
+        "第二部分",
+        "按照<i>Missale Romanum</i>和<i>Ordo professionis religiosae</i>对藉福音劝谕宣愿之祝圣的礼仪探讨"
+       ],
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "I. “修会祝圣”的神学和法典基础"
+       ],
+       [
+        "",
+        "II. 永久宣愿的礼仪幅度"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "",
+        "参考书目"
+       ]
       ]
      },
      "excerpt": {
@@ -3872,7 +3928,8 @@
       "de": "Der Begriff der Weihe wird in der christlichen Sprache häufig verwendet, doch bleibt seine Bedeutung oft vielfältig und bisweilen mehrdeutig. Die üblichen Definitionen – „Aussonderung für Gott“, „Trennung vom Profanen“ – sind zu eng, um ihm gerecht zu werden. Wie wir in der Vorlesung über die Theologie der Weihe gesehen haben, handelt es sich um eine weit reichere Wirklichkeit. Für die vorliegende Synthese haben wir einen Leseschlüssel gewählt, der den Ergebnissen der Vorlesung entnommen ist und sie als Ganze durchzieht.",
       "uk": "Поняття посвячення часто вживають у християнській мові, але його значення нерідко буває розмаїтим, а часом і двозначним. Звичні визначення — «відокремлення для Бога», «відділення від мирського» — надто вузькі, щоб його охопити. Як ми бачили в курсі богослов’я посвячення, ідеться про дійсність значно багатшу.",
       "ar": "كثيرًا ما يُستعمل مفهوم التكريس في اللغة المسيحيّة، لكنّ معناه يبقى في الغالب متنوّعًا وأحيانًا ملتبسًا. فالتعريفات المألوفة، «الإفراز لله»، «الانفصال عن الدنيويّ»، أضيق من أن تحيط به. وكما درسنا في مقرّر لاهوت التكريس، فإنّ الأمر يتعلّق بحقيقة أغنى من ذلك بكثير.",
-      "pt": "A noção de consagração usa-se com frequência na linguagem cristã, mas o seu sentido continua a ser muitas vezes diverso e por vezes equívoco. As definições habituais – “posta à parte para Deus”, “separação do profano” – são demasiado limitadas para dar conta dela. Como se estudou no curso de teologia da consagração, trata-se de uma realidade muito mais rica."
+      "pt": "A noção de consagração usa-se com frequência na linguagem cristã, mas o seu sentido continua a ser muitas vezes diverso e por vezes equívoco. As definições habituais – “posta à parte para Deus”, “separação do profano” – são demasiado limitadas para dar conta dela. Como se estudou no curso de teologia da consagração, trata-se de uma realidade muito mais rica.",
+      "zh": "祝圣的概念，在基督徒的语言中经常被使用，但它的意义仍时常是多样的，有时是含糊的。通常的定义——“为天主而分别出来”、“与俗世的分离”——太有限，不能说明它。正如在祝圣神学的课程中所研究的，它涉及一个更加丰富的实在。为当前的综合，我们选择了采用一个解读的钥匙，它取自课程的结论，并贯穿整个课程。"
      },
      "about": {
       "es": [
@@ -3914,6 +3971,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "motto": {
@@ -3932,7 +3994,8 @@
       "de": "Validierungsarbeit für die Vorlesung über die Theologie der Weihe, Theologische Fakultät der Universität Freiburg (Schweiz), Frühjahrssemester 2025.",
       "uk": "Залікова робота, підготована для курсу богослов’я посвячення, Богословський факультет Університету Фрібура (Швейцарія), весняний семестр 2025 р.",
       "ar": "بحث تقييميّ قُدِّم في مادّة لاهوت التكريس، كلّيّة اللاهوت في جامعة فريبورغ (سويسرا)، الفصل الدراسيّ الربيعيّ 2025.",
-      "pt": "Trabalho de validação apresentado para o curso de teologia da consagração, Faculdade de Teologia da Universidade de Friburgo (Suíça), semestre de primavera de 2025."
+      "pt": "Trabalho de validação apresentado para o curso de teologia da consagração, Faculdade de Teologia da Universidade de Friburgo (Suíça), semestre de primavera de 2025.",
+      "zh": "2025年春季学期，为瑞士弗里堡大学神学院的祝圣神学课程所提交的论文。"
      },
      "leaves": {
       "fr": {
@@ -3966,6 +4029,10 @@
       "pt": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/pt",
        "n": 50
+      },
+      "zh": {
+       "dir": "opuscula/hojas/la-consecration-don-de-dieu/zh",
+       "n": 44
       }
      }
     },
