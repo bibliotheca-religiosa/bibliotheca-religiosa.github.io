@@ -47027,6 +47027,7 @@
       "fr": "ars-participandi-religiosos",
       "en": "ars-participandi-religiosos",
       "de": "ars-participandi-religiosos",
+      "uk": "ars-participandi-religiosos",
       "pt": "ars-participandi-religiosos"
      },
      "title": {
@@ -47035,6 +47036,7 @@
       "fr": "Ars participandi pour Religieux",
       "en": "Ars participandi for Religious",
       "de": "Ars participandi für Ordensleute",
+      "uk": "Ars participandi для ченців і черниць",
       "pt": "Ars participandi para Religiosos"
      },
      "subtitle": {
@@ -47043,6 +47045,7 @@
       "fr": "",
       "en": "",
       "de": "",
+      "uk": "",
       "pt": ""
      },
      "pdf": {
@@ -47051,6 +47054,7 @@
       "fr": "documenta/pdf/Ars-participandi-FR.pdf",
       "en": "documenta/pdf/Ars-participandi-EN.pdf",
       "de": "documenta/pdf/Ars-participandi-DE.pdf",
+      "uk": "documenta/pdf/Ars-participandi-UK.pdf",
       "pt": "documenta/pdf/Ars-participandi-PT.pdf"
      },
      "pages": {
@@ -47059,6 +47063,7 @@
       "fr": 796,
       "en": 788,
       "de": 851,
+      "uk": 757,
       "pt": 760
      },
      "cover": {
@@ -47067,6 +47072,7 @@
       "fr": "documenta/img/ars-participandi-religiosos-fr.jpg",
       "en": "documenta/img/ars-participandi-religiosos-en.jpg",
       "de": "documenta/img/ars-participandi-religiosos-de.jpg",
+      "uk": "documenta/img/ars-participandi-religiosos-uk.jpg",
       "pt": "documenta/img/ars-participandi-religiosos-pt.jpg"
      },
      "toc": {
@@ -47240,6 +47246,40 @@
         "Sachregister"
        ]
       ],
+      "uk": [
+       [
+        "",
+        "Деякі скорочення й абревіатури"
+       ],
+       [
+        "",
+        "Передмова"
+       ],
+       [
+        "",
+        "Перша частина — Віддалена підготовка"
+       ],
+       [
+        "",
+        "Головні теми — Вступ"
+       ],
+       [
+        "",
+        "Друга частина — Ближча підготовка"
+       ],
+       [
+        "",
+        "Участь ченців і черниць"
+       ],
+       [
+        "",
+        "Епілог"
+       ],
+       [
+        "",
+        "Тематичний покажчик"
+       ]
+      ],
       "pt": [
        [
         "",
@@ -47281,6 +47321,7 @@
       "fr": "SC Constitution dogmatique sur la sainte liturgie <i>Sacrosanctum Concilium</i>, 1963.",
       "en": "SC Dogmatic Constitution on the Sacred Liturgy <i>Sacrosanctum Concilium</i>, 1963.",
       "de": "SC Dogmatische Konstitution über die heilige Liturgie <i>Sacrosanctum Concilium</i>, 1963.",
+      "uk": "SC Догматична конституція про Святу Літургію <i>Sacrosanctum Concilium</i>, 1963.",
       "pt": "SC Constituição Dogmática sobre a Sagrada Liturgia <i>Sacrosanctum Concilium</i>, 1963."
      },
      "year": {
