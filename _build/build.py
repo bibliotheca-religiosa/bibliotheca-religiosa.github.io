@@ -575,8 +575,8 @@ CC_ZH = {
 }
 for k, v in CC_ZH.items():
     CC[k]['zh'] = v
-for k, v in {'gob': '治理', 'cg': '总会代表大会', 'cp': '会省代表大会', 'conf': '总会会议', 'vc': '默观生活',
-             'com': '通讯', 'est': '学业', 'sec': '秘书处', 'ref': '省思与纪事', 'var': '其他'}.items():
+for k, v in {'gob': '治理', 'cg': '总会议', 'cp': '省会议', 'conf': '总会谘议会', 'vc': '默观生活',
+             'com': '通讯', 'est': '学业', 'sec': '秘书处', 'ref': '省思与纪事', 'var': '杂项'}.items():
     CC['temas'][k]['zh'] = v
 
 def cc_date(x, lang):

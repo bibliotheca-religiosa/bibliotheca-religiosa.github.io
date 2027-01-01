@@ -3590,7 +3590,8 @@
 "de": "Weihe des Instituts an das Heiligste Herz Jesu",
 "pt": "Consagração do Instituto ao Sagrado Coração",
 "uk": "Посвята Інституту Пресвятому Серцю Ісуса",
-"ar": "تكريس الرهبنة لقلب يسوع الأقدس"
+"ar": "تكريس الرهبنة لقلب يسوع الأقدس",
+"zh": "将本会奉献于耶稣圣心"
 },
 "pg": {
 "it": 8,
@@ -3599,7 +3600,8 @@
 "de": 8,
 "pt": 8,
 "uk": 8,
-"ar": 8
+"ar": 8,
+"zh": 8
 }
 },
 {
@@ -3616,7 +3618,8 @@
 "de": "Novene zur Vorbereitung auf die Hundertjahrfeier der Erscheinungen der Jungfrau Maria in Fatima",
 "pt": "Novena em preparação para o centenário das aparições da Virgem Maria em Fátima",
 "uk": "Новена на підготовку до сторіччя об’явлень Діви Марії у Фатімі",
-"ar": "تساعيّة استعدادًا للذكرى المئويّة لظهورات العذراء مريم في فاطمة"
+"ar": "تساعيّة استعدادًا للذكرى المئويّة لظهورات العذراء مريم في فاطمة",
+"zh": "为准备童贞玛利亚在法蒂玛显现一百周年的九个月敬礼"
 },
 "pg": {
 "it": 9,
@@ -3625,7 +3628,8 @@
 "de": 9,
 "pt": 9,
 "uk": 9,
-"ar": 9
+"ar": 9,
+"zh": 9
 }
 },
 {
@@ -3642,7 +3646,8 @@
 "de": "Aus Anlass der Heiligsprechung der seligen Mutter Teresa von Kalkutta",
 "pt": "Por ocasião da canonização da Beata Madre Teresa de Calcutá",
 "uk": "З нагоди канонізації блаженної Матері Терези з Калькутти",
-"ar": "بمناسبة إعلان قداسة الطوباويّة الأمّ تريزا دي كلكتا"
+"ar": "بمناسبة إعلان قداسة الطوباويّة الأمّ تريزا دي كلكتا",
+"zh": "在加尔各答真福德兰姆姆列圣品之际"
 },
 "pg": {
 "it": 10,
@@ -3651,7 +3656,8 @@
 "de": 11,
 "pt": 10,
 "uk": 10,
-"ar": 10
+"ar": 10,
+"zh": 10
 }
 },
 {
@@ -3668,7 +3674,8 @@
 "de": "Aus Anlass des Festes der Kreuzerhöhung",
 "pt": "Por ocasião da festa da Exaltação da Cruz",
 "uk": "З нагоди свята Воздвиження Хреста",
-"ar": "بمناسبة عيد ارتفاع الصليب"
+"ar": "بمناسبة عيد ارتفاع الصليب",
+"zh": "在光荣十字圣架庆节之际"
 },
 "pg": {
 "it": 14,
@@ -3677,7 +3684,8 @@
 "de": 15,
 "pt": 14,
 "uk": 14,
-"ar": 13
+"ar": 13,
+"zh": 14
 }
 },
 {
@@ -3694,7 +3702,8 @@
 "de": "Schlussfolgerungen des IV. Ordentlichen Generalkapitels",
 "pt": "Conclusões do IV Capítulo Geral Ordinário",
 "uk": "Висновки IV Звичайної Генеральної Капітули",
-"ar": "خلاصات المجمع العامّ العاديّ الرابع"
+"ar": "خلاصات المجمع العامّ العاديّ الرابع",
+"zh": "第四届普通总会议的结论"
 },
 "pg": {
 "it": 18,
@@ -3703,7 +3712,8 @@
 "de": 19,
 "pt": 18,
 "uk": 18,
-"ar": 17
+"ar": 17,
+"zh": 18
 }
 },
 {
@@ -3720,7 +3730,8 @@
 "de": "Bewertung der Arbeit mit den Berufungen",
 "pt": "Avaliação do trabalho com as vocações",
 "uk": "Оцінка праці з покликаннями",
-"ar": "تقييم العمل مع الدعوات"
+"ar": "تقييم العمل مع الدعوات",
+"zh": "关于圣召工作的评估"
 },
 "pg": {
 "it": 19,
@@ -3729,7 +3740,8 @@
 "de": 20,
 "pt": 19,
 "uk": 19,
-"ar": 18
+"ar": 18,
+"zh": 19
 }
 },
 {
@@ -3746,7 +3758,8 @@
 "de": "Freiwillige für die Missionen im Nahen Osten",
 "pt": "Oferecimento para as missões no Oriente Médio",
 "uk": "Добровольці для місій на Близькому Сході",
-"ar": "متطوّعات للرسالات في الشرق الأوسط"
+"ar": "متطوّعات للرسالات في الشرق الأوسط",
+"zh": "为中东传教区的自愿奉献"
 },
 "pg": {
 "it": 21,
@@ -3755,7 +3768,8 @@
 "de": 22,
 "pt": 21,
 "uk": 21,
-"ar": 20
+"ar": 20,
+"zh": 21
 }
 },
 {
@@ -3772,7 +3786,8 @@
 "de": "Gruß an die kontemplativen Schwestern",
 "pt": "Saudação às irmãs contemplativas",
 "uk": "Привітання споглядальним сестрам",
-"ar": "تحيّة إلى الأخوات المتأمّلات"
+"ar": "تحيّة إلى الأخوات المتأمّلات",
+"zh": "向默观修女们的问候"
 },
 "pg": {
 "it": 22,
@@ -3781,7 +3796,8 @@
 "de": 24,
 "pt": 22,
 "uk": 23,
-"ar": 21
+"ar": 21,
+"zh": 22
 }
 },
 {
@@ -3798,7 +3814,8 @@
 "de": "Aus Anlass des Festes des hl. Johannes Paul II.",
 "pt": "Por ocasião da festa de São João Paulo II",
 "uk": "З нагоди свята святого Івана Павла II",
-"ar": "بمناسبة عيد القدّيس يوحنّا بولس الثاني"
+"ar": "بمناسبة عيد القدّيس يوحنّا بولس الثاني",
+"zh": "在圣若望保禄二世庆节之际"
 },
 "pg": {
 "it": 24,
@@ -3807,7 +3824,8 @@
 "de": 27,
 "pt": 24,
 "uk": 25,
-"ar": 23
+"ar": 23,
+"zh": 24
 }
 },
 {
@@ -3824,7 +3842,8 @@
 "de": "Gedächtnis aller verstorbenen Gläubigen",
 "pt": "Comemoração dos fiéis defuntos",
 "uk": "Поминання всіх вірних покійних",
-"ar": "تذكار جميع المؤمنين الراقدين"
+"ar": "تذكار جميع المؤمنين الراقدين",
+"zh": "追思已亡信者"
 },
 "pg": {
 "it": 27,
@@ -3833,7 +3852,8 @@
 "de": 30,
 "pt": 26,
 "uk": 28,
-"ar": 25
+"ar": 25,
+"zh": 26
 }
 },
 {
@@ -3850,7 +3870,8 @@
 "de": "An die kontemplativen Schwestern: Bitte um Gebet in einem besonderen Anliegen des Generalrates",
 "pt": "Às irmãs contemplativas: pedido de orações por uma intenção particular do Conselho Geral",
 "uk": "Споглядальним сестрам: прохання про молитву в особливому намірі Генеральної ради",
-"ar": "إلى الأخوات المتأمّلات: طلب صلاة لنيّة خاصّة للمجلس العامّ"
+"ar": "إلى الأخوات المتأمّلات: طلب صلاة لنيّة خاصّة للمجلس العامّ",
+"zh": "致默观修女们：为总参议会的一个特别意向请求祈祷"
 },
 "pg": {
 "it": 29,
@@ -3859,7 +3880,8 @@
 "de": 32,
 "pt": 28,
 "uk": 30,
-"ar": 27
+"ar": 27,
+"zh": 28
 }
 },
 {
@@ -3876,7 +3898,8 @@
 "de": "Danksagung 2016",
 "pt": "Ação de graças 2016",
 "uk": "Подяка 2016",
-"ar": "شكر 2016"
+"ar": "شكر 2016",
+"zh": "2016年谢恩"
 },
 "pg": {
 "it": 31,
@@ -3885,7 +3908,8 @@
 "de": 34,
 "pt": 29,
 "uk": 31,
-"ar": 28
+"ar": 28,
+"zh": 29
 }
 },
 {
@@ -3902,7 +3926,8 @@
 "de": "Einberufung der Provinzkapitel",
 "pt": "Convocação dos Capítulos provinciais",
 "uk": "Скликання Провінційних Капітул",
-"ar": "الدعوة إلى عقد المجامع الإقليميّة"
+"ar": "الدعوة إلى عقد المجامع الإقليميّة",
+"zh": "召集省会议"
 },
 "pg": {
 "it": 37,
@@ -3911,7 +3936,8 @@
 "de": 41,
 "pt": 35,
 "uk": 37,
-"ar": 33
+"ar": 33,
+"zh": 35
 }
 },
 {
@@ -3928,7 +3954,8 @@
 "de": "Novene der ewigen Anbetung zum Fest der Darstellung des Herrn",
 "pt": "Novena de adoração perpétua por ocasião da festa da Apresentação do Menino Jesus",
 "uk": "Новена вічної адорації на свято Стрітення Господнього",
-"ar": "تساعيّة سجود دائم لعيد تقدمة الربّ"
+"ar": "تساعيّة سجود دائم لعيد تقدمة الربّ",
+"zh": "在耶稣婴孩献于圣殿庆节之际的九日永久朝拜"
 },
 "pg": {
 "it": 39,
@@ -3937,7 +3964,8 @@
 "de": 43,
 "pt": 37,
 "uk": 39,
-"ar": 35
+"ar": 35,
+"zh": 37
 }
 },
 {
@@ -3954,7 +3982,8 @@
 "de": "Die Übung der Lectio divina",
 "pt": "Prática da lectio divina",
 "uk": "Практика lectio divina",
-"ar": "ممارسة القراءة الإلهيّة (Lectio divina)"
+"ar": "ممارسة القراءة الإلهيّة (Lectio divina)",
+"zh": "Lectio divina的实践"
 },
 "pg": {
 "it": 42,
@@ -3963,7 +3992,8 @@
 "de": 46,
 "pt": 40,
 "uk": 42,
-"ar": 38
+"ar": 38,
+"zh": 40
 }
 },
 {
@@ -3980,7 +4010,8 @@
 "de": "Humanistisches Bildungsprojekt für unsere Schulen",
 "pt": "Projeto de educação humanista para os nossos colégios",
 "uk": "Проєкт гуманістичної освіти для наших шкіл",
-"ar": "مشروع تربية إنسانيّة لمدارسنا"
+"ar": "مشروع تربية إنسانيّة لمدارسنا",
+"zh": "为我们学校的人文教育计划"
 },
 "pg": {
 "it": 56,
@@ -3989,7 +4020,8 @@
 "de": 60,
 "pt": 52,
 "uk": 55,
-"ar": 50
+"ar": 50,
+"zh": 52
 }
 },
 {
@@ -4006,7 +4038,8 @@
 "de": "Aus Anlass des Hochfestes des hl. Josef",
 "pt": "Por ocasião da solenidade de São José",
 "uk": "З нагоди урочистості святого Йосифа",
-"ar": "بمناسبة عيد القدّيس يوسف"
+"ar": "بمناسبة عيد القدّيس يوسف",
+"zh": "在圣若瑟节庆之际"
 },
 "pg": {
 "it": 59,
@@ -4015,7 +4048,8 @@
 "de": 63,
 "pt": 55,
 "uk": 57,
-"ar": 52
+"ar": 52,
+"zh": 54
 }
 },
 {
@@ -4032,7 +4066,8 @@
 "de": "Aus Anlass des Hochfestes der Verkündigung des Herrn",
 "pt": "Por ocasião da solenidade da Anunciação do Senhor",
 "uk": "З нагоди урочистості Благовіщення Господнього",
-"ar": "بمناسبة عيد بشارة الربّ"
+"ar": "بمناسبة عيد بشارة الربّ",
+"zh": "在预报救主降生节庆之际"
 },
 "pg": {
 "it": 64,
@@ -4041,7 +4076,8 @@
 "de": 68,
 "pt": 60,
 "uk": 62,
-"ar": 56
+"ar": 56,
+"zh": 58
 }
 },
 {
@@ -4058,7 +4094,8 @@
 "de": "Novene der ewigen Anbetung zum Hochfest Unserer Lieben Frau von Luján",
 "pt": "Novena de adoração perpétua por ocasião da solenidade de Nossa Senhora de Luján",
 "uk": "Новена вічної адорації на урочистість Богородиці Луханської",
-"ar": "تساعيّة سجود دائم لعيد سيّدة لوخان"
+"ar": "تساعيّة سجود دائم لعيد سيّدة لوخان",
+"zh": "在卢汉圣母节庆之际的九日永久朝拜"
 },
 "pg": {
 "it": 66,
@@ -4067,7 +4104,8 @@
 "de": 70,
 "pt": 62,
 "uk": 64,
-"ar": 58
+"ar": 58,
+"zh": 60
 }
 },
 {
@@ -4084,7 +4122,8 @@
 "de": "Über die Anliegen der Klöster",
 "pt": "Sobre as intenções dos mosteiros",
 "uk": "Про наміри монастирів",
-"ar": "في نيّات الأديار"
+"ar": "في نيّات الأديار",
+"zh": "关于隐修院的意向"
 },
 "pg": {
 "it": 69,
@@ -4093,7 +4132,8 @@
 "de": 74,
 "pt": 65,
 "uk": 67,
-"ar": 61
+"ar": 61,
+"zh": 63
 }
 },
 {
@@ -4110,7 +4150,8 @@
 "de": "Über die Predigt der Geistlichen Übungen",
 "pt": "Sobre a pregação de Exercícios Espirituais",
 "uk": "Про проповідь Духовних вправ",
-"ar": "في الوعظ بالرياضات الروحيّة"
+"ar": "في الوعظ بالرياضات الروحيّة",
+"zh": "关于宣讲神操"
 },
 "pg": {
 "it": 74,
@@ -4119,7 +4160,8 @@
 "de": 80,
 "pt": 70,
 "uk": 72,
-"ar": 65
+"ar": 65,
+"zh": 68
 }
 },
 {
@@ -4136,7 +4178,8 @@
 "de": "Über die Erneuerung der Gelübde",
 "pt": "Sobre a renovação dos votos",
 "uk": "Про оновлення обітів",
-"ar": "في تجديد النذور"
+"ar": "في تجديد النذور",
+"zh": "关于圣愿的更新"
 },
 "pg": {
 "it": 79,
@@ -4145,7 +4188,8 @@
 "de": 86,
 "pt": 75,
 "uk": 77,
-"ar": 70
+"ar": 70,
+"zh": 73
 }
 },
 {
@@ -4162,7 +4206,8 @@
 "de": "Über die Formung der Formatorinnen",
 "pt": "Sobre a formação de formadoras",
 "uk": "Про формацію форматорок",
-"ar": "في تنشئة المنشِّئات"
+"ar": "في تنشئة المنشِّئات",
+"zh": "关于培育者的培育"
 },
 "pg": {
 "it": 84,
@@ -4171,7 +4216,8 @@
 "de": 92,
 "pt": 80,
 "uk": 82,
-"ar": 75
+"ar": 75,
+"zh": 78
 }
 },
 {
@@ -4188,7 +4234,8 @@
 "de": "Über das kanonische Jahr und die Fristen für die Zulassung zur ersten Ordensprofess und zu den Erneuerungen",
 "pt": "Sobre o ano canônico e o tempo de admissão à primeira profissão religiosa e às renovações",
 "uk": "Про канонічний рік і терміни допуску до першої чернечої професії та до оновлень",
-"ar": "في السنة القانونيّة ومُهَل القبول للنذر الرهبانيّ الأوّل وللتجديدات"
+"ar": "في السنة القانونيّة ومُهَل القبول للنذر الرهبانيّ الأوّل وللتجديدات",
+"zh": "关于法定年和为初愿及更新圣愿的准许时间"
 },
 "pg": {
 "it": 94,
@@ -4197,7 +4244,8 @@
 "de": 102,
 "pt": 89,
 "uk": 91,
-"ar": 84
+"ar": 84,
+"zh": 86
 }
 },
 {
@@ -4214,7 +4262,8 @@
 "de": "Über die Arbeit mit den Berufungen",
 "pt": "Sobre o trabalho com as vocações",
 "uk": "Про працю з покликаннями",
-"ar": "في العمل مع الدعوات"
+"ar": "في العمل مع الدعوات",
+"zh": "关于圣召的工作"
 },
 "pg": {
 "it": 101,
@@ -4223,7 +4272,8 @@
 "de": 109,
 "pt": 96,
 "uk": 98,
-"ar": 90
+"ar": 90,
+"zh": 92
 }
 },
 {
@@ -4240,7 +4290,8 @@
 "de": "Danksagung 2017",
 "pt": "Ação de graças 2017",
 "uk": "Подяка 2017",
-"ar": "شكر 2017"
+"ar": "شكر 2017",
+"zh": "2017年谢恩"
 },
 "pg": {
 "it": 103,
@@ -4249,7 +4300,8 @@
 "de": 112,
 "pt": 98,
 "uk": 101,
-"ar": 92
+"ar": 92,
+"zh": 94
 }
 },
 {
@@ -4266,7 +4318,8 @@
 "de": "Dreißigtägige ewige Anbetung zu Ehren des hl. Josef zum 30. Gründungsjubiläum",
 "pt": "Trintena de adoração perpétua em honra de São José pelos 30 anos de fundação",
 "uk": "Тридцятиденна вічна адорація на честь св. Йосифа з нагоди 30-річчя заснування",
-"ar": "سجود دائم ثلاثين يومًا إكرامًا للقدّيس يوسف في الذكرى الثلاثين للتأسيس"
+"ar": "سجود دائم ثلاثين يومًا إكرامًا للقدّيس يوسف في الذكرى الثلاثين للتأسيس",
+"zh": "为纪念建立30周年，尊敬圣若瑟的三十日永久朝拜"
 },
 "pg": {
 "it": 112,
@@ -4275,7 +4328,8 @@
 "de": 122,
 "pt": 107,
 "uk": 110,
-"ar": 100
+"ar": 100,
+"zh": 102
 }
 },
 {
@@ -4292,7 +4346,8 @@
 "de": "Ave Crux, spes unica! Fest der Kreuzerhöhung",
 "pt": "Ave Crux, spes unica! Festa da Exaltação da Santa Cruz",
 "uk": "Ave Crux, spes unica! Свято Воздвиження Хреста",
-"ar": "Ave Crux, spes unica! عيد ارتفاع الصليب"
+"ar": "Ave Crux, spes unica! عيد ارتفاع الصليب",
+"zh": "Ave Crux, spes unica！光荣十字圣架庆节"
 },
 "pg": {
 "it": 115,
@@ -4301,7 +4356,8 @@
 "de": 125,
 "pt": 110,
 "uk": 113,
-"ar": 102
+"ar": 102,
+"zh": 104
 }
 },
 {
@@ -4318,7 +4374,8 @@
 "de": "Über das Projekt der 40 Stunden Anbetung",
 "pt": "Sobre o projeto das 40 horas de adoração",
 "uk": "Про проєкт 40 годин адорації",
-"ar": "في مشروع الأربعين ساعة سجود"
+"ar": "في مشروع الأربعين ساعة سجود",
+"zh": "关于40小时朝拜的计划"
 },
 "pg": {
 "it": 118,
@@ -4327,7 +4384,8 @@
 "de": 128,
 "pt": 113,
 "uk": 116,
-"ar": 104
+"ar": 104,
+"zh": 107
 }
 },
 {
@@ -4344,7 +4402,8 @@
 "de": "Zum 20. Jahrestag der Gelübdeablegung von María de Todos los Santos Fix",
 "pt": "No 20.º aniversário da profissão de votos de María de Todos los Santos Fix",
 "uk": "До 20-ї річниці складення обітів María de Todos los Santos Fix",
-"ar": "في الذكرى العشرين لإبراز نذور María de Todos los Santos Fix"
+"ar": "في الذكرى العشرين لإبراز نذور María de Todos los Santos Fix",
+"zh": "在María de Todos los Santos Fix修女宣发圣愿20周年之际"
 },
 "pg": {
 "it": 121,
@@ -4353,7 +4412,8 @@
 "de": 131,
 "pt": 116,
 "uk": 119,
-"ar": 107
+"ar": 107,
+"zh": 110
 }
 },
 {
@@ -4370,7 +4430,8 @@
 "de": "Danksagung 2018: „Erinnert euch dankbar an die Vergangenheit, lebt die Gegenwart mit Begeisterung und blickt mit Vertrauen in die Zukunft“",
 "pt": "Ação de graças 2018: «Recordai o passado com gratidão, vivei o presente com entusiasmo e olhai para o futuro com confiança»",
 "uk": "Подяка 2018: «Згадуйте з вдячністю минуле, живіть теперішнім з запалом і дивіться з довір’ям у майбутнє»",
-"ar": "شكر 2018: «اذكروا الماضي بشكر، وعيشوا الحاضر بحماسة، وانظروا إلى المستقبل بثقة»"
+"ar": "شكر 2018: «اذكروا الماضي بشكر، وعيشوا الحاضر بحماسة، وانظروا إلى المستقبل بثقة»",
+"zh": "2018年谢恩：“以感恩记起过去，以热忱生活现在，并以信赖注视将来”"
 },
 "pg": {
 "it": 128,
@@ -4379,7 +4440,8 @@
 "de": 139,
 "pt": 123,
 "uk": 126,
-"ar": 114
+"ar": 114,
+"zh": 117
 }
 },
 {
@@ -4396,7 +4458,8 @@
 "de": "Über die ständige Weiterbildung",
 "pt": "Sobre a formação permanente",
 "uk": "Про постійну формацію",
-"ar": "في التنشئة الدائمة"
+"ar": "في التنشئة الدائمة",
+"zh": "关于持续培育"
 },
 "pg": {
 "it": 139,
@@ -4405,7 +4468,8 @@
 "de": 151,
 "pt": 134,
 "uk": 137,
-"ar": 124
+"ar": 124,
+"zh": 127
 }
 },
 {
@@ -4422,7 +4486,8 @@
 "de": "Hochfest des hl. Josef",
 "pt": "Solenidade de São José",
 "uk": "Урочистість св. Йосифа",
-"ar": "عيد القدّيس يوسف"
+"ar": "عيد القدّيس يوسف",
+"zh": "圣若瑟节庆"
 },
 "pg": {
 "it": 144,
@@ -4431,7 +4496,8 @@
 "de": 156,
 "pt": 139,
 "uk": 142,
-"ar": 128
+"ar": 128,
+"zh": 131
 }
 },
 {
@@ -4448,7 +4514,8 @@
 "de": "Brief an die Dienerinnen über die Priester des IVE",
 "pt": "Carta às Servidoras pelos sacerdotes do IVE",
 "uk": "Лист до Служебниць про священиків ІВС",
-"ar": "رسالة إلى الخادمات في كهنة الـIVE"
+"ar": "رسالة إلى الخادمات في كهنة الـIVE",
+"zh": "致婢女们的信，为降生圣言会的司铎们"
 },
 "pg": {
 "it": 147,
@@ -4457,7 +4524,8 @@
 "de": 159,
 "pt": 142,
 "uk": 145,
-"ar": 131
+"ar": 131,
+"zh": 134
 }
 },
 {
@@ -4474,7 +4542,8 @@
 "de": "Brief an die Dienerinnen über die hl. Katharina von Siena",
 "pt": "Carta às Servidoras sobre Santa Catarina de Sena",
 "uk": "Лист до Служебниць про св. Катерину Сієнську",
-"ar": "رسالة إلى الخادمات في القدّيسة كاترينا السيينيّة"
+"ar": "رسالة إلى الخادمات في القدّيسة كاترينا السيينيّة",
+"zh": "致婢女们的信，为圣女加大利纳·锡耶纳"
 },
 "pg": {
 "it": 152,
@@ -4483,7 +4552,8 @@
 "de": 165,
 "pt": 147,
 "uk": 150,
-"ar": 136
+"ar": 136,
+"zh": 139
 }
 },
 {
@@ -4500,7 +4570,8 @@
 "de": "Hochfest Unserer Lieben Frau von Luján",
 "pt": "Solenidade de Nossa Senhora de Luján",
 "uk": "Урочистість Богородиці з Лухану",
-"ar": "عيد سيّدة لوخان"
+"ar": "عيد سيّدة لوخان",
+"zh": "卢汉圣母节庆"
 },
 "pg": {
 "it": 159,
@@ -4509,7 +4580,8 @@
 "de": 173,
 "pt": 154,
 "uk": 157,
-"ar": 142
+"ar": 142,
+"zh": 146
 }
 },
 {
@@ -4526,7 +4598,8 @@
 "de": "Heilige und Märtyrer: neue Patrone für die kontemplativen Gemeinschaften",
 "pt": "Santos e mártires: novos padroeiros para as comunidades contemplativas",
 "uk": "Святі і мученики: нові покровителі для споглядальних спільнот",
-"ar": "قدّيسون وشهداء: شفعاء جدد للجماعات التأمّليّة"
+"ar": "قدّيسون وشهداء: شفعاء جدد للجماعات التأمّليّة",
+"zh": "圣人和殉道者：默观团体的新主保"
 },
 "pg": {
 "it": 162,
@@ -4535,7 +4608,8 @@
 "de": 176,
 "pt": 157,
 "uk": 160,
-"ar": 145
+"ar": 145,
+"zh": 149
 }
 },
 {
@@ -4552,7 +4626,8 @@
 "de": "„Das Gebet ist das Einzige, was Gott besiegt“",
 "pt": "«A oração é a única coisa que vence a Deus»",
 "uk": "«Молитва — єдине, що перемагає Бога»",
-"ar": "«الصلاة هي الشيء الوحيد الذي يغلب الله»"
+"ar": "«الصلاة هي الشيء الوحيد الذي يغلب الله»",
+"zh": "“祈祷是唯一战胜天主的”"
 },
 "pg": {
 "it": 172,
@@ -4561,7 +4636,8 @@
 "de": 186,
 "pt": 167,
 "uk": 169,
-"ar": 153
+"ar": 153,
+"zh": 158
 }
 },
 {
@@ -4578,7 +4654,8 @@
 "de": "Über die Geistlichen Übungen",
 "pt": "Sobre os Exercícios Espirituais",
 "uk": "Про Духовні вправи",
-"ar": "في الرياضات الروحيّة"
+"ar": "في الرياضات الروحيّة",
+"zh": "关于神操"
 },
 "pg": {
 "it": 175,
@@ -4587,7 +4664,8 @@
 "de": 189,
 "pt": 170,
 "uk": 172,
-"ar": 156
+"ar": 156,
+"zh": 161
 }
 },
 {
@@ -4604,7 +4682,8 @@
 "de": "Hochfest der Kreuzerhöhung",
 "pt": "Solenidade da Exaltação da Santa Cruz",
 "uk": "Урочистість Воздвиження Хреста",
-"ar": "عيد ارتفاع الصليب"
+"ar": "عيد ارتفاع الصليب",
+"zh": "光荣十字圣架节庆"
 },
 "pg": {
 "it": 179,
@@ -4613,7 +4692,8 @@
 "de": 193,
 "pt": 174,
 "uk": 176,
-"ar": 159
+"ar": 159,
+"zh": 165
 }
 },
 {
@@ -4630,7 +4710,8 @@
 "de": "Beginn des der Gestalt der hl. Katharina von Siena gewidmeten Jahres",
 "pt": "Início do ano dedicado à figura de Santa Catarina de Sena",
 "uk": "Початок року, присвяченого постаті св. Катерини Сієнської",
-"ar": "بدء السنة المخصّصة لشخص القدّيسة كاترينا السيينيّة"
+"ar": "بدء السنة المخصّصة لشخص القدّيسة كاترينا السيينيّة",
+"zh": "献给圣女加大利纳·锡耶纳形象之年的开始"
 },
 "pg": {
 "it": 183,
@@ -4639,7 +4720,8 @@
 "de": 197,
 "pt": 178,
 "uk": 180,
-"ar": 163
+"ar": 163,
+"zh": 169
 }
 },
 {
@@ -4656,7 +4738,8 @@
 "de": "Danksagung 2019",
 "pt": "Ação de graças 2019",
 "uk": "Подяка 2019",
-"ar": "شكر 2019"
+"ar": "شكر 2019",
+"zh": "2019年谢恩"
 },
 "pg": {
 "it": 192,
@@ -4665,7 +4748,8 @@
 "de": 207,
 "pt": 187,
 "uk": 189,
-"ar": 171
+"ar": 171,
+"zh": 177
 }
 },
 {

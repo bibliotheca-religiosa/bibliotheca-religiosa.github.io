@@ -44373,7 +44373,8 @@
       "de": "rundschreiben-corredentora",
       "uk": "tsyrkuliarni-lysty-corredentora",
       "pt": "cartas-circulares-corredentora",
-      "ar": "al-rasail-al-tamimiyya-corredentora"
+      "ar": "al-rasail-al-tamimiyya-corredentora",
+      "zh": "corredentora-tonghan"
      },
      "title": {
       "es": "Cartas circulares de la M. María Corredentora",
@@ -44383,7 +44384,8 @@
       "de": "Rundschreiben der M. María Corredentora",
       "uk": "Циркулярні листи М. María Corredentora",
       "pt": "Cartas circulares da M. María Corredentora",
-      "ar": "الرسائل التعميميّة للأمّ María Corredentora"
+      "ar": "الرسائل التعميميّة للأمّ María Corredentora",
+      "zh": "María Corredentora姆姆通函"
      },
      "subtitle": {
       "es": "Superiora General · 2016–2019",
@@ -44393,7 +44395,8 @@
       "de": "Generaloberin · 2016–2019",
       "uk": "Генеральна Настоятелька · 2016–2019",
       "pt": "Superiora Geral · 2016–2019",
-      "ar": "الرئيسة العامّة · 2016–2019"
+      "ar": "الرئيسة العامّة · 2016–2019",
+      "zh": "总会长 · 2016–2019"
      },
      "pdf": {
       "es": "documenta/pdf/Cartas-circulares-M-Maria-Corredentora-2016-2019-ES.pdf",
@@ -44403,7 +44406,8 @@
       "de": "documenta/pdf/Rundschreiben-M-Maria-Corredentora-2016-2019-DE.pdf",
       "uk": "documenta/pdf/Tsyrkuliarni-lysty-M-Maria-Corredentora-2016-2019-UK.pdf",
       "pt": "documenta/pdf/Cartas-circulares-M-Maria-Corredentora-2016-2019-PT.pdf",
-      "ar": "documenta/pdf/Al-rasail-al-tamimiyya-M-Maria-Corredentora-2016-2019-AR.pdf"
+      "ar": "documenta/pdf/Al-rasail-al-tamimiyya-M-Maria-Corredentora-2016-2019-AR.pdf",
+      "zh": "documenta/pdf/Corredentora-tonghan-2016-2019-ZH.pdf"
      },
      "pages": {
       "es": 211,
@@ -44413,7 +44417,8 @@
       "de": 225,
       "uk": 205,
       "pt": 204,
-      "ar": 186
+      "ar": 186,
+      "zh": 192
      },
      "cover": {
       "es": "documenta/img/cartas-circulares-corredentora-es.jpg",
@@ -44423,7 +44428,8 @@
       "de": "documenta/img/cartas-circulares-corredentora-de.jpg",
       "uk": "documenta/img/cartas-circulares-corredentora-uk.jpg",
       "pt": "documenta/img/cartas-circulares-corredentora-pt.jpg",
-      "ar": "documenta/img/cartas-circulares-corredentora-ar.jpg"
+      "ar": "documenta/img/cartas-circulares-corredentora-ar.jpg",
+      "zh": "documenta/img/cartas-circulares-corredentora-zh.jpg"
      },
      "toc": {
       "es": [
@@ -44577,6 +44583,24 @@
         "",
         "2019"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "2016年"
+       ],
+       [
+        "",
+        "2017年"
+       ],
+       [
+        "",
+        "2018年"
+       ],
+       [
+        "",
+        "2019年"
+       ]
       ]
      },
      "excerpt": {
@@ -44587,7 +44611,8 @@
       "de": "während der Feier des IV. Generalkapitels haben wir mit den Kapitelmüttern einen schönen Vorschlag beraten und angenommen: die Weihe unserer Ordensfamilie an das Heiligste Herz Jesu.",
       "uk": "Під час звершення IV Генеральної Капітули ми разом з Матерями капітули розглянули і прийняли гарну пропозицію: посвяту нашої Чернечої родини Пресвятому Серцю Ісуса.",
       "pt": "Durante a celebração do IV Capítulo Geral, estudamos e aprovamos com as Madres Capitulares uma bela proposta. Trata-se da consagração da nossa Família Religiosa ao Sagrado Coração de Jesus.",
-      "ar": "في أثناء الاحتفال بالمجمع العامّ الرابع تداولنا مع الأمّهات المجمعيّات في اقتراح جميل وقبلناه: تكريس عائلتنا الرهبانيّة لقلب يسوع الأقدس."
+      "ar": "في أثناء الاحتفال بالمجمع العامّ الرابع تداولنا مع الأمّهات المجمعيّات في اقتراح جميل وقبلناه: تكريس عائلتنا الرهبانيّة لقلب يسوع الأقدس.",
+      "zh": "在第四届总会议举行期间，我们与参加会议的姆姆们一起，研究并批准了一项美好的提议。就是将我们的修会大家庭奉献于耶稣⁠圣⁠心。"
      },
      "year": {
       "first": "2016-2019",
