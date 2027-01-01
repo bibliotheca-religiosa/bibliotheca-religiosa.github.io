@@ -39850,42 +39850,48 @@
       "it": "servidoras-tomo-v",
       "fr": "servidoras-tomo-v",
       "en": "servidoras-tomo-v",
-      "de": "servidoras-tomo-v"
+      "de": "servidoras-tomo-v",
+      "pt": "servidoras-tomo-v"
      },
      "title": {
       "es": "Las Servidoras · Tomo V",
       "it": "Le Serve · Tomo V",
       "fr": "Les Servantes · Tome V",
       "en": "The Servants · Volume V",
-      "de": "Die Dienerinnen · Band V"
+      "de": "Die Dienerinnen · Band V",
+      "pt": "As Servidoras · Tomo V"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-V-ES.pdf",
       "it": "documenta/pdf/Le-Serve-V-IT.pdf",
       "fr": "documenta/pdf/Les-Servantes-V-FR.pdf",
       "en": "documenta/pdf/The-Servants-V-EN.pdf",
-      "de": "documenta/pdf/Die-Dienerinnen-V-DE.pdf"
+      "de": "documenta/pdf/Die-Dienerinnen-V-DE.pdf",
+      "pt": "documenta/pdf/As-Servidoras-V-PT.pdf"
      },
      "pages": {
       "es": 375,
       "it": 374,
       "fr": 385,
       "en": 379,
-      "de": 405
+      "de": 405,
+      "pt": 370
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-v-es.jpg",
       "it": "documenta/img/servidoras-tomo-v-it.jpg",
       "fr": "documenta/img/servidoras-tomo-v-fr.jpg",
       "en": "documenta/img/servidoras-tomo-v-en.jpg",
-      "de": "documenta/img/servidoras-tomo-v-de.jpg"
+      "de": "documenta/img/servidoras-tomo-v-de.jpg",
+      "pt": "documenta/img/servidoras-tomo-v-pt.jpg"
      },
      "toc": {
       "es": [
@@ -39997,6 +40003,28 @@
         "",
         "Vierter Teil — Pastoral"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Apresentação"
+       ],
+       [
+        "",
+        "Primeira Parte — Jesus Cristo"
+       ],
+       [
+        "",
+        "Segunda Parte — A Virgem Maria e os Santos"
+       ],
+       [
+        "",
+        "Terceira Parte — A vida consagrada"
+       ],
+       [
+        "",
+        "Quarta Parte — Pastoral"
+       ]
       ]
      },
      "excerpt": {
@@ -40004,7 +40032,8 @@
       "it": "Il volume V de “Le Serve” raccoglie scritti di Padre Carlos Miguel Buela, Fondatore dell’Istituto religioso clericale del Verbo Incarnato e dell’Istituto religioso delle Serve del Signore e della Vergine di Matará, deceduto il 23 aprile 2023. I testi del presente volume trattano diversi temi e furono scritti in epoche diverse della sua vita.",
       "fr": "Le volume V de « Les Servantes » recueille des écrits du Père Carlos Miguel Buela, Fondateur de l’Institut religieux clérical du Verbe Incarné et de l’Institut religieux des Servantes du Seigneur et de la Vierge de Matará, décédé le 23 avril 2023. Les textes du présent volume traitent de thèmes différents et furent écrits à diverses époques de sa vie.",
       "en": "Volume V of “The Servants” gathers writings of Father Carlos Miguel Buela, Founder of the clerical religious Institute of the Incarnate Word and of the religious Institute of the Servants of the Lord and of the Virgin of Matará, who died on April 23, 2023. The texts of the present volume deal with different themes and were written at various times of his life.",
-      "de": "Der Band V von „Die Dienerinnen“ sammelt Schriften von Pater Carlos Miguel Buela, dem am 23. April 2023 verstorbenen Gründer des klerikalen Ordensinstituts vom Fleischgewordenen Wort und des Ordensinstituts der Dienerinnen des Herrn und der Jungfrau von Matará. Die Texte des vorliegenden Bandes behandeln verschiedene Themen und wurden in verschiedenen Zeiten seines Lebens geschrieben."
+      "de": "Der Band V von „Die Dienerinnen“ sammelt Schriften von Pater Carlos Miguel Buela, dem am 23. April 2023 verstorbenen Gründer des klerikalen Ordensinstituts vom Fleischgewordenen Wort und des Ordensinstituts der Dienerinnen des Herrn und der Jungfrau von Matará. Die Texte des vorliegenden Bandes behandeln verschiedene Themen und wurden in verschiedenen Zeiten seines Lebens geschrieben.",
+      "pt": "O volume V de “As Servidoras” reúne escritos do Padre Carlos Miguel Buela, Fundador do Instituto religioso clerical do Verbo Encarnado e do Instituto religioso das Servidoras do Senhor e da Virgem de Matará, falecido em 23 de abril de 2023. Os textos do presente volume tratam de diferentes temas e foram escritos em diversas épocas de sua vida."
      },
      "year": {
       "first": "Roma, 19 de marzo de 2024",
