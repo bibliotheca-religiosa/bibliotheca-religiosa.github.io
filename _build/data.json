@@ -38956,42 +38956,48 @@
       "it": "servidoras-tomo-iii",
       "fr": "servidoras-tomo-iii",
       "en": "servidoras-tomo-iii",
-      "de": "servidoras-tomo-iii"
+      "de": "servidoras-tomo-iii",
+      "pt": "servidoras-tomo-iii"
      },
      "title": {
       "es": "Las Servidoras · Tomo III",
       "it": "Le Serve · Tomo III",
       "fr": "Les Servantes · Tome III",
       "en": "The Servants · Volume III",
-      "de": "Die Dienerinnen · Band III"
+      "de": "Die Dienerinnen · Band III",
+      "pt": "As Servidoras · Tomo III"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-III-ES.pdf",
       "it": "documenta/pdf/Le-Serve-III-IT.pdf",
       "fr": "documenta/pdf/Les-Servantes-III-FR.pdf",
       "en": "documenta/pdf/The-Servants-III-EN.pdf",
-      "de": "documenta/pdf/Die-Dienerinnen-III-DE.pdf"
+      "de": "documenta/pdf/Die-Dienerinnen-III-DE.pdf",
+      "pt": "documenta/pdf/As-Servidoras-III-PT.pdf"
      },
      "pages": {
       "es": 286,
       "it": 282,
       "fr": 296,
       "en": 288,
-      "de": 310
+      "de": 310,
+      "pt": 280
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-iii-es.jpg",
       "it": "documenta/img/servidoras-tomo-iii-it.jpg",
       "fr": "documenta/img/servidoras-tomo-iii-fr.jpg",
       "en": "documenta/img/servidoras-tomo-iii-en.jpg",
-      "de": "documenta/img/servidoras-tomo-iii-de.jpg"
+      "de": "documenta/img/servidoras-tomo-iii-de.jpg",
+      "pt": "documenta/img/servidoras-tomo-iii-pt.jpg"
      },
      "toc": {
       "es": [
@@ -39143,6 +39149,36 @@
         "",
         "Sachregister"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Primeira Parte — Jesus Cristo"
+       ],
+       [
+        "",
+        "Segunda Parte — A Virgem e os Santos"
+       ],
+       [
+        "",
+        "Terceira Parte — Vida Consagrada"
+       ],
+       [
+        "",
+        "Quarta Parte — Os Desafios da Evangelização Atual"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Índice temático"
+       ]
       ]
      },
      "excerpt": {
@@ -39150,7 +39186,8 @@
       "it": "In questa Solennità di San Giuseppe, nella quale si compiono vent’anni dalla fondazione delle Serve del Signore e della Vergine di Matará, saluto con affetto tutte le religiose, novizie, postulanti, aspiranti e i loro familiari, e mi congratulo specialmente con tutte quelle religiose che emettono i loro voti perpetui e a loro auguro di essere Spose secondo il cuore di Cristo.",
       "fr": "En cette Solennité de saint Joseph, où l’on fête les vingt ans de la fondation des Servantes du Seigneur et de la Vierge de Matará, je salue avec affection toutes les religieuses, novices, postulantes, aspirantes et leurs familles, et je félicite spécialement toutes les religieuses qui prononcent leurs vœux perpétuels ; je leur souhaite d’être des Épouses selon le cœur du Christ.",
       "en": "On this Solemnity of Saint Joseph, which marks twenty years since the foundation of the Servants of the Lord and the Virgin of Matará, I greet with affection all the women religious, novices, postulants, aspirants and their families, and I congratulate especially all those religious who are making their perpetual vows; for them I wish that they may be Spouses after the heart of Christ.",
-      "de": "An diesem Hochfest des heiligen Josef, an dem sich zum zwanzigsten Mal die Gründung der Dienerinnen des Herrn und der Jungfrau von Matará jährt, grüße ich herzlich alle Ordensfrauen, Novizinnen, Postulantinnen, Aspirantinnen und ihre Angehörigen und beglückwünsche besonders alle jene Ordensfrauen, die ihre ewigen Gelübde ablegen; ihnen wünsche ich, dass sie Bräute nach dem Herzen Christi seien."
+      "de": "An diesem Hochfest des heiligen Josef, an dem sich zum zwanzigsten Mal die Gründung der Dienerinnen des Herrn und der Jungfrau von Matará jährt, grüße ich herzlich alle Ordensfrauen, Novizinnen, Postulantinnen, Aspirantinnen und ihre Angehörigen und beglückwünsche besonders alle jene Ordensfrauen, die ihre ewigen Gelübde ablegen; ihnen wünsche ich, dass sie Bräute nach dem Herzen Christi seien.",
+      "pt": "Nesta Solenidade de São José, em que se completam vinte anos da fundação das Servidoras do Senhor e da Virgem de Matará, saúdo com afeto todas as religiosas, noviças, postulantes, aspirantes e seus familiares, e felicito especialmente todas aquelas religiosas que fazem seus votos perpétuos, e a elas desejo que sejam Esposas segundo o coração de Cristo."
      },
      "year": {
       "first": "Segni, julio de 2010",
