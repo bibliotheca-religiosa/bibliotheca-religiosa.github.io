@@ -39036,7 +39036,8 @@
       "en": "servidoras-tomo-iii",
       "de": "servidoras-tomo-iii",
       "uk": "servidoras-tomo-iii",
-      "pt": "servidoras-tomo-iii"
+      "pt": "servidoras-tomo-iii",
+      "ar": "servidoras-tomo-iii"
      },
      "title": {
       "es": "Las Servidoras · Tomo III",
@@ -39045,7 +39046,8 @@
       "en": "The Servants · Volume III",
       "de": "Die Dienerinnen · Band III",
       "uk": "Служебниці · Том III",
-      "pt": "As Servidoras · Tomo III"
+      "pt": "As Servidoras · Tomo III",
+      "ar": "الخادمات · المجلّد III"
      },
      "subtitle": {
       "es": "",
@@ -39054,7 +39056,8 @@
       "en": "",
       "de": "",
       "uk": "",
-      "pt": ""
+      "pt": "",
+      "ar": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-III-ES.pdf",
@@ -39063,7 +39066,8 @@
       "en": "documenta/pdf/The-Servants-III-EN.pdf",
       "de": "documenta/pdf/Die-Dienerinnen-III-DE.pdf",
       "uk": "documenta/pdf/Sluzhebnytsi-III-UK.pdf",
-      "pt": "documenta/pdf/As-Servidoras-III-PT.pdf"
+      "pt": "documenta/pdf/As-Servidoras-III-PT.pdf",
+      "ar": "documenta/pdf/Al-Khadimat-III-AR.pdf"
      },
      "pages": {
       "es": 286,
@@ -39072,7 +39076,8 @@
       "en": 288,
       "de": 310,
       "uk": 278,
-      "pt": 280
+      "pt": 280,
+      "ar": 227
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-iii-es.jpg",
@@ -39081,7 +39086,8 @@
       "en": "documenta/img/servidoras-tomo-iii-en.jpg",
       "de": "documenta/img/servidoras-tomo-iii-de.jpg",
       "uk": "documenta/img/servidoras-tomo-iii-uk.jpg",
-      "pt": "documenta/img/servidoras-tomo-iii-pt.jpg"
+      "pt": "documenta/img/servidoras-tomo-iii-pt.jpg",
+      "ar": "documenta/img/servidoras-tomo-iii-ar.jpg"
      },
      "toc": {
       "es": [
@@ -39293,6 +39299,36 @@
         "",
         "Índice temático"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "القسم الأوّل — يسوع المسيح"
+       ],
+       [
+        "",
+        "القسم الثاني — العذراء والقدّيسون"
+       ],
+       [
+        "",
+        "القسم الثالث — الحياة المكرّسة"
+       ],
+       [
+        "",
+        "القسم الرابع — تحدّيات التبشير اليوم"
+       ],
+       [
+        "",
+        "خاتمة"
+       ],
+       [
+        "",
+        "الفهرس التحليليّ"
+       ]
       ]
      },
      "excerpt": {
@@ -39302,7 +39338,8 @@
       "en": "On this Solemnity of Saint Joseph, which marks twenty years since the foundation of the Servants of the Lord and the Virgin of Matará, I greet with affection all the women religious, novices, postulants, aspirants and their families, and I congratulate especially all those religious who are making their perpetual vows; for them I wish that they may be Spouses after the heart of Christ.",
       "de": "An diesem Hochfest des heiligen Josef, an dem sich zum zwanzigsten Mal die Gründung der Dienerinnen des Herrn und der Jungfrau von Matará jährt, grüße ich herzlich alle Ordensfrauen, Novizinnen, Postulantinnen, Aspirantinnen und ihre Angehörigen und beglückwünsche besonders alle jene Ordensfrauen, die ihre ewigen Gelübde ablegen; ihnen wünsche ich, dass sie Bräute nach dem Herzen Christi seien.",
       "uk": "У цю Урочистість святого Йосифа, коли минає двадцять років від заснування Служебниць Господа і Діви Марії з Матару, я з любов’ю вітаю всіх черниць, новичок, постулянток, аспіранток та їхніх рідних і особливо поздоровляю всіх тих черниць, які складають вічні обіти, і бажаю їм бути Нареченими за серцем Христа.",
-      "pt": "Nesta Solenidade de São José, em que se completam vinte anos da fundação das Servidoras do Senhor e da Virgem de Matará, saúdo com afeto todas as religiosas, noviças, postulantes, aspirantes e seus familiares, e felicito especialmente todas aquelas religiosas que fazem seus votos perpétuos, e a elas desejo que sejam Esposas segundo o coração de Cristo."
+      "pt": "Nesta Solenidade de São José, em que se completam vinte anos da fundação das Servidoras do Senhor e da Virgem de Matará, saúdo com afeto todas as religiosas, noviças, postulantes, aspirantes e seus familiares, e felicito especialmente todas aquelas religiosas que fazem seus votos perpétuos, e a elas desejo que sejam Esposas segundo o coração de Cristo.",
+      "ar": "في عيد القدّيس يوسف الاحتفاليّ هذا، الذي تتمّ فيه عشرون سنة على تأسيس خادمات الربّ وعذراء ماتارا، أحيّي بمودّة جميع الراهبات والمبتدئات والطالبات والمتطلّعات وأهلهنّ، وأهنّئ خصوصًا جميع الراهبات اللواتي يبرزن نذورهنّ المؤبّدة، وأتمنّى لهنّ أن يكنّ عرائس بحسب قلب المسيح."
      },
      "year": {
       "first": "Segni, julio de 2010",
