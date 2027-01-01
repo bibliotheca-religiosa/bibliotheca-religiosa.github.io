@@ -27276,7 +27276,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -27288,7 +27289,8 @@
       "de": "direktorium-werke-barmherzigkeit",
       "uk": "dyrektorii-dil-myloserdia",
       "ar": "dalil-aamal-al-rahma",
-      "pt": "diretorio-de-obras-de-misericordia"
+      "pt": "diretorio-de-obras-de-misericordia",
+      "zh": "cishan-shiye-zhinan"
      },
      "title": {
       "es": "Directorio de Obras de misericordia",
@@ -27298,7 +27300,8 @@
       "de": "Direktorium der Werke der Barmherzigkeit",
       "uk": "Директорій діл милосердя",
       "ar": "دليل أعمال الرحمة",
-      "pt": "Diretório de Obras de Misericórdia"
+      "pt": "Diretório de Obras de Misericórdia",
+      "zh": "慈善事业指南"
      },
      "subtitle": {
       "es": "",
@@ -27308,7 +27311,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Obras-de-misericordia-ES.pdf",
@@ -27318,7 +27322,8 @@
       "de": "documenta/pdf/Direktorium-der-Werke-der-Barmherzigkeit-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-dil-myloserdia-UK.pdf",
       "ar": "documenta/pdf/Dalil-aamal-al-rahma-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Obras-de-Misericordia-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Obras-de-Misericordia-PT.pdf",
+      "zh": "documenta/pdf/Cishan-shiye-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 145,
@@ -27328,7 +27333,8 @@
       "de": 153,
       "uk": 140,
       "ar": 107,
-      "pt": 141
+      "pt": 141,
+      "zh": 129
      },
      "cover": {
       "es": "documenta/img/directorio-obras-misericordia-es.jpg",
@@ -27338,7 +27344,8 @@
       "de": "documenta/img/directorio-obras-misericordia-de.jpg",
       "uk": "documenta/img/directorio-obras-misericordia-uk.jpg",
       "ar": "documenta/img/directorio-obras-misericordia-ar.jpg",
-      "pt": "documenta/img/directorio-obras-misericordia-pt.jpg"
+      "pt": "documenta/img/directorio-obras-misericordia-pt.jpg",
+      "zh": "documenta/img/directorio-obras-misericordia-zh.jpg"
      },
      "toc": {
       "es": [
@@ -27940,6 +27947,80 @@
         "",
         "5. Administração e economia"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 关于仁慈的道理"
+       ],
+       [
+        "",
+        "2. 上主及玛塔拉圣母婢女会中的慈善事业"
+       ],
+       [
+        "",
+        "3. 关于“爱德之城”的要素"
+       ],
+       [
+        "",
+        "附录1 能有帮助的其他要素"
+       ],
+       [
+        "",
+        "附录2 不作附庸的教会，是事奉基督的教会"
+       ],
+       [
+        "",
+        "附件 爱德之城中各事业协调的规章范本"
+       ],
+       [
+        "",
+        "与老年人的工作：进行"
+       ],
+       [
+        "",
+        "在医院中的工作"
+       ],
+       [
+        "",
+        "在被遗弃儿童收容院中的工作"
+       ],
+       [
+        "",
+        "在残障儿童和青年收容院中的工作"
+       ],
+       [
+        "",
+        "在托儿所中的工作"
+       ],
+       [
+        "",
+        "各慈善事业的共同要素"
+       ],
+       [
+        "",
+        "1. 关于修女的团体"
+       ],
+       [
+        "",
+        "2. 关于社会志愿服务"
+       ],
+       [
+        "",
+        "3. 关于与平信徒人员的工作"
+       ],
+       [
+        "",
+        "4. 法律的方面"
+       ],
+       [
+        "",
+        "5. 行政和财务"
+       ]
       ]
      },
      "excerpt": {
@@ -27950,7 +28031,8 @@
       "de": "Gott ist die Liebe (1 Joh 4,16), und er liebt alles, was existiert, denn Gott erschafft alle Dinge durch seinen Willen; das heißt, alles, was Sein hat, ist von Gott gewollt. Und da lieben nichts anderes ist, als jemandem das Gute zu wollen, ist offenkundig, dass alle Dinge existieren, weil Gott sie liebt.",
       "uk": "Бог є любов (1 Ів 4,16), і Він любить усе, що існує, бо Бог творить усі речі своєю волею; тобто все, що має буття, Бог хоче. А оскільки любити — не що інше, як бажати комусь добра, очевидно, що всі речі існують, бо Бог їх любить.",
       "ar": "الله محبّة (1 يو 4: 16)، وهو يحبّ كلّ ما هو موجود، لأنّ الله يخلق جميع الأشياء بإرادته؛ أي إنّ كلّ ما له وجود هو مراد من الله. وبما أنّ الحبّ ليس سوى إرادة الخير لأحد، فمن البيّن أنّ جميع الأشياء موجودة لأنّ الله يحبّها.",
-      "pt": "Deus é amor (1Jo 4,16) e ama tudo o que existe, já que Deus cria todas as coisas por sua vontade, isto é, tudo o que tem ser é querido por Deus; e, como amar não é outra coisa senão desejar o bem a alguém, torna-se evidente que todas as coisas existem porque Deus as ama."
+      "pt": "Deus é amor (1Jo 4,16) e ama tudo o que existe, já que Deus cria todas as coisas por sua vontade, isto é, tudo o que tem ser é querido por Deus; e, como amar não é outra coisa senão desejar o bem a alguém, torna-se evidente que todas as coisas existem porque Deus as ama.",
+      "zh": "天主是爱（若一4:16），并爱一切存在的事物，因为天主以自己的意志创造万物，就是说，一切拥有存有的，都是天主所愿意的；既然爱无非是愿意某人的善，显然，万物存在，是因为天主爱⁠它⁠们。"
      },
      "year": {
       "first": 2016,
