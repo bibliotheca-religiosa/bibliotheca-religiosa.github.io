@@ -341,3 +341,11 @@ html[dir="rtl"] .excerpt p, html[dir="rtl"] .about p { hyphens: none; -webkit-hy
 /* títulos y nombres en letra latina dentro de la página árabe: dirección según su propio texto */
 html[dir="rtl"] [lang]:not([lang="ar"]) { unicode-bidi: plaintext; }
 html[dir="rtl"] .entry [lang]:not([lang="ar"]), html[dir="rtl"] .binfo [lang]:not([lang="ar"]) { text-align: right; }
+
+/* Edición china (1-1-2027): caracteres simplificados con las fuentes serif del sistema; comillas y rayas chinas */
+@font-face { font-family: 'ZH Punct'; src: local('Songti SC'), local('STSong'), local('Noto Serif SC'), local('Noto Serif CJK SC'), local('Source Han Serif SC'), local('SimSun'); unicode-range: U+2014, U+2018-201D, U+2026; }
+:lang(zh) { --zh: 'Songti SC', 'STSong', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif; }
+html:lang(zh) body, [lang="zh"] { font-family: 'ZH Punct', 'EB Garamond', var(--zh); font-synthesis: none; }
+html:lang(zh) body { font-size: 18px; line-height: 1.8; }
+html:lang(zh) .label, html:lang(zh) .num, html:lang(zh) .ct { letter-spacing: .04em; }
+html:lang(zh) .excerpt p::first-letter { float: none; font-family: inherit; font-size: inherit; color: inherit; padding: 0; }
