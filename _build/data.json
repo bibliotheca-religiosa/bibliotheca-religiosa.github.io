@@ -56,7 +56,7 @@
       "en": 150,
       "de": 166,
       "uk": 146,
-      "ar": "124",
+      "ar": "126",
       "pt": "148"
      },
      "cover": {
@@ -458,7 +458,7 @@
       },
       "ar": {
        "dir": "opuscula/hojas/autorite-et-obeissance/ar",
-       "n": 122
+       "n": 124
       },
       "pt": {
        "dir": "opuscula/hojas/autorite-et-obeissance/pt",
@@ -3303,13 +3303,13 @@
       "pt": "opuscula/pdf/A-consagracao-dom-de-Deus-PT.pdf"
      },
      "pages": {
-      "fr": 54,
+      "fr": 56,
       "it": 54,
-      "es": 54,
+      "es": 56,
       "en": 52,
       "de": 56,
       "uk": 54,
-      "ar": "45",
+      "ar": "46",
       "pt": 52
      },
      "cover": {
@@ -3797,7 +3797,7 @@
      "leaves": {
       "fr": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/fr",
-       "n": 52
+       "n": 54
       },
       "it": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/it",
@@ -3805,7 +3805,7 @@
       },
       "es": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/es",
-       "n": 52
+       "n": 54
       },
       "en": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/en",
@@ -3821,7 +3821,7 @@
       },
       "ar": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/ar",
-       "n": 43
+       "n": 44
       },
       "pt": {
        "dir": "opuscula/hojas/la-consecration-don-de-dieu/pt",
