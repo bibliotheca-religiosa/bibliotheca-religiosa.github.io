@@ -21811,7 +21811,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -21823,7 +21824,8 @@
       "de": "direktorium-schulen",
       "uk": "dyrektorii-shkil",
       "ar": "dalil-al-madaris",
-      "pt": "diretorio-colegios"
+      "pt": "diretorio-colegios",
+      "zh": "xuexiao-zhinan"
      },
      "title": {
       "es": "Directorio de Colegios",
@@ -21833,7 +21835,8 @@
       "de": "Direktorium der Schulen",
       "uk": "Директорій шкіл",
       "ar": "دليل المدارس",
-      "pt": "Diretório de Colégios"
+      "pt": "Diretório de Colégios",
+      "zh": "学校指南"
      },
      "subtitle": {
       "es": "",
@@ -21843,7 +21846,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Colegios-ES.pdf",
@@ -21853,7 +21857,8 @@
       "de": "documenta/pdf/Direktorium-der-Schulen-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-shkil-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-madaris-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Colegios-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Colegios-PT.pdf",
+      "zh": "documenta/pdf/Xuexiao-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 62,
@@ -21863,7 +21868,8 @@
       "de": 67,
       "uk": 60,
       "ar": 47,
-      "pt": 61
+      "pt": 61,
+      "zh": 55
      },
      "cover": {
       "es": "documenta/img/directorio-colegios-es.jpg",
@@ -21873,7 +21879,8 @@
       "de": "documenta/img/directorio-colegios-de.jpg",
       "uk": "documenta/img/directorio-colegios-uk.jpg",
       "ar": "documenta/img/directorio-colegios-ar.jpg",
-      "pt": "documenta/img/directorio-colegios-pt.jpg"
+      "pt": "documenta/img/directorio-colegios-pt.jpg",
+      "zh": "documenta/img/directorio-colegios-zh.jpg"
      },
      "toc": {
       "es": [
@@ -22307,6 +22314,60 @@
         "",
         "Apêndice de governo"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 教会的救恩使命"
+       ],
+       [
+        "",
+        "整体的教育"
+       ],
+       [
+        "",
+        "超性的教育"
+       ],
+       [
+        "",
+        "本性的教育"
+       ],
+       [
+        "",
+        "家庭（就其性质和今天的挑战而言）"
+       ],
+       [
+        "",
+        "公民社会（当前的问题）"
+       ],
+       [
+        "",
+        "天主教学校"
+       ],
+       [
+        "",
+        "天主教学校的性质"
+       ],
+       [
+        "",
+        "2. 我们修会中的教育"
+       ],
+       [
+        "",
+        "学校的人员和他们的职务"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "",
+        "关于治理的附件"
+       ]
       ]
      },
      "excerpt": {
@@ -22317,7 +22378,8 @@
       "de": "Unsere Konstitutionen sagen: „Als spezifisches und besonderes Ziel wollen wir uns der Evangelisierung der Kultur widmen, das heißt, daran arbeiten, ‚die Urteilskriterien, die bestimmenden Werte, die Interessenpunkte, die Denkweisen, die Quellen der Inspiration und die Lebensmodelle der Menschheit mit der Kraft des Evangeliums umzuwandeln‘; ‚damit die Denkweisen, die Urteilskriterien und die Handlungsnormen von der Kraft des Evangeliums durchdrungen werden‘“.",
       "uk": "Наші Конституції кажуть: «Ми хочемо як специфічну і особливу мету присвятити себе євангелізації культури, тобто працювати, щоб „перетворювати силою Євангелія критерії судження, визначальні цінності, точки зацікавлення, напрями думки, джерела натхнення, моделі життя людства“; „щоб способи мислення, критерії судження, норми дії були пройняті силою Євангелія“».",
       "ar": "تقول دساتيرنا: «نريد، غايةً خاصّة وفريدة، أن نتفرّغ لتبشير الثقافة، أي أن نعمل لكي ”تُحوَّل بقوّة الإنجيل معايير الحكم، والقيم المحدِّدة، ونقاط الاهتمام، وخطوط الفكر، والينابيع الملهِمة، ونماذج حياة البشريّة“؛ ”لتكون مشبعة بقوّة الإنجيل طرائق التفكير ومعايير الحكم وقواعد العمل“».",
-      "pt": "Dizem as nossas Constituições: “Queremos, como fim específico e singular, dedicar-nos à evangelização da cultura, isto é, trabalhar para ‘transformar com a força do Evangelho os critérios de juízo, os valores determinantes, os pontos de interesse, as linhas de pensamento, as fontes inspiradoras, os modelos de vida da humanidade’; ‘para que estejam imbuídos da força do Evangelho os modos de pensar, os critérios de juízo, as normas de ação’”."
+      "pt": "Dizem as nossas Constituições: “Queremos, como fim específico e singular, dedicar-nos à evangelização da cultura, isto é, trabalhar para ‘transformar com a força do Evangelho os critérios de juízo, os valores determinantes, os pontos de interesse, as linhas de pensamento, as fontes inspiradoras, os modelos de vida da humanidade’; ‘para que estejam imbuídos da força do Evangelho os modos de pensar, os critérios de juízo, as normas de ação’”.",
+      "zh": "我们的《会宪》说：“我们愿意，作为特定而独特的宗旨，献身于文化福传，就是说，努力‘以福音的力量，转化人类的判断标准、决定性的价值、兴趣点、思想路线、启发的泉源、生活的模范’；‘使思想的方式、判断的标准、行动的规则，都充满福音的力量’”⁠。"
      },
      "year": {
       "first": 2015,
@@ -22631,7 +22693,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -22643,7 +22706,8 @@
       "de": "direktorium-oekumenismus",
       "uk": "dyrektorii-ekumenizmu",
       "ar": "dalil-al-maskuniyya",
-      "pt": "diretorio-ecumenismo"
+      "pt": "diretorio-ecumenismo",
+      "zh": "dagong-zhuyi-zhinan"
      },
      "title": {
       "es": "Directorio de Ecumenismo",
@@ -22653,7 +22717,8 @@
       "de": "Direktorium des Ökumenismus",
       "uk": "Директорій екуменізму",
       "ar": "دليل المسكونيّة",
-      "pt": "Diretório de Ecumenismo"
+      "pt": "Diretório de Ecumenismo",
+      "zh": "大公主义指南"
      },
      "subtitle": {
       "es": "",
@@ -22663,7 +22728,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Ecumenismo-ES.pdf",
@@ -22673,7 +22739,8 @@
       "de": "documenta/pdf/Direktorium-des-Oekumenismus-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-ekumenizmu-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-maskuniyya-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Ecumenismo-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Ecumenismo-PT.pdf",
+      "zh": "documenta/pdf/Dagong-zhuyi-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 49,
@@ -22683,7 +22750,8 @@
       "de": 52,
       "uk": 47,
       "ar": 38,
-      "pt": 47
+      "pt": 47,
+      "zh": 45
      },
      "cover": {
       "es": "documenta/img/directorio-ecumenismo-es.jpg",
@@ -22693,7 +22761,8 @@
       "de": "documenta/img/directorio-ecumenismo-de.jpg",
       "uk": "documenta/img/directorio-ecumenismo-uk.jpg",
       "ar": "documenta/img/directorio-ecumenismo-ar.jpg",
-      "pt": "documenta/img/directorio-ecumenismo-pt.jpg"
+      "pt": "documenta/img/directorio-ecumenismo-pt.jpg",
+      "zh": "documenta/img/directorio-ecumenismo-zh.jpg"
      },
      "toc": {
       "es": [
@@ -22851,6 +22920,24 @@
         "",
         "3. Falsas concepções sobre o ecumenismo"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 天主教的大公主义概念"
+       ],
+       [
+        "",
+        "2. 大公主义的实行"
+       ],
+       [
+        "",
+        "3. 关于大公主义的错误观念"
+       ]
       ]
      },
      "excerpt": {
@@ -22861,7 +22948,8 @@
       "de": "Das Geheimnis der Kirche steht im Geheimnis der Weisheit und Güte Gottes, der die ganze Menschheitsfamilie, ja die gesamte Schöpfung zur Einheit mit sich hinzieht.",
       "uk": "Таїнство Церкви розміщується в таїнстві мудрості і доброти Бога, який притягує всю людську родину і навіть усе створіння до єдності в Ньому.",
       "ar": "سرّ الكنيسة يقع في سرّ حكمة الله وصلاحه، الذي يجتذب العائلة البشريّة كلّها، بل الخليقة بأسرها، إلى الوحدة نحوه، 1-4؛ Unitatis Redintegratio، 2..",
-      "pt": "O mistério da Igreja situa-se no mistério da sabedoria e da bondade de Deus, que atrai toda a família humana, e até a criação inteira, à unidade para Ele."
+      "pt": "O mistério da Igreja situa-se no mistério da sabedoria e da bondade de Deus, que atrai toda a família humana, e até a criação inteira, à unidade para Ele.",
+      "zh": "世界的宗教现实，向我们呈现天主教会，以及在她旁边，许多世纪以来从她怀中分裂出去的一系列教会和宗派；更远处，则是那些不接受基督的人和那些不信天主的人的广大园地。教会向他们所有的人，投以慈母的关怀，并承担她对天主的⁠责⁠任。"
      },
      "year": {
       "first": 2015,
@@ -34855,7 +34943,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "praxis",
@@ -34867,7 +34956,8 @@
       "de": "verwaltungspraxis",
       "uk": "administratyvna-praktyka",
       "ar": "al-mumarasa-al-idariyya",
-      "pt": "praxis-administrativa"
+      "pt": "praxis-administrativa",
+      "zh": "xingzheng-shiwu"
      },
      "title": {
       "es": "Praxis administrativa en el gobierno de la Provincia religiosa",
@@ -34877,7 +34967,8 @@
       "de": "Verwaltungspraxis in der Leitung der Ordensprovinz",
       "uk": "Адміністративна практика в управлінні чернечою Провінцією",
       "ar": "الممارسة الإداريّة في حكم الإقليم الرهبانيّ",
-      "pt": "Práxis administrativa no governo da Província religiosa"
+      "pt": "Práxis administrativa no governo da Província religiosa",
+      "zh": "修会会省治理行政实务"
      },
      "subtitle": {
       "es": "",
@@ -34887,7 +34978,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Praxis-administrativa-en-el-gobierno-de-la-Provincia-religiosa-ES.pdf",
@@ -34897,7 +34989,8 @@
       "de": "documenta/pdf/Verwaltungspraxis-in-der-Leitung-der-Ordensprovinz-DE.pdf",
       "uk": "documenta/pdf/Administratyvna-praktyka-v-upravlinni-chernechoiu-Provintsiieiu-UK.pdf",
       "ar": "documenta/pdf/Al-mumarasa-al-idariyya-AR.pdf",
-      "pt": "documenta/pdf/Praxis-administrativa-PT.pdf"
+      "pt": "documenta/pdf/Praxis-administrativa-PT.pdf",
+      "zh": "documenta/pdf/Xingzheng-shiwu-ZH.pdf"
      },
      "pages": {
       "es": 70,
@@ -34907,7 +35000,8 @@
       "de": 69,
       "uk": 65,
       "ar": 51,
-      "pt": 63
+      "pt": 63,
+      "zh": 58
      },
      "cover": {
       "es": "documenta/img/praxis-administrativa-es.jpg",
@@ -34917,7 +35011,8 @@
       "de": "documenta/img/praxis-administrativa-de.jpg",
       "uk": "documenta/img/praxis-administrativa-uk.jpg",
       "ar": "documenta/img/praxis-administrativa-ar.jpg",
-      "pt": "documenta/img/praxis-administrativa-pt.jpg"
+      "pt": "documenta/img/praxis-administrativa-pt.jpg",
+      "zh": "documenta/img/praxis-administrativa-zh.jpg"
      },
      "toc": {
       "es": [
@@ -35127,6 +35222,32 @@
         "",
         "Apêndice. modelos de formulários"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 省会长和她的参议会"
+       ],
+       [
+        "",
+        "2. 收纳入会"
+       ],
+       [
+        "",
+        "附件1. 准备个人报告的指引"
+       ],
+       [
+        "",
+        "附件2. 省会长的委托"
+       ],
+       [
+        "",
+        "3. 与修会分离"
+       ],
+       [
+        "",
+        "附录. 表格范本"
+       ]
       ]
      },
      "excerpt": {
@@ -35137,7 +35258,8 @@
       "de": "Unsere Konstitutionen bestimmen: „Um die Leitung des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará leichter und wirksamer zu machen, werden in ihm dauerhaft, je nach den verschiedenen Verhältnissen der Personen, Orte und Zeiten, Gebietseinteilungen festgelegt, die Provinzen genannt werden“ (Konstitutionen, 339).",
       "uk": "У наших Конституціях встановлено, що «з метою зробити легшим і дієвішим управління Інститутом Сестер Служебниць Господа і Діви Марії з Матару в ньому на постійній основі встановлюються, відповідно до різних умов осіб, місць і часу, територіальні поділи, які називаються Провінціями» (Конституції, 339).",
       "ar": "تحدّد دساتيرنا: «ليكون حكم رهبنة خادمات الربّ وعذراء ماتارا أسهل وأفعل، تُقام فيها بصورة ثابتة، بحسب مختلف أحوال الأشخاص والأمكنة والأزمنة، تقسيمات إقليميّة تُسمّى أقاليم» (الدساتير، 339).",
-      "pt": "Nas nossas Constituições estabelece-se que, “a fim de tornar mais fácil e eficaz o regime do Instituto Servidoras do Senhor e da Virgem de Matará, se estabelecem nele de modo permanente, segundo as diversas condições de pessoas, lugares e tempos, divisões territoriais que se chamam Províncias” (Constituições, 339)."
+      "pt": "Nas nossas Constituições estabelece-se que, “a fim de tornar mais fácil e eficaz o regime do Instituto Servidoras do Senhor e da Virgem de Matará, se estabelecem nele de modo permanente, segundo as diversas condições de pessoas, lugares e tempos, divisões territoriais que se chamam Províncias” (Constituições, 339).",
+      "zh": "我们的《会宪》规定：“为使上主及玛塔拉圣母婢女会的治理更容易、更有效，按照人员、地方和时间的不同情况，在本修会中以恒久的方式设立地域性的划分，称为会省”（《会宪》，339）。"
      },
      "year": {
       "first": 2016,
