@@ -35258,7 +35258,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -35270,7 +35271,8 @@
       "de": "reglement-fuer-liturgie",
       "uk": "pravylnyk-liturhii",
       "ar": "nizam-al-liturjiya",
-      "pt": "regulamento-de-liturgia"
+      "pt": "regulamento-de-liturgia",
+      "zh": "liyi-guizhang"
      },
      "title": {
       "es": "Reglamento de Liturgia",
@@ -35280,7 +35282,8 @@
       "de": "Reglement für die Liturgie",
       "uk": "Правильник літургії",
       "ar": "نظام الليتورجيا",
-      "pt": "Regulamento de Liturgia"
+      "pt": "Regulamento de Liturgia",
+      "zh": "礼仪规章"
      },
      "subtitle": {
       "es": "",
@@ -35290,7 +35293,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Liturgia-ES.pdf",
@@ -35300,7 +35304,8 @@
       "de": "documenta/pdf/Reglement-fuer-die-Liturgie-DE.pdf",
       "uk": "documenta/pdf/Pravylnyk-liturhii-UK.pdf",
       "ar": "documenta/pdf/Nizam-al-liturjiya-AR.pdf",
-      "pt": "documenta/pdf/Regulamento-de-Liturgia-PT.pdf"
+      "pt": "documenta/pdf/Regulamento-de-Liturgia-PT.pdf",
+      "zh": "documenta/pdf/Liyi-guizhang-ZH.pdf"
      },
      "pages": {
       "es": 154,
@@ -35310,7 +35315,8 @@
       "de": 159,
       "uk": 149,
       "ar": 121,
-      "pt": 150
+      "pt": 150,
+      "zh": 144
      },
      "cover": {
       "es": "documenta/img/reglamento-liturgia-es.jpg",
@@ -35320,7 +35326,8 @@
       "de": "documenta/img/reglamento-liturgia-de.jpg",
       "uk": "documenta/img/reglamento-liturgia-uk.jpg",
       "ar": "documenta/img/reglamento-liturgia-ar.jpg",
-      "pt": "documenta/img/reglamento-liturgia-pt.jpg"
+      "pt": "documenta/img/reglamento-liturgia-pt.jpg",
+      "zh": "documenta/img/reglamento-liturgia-zh.jpg"
      },
      "toc": {
       "es": [
@@ -35914,6 +35921,80 @@
         "",
         "Subsídio para a atenção a uma religiosa servidora do senhor e da virgem de matará nos momentos de doença terminal e morte"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 在我们修会中礼仪庆典的一般规范"
+       ],
+       [
+        "",
+        "2. 对至圣圣体的敬礼"
+       ],
+       [
+        "",
+        "3. 时辰颂祷礼"
+       ],
+       [
+        "",
+        "4. 关于其他礼仪庆典"
+       ],
+       [
+        "",
+        "5. 自己的节庆和庆典"
+       ],
+       [
+        "",
+        "6. 在我们修会中修会生活的阶段：自己的礼节"
+       ],
+       [
+        "",
+        "7. 默观支系中的礼仪"
+       ],
+       [
+        "",
+        "8. 在我们修会中礼仪的组织"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "",
+        "附件"
+       ],
+       [
+        "",
+        "修会自己礼节的指引"
+       ],
+       [
+        "",
+        "上主及玛塔拉圣母婢女会敬礼手册 "
+       ],
+       [
+        "",
+        "卢汉圣母专用弥撒"
+       ],
+       [
+        "",
+        "卢汉圣母专用日课——节庆——"
+       ],
+       [
+        "",
+        "圣若望保禄二世专用弥撒——纪念日——"
+       ],
+       [
+        "",
+        "圣若望保禄二世专用日课——纪念日——"
+       ],
+       [
+        "",
+        "在末期疾病和死亡的时刻照料一位上主及玛塔拉圣母婢女修女的辅助资料"
+       ]
       ]
      },
      "excerpt": {
@@ -35924,7 +36005,8 @@
       "de": "Die Liturgie ist, weil sie Werk Christi des Priesters und seines Leibes, der Kirche, ist, „in vorzüglichem Sinn heilige Handlung, deren Wirksamkeit kein anderes Tun der Kirche an Rang und Maß erreicht“, Sacrosanctum Concilium, 7..",
       "uk": "Літургія, оскільки вона є ділом Христа Священика та Його Тіла, Церкви, — це «священна дія в найвищому сенсі, дієвості якої жодна інша дія Церкви не досягає ні за рангом, ні за мірою».",
       "ar": "الليتورجيا، لأنّها عمل المسيح الكاهن وجسده الذي هو الكنيسة، هي «عمل مقدّس بامتياز، لا يبلغ فعّاليّتَه، بالمرتبة نفسها والدرجة نفسها، أيّ عمل آخر من أعمال الكنيسة»، 7..",
-      "pt": "A Liturgia, por ser obra de Cristo sacerdote e do seu Corpo, que é a Igreja, “é ação sagrada por excelência, cuja eficácia, com o mesmo título e no mesmo grau, não é igualada por nenhuma outra ação da Igreja”."
+      "pt": "A Liturgia, por ser obra de Cristo sacerdote e do seu Corpo, que é a Igreja, “é ação sagrada por excelência, cuja eficácia, com o mesmo título e no mesmo grau, não é igualada por nenhuma outra ação da Igreja”.",
+      "zh": "礼仪，由于是司祭基督和祂的身体即教会的工程，“是卓越的神圣行动，教会的任何其他行动，都不能以同样的名义和同样的程度，与它的效力⁠相⁠等”⁠。"
      },
      "year": {
       "first": 2016,
