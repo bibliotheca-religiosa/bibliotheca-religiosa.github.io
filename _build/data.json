@@ -16893,22 +16893,64 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "la-ausencia-de-la-casa-religiosa"
+      "es": "la-ausencia-de-la-casa-religiosa",
+      "it": "l-assenza-dalla-casa-religiosa",
+      "fr": "l-absence-de-la-maison-religieuse",
+      "en": "absence-from-the-religious-house",
+      "de": "die-abwesenheit-vom-ordenshaus",
+      "pt": "a-ausencia-da-casa-religiosa",
+      "uk": "vidsutnist-u-chernechomu-domi",
+      "ar": "al-ghiyab-an-al-bayt-al-rahbani"
      },
      "title": {
-      "es": "La ausencia de la casa religiosa"
+      "es": "La ausencia de la casa religiosa",
+      "it": "L’assenza dalla casa religiosa",
+      "fr": "L’absence de la maison religieuse",
+      "en": "Absence from the Religious House",
+      "de": "Die Abwesenheit vom Ordenshaus",
+      "pt": "A ausência da casa religiosa",
+      "uk": "Відсутність у чернечому домі",
+      "ar": "الغياب عن البيت الرهبانيّ"
      },
      "subtitle": {
-      "es": "Comentario al can. 665 y a sus modificaciones posteriores"
+      "es": "Comentario al can. 665 y a sus modificaciones posteriores",
+      "it": "Commento al can. 665 e alle sue modifiche successive",
+      "fr": "Commentaire du can. 665 et de ses modifications ultérieures",
+      "en": "A Commentary on Can. 665 and Its Later Modifications",
+      "de": "Kommentar zu can. 665 und zu seinen späteren Änderungen",
+      "pt": "Comentário ao cân. 665 e às suas modificações posteriores",
+      "uk": "Коментар до кан. 665 та його пізніших змін",
+      "ar": "تعليق على ق. 665 وعلى تعديلاته اللاحقة"
      },
      "pdf": {
-      "es": "iure/pdf/La-ausencia-de-la-casa-religiosa-ES.pdf"
+      "es": "iure/pdf/La-ausencia-de-la-casa-religiosa-ES.pdf",
+      "it": "iure/pdf/L-assenza-dalla-casa-religiosa-IT.pdf",
+      "fr": "iure/pdf/L-absence-de-la-maison-religieuse-FR.pdf",
+      "en": "iure/pdf/Absence-from-the-Religious-House-EN.pdf",
+      "de": "iure/pdf/Die-Abwesenheit-vom-Ordenshaus-DE.pdf",
+      "pt": "iure/pdf/A-ausencia-da-casa-religiosa-PT.pdf",
+      "uk": "iure/pdf/Vidsutnist-u-chernechomu-domi-UK.pdf",
+      "ar": "iure/pdf/Al-ghiyab-an-al-bayt-al-rahbani-AR.pdf"
      },
      "pages": {
-      "es": 37
+      "es": 37,
+      "it": 37,
+      "fr": 38,
+      "en": 38,
+      "de": 40,
+      "pt": 37,
+      "uk": 38,
+      "ar": 32
      },
      "cover": {
-      "es": "iure/img/ix-es.jpg"
+      "es": "iure/img/ix-es.jpg",
+      "it": "iure/img/ix-it.jpg",
+      "fr": "iure/img/ix-fr.jpg",
+      "en": "iure/img/ix-en.jpg",
+      "de": "iure/img/ix-de.jpg",
+      "pt": "iure/img/ix-pt.jpg",
+      "uk": "iure/img/ix-uk.jpg",
+      "ar": "iure/img/ix-ar.jpg"
      },
      "toc": {
       "es": [
@@ -16960,16 +17002,408 @@
         "",
         "Apéndice: modelo de permiso de ausencia"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "1. Il testo del canone e le sue fonti"
+       ],
+       [
+        "",
+        "2. La residenza nella propria casa religiosa"
+       ],
+       [
+        "",
+        "3. L’assenza prolungata"
+       ],
+       [
+        "",
+        "4. Le tre cause senza limite di tempo"
+       ],
+       [
+        "",
+        "5. La condizione giuridica del religioso assente"
+       ],
+       [
+        "",
+        "6. Assenza ed esclaustrazione"
+       ],
+       [
+        "",
+        "7. L’assenza illegittima"
+       ],
+       [
+        "",
+        "8. Le monache di clausura"
+       ],
+       [
+        "",
+        "9. Il diritto proprio: l’esempio delle Costituzioni SSVM"
+       ],
+       [
+        "",
+        "Risposta alla consultazione"
+       ],
+       [
+        "",
+        "Appendice: modello di permesso di assenza"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. Le texte du canon et ses sources"
+       ],
+       [
+        "",
+        "2. La résidence dans sa propre maison religieuse"
+       ],
+       [
+        "",
+        "3. L’absence prolongée"
+       ],
+       [
+        "",
+        "4. Les trois causes sans limite de temps"
+       ],
+       [
+        "",
+        "5. La condition juridique du religieux absent"
+       ],
+       [
+        "",
+        "6. Absence et exclaustration"
+       ],
+       [
+        "",
+        "7. L’absence illégitime"
+       ],
+       [
+        "",
+        "8. Les moniales cloîtrées"
+       ],
+       [
+        "",
+        "9. Le droit propre : l’exemple des Constitutions SSVM"
+       ],
+       [
+        "",
+        "Réponse à la consultation"
+       ],
+       [
+        "",
+        "Appendice : modèle de permission d’absence"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "1. The Text of the Canon and Its Sources"
+       ],
+       [
+        "",
+        "2. Residence in One’s Own Religious House"
+       ],
+       [
+        "",
+        "3. Prolonged Absence"
+       ],
+       [
+        "",
+        "4. The Three Causes Without a Time Limit"
+       ],
+       [
+        "",
+        "5. The Juridic Condition of the Absent Religious"
+       ],
+       [
+        "",
+        "6. Absence and Exclaustration"
+       ],
+       [
+        "",
+        "7. Illegitimate Absence"
+       ],
+       [
+        "",
+        "8. Cloistered Nuns"
+       ],
+       [
+        "",
+        "9. Proper Law: The Example of the SSVM Constitutions"
+       ],
+       [
+        "",
+        "Answer to the Consultation"
+       ],
+       [
+        "",
+        "Appendix: Model Permission of Absence"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "1. Der Text des Canons und seine Quellen"
+       ],
+       [
+        "",
+        "2. Das Wohnen im eigenen Ordenshaus"
+       ],
+       [
+        "",
+        "3. Die längere Abwesenheit"
+       ],
+       [
+        "",
+        "4. Die drei Gründe ohne zeitliche Grenze"
+       ],
+       [
+        "",
+        "5. Die Rechtsstellung des abwesenden Ordensmitglieds"
+       ],
+       [
+        "",
+        "6. Abwesenheit und Exklaustration"
+       ],
+       [
+        "",
+        "7. Die unrechtmäßige Abwesenheit"
+       ],
+       [
+        "",
+        "8. Die Klausurnonnen"
+       ],
+       [
+        "",
+        "9. Das Eigenrecht: das Beispiel der Konstitutionen SSVM"
+       ],
+       [
+        "",
+        "Antwort auf die Anfrage"
+       ],
+       [
+        "",
+        "Anhang: Muster einer Abwesenheitserlaubnis"
+       ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "1. O texto do cânon e as suas fontes"
+       ],
+       [
+        "",
+        "2. A residência na própria casa religiosa"
+       ],
+       [
+        "",
+        "3. A ausência prolongada"
+       ],
+       [
+        "",
+        "4. As três causas sem limite de tempo"
+       ],
+       [
+        "",
+        "5. A condição jurídica do religioso ausente"
+       ],
+       [
+        "",
+        "6. Ausência e exclaustração"
+       ],
+       [
+        "",
+        "7. A ausência ilegítima"
+       ],
+       [
+        "",
+        "8. As monjas de clausura"
+       ],
+       [
+        "",
+        "9. O direito próprio: o exemplo das Constituições SSVM"
+       ],
+       [
+        "",
+        "Resposta à consulta"
+       ],
+       [
+        "",
+        "Apêndice: modelo de licença de ausência"
+       ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "1. Текст канону та його джерела"
+       ],
+       [
+        "",
+        "2. Проживання у власному чернечому домі"
+       ],
+       [
+        "",
+        "3. Довша відсутність"
+       ],
+       [
+        "",
+        "4. Три причини без часової межі"
+       ],
+       [
+        "",
+        "5. Правове становище відсутнього ченця"
+       ],
+       [
+        "",
+        "6. Відсутність і екскляустрація"
+       ],
+       [
+        "",
+        "7. Незаконна відсутність"
+       ],
+       [
+        "",
+        "8. Монахині клявзури"
+       ],
+       [
+        "",
+        "9. Власне право: приклад Конституцій SSVM"
+       ],
+       [
+        "",
+        "Відповідь на запит"
+       ],
+       [
+        "",
+        "Додаток: зразок дозволу на відсутність"
+       ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "1. نصّ القانون ومصادره"
+       ],
+       [
+        "",
+        "2. الإقامة في البيت الرهبانيّ الخاصّ"
+       ],
+       [
+        "",
+        "3. الغياب الطويل"
+       ],
+       [
+        "",
+        "4. الأسباب الثلاثة التي لا حدّ زمنيًّا لها"
+       ],
+       [
+        "",
+        "5. الوضع القانونيّ للراهب الغائب"
+       ],
+       [
+        "",
+        "6. الغياب والإقامة خارج الحصن"
+       ],
+       [
+        "",
+        "7. الغياب غير الشرعيّ"
+       ],
+       [
+        "",
+        "8. الراهبات المحصَّنات"
+       ],
+       [
+        "",
+        "9. الحقّ الخاصّ: مثال دساتير SSVM"
+       ],
+       [
+        "",
+        "الجواب عن الاستشارة"
+       ],
+       [
+        "",
+        "ملحق: نموذج إذن بالغياب"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Este estudio nació de una consulta: ¿hay un límite para el permiso de ausencia prolongada?, ¿por cuánto tiempo puede una religiosa estar ausente de su comunidad? La pregunta es frecuente y de respuesta menos sencilla de lo que parece, porque el canon que regula la materia, el can. 665, distingue situaciones muy diversas bajo una misma palabra.\n\nEl canon contiene una obligación, residir en la propia casa haciendo vida en común, y tres permisos de alcance distinto: la licencia ordinaria del superior para salir de casa, la licencia del superior mayor para vivir fuera de las casas del instituto hasta un año, y la misma licencia sin límite de tiempo cuando la causa es la enfermedad, los estudios o el apostolado en nombre del instituto. El § 2 se ocupa del caso contrario: el religioso que se ausenta sin permiso para sustraerse a la obediencia."
+      "es": "Este estudio nació de una consulta: ¿hay un límite para el permiso de ausencia prolongada?, ¿por cuánto tiempo puede una religiosa estar ausente de su comunidad? La pregunta es frecuente y de respuesta menos sencilla de lo que parece, porque el canon que regula la materia, el can. 665, distingue situaciones muy diversas bajo una misma palabra.\n\nEl canon contiene una obligación, residir en la propia casa haciendo vida en común, y tres permisos de alcance distinto: la licencia ordinaria del superior para salir de casa, la licencia del superior mayor para vivir fuera de las casas del instituto hasta un año, y la misma licencia sin límite de tiempo cuando la causa es la enfermedad, los estudios o el apostolado en nombre del instituto. El § 2 se ocupa del caso contrario: el religioso que se ausenta sin permiso para sustraerse a la obediencia.",
+      "it": "Questo studio è nato da una consultazione: esiste un limite per il permesso di assenza prolungata? Per quanto tempo una religiosa può restare assente dalla sua comunità? La domanda è frequente e la risposta meno semplice di quanto sembri, perché il canone che regola la materia, il can. 665, distingue sotto una stessa parola situazioni molto diverse.\n\nIl canone contiene un obbligo, abitare nella propria casa osservando la vita comune, e tre permessi di portata diversa: la licenza ordinaria del superiore per uscire di casa, la licenza del superiore maggiore per vivere fuori delle case dell’istituto fino a un anno, e la stessa licenza senza limite di tempo quando la causa è la malattia, lo studio o l’apostolato a nome dell’istituto. Il § 2 si occupa del caso contrario: il religioso che si assenta senza permesso per sottrarsi all’obbedienza.",
+      "fr": "Cette étude est née d’une consultation : y a-t-il une limite à la permission d’absence prolongée ? Combien de temps une religieuse peut-elle être absente de sa communauté ? La question est fréquente et la réponse moins simple qu’il n’y paraît, parce que le canon qui règle la matière, le can. 665, distingue sous un même mot des situations très diverses.\n\nLe canon contient une obligation, habiter sa propre maison en gardant la vie commune, et trois permissions de portée différente : la permission ordinaire du supérieur pour sortir de la maison, la permission du supérieur majeur pour vivre hors des maisons de l’institut jusqu’à un an, et la même permission sans limite de temps quand la cause est la maladie, les études ou l’apostolat au nom de l’institut. Le § 2 s’occupe du cas contraire : le religieux qui s’absente sans permission pour se soustraire à l’obéissance.",
+      "en": "This study grew out of a consultation: is there a limit to the permission for a prolonged absence? For how long may a religious be absent from her community? The question is a frequent one, and its answer is less simple than it seems, because the canon that governs the matter, can. 665, distinguishes very different situations under a single word.\n\nThe canon contains one obligation, to live in one’s own house observing common life, and three permissions of different scope: the ordinary permission of the superior to leave the house, the permission of the major superior to live outside the houses of the institute for up to a year, and the same permission without a time limit when the cause is illness, studies, or an apostolate in the name of the institute. § 2 deals with the opposite case: the religious who is absent without permission in order to withdraw from obedience.",
+      "de": "Diese Studie ist aus einer Anfrage entstanden: Gibt es eine Grenze für die Erlaubnis zur längeren Abwesenheit? Wie lange darf eine Ordensfrau ihrer Kommunität fernbleiben? Die Frage wird oft gestellt, und die Antwort ist weniger einfach, als es scheint, denn der Canon, der die Materie regelt, can. 665, unterscheidet unter ein und demselben Wort sehr verschiedene Situationen.\n\nDer Canon enthält eine Pflicht, nämlich unter Wahrung des gemeinsamen Lebens im eigenen Haus zu wohnen, und drei Erlaubnisse von unterschiedlicher Reichweite: die gewöhnliche Erlaubnis des Oberen, das Haus zu verlassen, die Erlaubnis des höheren Oberen, bis zu einem Jahr außerhalb der Häuser des Instituts zu leben, und dieselbe Erlaubnis ohne zeitliche Grenze, wenn der Grund Krankheit, Studium oder Apostolat im Namen des Instituts ist. § 2 befasst sich mit dem gegenteiligen Fall: mit dem Ordensmitglied, das sich ohne Erlaubnis entfernt, um sich dem Gehorsam zu entziehen.",
+      "pt": "Este estudo nasceu de uma consulta: há um limite para a licença de ausência prolongada? Por quanto tempo uma religiosa pode estar ausente da sua comunidade? A pergunta é frequente e a resposta menos simples do que parece, porque o cânon que regula a matéria, o cân. 665, distingue situações muito diversas sob uma mesma palavra.\n\nO cânon contém uma obrigação, residir na própria casa observando a vida comum, e três licenças de alcance distinto: a licença ordinária do superior para sair de casa, a licença do superior maior para viver fora das casas do instituto até um ano, e a mesma licença sem limite de tempo quando a causa é a doença, os estudos ou o apostolado em nome do instituto. O § 2 ocupa-se do caso contrário: o religioso que se ausenta sem licença para se subtrair à obediência.",
+      "uk": "Це дослідження виникло із запиту: чи є межа для дозволу на довшу відсутність? Як довго черниця може бути відсутньою у своїй спільноті? Питання ставлять часто, а відповідь не така проста, як здається, бо канон, що регулює цю матерію, кан. 665, розрізняє під одним словом дуже різні ситуації.\n\nКанон містить один обов’язок — жити у власному домі, провадячи спільне життя, — і три дозволи різного обсягу: звичайний дозвіл настоятеля вийти з дому, дозвіл вищого настоятеля жити поза домами інституту до одного року і такий самий дозвіл без часової межі, коли причиною є хвороба, навчання чи апостолят від імені інституту. § 2 стосується протилежного випадку: ченця, який відсутній без дозволу, щоб ухилитися від послуху.",
+      "ar": "نشأت هذه الدراسة من استشارة: هل من حدّ للإذن بالغياب الطويل؟ وكم من الوقت يمكن لراهبة أن تغيب عن جماعتها؟ السؤال متكرّر، والجواب أقلّ بساطة ممّا يبدو، لأنّ القانون الذي ينظّم هذه المادّة، أي ق. 665، يميّز تحت كلمة واحدة أوضاعًا شديدة الاختلاف.\n\nيتضمّن القانون واجبًا واحدًا، هو الإقامة في البيت الخاصّ مع المحافظة على الحياة المشتركة، وثلاثة أذون متفاوتة المدى: إذن الرئيس العاديّ للخروج من البيت، وإذن الرئيس الكبير للعيش خارج بيوت المؤسّسة حتّى سنة، والإذن نفسه بلا حدّ زمنيّ حين يكون السبب المرض أو الدراسة أو العمل الرسوليّ باسم المؤسّسة. ويعالج البند 2 الحالة المعاكسة: الراهب الذي يتغيّب بلا إذن ليتملّص من الطاعة."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
+      ],
+      "pt": [
+       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
+       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
+       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
+      ],
+      "uk": [
+       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
+       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
+       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
+      ],
+      "ar": [
+       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
+       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
+       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
       ]
      },
      "year": {
