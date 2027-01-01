@@ -31849,7 +31849,7 @@
       "uk": "Бачачи зростання, яке Бог, наш Господь, дає нашому Інститутові, і вельми різноманітну діяльність, яку провадять наші сестри у своїх різних призначеннях, видається доцільним щороку записувати те, що вони зробили того року, щоб через ці Листи могли будуватися душі і щоб давалася слава Богові, нашому Господеві, як казав святий Ігнатій з Лойоли, запроваджуючи цей звичай у Товаристві Ісуса: «І тому закликаю вас, як я зобов’язаний задля більшої слави Бога, нашого Господа, і прошу вас лише з любові й пошани до Нього, виправитися у вашому писанні, дорожачи ним і прагнучи будувати ваших братів та інших ближніх вашими листами, щоб час, який ви на це витратите, був на мою відповідальність, бо він буде добре витрачений у Господі». Те саме стосується наших черниць.",
       "ar": "إذ نرى النموّ الذي يهبه الله ربّنا لرهبنتنا، والنشاط البالغ التنوّع الذي تقوم به أخواتنا في مختلف أماكن تعيينهنّ، يبدو من المناسب أن يُثبَّت كلّ سنة ما عملنه في تلك السنة، حتّى تُبنى النفوس بهذه الرسائل ويُمجَّد الله ربّنا، كما قال القدّيس إغناطيوس دي لويولا حين أنشأ هذه العادة في الرهبنة اليسوعيّة: «ولذلك أحثّكم، كما يجب عليّ لمجد الله ربّنا الأعظم، وأرجوكم حبًّا به وإجلالًا له وحده، أن تُصلحوا طريقة كتابتكم، معتزّين بذلك، وراغبين في أن تبنوا إخوتكم وسائر القريب برسائلكم، ولتكن الساعة التي تصرفونها في هذا على حسابي، فإنّها تكون قد صُرفت حسنًا في الربّ». وهذا عينه ينطبق على راهباتنا.",
       "pt": "Vendo o crescimento que Deus Nosso Senhor está dando ao nosso Instituto e a variadíssima atividade que as nossas irmãs estão desenvolvendo nos seus diferentes destinos, parece conveniente deixar registrado cada ano o que fizeram nesse ano, de modo que por meio destas Cartas as almas possam ser edificadas e se dê glória a Deus Nosso Senhor, como dizia Santo Inácio de Loyola ao instituir este costume na Companhia de Jesus: “E assim vos exorto, como sou obrigado para maior glória de Deus Nosso Senhor, e vos rogo somente pelo seu amor e reverência, que vos emendeis no vosso escrever, prezando-o e desejando edificar os vossos irmãos e os outros próximos com as vossas cartas; e que a hora que nisto gastardes fique por minha conta, pois será bem gasta no Senhor”. Isto mesmo se aplica às nossas religiosas.",
-      "zh": "鉴于天主我等主赐予本修会的成长，以及我们的修女们在各自的派遣地所展开的极其多样的活动，看来宜于每年把该年所做的事记录下来，好使人灵能借着这些书信得到建树，并使光荣归于天主我等主，正如圣依纳爵·罗耀拉在耶稣会内创立这一惯例时所说的：“因此，我为了天主我等主的更大光荣而有此责任，我劝勉你们，并且只为了祂的爱和对祂的敬畏恳求你们，要改进你们的书写，以此为重，并渴望以你们的书信建树你们的弟兄和其他近人；你们花在这上面的时间，就算在我的账上，因为在主内这是善用的时间”。这同样适用于我们的修女。"
+      "zh": "鉴于天主我等主赐予本修会的成长，以及我们的修女们在各自的派遣地所展开的极其多样的活动，看来宜于每年把该年所做的事记录下来，好使人灵能借着这些书信得到建树，并使光荣归于天主我等主，正如圣依纳爵·罗耀拉在耶稣会内创立这一惯例时所说的：“因此，我为了天主我等主的更大光荣而有此责任，我劝勉你们，并且只为了祂的爱和对祂的敬畏恳求你们，要改进你们的书写，以此为重，并渴望以你们的书信建树你们的弟兄和其他近人；你们花在这上面的时间，就算在我的账上，因为在主内这是善用的时间”⁠。这同样适用于我们的修女⁠。"
      },
      "year": {
       "first": 2016,
@@ -31866,7 +31866,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -31878,7 +31879,8 @@
       "de": "reglement-kommunikationsmittel",
       "uk": "rehlament-zasoby-komunikatsii",
       "ar": "nizam-istimal-wasail-al-ittisal",
-      "pt": "regulamento-meios-comunicacao"
+      "pt": "regulamento-meios-comunicacao",
+      "zh": "chuanbo-gongju-shiyong-guizhang"
      },
      "title": {
       "es": "Reglamento para el uso de los medios de comunicación",
@@ -31888,7 +31890,8 @@
       "de": "Reglement für den Gebrauch der Kommunikationsmittel",
       "uk": "Регламент користування засобами комунікації",
       "ar": "نظام استعمال وسائل الاتّصال",
-      "pt": "Regulamento para o uso dos meios de comunicação"
+      "pt": "Regulamento para o uso dos meios de comunicação",
+      "zh": "传播工具使用规章"
      },
      "subtitle": {
       "es": "",
@@ -31898,7 +31901,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-para-el-uso-de-los-medios-de-comunicacion-ES.pdf",
@@ -31908,7 +31912,8 @@
       "de": "documenta/pdf/Reglement-fuer-den-Gebrauch-der-Kommunikationsmittel-DE.pdf",
       "uk": "documenta/pdf/Rehlament-korystuvannia-zasobamy-komunikatsii-UK.pdf",
       "ar": "documenta/pdf/Nizam-istimal-wasail-al-ittisal-AR.pdf",
-      "pt": "documenta/pdf/Regulamento-para-o-uso-dos-meios-de-comunicacao-PT.pdf"
+      "pt": "documenta/pdf/Regulamento-para-o-uso-dos-meios-de-comunicacao-PT.pdf",
+      "zh": "documenta/pdf/Chuanbo-gongju-shiyong-guizhang-ZH.pdf"
      },
      "pages": {
       "es": 20,
@@ -31918,7 +31923,8 @@
       "de": 21,
       "uk": 20,
       "ar": 17,
-      "pt": 20
+      "pt": 20,
+      "zh": 18
      },
      "cover": {
       "es": "documenta/img/reglamento-medios-comunicacion-es.jpg",
@@ -31928,7 +31934,8 @@
       "de": "documenta/img/reglamento-medios-comunicacion-de.jpg",
       "uk": "documenta/img/reglamento-medios-comunicacion-uk.jpg",
       "ar": "documenta/img/reglamento-medios-comunicacion-ar.jpg",
-      "pt": "documenta/img/reglamento-medios-comunicacion-pt.jpg"
+      "pt": "documenta/img/reglamento-medios-comunicacion-pt.jpg",
+      "zh": "documenta/img/reglamento-medios-comunicacion-zh.jpg"
      },
      "toc": {
       "es": [
@@ -32010,6 +32017,16 @@
         "",
         "Parte normativa"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "教义部分"
+       ],
+       [
+        "",
+        "规范部分"
+       ]
       ]
      },
      "excerpt": {
@@ -32020,7 +32037,8 @@
       "de": "Der technische Fortschritt beeinflusst die heutige Gesellschaft tiefgreifend, indem er ständig neue Instrumente anbietet, die nach und nach die Arbeitsweise, die Mentalität, die Freizeitgestaltung, mit einem Wort die Sitten verändern. Besonders bemerkenswert ist dieser Fortschritt in der elektronischen Technik, die der Gesellschaft immer leistungsfähigere und umfassendere Kommunikationsmittel zur Verfügung stellt. Das Ordensleben ist vom Einfluss dieser technischen Fortschritte nicht ausgenommen; sie können durchaus die Lebensweise und die Denkmaßstäbe innerhalb der Gemeinschaften beeinflussen.",
       "uk": "Поступ техніки глибоко впливає на сучасне суспільство, постійно пропонуючи нові знаряддя, які поступово змінюють спосіб праці, мислення, дозвілля, одним словом, звичаї. Цей поступ особливо помітний в електронній техніці, яка надає суспільству дедалі потужніші й універсальніші засоби комунікації. Чернече життя не вільне від впливу цих технічних досягнень, які, безперечно, можуть впливати на спосіб життя і на критерії мислення в спільнотах.",
       "ar": "يؤثّر تقدّم التكنولوجيا تأثيرًا عميقًا في مجتمع أيّامنا، إذ يقدّم باستمرار أدوات جديدة تغيّر شيئًا فشيئًا طريقة العمل والذهنيّة ووسائل التسلية، وبكلمة واحدة: العادات. وهذا التقدّم ظاهر بنوع خاصّ في التكنولوجيا الإلكترونيّة، التي تضع في تصرّف المجتمع وسائل اتّصال تزداد قوّة وشمولًا. والحياة الرهبانيّة ليست في منأى عن تأثير هذه التطوّرات التكنولوجيّة، التي يمكن حقًّا أن تؤثّر في نمط الحياة وفي معايير التفكير داخل الجماعات.",
-      "pt": "O progresso da tecnologia influi profundamente na sociedade dos nossos dias ao oferecer constantemente novos instrumentos que pouco a pouco vão modificando o modo de trabalhar, a mentalidade, os passatempos, numa palavra, os costumes. Este progresso é particularmente notável na tecnologia eletrônica, que vai pondo à disposição da sociedade meios de comunicação cada vez mais potentes e universais. A vida religiosa não está isenta do influxo destes avanços tecnológicos, que podem certamente influir no modo de vida e nos critérios de pensamento dentro das comunidades."
+      "pt": "O progresso da tecnologia influi profundamente na sociedade dos nossos dias ao oferecer constantemente novos instrumentos que pouco a pouco vão modificando o modo de trabalhar, a mentalidade, os passatempos, numa palavra, os costumes. Este progresso é particularmente notável na tecnologia eletrônica, que vai pondo à disposição da sociedade meios de comunicação cada vez mais potentes e universais. A vida religiosa não está isenta do influxo destes avanços tecnológicos, que podem certamente influir no modo de vida e nos critérios de pensamento dentro das comunidades.",
+      "zh": "科技的进步深深影响今日的社会，它不断提供新的工具，逐渐改变人们的工作方式、心态、消遣，总而言之，改变人们的习俗。这种进步在电子科技方面尤为显著，它使社会能够使用越来越强大、越来越普及的传播工具。修会生活也不能免于这些科技进展的影响，它们确实能够影响团体内的生活方式和思⁠想⁠准⁠则。"
      },
      "year": {
       "first": 2016,
@@ -32249,7 +32267,7 @@
       "uk": "З огляду на зростання кількості членів Інституту, а отже, і збільшення кількості поїздок і транспортних засобів, видається необхідним установити деякі норми, щоб гарантувати безпеку й уникнути, наскільки це можливо, того, щоб члени Інституту або треті особи постраждали в аваріях. Водночас ідеться про те, щоб Інститут або хтось із його членів не опинилися заплутаними в правових справах такого роду.",
       "ar": "نظرًا إلى تزايد عدد أعضاء الرهبنة، وما يتبعه من تكاثر الأسفار والمركبات، ظهرت الحاجة إلى وضع بعض القواعد لضمان السلامة وتجنيب أعضاء الرهبنة أو الغير، قدر الإمكان، أضرار الحوادث. ويُراد في الوقت نفسه تجنّب تورّط الرهبنة أو أحد أعضائها في مسائل قانونيّة من هذا النوع.",
       "pt": "Dado o número crescente dos membros do Instituto e, por conseguinte, a multiplicação das viagens e dos veículos, mostra-se necessário estabelecer algumas normas para garantir a segurança e evitar, na medida do possível, que os membros do Instituto ou terceiros sejam atingidos por acidentes. Ao mesmo tempo, quer-se evitar que o Instituto ou algum dos seus membros fiquem envolvidos em questões legais desta espécie.",
-      "zh": "鉴于本修会成员人数日益增长，旅行和车辆也随之增多，有必要订立若干规范，以保障安全，并尽可能避免本修会成员或第三者因交通事故而受害。同时，也要避免本修会或其任何成员卷入此类法律纠纷。"
+      "zh": "鉴于本修会成员人数日益增长，旅行和车辆也随之增多，有必要订立若干规范，以保障安全，并尽可能避免本修会成员或第三者因交通事故而受害。同时，也要避免本修会或其任何成员卷入此类法⁠律⁠纠⁠纷。"
      },
      "year": {
       "first": 2016,
@@ -32266,7 +32284,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "instructivo",
@@ -32278,7 +32297,8 @@
       "de": "instruktionen-sekretariat",
       "uk": "instruktsii-sekretariat",
       "ar": "talimat-amanat-al-sirr",
-      "pt": "instrucoes-secretaria"
+      "pt": "instrucoes-secretaria",
+      "zh": "mishuchu-gongzuo-zhiyin"
      },
      "title": {
       "es": "Instructivo de Secretaría Local y Provincial",
@@ -32288,7 +32308,8 @@
       "de": "Instruktionen für das Lokal- und Provinzsekretariat",
       "uk": "Інструкції для місцевого і провінційного секретаріату",
       "ar": "تعليمات أمانة السرّ المحلّيّة والإقليميّة",
-      "pt": "Instruções de Secretaria Local e Provincial"
+      "pt": "Instruções de Secretaria Local e Provincial",
+      "zh": "地方及会省秘书处工作指引"
      },
      "subtitle": {
       "es": "",
@@ -32298,7 +32319,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instructivo-de-Secretaria-Local-y-Provincial-ES.pdf",
@@ -32308,7 +32330,8 @@
       "de": "documenta/pdf/Instruktionen-fuer-das-Lokal-und-Provinzsekretariat-DE.pdf",
       "uk": "documenta/pdf/Instruktsii-dlia-mistsevoho-i-provintsiinoho-sekretariatu-UK.pdf",
       "ar": "documenta/pdf/Talimat-amanat-al-sirr-al-mahalliyya-wa-al-iqlimiyya-AR.pdf",
-      "pt": "documenta/pdf/Instrucoes-de-Secretaria-Local-e-Provincial-PT.pdf"
+      "pt": "documenta/pdf/Instrucoes-de-Secretaria-Local-e-Provincial-PT.pdf",
+      "zh": "documenta/pdf/Mishuchu-gongzuo-zhiyin-ZH.pdf"
      },
      "pages": {
       "es": 25,
@@ -32318,7 +32341,8 @@
       "de": 26,
       "uk": 25,
       "ar": 22,
-      "pt": 25
+      "pt": 25,
+      "zh": 24
      },
      "cover": {
       "es": "documenta/img/instructivo-secretaria-es.jpg",
@@ -32328,7 +32352,8 @@
       "de": "documenta/img/instructivo-secretaria-de.jpg",
       "uk": "documenta/img/instructivo-secretaria-uk.jpg",
       "ar": "documenta/img/instructivo-secretaria-ar.jpg",
-      "pt": "documenta/img/instructivo-secretaria-pt.jpg"
+      "pt": "documenta/img/instructivo-secretaria-pt.jpg",
+      "zh": "documenta/img/instructivo-secretaria-zh.jpg"
      },
      "toc": {
       "es": [
@@ -32474,6 +32499,24 @@
         "",
         "Relatório anual da secretaria provincial à secretaria geral"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "地方档案处的文献"
+       ],
+       [
+        "",
+        "会省档案处的文献"
+       ],
+       [
+        "",
+        "每位修女卷宗中应有的资料"
+       ],
+       [
+        "",
+        "会省秘书处致总会秘书处的年度报告"
+       ]
       ]
      },
      "excerpt": {
@@ -32484,7 +32527,8 @@
       "de": "a. Über die Ernennung der Lokaloberin und die Annahme durch die Oberin.",
       "uk": "a. Про призначення місцевої Настоятельки і прийняття з боку Настоятельки.",
       "ar": "* تصدره الرئيسة العامّة إذا تعلّق الأمر ببيوت التنشئة أو الأديرة، أو الرئيسة الإقليميّة إذا تعلّق بسائر البيوت.",
-      "pt": "a. De nomeação da Superiora local e aceitação por parte da Superiora."
+      "pt": "a. De nomeação da Superiora local e aceitação por parte da Superiora.",
+      "zh": "d. 会省的活动日程表，详列法定视察、参议会会议、上司会议、会省代表大会、假期和共聚活动、学习日、持续培育会议等⁠的⁠日⁠期。"
      },
      "year": {
       "first": 2016,
@@ -32736,7 +32780,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "ratio",
@@ -32748,7 +32793,8 @@
       "de": "ratio-staendige-weiterbildung",
       "uk": "ratio-postiinoi-formatsii",
       "ar": "ratio-al-tanshia-al-daima",
-      "pt": "ratio-formacao-permanente"
+      "pt": "ratio-formacao-permanente",
+      "zh": "chixu-peiyu-gangyao"
      },
      "title": {
       "es": "Ratio de Formación Permanente",
@@ -32758,7 +32804,8 @@
       "de": "Ratio der ständigen Weiterbildung",
       "uk": "Ratio постійної формації",
       "ar": "Ratio التنشئة الدائمة",
-      "pt": "Ratio de Formação Permanente"
+      "pt": "Ratio de Formação Permanente",
+      "zh": "持续培育纲要"
      },
      "subtitle": {
       "es": "",
@@ -32768,7 +32815,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Ratio-de-Formacion-Permanente-ES.pdf",
@@ -32778,7 +32826,8 @@
       "de": "documenta/pdf/Ratio-der-staendigen-Weiterbildung-DE.pdf",
       "uk": "documenta/pdf/Ratio-postiinoi-formatsii-UK.pdf",
       "ar": "documenta/pdf/Ratio-al-tanshia-al-daima-AR.pdf",
-      "pt": "documenta/pdf/Ratio-de-Formacao-Permanente-PT.pdf"
+      "pt": "documenta/pdf/Ratio-de-Formacao-Permanente-PT.pdf",
+      "zh": "documenta/pdf/Chixu-peiyu-gangyao-ZH.pdf"
      },
      "pages": {
       "es": 23,
@@ -32788,7 +32837,8 @@
       "de": 23,
       "uk": 22,
       "ar": 19,
-      "pt": 22
+      "pt": 22,
+      "zh": 20
      },
      "cover": {
       "es": "documenta/img/ratio-formacion-permanente-es.jpg",
@@ -32798,7 +32848,8 @@
       "de": "documenta/img/ratio-formacion-permanente-de.jpg",
       "uk": "documenta/img/ratio-formacion-permanente-uk.jpg",
       "ar": "documenta/img/ratio-formacion-permanente-ar.jpg",
-      "pt": "documenta/img/ratio-formacion-permanente-pt.jpg"
+      "pt": "documenta/img/ratio-formacion-permanente-pt.jpg",
+      "zh": "documenta/img/ratio-formacion-permanente-zh.jpg"
      },
      "toc": {
       "es": [
@@ -32912,6 +32963,20 @@
         "",
         "2. Normas gerais"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "导言"
+       ],
+       [
+        "",
+        "1. 一般原则"
+       ],
+       [
+        "",
+        "2. 一般规范"
+       ]
       ]
      },
      "excerpt": {
@@ -32922,7 +32987,8 @@
       "de": "Jedes Institut muss nach der Vorschrift des allgemeinen Rechts die eigenen Richtlinien und das eigene Ausbildungsprogramm (ratio), Richtlinien für die Ausbildung in den Ordensinstituten, 4.85.98. Im Folgenden: Richtlinien für die Ausbildung…; Hl. Johannes Paul II., Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 2; Die Zusammenarbeit zwischen den Instituten in der Ausbildung, 10.24. für seine Mitglieder festlegen, bestimmen und ausarbeiten, nicht nur für die Anfangsstufen des Ordenslebens, sondern auch, und insbesondere, für die ständige Weiterbildung, Vita consecrata, 69; Ansprache an die Teilnehmer der Vollversammlung der Kongregation für die Ordensleute und Säkularinstitute, 01.12.1988, 4..",
       "uk": "Кожен Інститут повинен, згідно з приписом вселенського права, визначити, встановити й опрацювати власні настанови і програму формації (ratio) для своїх членів не лише на початкових етапах чернечого життя, а й, зокрема, для постійної формації.",
       "ar": "على كلّ معهد، بحسب ما يأمر به الحقّ العامّ، أن يحدّد ويقرّر ويضع توجيهاته الخاصّة وبرنامج التنشئة (ratio) لأعضائه، لا في المراحل الأولى من الحياة الرهبانيّة فقط، بل أيضًا، وبنوع خاصّ، للتنشئة الدائمة، 69؛ خطاب إلى المشاركين في الجمعيّة العامّة لمجمع الرهبان والمؤسّسات العلمانيّة، 01/12/1988، 4..",
-      "pt": "Cada Instituto deve, segundo a prescrição do direito universal, definir, estabelecer e elaborar as próprias diretrizes e o próprio programa de formação (ratio) para os seus membros, não só nas etapas iniciais da vida religiosa, mas também, e em particular, para a formação permanente."
+      "pt": "Cada Instituto deve, segundo a prescrição do direito universal, definir, estabelecer e elaborar as próprias diretrizes e o próprio programa de formação (ratio) para os seus membros, não só nas etapas iniciais da vida religiosa, mas também, e em particular, para a formação permanente.",
+      "zh": "依照普通法的规定⁠，每一修会都应为其成员界定、订立、编制自己的培育指示和培育纲要（ratio）⁠，不仅用于修会生活的初期阶段，而且也要、并且特别要用于持续培育⁠。"
      },
      "year": {
       "first": 2016,
@@ -35284,7 +35350,7 @@
       "uk": "Кодекс канонічного права, утверджуючи особливу роль Настоятеля, водночас вимагає і відповідальності всіх членів за життя Інституту та їхньої участі в ньому.",
       "ar": "إنّ مجموعة الحقّ القانونيّ، فيما تؤكّد الدور الخاصّ بالرئيس، تطالب أيضًا بمسؤوليّة جميع الأعضاء عن حياة المعهد وبالمشاركة.",
       "pt": "O Código de Direito Canônico, ao mesmo tempo que reivindica o papel específico do Superior, reclama também a responsabilidade de todos os membros na vida do Instituto e na participação.",
-      "zh": "应当注意，设置参议会的规定涉及所有上司，因此也包括地方上司。《法典》在第627条1项中嘱咐，上司应依照会宪的规定设置自己的参议会，并在执行职务时运用其协助。"
+      "zh": "应当注意，设置参议会的规定涉及所有上司，因此也包括地方上司。《法典》在第627条1项中嘱咐，上司应依照会宪的规定设置自己的参议会，并在执行职务时运用⁠其⁠协⁠助。"
      },
      "year": {
       "first": 2016,
