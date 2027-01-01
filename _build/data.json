@@ -38957,6 +38957,7 @@
       "fr": "servidoras-tomo-iii",
       "en": "servidoras-tomo-iii",
       "de": "servidoras-tomo-iii",
+      "uk": "servidoras-tomo-iii",
       "pt": "servidoras-tomo-iii"
      },
      "title": {
@@ -38965,6 +38966,7 @@
       "fr": "Les Servantes · Tome III",
       "en": "The Servants · Volume III",
       "de": "Die Dienerinnen · Band III",
+      "uk": "Служебниці · Том III",
       "pt": "As Servidoras · Tomo III"
      },
      "subtitle": {
@@ -38973,6 +38975,7 @@
       "fr": "",
       "en": "",
       "de": "",
+      "uk": "",
       "pt": ""
      },
      "pdf": {
@@ -38981,6 +38984,7 @@
       "fr": "documenta/pdf/Les-Servantes-III-FR.pdf",
       "en": "documenta/pdf/The-Servants-III-EN.pdf",
       "de": "documenta/pdf/Die-Dienerinnen-III-DE.pdf",
+      "uk": "documenta/pdf/Sluzhebnytsi-III-UK.pdf",
       "pt": "documenta/pdf/As-Servidoras-III-PT.pdf"
      },
      "pages": {
@@ -38989,6 +38993,7 @@
       "fr": 296,
       "en": 288,
       "de": 310,
+      "uk": 278,
       "pt": 280
      },
      "cover": {
@@ -38997,6 +39002,7 @@
       "fr": "documenta/img/servidoras-tomo-iii-fr.jpg",
       "en": "documenta/img/servidoras-tomo-iii-en.jpg",
       "de": "documenta/img/servidoras-tomo-iii-de.jpg",
+      "uk": "documenta/img/servidoras-tomo-iii-uk.jpg",
       "pt": "documenta/img/servidoras-tomo-iii-pt.jpg"
      },
      "toc": {
@@ -39150,6 +39156,36 @@
         "Sachregister"
        ]
       ],
+      "uk": [
+       [
+        "",
+        "Пролог"
+       ],
+       [
+        "",
+        "Частина перша — Ісус Христос"
+       ],
+       [
+        "",
+        "Частина друга — Діва Марія і святі"
+       ],
+       [
+        "",
+        "Частина третя — Богопосвячене життя"
+       ],
+       [
+        "",
+        "Частина четверта — Виклики сучасної євангелізації"
+       ],
+       [
+        "",
+        "Епілог"
+       ],
+       [
+        "",
+        "Аналітичний покажчик"
+       ]
+      ],
       "pt": [
        [
         "",
@@ -39187,6 +39223,7 @@
       "fr": "En cette Solennité de saint Joseph, où l’on fête les vingt ans de la fondation des Servantes du Seigneur et de la Vierge de Matará, je salue avec affection toutes les religieuses, novices, postulantes, aspirantes et leurs familles, et je félicite spécialement toutes les religieuses qui prononcent leurs vœux perpétuels ; je leur souhaite d’être des Épouses selon le cœur du Christ.",
       "en": "On this Solemnity of Saint Joseph, which marks twenty years since the foundation of the Servants of the Lord and the Virgin of Matará, I greet with affection all the women religious, novices, postulants, aspirants and their families, and I congratulate especially all those religious who are making their perpetual vows; for them I wish that they may be Spouses after the heart of Christ.",
       "de": "An diesem Hochfest des heiligen Josef, an dem sich zum zwanzigsten Mal die Gründung der Dienerinnen des Herrn und der Jungfrau von Matará jährt, grüße ich herzlich alle Ordensfrauen, Novizinnen, Postulantinnen, Aspirantinnen und ihre Angehörigen und beglückwünsche besonders alle jene Ordensfrauen, die ihre ewigen Gelübde ablegen; ihnen wünsche ich, dass sie Bräute nach dem Herzen Christi seien.",
+      "uk": "У цю Урочистість святого Йосифа, коли минає двадцять років від заснування Служебниць Господа і Діви Марії з Матару, я з любов’ю вітаю всіх черниць, новичок, постулянток, аспіранток та їхніх рідних і особливо поздоровляю всіх тих черниць, які складають вічні обіти, і бажаю їм бути Нареченими за серцем Христа.",
       "pt": "Nesta Solenidade de São José, em que se completam vinte anos da fundação das Servidoras do Senhor e da Virgem de Matará, saúdo com afeto todas as religiosas, noviças, postulantes, aspirantes e seus familiares, e felicito especialmente todas aquelas religiosas que fazem seus votos perpétuos, e a elas desejo que sejam Esposas segundo o coração de Cristo."
      },
      "year": {
