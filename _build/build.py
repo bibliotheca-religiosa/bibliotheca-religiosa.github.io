@@ -435,7 +435,51 @@ def menu(lang, depth):
     return (f'<a href="{rel(depth, lang + "/")}">{T["home"][lang]}</a>'
             f'<span class="mgroup"><a class="mhead" href="{rel(depth, lang + "/series/")}">Opuscula</a>{series}</span>{docs}')
 
+# Sitio oculto a los buscadores (Maria, 01-01-2027: «que esté lo más escondido posible»).
+# write() pone la etiqueta en TODA página HTML, también en las futuras. Para volver a
+# aparecer en Google: OCULTO = False y ejecutar build.py (rehace también robots.txt).
+OCULTO = True
+ROBOTS = '<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">'
+
+def ocultar(content):
+    if not OCULTO or 'name="robots"' in content:
+        return content
+    nuevo = content.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + ROBOTS, 1)
+    assert nuevo != content, 'página sin <meta charset="utf-8">: no se puede poner noindex'
+    return nuevo
+
+# Las páginas HTML NO se bloquean aquí: Google tiene que poder leerlas para ver el noindex.
+# Los PDF, imágenes e índices no admiten esa etiqueta y solo se pueden bloquear.
+# No hay sitemap, a propósito.
+ROBOTS_TXT = '''User-agent: *
+Disallow: /*.pdf$
+Disallow: /*.jpg$
+Disallow: /*.png$
+Disallow: /*.svg$
+Disallow: /documenta/buscar/
+
+User-agent: Googlebot-Image
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: Meta-ExternalAgent
+User-agent: ia_archiver
+User-agent: archive.org_bot
+Disallow: /
+'''
+
 def write(path, content):
+    if path.endswith('.html'):
+        content = ocultar(content)
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, 'w', encoding='utf-8').write(content)
@@ -932,6 +976,7 @@ def build_redirects():
 </head><body><p><a href="{to}">{to}</a></p></body></html>
 ''')
 
+write('robots.txt', ROBOTS_TXT if OCULTO else 'User-agent: *\nDisallow:\n')
 build_root()
 build_redirects()
 for lang in LANGS:

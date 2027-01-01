@@ -21,3 +21,13 @@
   document.addEventListener('click', pdf);
   document.addEventListener('auxclick', pdf);
 })();
+
+/* Sitio oculto a los buscadores: respaldo por si alguna página se publicara sin la
+   etiqueta «noindex» que pone _build/build.py. Quitar si se abre el sitio a Google. */
+(function () {
+  if (document.querySelector('meta[name="robots"]')) return;
+  var m = document.createElement('meta');
+  m.name = 'robots';
+  m.content = 'noindex, nofollow, noarchive, noimageindex';
+  document.head.appendChild(m);
+})();
