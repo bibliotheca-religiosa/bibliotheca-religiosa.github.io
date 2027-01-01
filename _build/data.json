@@ -11321,22 +11321,28 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "la-eclesialidad-de-la-vida-religiosa-segun-bandera"
+      "es": "la-eclesialidad-de-la-vida-religiosa-segun-bandera",
+      "it": "l-ecclesialita-della-vita-religiosa-secondo-bandera"
      },
      "title": {
-      "es": "La eclesialidad de la vida religiosa según Armando Bandera, O.P."
+      "es": "La eclesialidad de la vida religiosa según Armando Bandera, O.P.",
+      "it": "L’ecclesialità della vita religiosa secondo Armando Bandera, O.P."
      },
      "subtitle": {
-      "es": "Análisis teológico-canónico"
+      "es": "Análisis teológico-canónico",
+      "it": "Analisi teologico-canonica"
      },
      "pdf": {
-      "es": "opuscula/pdf/La-eclesialidad-de-la-vida-religiosa-segun-Bandera-ES.pdf"
+      "es": "opuscula/pdf/La-eclesialidad-de-la-vida-religiosa-segun-Bandera-ES.pdf",
+      "it": "opuscula/pdf/L-ecclesialita-della-vita-religiosa-secondo-Bandera-IT.pdf"
      },
      "pages": {
-      "es": 122
+      "es": 122,
+      "it": 121
      },
      "cover": {
-      "es": "opuscula/img/eclesialidad-bandera-es.jpg"
+      "es": "opuscula/img/eclesialidad-bandera-es.jpg",
+      "it": "opuscula/img/eclesialidad-bandera-it.jpg"
      },
      "toc": {
       "es": [
@@ -11388,16 +11394,72 @@
         "",
         "Bibliografía"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Presentazione"
+       ],
+       [
+        "",
+        "1. L’autore, le sue opere e il suo metodo"
+       ],
+       [
+        "",
+        "2. La Chiesa come mistero e sacramento"
+       ],
+       [
+        "",
+        "3. Uno stato costitutivo del Popolo di Dio"
+       ],
+       [
+        "",
+        "4. L’origine divina"
+       ],
+       [
+        "",
+        "5. La santità della Chiesa e la santità religiosa"
+       ],
+       [
+        "",
+        "6. La mediazione della Chiesa"
+       ],
+       [
+        "",
+        "7. Bandera davanti al Codice del 1983"
+       ],
+       [
+        "",
+        "8. Dal Sinodo del 1994 a <i>Vita consecrata</i>"
+       ],
+       [
+        "",
+        "9. Valutazione critica"
+       ],
+       [
+        "",
+        "Conclusione"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El canon 207 del Código de Derecho Canónico dice en su primer parágrafo que por institución divina hay en la Iglesia clérigos y laicos. En el segundo añade que de ambos grupos proceden fieles que profesan los consejos evangélicos, y que su estado, «aunque no afecta a la estructura jerárquica de la Iglesia, pertenece, sin embargo, a la vida y santidad de la misma». La cuestión que plantea ese «sin embargo» ocupó al padre Armando Bandera durante más de treinta años. ¿Es la vida religiosa una parte de la Iglesia, querida por Cristo al fundarla, o es una forma de vida que la Iglesia encontró después y acogió en su interior?\n\nDediqué mi tesis doctoral a la eclesialidad de la vida consagrada y al canon 207. En ella el padre Bandera aparece varias veces, y escribí entonces que sus obras ofrecen «una buona base e una guida sicura». Una tesis tiene su propio plan y no permite detenerse en cada autor. Aquí he querido hacerlo. He vuelto a sus libros sobre la vida religiosa y los he leído por orden, desde el de 1984 hasta el de 1999, para exponer lo que enseña, ver cómo cambió su juicio sobre el Código y valorar sus argumentos."
+      "es": "El canon 207 del Código de Derecho Canónico dice en su primer parágrafo que por institución divina hay en la Iglesia clérigos y laicos. En el segundo añade que de ambos grupos proceden fieles que profesan los consejos evangélicos, y que su estado, «aunque no afecta a la estructura jerárquica de la Iglesia, pertenece, sin embargo, a la vida y santidad de la misma». La cuestión que plantea ese «sin embargo» ocupó al padre Armando Bandera durante más de treinta años. ¿Es la vida religiosa una parte de la Iglesia, querida por Cristo al fundarla, o es una forma de vida que la Iglesia encontró después y acogió en su interior?\n\nDediqué mi tesis doctoral a la eclesialidad de la vida consagrada y al canon 207. En ella el padre Bandera aparece varias veces, y escribí entonces que sus obras ofrecen «una buona base e una guida sicura». Una tesis tiene su propio plan y no permite detenerse en cada autor. Aquí he querido hacerlo. He vuelto a sus libros sobre la vida religiosa y los he leído por orden, desde el de 1984 hasta el de 1999, para exponer lo que enseña, ver cómo cambió su juicio sobre el Código y valorar sus argumentos.",
+      "it": "Il canone 207 del Codice di Diritto Canonico dice nel primo paragrafo che per istituzione divina vi sono nella Chiesa chierici e laici. Nel secondo aggiunge che dagli uni e dagli altri provengono fedeli che professano i consigli evangelici, e che il loro stato, «quantunque non riguardi la struttura gerarchica della Chiesa, appartiene tuttavia alla sua vita e alla sua santità». La questione posta da quel «tuttavia» ha occupato padre Armando Bandera per più di trent’anni. La vita religiosa è una parte della Chiesa, voluta da Cristo nel fondarla, oppure è una forma di vita che la Chiesa ha trovato in seguito e ha accolto al suo interno?\n\nHo dedicato la mia tesi di dottorato all’ecclesialità della vita consacrata e al canone 207. In essa padre Bandera compare più volte, e scrissi allora che le sue opere offrono «una buona base e una guida sicura». Una tesi ha il suo piano e non permette di fermarsi su ogni autore. Qui ho voluto farlo. Sono tornata ai suoi libri sulla vita religiosa e li ho letti in ordine, da quello del 1984 a quello del 1999, per esporre ciò che insegna, vedere come è cambiato il suo giudizio sul Codice e valutare i suoi argomenti."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
