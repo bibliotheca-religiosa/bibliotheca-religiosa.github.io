@@ -16871,7 +16871,8 @@
       "de": "das-schuldkapitel",
       "uk": "kapitula-provyn",
       "ar": "fasl-al-akhta",
-      "pt": "o-capitulo-de-culpas"
+      "pt": "o-capitulo-de-culpas",
+      "zh": "renguohui"
      },
      "title": {
       "es": "El capítulo de culpas",
@@ -16881,7 +16882,8 @@
       "de": "Das Schuldkapitel",
       "uk": "Капітула провин",
       "ar": "فصل الأخطاء",
-      "pt": "O capítulo de culpas"
+      "pt": "O capítulo de culpas",
+      "zh": "认过会"
      },
      "subtitle": {
       "es": "Un instrumento de comunión y de misericordia en la vida religiosa",
@@ -16891,7 +16893,8 @@
       "de": "Ein Werkzeug der Gemeinschaft und der Barmherzigkeit im Ordensleben",
       "uk": "Знаряддя сопричастя і милосердя в чернечому житті",
       "ar": "أداة شركة ورحمة في الحياة الرهبانيّة",
-      "pt": "Um instrumento de comunhão e de misericórdia na vida religiosa"
+      "pt": "Um instrumento de comunhão e de misericórdia na vida religiosa",
+      "zh": "修会生活中共融和仁慈的工具"
      },
      "pdf": {
       "es": "iure/pdf/El-capitulo-de-culpas-ES.pdf",
@@ -16901,7 +16904,8 @@
       "de": "iure/pdf/Das-Schuldkapitel-DE.pdf",
       "uk": "iure/pdf/Kapitula-provyn-UK.pdf",
       "ar": "iure/pdf/Fasl-al-akhta-AR.pdf",
-      "pt": "iure/pdf/O-capitulo-de-culpas-PT.pdf"
+      "pt": "iure/pdf/O-capitulo-de-culpas-PT.pdf",
+      "zh": "iure/pdf/Renguohui-ZH.pdf"
      },
      "pages": {
       "es": 35,
@@ -16911,7 +16915,8 @@
       "de": 36,
       "uk": 35,
       "ar": "31",
-      "pt": 34
+      "pt": 34,
+      "zh": 32
      },
      "cover": {
       "es": "iure/img/v-es.jpg",
@@ -16921,7 +16926,8 @@
       "de": "iure/img/v-de.jpg",
       "uk": "iure/img/v-uk.jpg",
       "ar": "iure/img/v-ar.jpg",
-      "pt": "iure/img/v-pt.jpg"
+      "pt": "iure/img/v-pt.jpg",
+      "zh": "iure/img/v-zh.jpg"
      },
      "toc": {
       "es": [
@@ -17259,6 +17265,48 @@
         "",
         "Apêndices"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 概念"
+       ],
+       [
+        "",
+        "2. 历史"
+       ],
+       [
+        "",
+        "3. 圣经和神修的基础"
+       ],
+       [
+        "",
+        "4. 法律性质"
+       ],
+       [
+        "",
+        "5. 上主及玛塔拉圣母婢女会《会宪》中的认过会"
+       ],
+       [
+        "",
+        "6. 认过会和大公会议的革新"
+       ],
+       [
+        "",
+        "7. 反对意见和放弃的原因"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "",
+        "附录"
+       ]
       ]
      },
      "excerpt": {
@@ -17269,7 +17317,8 @@
       "de": "Das Schuldkapitel gehört zu den ältesten gemeinschaftlichen Übungen des Ordenslebens. Die Mitglieder einer Gemeinschaft, unter dem Vorsitz der Oberin versammelt, bekennen öffentlich die äußeren Verfehlungen, die sie gegen die Regel und das gemeinsame Leben begangen haben, und bitten dafür um Verzeihung. Jahrhundertelang war es ein gewöhnlicher Bestandteil der Disziplin der Klöster, Orden und Kongregationen. Nach dem Zweiten Vatikanischen Konzil haben viele Institute es aufgegeben oder umgestaltet; andere bewahren es dagegen in ihrem Eigenrecht, bisweilen unter einem anderen Namen.",
       "uk": "Капітула провин — одна з найдавніших спільнотних практик чернечого життя. Члени спільноти, зібрані під головуванням настоятельки, публічно визнають зовнішні провини, вчинені проти уставу і спільного життя, і просять за них прощення. Упродовж століть це була звичайна частина дисципліни монастирів, орденів і згромаджень. Після Другого Ватиканського Собору багато інститутів її покинули або змінили; інші, навпаки, зберігають її у власному праві, іноді під іншою назвою.",
       "ar": "فصل الأخطاء من أقدم الممارسات الجماعيّة في الحياة الرهبانيّة. وهو أن يجتمع أعضاء الجماعة برئاسة الرئيسة، فيعترفوا علنًا بالأخطاء الخارجيّة التي ارتكبوها ضدّ القانون والحياة المشتركة، ويطلبوا المغفرة عنها. وقد ظلّ قرونًا طويلة عنصرًا عاديًّا من نظام الأديرة والرهبانيّات والجمعيّات الرهبانيّة. وبعد المجمع الفاتيكانيّ الثاني تخلّت عنه معاهد كثيرة أو غيّرت شكله؛ أمّا معاهد أخرى فتحافظ عليه في حقّها الخاصّ، أحيانًا تحت اسم آخر.",
-      "pt": "O capítulo de culpas é uma das práticas comunitárias mais antigas da vida religiosa. Consiste em que os membros de uma comunidade, reunidos sob a presidência da superiora, reconhecem publicamente as faltas exteriores cometidas contra a regra e a vida comum e pedem perdão por elas. Durante séculos foi um elemento ordinário da disciplina de mosteiros, ordens e congregações. Depois do Concílio Vaticano II muitos institutos o abandonaram ou transformaram; outros, ao contrário, conservam-no no seu direito próprio, às vezes com outro nome."
+      "pt": "O capítulo de culpas é uma das práticas comunitárias mais antigas da vida religiosa. Consiste em que os membros de uma comunidade, reunidos sob a presidência da superiora, reconhecem publicamente as faltas exteriores cometidas contra a regra e a vida comum e pedem perdão por elas. Durante séculos foi um elemento ordinário da disciplina de mosteiros, ordens e congregações. Depois do Concílio Vaticano II muitos institutos o abandonaram ou transformaram; outros, ao contrário, conservam-no no seu direito próprio, às vezes com outro nome.",
+      "zh": "认过会是修会生活中最古老的团体实践之一。它在于团体的成员，在上司的主持下聚集，公开地承认违反会规和共同生活所犯的外在过失，并为它们请求宽恕。在许多世纪中，它是隐修院、修会和会院纪律的通常要素。在梵蒂冈第二届大公会议以后，许多修会放弃了它，或改变了它；相反，另一些修会在自己的固有法中保存它，有时用另一个名称。"
      },
      "about": {
       "es": [
@@ -17311,6 +17360,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -17349,6 +17403,10 @@
       "pt": {
        "dir": "iure/hojas/le-chapitre-des-coulpes/pt",
        "n": 32
+      },
+      "zh": {
+       "dir": "iure/hojas/le-chapitre-des-coulpes/zh",
+       "n": 30
       }
      }
     },
