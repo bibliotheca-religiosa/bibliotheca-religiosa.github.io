@@ -39692,22 +39692,28 @@
      "orig": "es",
      "type": "fundador",
      "slug": {
-      "es": "servidoras-tomo-v"
+      "es": "servidoras-tomo-v",
+      "it": "servidoras-tomo-v"
      },
      "title": {
-      "es": "Las Servidoras · Tomo V"
+      "es": "Las Servidoras · Tomo V",
+      "it": "Le Serve · Tomo V"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Las-Servidoras-V-ES.pdf"
+      "es": "documenta/pdf/Las-Servidoras-V-ES.pdf",
+      "it": "documenta/pdf/Le-Serve-V-IT.pdf"
      },
      "pages": {
-      "es": 375
+      "es": 375,
+      "it": 374
      },
      "cover": {
-      "es": "documenta/img/servidoras-tomo-v-es.jpg"
+      "es": "documenta/img/servidoras-tomo-v-es.jpg",
+      "it": "documenta/img/servidoras-tomo-v-it.jpg"
      },
      "toc": {
       "es": [
@@ -39731,10 +39737,33 @@
         "",
         "Cuarta Parte — Pastoral"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Presentazione"
+       ],
+       [
+        "",
+        "Parte Prima — Gesù Cristo"
+       ],
+       [
+        "",
+        "Parte Seconda — La Vergine Maria e i Santi"
+       ],
+       [
+        "",
+        "Parte Terza — La vita consacrata"
+       ],
+       [
+        "",
+        "Parte Quarta — Pastorale"
+       ]
       ]
      },
      "excerpt": {
-      "es": "El volumen V de “Las Servidoras” recoge escritos del Padre Carlos Miguel Buela, Fundador del Instituto religioso clerical del Verbo Encarnado y del Instituto religioso de las Servidoras del Señor y de la Virgen de Matará, fallecido el 23 de abril de 2023. Los textos del presente volumen tratan diferentes temas y fueron escritos en diversas épocas de su vida."
+      "es": "El volumen V de “Las Servidoras” recoge escritos del Padre Carlos Miguel Buela, Fundador del Instituto religioso clerical del Verbo Encarnado y del Instituto religioso de las Servidoras del Señor y de la Virgen de Matará, fallecido el 23 de abril de 2023. Los textos del presente volumen tratan diferentes temas y fueron escritos en diversas épocas de su vida.",
+      "it": "Il volume V de “Le Serve” raccoglie scritti di Padre Carlos Miguel Buela, Fondatore dell’Istituto religioso clericale del Verbo Incarnato e dell’Istituto religioso delle Serve del Signore e della Vergine di Matará, deceduto il 23 aprile 2023. I testi del presente volume trattano diversi temi e furono scritti in epoche diverse della sua vita."
      },
      "year": {
       "first": "Roma, 19 de marzo de 2024",
