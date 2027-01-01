@@ -43604,37 +43604,43 @@
       "es": "reminiscencias",
       "it": "reminiscenze",
       "fr": "reminiscences",
-      "en": "reminiscences"
+      "en": "reminiscences",
+      "de": "erinnerungen"
      },
      "title": {
       "es": "Reminiscencias",
       "it": "Reminiscenze",
       "fr": "Réminiscences",
-      "en": "Reminiscences"
+      "en": "Reminiscences",
+      "de": "Erinnerungen"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reminiscencias-I-ES.pdf",
       "it": "documenta/pdf/Reminiscencias-I-IT.pdf",
       "fr": "documenta/pdf/Reminiscencias-I-FR.pdf",
-      "en": "documenta/pdf/Reminiscencias-I-EN.pdf"
+      "en": "documenta/pdf/Reminiscencias-I-EN.pdf",
+      "de": "documenta/pdf/Reminiscencias-I-DE.pdf"
      },
      "pages": {
       "es": 149,
       "it": 149,
       "fr": 155,
-      "en": 153
+      "en": 153,
+      "de": 159
      },
      "cover": {
       "es": "documenta/img/reminiscencias-es.jpg",
       "it": "documenta/img/reminiscencias-it.jpg",
       "fr": "documenta/img/reminiscencias-fr.jpg",
-      "en": "documenta/img/reminiscencias-en.jpg"
+      "en": "documenta/img/reminiscencias-en.jpg",
+      "de": "documenta/img/reminiscencias-de.jpg"
      },
      "toc": {
       "es": [
@@ -43804,13 +43810,56 @@
         "",
         "Conclusion"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Hinweis zu dieser Ausgabe"
+       ],
+       [
+        "",
+        "Erster Teil"
+       ],
+       [
+        "",
+        "Zweiter Teil"
+       ],
+       [
+        "",
+        "Dritter Teil"
+       ],
+       [
+        "",
+        "Vierter Teil"
+       ],
+       [
+        "",
+        "Anhang: Krisen der Dienerinnen"
+       ],
+       [
+        "",
+        "Erster Abschnitt: Krise 1990"
+       ],
+       [
+        "",
+        "Zweiter Abschnitt: Krise 1991"
+       ],
+       [
+        "",
+        "Dritter Abschnitt: Krise 1992"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
       ]
      },
      "excerpt": {
       "es": "Este volumen reproduce entero el texto que el P. Carlos Miguel Buela firmó en la Villa de Luján el 29 de junio de 1994, para ser leído en el II Capítulo General Ordinario. Se imprimió ese mismo año «ad usum privatum». En el n. 1 el autor deja al Capítulo General la decisión de publicarlo o de tenerlo en reserva.",
       "it": "Questo volume riproduce per intero il testo che P. Carlos Miguel Buela firmò nella Villa de Luján il 29 giugno 1994, perché fosse letto nel II Capitolo Generale Ordinario. Fu stampato quello stesso anno «ad usum privatum». Al n. 1 l’autore lascia al Capitolo Generale la decisione di pubblicarlo o di tenerlo riservato.",
       "fr": "Ce volume reproduit intégralement le texte que le P. Carlos Miguel Buela signa à la Villa de Luján le 29 juin 1994, pour qu’il fût lu au IIe Chapitre général ordinaire. Il fut imprimé cette même année « ad usum privatum ». Au n. 1, l’auteur laisse au Chapitre général la décision de le publier ou de le tenir réservé.",
-      "en": "This volume reproduces in full the text that Fr. Carlos Miguel Buela signed at the Villa de Luján on June 29, 1994, to be read at the Second Ordinary General Chapter. It was printed that same year “ad usum privatum.” In n. 1 the author leaves to the General Chapter the decision whether to publish it or to hold it in reserve."
+      "en": "This volume reproduces in full the text that Fr. Carlos Miguel Buela signed at the Villa de Luján on June 29, 1994, to be read at the Second Ordinary General Chapter. It was printed that same year “ad usum privatum.” In n. 1 the author leaves to the General Chapter the decision whether to publish it or to hold it in reserve.",
+      "de": "Dieser Band gibt vollständig den Text wieder, den P. Carlos Miguel Buela am 29. Juni 1994 in der Villa de Luján unterzeichnet hat, damit er auf dem II. Ordentlichen Generalkapitel gelesen werde. Er wurde im selben Jahr „ad usum privatum“ gedruckt. In Nr. 1 überlässt der Verfasser dem Generalkapitel die Entscheidung, ob er veröffentlicht oder unter Verschluss gehalten werden soll."
      },
      "year": {
       "first": "Villa de Luján, 1994 (ad usum privatum)",
