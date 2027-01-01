@@ -33176,7 +33176,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -33188,7 +33189,8 @@
       "de": "direktorium-geweihtes-leben",
       "uk": "dyrektorii-bohoposviachenoho-zhyttia",
       "ar": "dalil-al-hayat-al-mukarrasa",
-      "pt": "diretorio-de-vida-consagrada"
+      "pt": "diretorio-de-vida-consagrada",
+      "zh": "xianshen-shenghuo-zhinan"
      },
      "title": {
       "es": "Directorio de Vida consagrada",
@@ -33198,7 +33200,8 @@
       "de": "Direktorium des geweihten Lebens",
       "uk": "Директорій богопосвяченого життя",
       "ar": "دليل الحياة المكرّسة",
-      "pt": "Diretório de Vida Consagrada"
+      "pt": "Diretório de Vida Consagrada",
+      "zh": "献身生活指南"
      },
      "subtitle": {
       "es": "",
@@ -33208,7 +33211,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-consagrada-ES.pdf",
@@ -33218,7 +33222,8 @@
       "de": "documenta/pdf/Direktorium-des-geweihten-Lebens-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-bohoposviachenoho-zhyttia-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-hayat-al-mukarrasa-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Vida-Consagrada-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Vida-Consagrada-PT.pdf",
+      "zh": "documenta/pdf/Xianshen-shenghuo-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 154,
@@ -33228,7 +33233,8 @@
       "de": 162,
       "uk": 147,
       "ar": 113,
-      "pt": 148
+      "pt": 148,
+      "zh": 138
      },
      "cover": {
       "es": "documenta/img/directorio-vida-consagrada-es.jpg",
@@ -33238,7 +33244,8 @@
       "de": "documenta/img/directorio-vida-consagrada-de.jpg",
       "uk": "documenta/img/directorio-vida-consagrada-uk.jpg",
       "ar": "documenta/img/directorio-vida-consagrada-ar.jpg",
-      "pt": "documenta/img/directorio-vida-consagrada-pt.jpg"
+      "pt": "documenta/img/directorio-vida-consagrada-pt.jpg",
+      "zh": "documenta/img/directorio-vida-consagrada-zh.jpg"
      },
      "toc": {
       "es": [
@@ -33888,6 +33895,84 @@
         "",
         "3. Alguns aspectos característicos"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "修会的奉献"
+       ],
+       [
+        "",
+        "1. 本性"
+       ],
+       [
+        "",
+        "2. 修会生活和圣德"
+       ],
+       [
+        "",
+        "3. 效法基督"
+       ],
+       [
+        "",
+        "圣愿"
+       ],
+       [
+        "",
+        "1. 一般的圣愿"
+       ],
+       [
+        "",
+        "2. 个别的圣愿"
+       ],
+       [
+        "",
+        "修会奉献的特别特征"
+       ],
+       [
+        "",
+        "1. 献身生活的基督性特征"
+       ],
+       [
+        "",
+        "2. 献身生活的圣三性特征"
+       ],
+       [
+        "",
+        "3. 基督的净配"
+       ],
+       [
+        "",
+        "4. 基督的净配和耶稣的人性"
+       ],
+       [
+        "",
+        "5. 属神的母性"
+       ],
+       [
+        "",
+        "使徒工作"
+       ],
+       [
+        "",
+        "修会生活和神恩"
+       ],
+       [
+        "",
+        "1. 各修会的神恩"
+       ],
+       [
+        "",
+        "2. 我们修会的神恩"
+       ],
+       [
+        "",
+        "3. 某些特征性的方面"
+       ]
       ]
      },
      "excerpt": {
@@ -33898,7 +33983,8 @@
       "de": "Was das geweihte Leben und unsere geistliche Gestalt als Ordensinstitut gemäß dem vom Gründer empfangenen Charisma betrifft, haben wir als schriftliche Quellen vor allem die Konstitutionen und das Direktorium der Spiritualität. Auf einer anderen Ebene, spezifisch verschieden, aber ergänzend, haben wir die Direktorien über die einem Ordensinstitut eigene Ausbildung: Noviziate, Studentate, intellektuelle Ausbildung; und ebenso die Direktorien der Leitung, des brüderlichen Lebens in Gemeinschaft, der Evangelisierung der Kultur usw.",
       "uk": "Щодо богопосвяченого життя і нашого духовного обличчя як чернечого Інституту згідно з харизмою, отриманою від Засновника, ми маємо як письмові джерела насамперед Конституції і Директорій духовності. На іншому рівні, специфічно відмінному, але доповняльному, ми маємо Директорії про формацію, властиву чернечому Інститутові: новіціати, студентати, інтелектуальна формація; а також Директорії управління, братерського життя у спільноті, євангелізації культури тощо.",
       "ar": "في ما يخصّ الحياة المكرّسة وهيئتنا الروحيّة مؤسّسةً رهبانيّة بحسب الموهبة المقبولة من المؤسّس، لنا مصادرَ مكتوبةً، قبل كلّ شيء، الدساتير ودليل الروحانيّة. وعلى صعيد آخر، مختلف نوعيًّا لكنّه مكمِّل، لنا الأدلّة في التنشئة الخاصّة بمؤسّسة رهبانيّة: دور الابتداء، دور الدراسة، التنشئة الفكريّة؛ وكذلك أدلّة الحكم، والحياة الأخويّة في الجماعة، وتبشير الثقافة، إلخ.",
-      "pt": "Em relação à vida consagrada e à nossa própria configuração espiritual como Instituto religioso, segundo o carisma recebido do Fundador, contamos em primeiro lugar e principalmente com as Constituições e o Diretório de Espiritualidade, como fontes escritas. Em outro nível, especificamente distinto mas complementar, contamos com os Diretórios relativos à formação própria de um Instituto religioso: noviciados, estudantados, formação intelectual; também com os Diretórios de governo, de vida fraterna em comum, de evangelização da cultura etc."
+      "pt": "Em relação à vida consagrada e à nossa própria configuração espiritual como Instituto religioso, segundo o carisma recebido do Fundador, contamos em primeiro lugar e principalmente com as Constituições e o Diretório de Espiritualidade, como fontes escritas. Em outro nível, especificamente distinto mas complementar, contamos com os Diretórios relativos à formação própria de um Instituto religioso: noviciados, estudantados, formação intelectual; também com os Diretórios de governo, de vida fraterna em comum, de evangelização da cultura etc.",
+      "zh": "关于献身生活，以及按照从创会人所领受的神恩，我们作为修会自己的属神形态，我们首先并主要地有《会宪》和《灵修指南》，作为成文的泉源。在另一个层面，它是种别上不同但补充性的，我们有关于适合一个修会之培育的各指南：初学院、研读院、理智培育；也有治理、共同友爱生活、文化福传等的⁠指⁠南。"
      },
      "year": {
       "first": 2016,
