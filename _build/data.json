@@ -11848,32 +11848,38 @@
      "slug": {
       "es": "formar-para-el-fin",
       "it": "formare-per-il-fine",
-      "fr": "former-en-vue-de-la-fin"
+      "fr": "former-en-vue-de-la-fin",
+      "en": "formation-ordered-to-the-end"
      },
      "title": {
       "es": "Formar para el fin",
       "it": "Formare per il fine",
-      "fr": "Former en vue de la fin"
+      "fr": "Former en vue de la fin",
+      "en": "Formation Ordered to the End"
      },
      "subtitle": {
       "es": "La formación en la vida religiosa, en el Magisterio de la Iglesia y en el derecho propio de las Servidoras",
       "it": "La formazione nella vita religiosa, nel Magistero della Chiesa e nel diritto proprio delle Serve",
-      "fr": "La formation dans la vie religieuse, dans le Magistère de l’Église et dans le droit propre des Servantes"
+      "fr": "La formation dans la vie religieuse, dans le Magistère de l’Église et dans le droit propre des Servantes",
+      "en": "Formation in Religious Life in the Magisterium of the Church and in the Proper Law of the Servants"
      },
      "pdf": {
       "es": "opuscula/pdf/Formar-para-el-fin-ES.pdf",
       "it": "opuscula/pdf/Formare-per-il-fine-IT.pdf",
-      "fr": "opuscula/pdf/Former-en-vue-de-la-fin-FR.pdf"
+      "fr": "opuscula/pdf/Former-en-vue-de-la-fin-FR.pdf",
+      "en": "opuscula/pdf/Formation-Ordered-to-the-End-EN.pdf"
      },
      "pages": {
       "es": 80,
       "it": 80,
-      "fr": 81
+      "fr": 81,
+      "en": 80
      },
      "cover": {
       "es": "opuscula/img/formar-para-el-fin-es.jpg",
       "it": "opuscula/img/formar-para-el-fin-it.jpg",
-      "fr": "opuscula/img/formar-para-el-fin-fr.jpg"
+      "fr": "opuscula/img/formar-para-el-fin-fr.jpg",
+      "en": "opuscula/img/formar-para-el-fin-en.jpg"
      },
      "toc": {
       "es": [
@@ -12109,12 +12115,91 @@
         "",
         "Bibliographie"
        ]
+      ],
+      "en": [
+       [
+        "",
+        "Foreword"
+       ],
+       [
+        "",
+        "Part One. Formation in the Magisterium of the Church"
+       ],
+       [
+        "",
+        "1. What it means to form"
+       ],
+       [
+        "",
+        "2. Formation is in the order of means"
+       ],
+       [
+        "",
+        "3. A right and a duty: providing the means"
+       ],
+       [
+        "",
+        "4. The whole person"
+       ],
+       [
+        "",
+        "5. Study and the university"
+       ],
+       [
+        "",
+        "6. The stages"
+       ],
+       [
+        "",
+        "7. The whole of life"
+       ],
+       [
+        "",
+        "8. Who forms, and how"
+       ],
+       [
+        "",
+        "Part Two. Formation in the Proper Law of the Servants"
+       ],
+       [
+        "",
+        "9. The end of the Servants and their formation"
+       ],
+       [
+        "",
+        "10. The religious to be formed"
+       ],
+       [
+        "",
+        "11. From the aspirancy to perpetual vows"
+       ],
+       [
+        "",
+        "12. The studies of the Servants"
+       ],
+       [
+        "",
+        "13. “To form a school”"
+       ],
+       [
+        "",
+        "14. Ongoing formation in the proper law"
+       ],
+       [
+        "",
+        "15. Some criteria"
+       ],
+       [
+        "",
+        "Bibliography"
+       ]
       ]
      },
      "excerpt": {
       "es": "El decreto <i>Perfectae caritatis</i> dice que la renovación de los institutos «depende principalmente de la formación de sus miembros». La frase se cita a menudo, casi siempre para encarecer la formación. Pocas veces se explica por qué es verdadera. Este opúsculo intenta dar esa explicación y sacar de ella algunas consecuencias para la vida de las Servidoras del Señor y de la Virgen de Matará.\n\nLa tesis es sencilla. La formación pertenece al orden de los medios. Se ordena al fin de la vida religiosa, que es la unión con Cristo en la caridad, y al fin propio del instituto, que el Espíritu Santo inspiró al fundador y que la Iglesia ha reconocido. De ahí le viene su importancia, y de ahí le viene también su medida. Un medio se juzga por el fin al que sirve. Si el fin es grande, el medio no puede ser pobre; y el instituto que se compromete ante la Iglesia a cumplir ese fin queda obligado a dar a sus miembros lo que necesitan para alcanzarlo.",
       "it": "Il decreto <i>Perfectae caritatis</i> dice che il rinnovamento degli istituti «dipende principalmente dalla formazione dei loro membri». La frase si cita spesso, quasi sempre per raccomandare la formazione. Poche volte si spiega perché è vera. Questo opuscolo cerca di dare quella spiegazione e di trarne alcune conseguenze per la vita delle Serve del Signore e della Vergine di Matará.\n\nLa tesi è semplice. La formazione appartiene all’ordine dei mezzi. È ordinata al fine della vita religiosa, che è l’unione con Cristo nella carità, e al fine proprio dell’istituto, che lo Spirito Santo ha ispirato al fondatore e che la Chiesa ha riconosciuto. Da qui le viene la sua importanza, e da qui le viene anche la sua misura. Un mezzo si giudica dal fine a cui serve. Se il fine è grande, il mezzo non può essere povero; e l’istituto che si impegna davanti alla Chiesa a compiere quel fine resta obbligato a dare ai suoi membri ciò di cui hanno bisogno per raggiungerlo.",
-      "fr": "Le décret <i>Perfectae caritatis</i> dit que la rénovation des instituts «dépend principalement de la formation de leurs membres». La phrase est souvent citée, presque toujours pour recommander la formation. On explique rarement pourquoi elle est vraie. Cet opuscule essaie de donner cette explication et d’en tirer quelques conséquences pour la vie des Servantes du Seigneur et de la Vierge de Matará.\n\nLa thèse est simple. La formation appartient à l’ordre des moyens. Elle est ordonnée à la fin de la vie religieuse, qui est l’union au Christ dans la charité, et à la fin propre de l’institut, que l’Esprit Saint a inspirée au fondateur et que l’Église a reconnue. De là lui vient son importance, et de là lui vient aussi sa mesure. Un moyen se juge par la fin qu’il sert. Si la fin est grande, le moyen ne peut être pauvre; et l’institut qui s’engage devant l’Église à accomplir cette fin est tenu de donner à ses membres ce dont ils ont besoin pour l’atteindre."
+      "fr": "Le décret <i>Perfectae caritatis</i> dit que la rénovation des instituts «dépend principalement de la formation de leurs membres». La phrase est souvent citée, presque toujours pour recommander la formation. On explique rarement pourquoi elle est vraie. Cet opuscule essaie de donner cette explication et d’en tirer quelques conséquences pour la vie des Servantes du Seigneur et de la Vierge de Matará.\n\nLa thèse est simple. La formation appartient à l’ordre des moyens. Elle est ordonnée à la fin de la vie religieuse, qui est l’union au Christ dans la charité, et à la fin propre de l’institut, que l’Esprit Saint a inspirée au fondateur et que l’Église a reconnue. De là lui vient son importance, et de là lui vient aussi sa mesure. Un moyen se juge par la fin qu’il sert. Si la fin est grande, le moyen ne peut être pauvre; et l’institut qui s’engage devant l’Église à accomplir cette fin est tenu de donner à ses membres ce dont ils ont besoin pour l’atteindre.",
+      "en": "The decree <i>Perfectae caritatis</i> says that the renewal of institutes “depends principally on the formation of their members.” The sentence is often quoted, almost always to recommend formation. It is seldom explained why it is true. This booklet tries to give that explanation and to draw from it some consequences for the life of the Servants of the Lord and the Virgin of Matará.\n\nThe thesis is simple. Formation belongs to the order of means. It is ordered to the end of religious life, which is union with Christ in charity, and to the proper end of the institute, which the Holy Spirit inspired in the founder and the Church has recognized. From this comes its importance, and from this too comes its measure. A means is judged by the end it serves. If the end is great, the means cannot be poor; and the institute that commits itself before the Church to fulfill that end is bound to give its members what they need in order to reach it."
      },
      "about": {
       "es": [
@@ -12131,6 +12216,11 @@
        "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
        "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
        "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
       ]
      },
      "year": {
