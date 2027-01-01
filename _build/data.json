@@ -40630,22 +40630,28 @@
      "orig": "es",
      "type": "fundador",
      "slug": {
-      "es": "ars-participandi-religiosos"
+      "es": "ars-participandi-religiosos",
+      "it": "ars-participandi-religiosos"
      },
      "title": {
-      "es": "Ars participandi para Religiosos"
+      "es": "Ars participandi para Religiosos",
+      "it": "Ars participandi per Religiosi"
      },
      "subtitle": {
-      "es": ""
+      "es": "",
+      "it": ""
      },
      "pdf": {
-      "es": "documenta/pdf/Ars-participandi-para-Religiosos-ES.pdf"
+      "es": "documenta/pdf/Ars-participandi-para-Religiosos-ES.pdf",
+      "it": "documenta/pdf/Ars-participandi-Religiosi-IT.pdf"
      },
      "pages": {
-      "es": 774
+      "es": 774,
+      "it": 768
      },
      "cover": {
-      "es": "documenta/img/ars-participandi-religiosos-es.jpg"
+      "es": "documenta/img/ars-participandi-religiosos-es.jpg",
+      "it": "documenta/img/ars-participandi-religiosos-it.jpg"
      },
      "toc": {
       "es": [
@@ -40681,10 +40687,45 @@
         "",
         "Índice de materias"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Alcune sigle e abbreviazioni"
+       ],
+       [
+        "",
+        "Prologo"
+       ],
+       [
+        "",
+        "Parte Prima — Preparazione remota"
+       ],
+       [
+        "",
+        "Temi principali — Introduzione"
+       ],
+       [
+        "",
+        "Seconda Parte — Preparazione prossima"
+       ],
+       [
+        "",
+        "Partecipazione dei Religiosi e delle Religiose"
+       ],
+       [
+        "",
+        "Epilogo"
+       ],
+       [
+        "",
+        "Indice delle materie"
+       ]
       ]
      },
      "excerpt": {
-      "es": "SC Constitución Dogmática sobre la Sagrada Liturgia <i>Sacrosanctum Concilium</i>, 1963."
+      "es": "SC Constitución Dogmática sobre la Sagrada Liturgia <i>Sacrosanctum Concilium</i>, 1963.",
+      "it": "SC Costituzione dogmatica sulla sacra liturgia <i>Sacrosanctum Concilium</i>, 1963."
      },
      "year": {
       "first": "Roma, mayo de 2018",
