@@ -20952,7 +20952,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -20964,7 +20965,8 @@
       "de": "direktorium-geistliche-begleitung",
       "uk": "dyrektorii-dukhovnoho-provodu",
       "ar": "dalil-al-irshad-al-ruhi",
-      "pt": "diretorio-direcao-espiritual"
+      "pt": "diretorio-direcao-espiritual",
+      "zh": "shenxiu-fudao-zhinan"
      },
      "title": {
       "es": "Directorio de Dirección Espiritual",
@@ -20974,7 +20976,8 @@
       "de": "Direktorium der geistlichen Begleitung",
       "uk": "Директорій духовного проводу",
       "ar": "دليل الإرشاد الروحيّ",
-      "pt": "Diretório de Direção Espiritual"
+      "pt": "Diretório de Direção Espiritual",
+      "zh": "神修辅导指南"
      },
      "subtitle": {
       "es": "",
@@ -20984,7 +20987,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Direccion-Espiritual-ES.pdf",
@@ -20994,7 +20998,8 @@
       "de": "documenta/pdf/Direktorium-der-geistlichen-Begleitung-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-dukhovnoho-provodu-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-irshad-al-ruhi-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Direcao-Espiritual-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Direcao-Espiritual-PT.pdf",
+      "zh": "documenta/pdf/Shenxiu-fudao-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 30,
@@ -21004,7 +21009,8 @@
       "de": 33,
       "uk": 30,
       "ar": 24,
-      "pt": 30
+      "pt": 30,
+      "zh": 27
      },
      "cover": {
       "es": "documenta/img/directorio-direccion-espiritual-es.jpg",
@@ -21014,7 +21020,8 @@
       "de": "documenta/img/directorio-direccion-espiritual-de.jpg",
       "uk": "documenta/img/directorio-direccion-espiritual-uk.jpg",
       "ar": "documenta/img/directorio-direccion-espiritual-ar.jpg",
-      "pt": "documenta/img/directorio-direccion-espiritual-pt.jpg"
+      "pt": "documenta/img/directorio-direccion-espiritual-pt.jpg",
+      "zh": "documenta/img/directorio-direccion-espiritual-zh.jpg"
      },
      "toc": {
       "es": [
@@ -21192,6 +21199,28 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 神修辅导的基础和神学性质"
+       ],
+       [
+        "",
+        "2. 作神修辅导的方式"
+       ],
+       [
+        "",
+        "3. 神修辅导的对象"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -21202,7 +21231,8 @@
       "de": "Es war in der Kirche immer Brauch, im Schatten der Apostel, der Wüstenväter, der Heiligen, der geistlichen Menschen heranzuwachsen. Nicht weniger empfiehlt die Kirche in unserer Zeit die Übung der geistlichen Begleitung.",
       "uk": "У Церкві завжди був звичай зростати в тіні Апостолів, отців пустелі, святих, духовних мужів. Не менше і в наш час Церква рекомендує практику духовного проводу.",
       "ar": "جرت العادة دائمًا في الكنيسة أن ينمو المرء في ظلّ الرسل وآباء البرّيّة والقدّيسين والرجال الروحيّين. وليست الكنيسة في زماننا أقلّ توصيةً بممارسة الإرشاد الروحيّ.",
-      "pt": "Sempre foi costume na Igreja crescer à sombra dos Apóstolos, dos padres do deserto, dos santos, dos homens espirituais. Não menos no nosso tempo a Igreja recomenda a prática da direção espiritual."
+      "pt": "Sempre foi costume na Igreja crescer à sombra dos Apóstolos, dos padres do deserto, dos santos, dos homens espirituais. Não menos no nosso tempo a Igreja recomenda a prática da direção espiritual.",
+      "zh": "目前，神修辅导处于危机之中，而与此同时，其他一些现象却在增长，它们与神修辅导有某种类似之处，并倾向于取代它，或至少显得是它的当然替代品，甚至在献身的修会生活中也是如此，例如心理治疗、瑜伽、精神分析、超心理学，以及其他类似的⁠做⁠法。"
      },
      "year": {
       "first": 2016,
@@ -30648,7 +30678,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "reglamentos",
@@ -30660,7 +30691,8 @@
       "de": "reglement-verwaltung",
       "uk": "rehlament-administruvannia",
       "ar": "nizam-al-idara",
-      "pt": "regulamento-administracao"
+      "pt": "regulamento-administracao",
+      "zh": "xingzheng-guanli-guizhang"
      },
      "title": {
       "es": "Reglamento de Administración",
@@ -30670,7 +30702,8 @@
       "de": "Reglement für die Verwaltung",
       "uk": "Регламент адміністрування",
       "ar": "نظام الإدارة",
-      "pt": "Regulamento de Administração"
+      "pt": "Regulamento de Administração",
+      "zh": "行政管理规章"
      },
      "subtitle": {
       "es": "",
@@ -30680,7 +30713,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reglamento-de-Administracion-ES.pdf",
@@ -30690,7 +30724,8 @@
       "de": "documenta/pdf/Reglement-fuer-die-Verwaltung-DE.pdf",
       "uk": "documenta/pdf/Rehlament-administruvannia-UK.pdf",
       "ar": "documenta/pdf/Nizam-al-idara-AR.pdf",
-      "pt": "documenta/pdf/Regulamento-de-Administracao-PT.pdf"
+      "pt": "documenta/pdf/Regulamento-de-Administracao-PT.pdf",
+      "zh": "documenta/pdf/Xingzheng-guanli-guizhang-ZH.pdf"
      },
      "pages": {
       "es": 28,
@@ -30700,7 +30735,8 @@
       "de": 29,
       "uk": 28,
       "ar": 23,
-      "pt": 28
+      "pt": 28,
+      "zh": 25
      },
      "cover": {
       "es": "documenta/img/reglamento-administracion-es.jpg",
@@ -30710,7 +30746,8 @@
       "de": "documenta/img/reglamento-administracion-de.jpg",
       "uk": "documenta/img/reglamento-administracion-uk.jpg",
       "ar": "documenta/img/reglamento-administracion-ar.jpg",
-      "pt": "documenta/img/reglamento-administracion-pt.jpg"
+      "pt": "documenta/img/reglamento-administracion-pt.jpg",
+      "zh": "documenta/img/reglamento-administracion-zh.jpg"
      },
      "toc": {
       "es": [
@@ -31048,6 +31085,48 @@
         "",
         "Anexo 2. protocolo para construções"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 实践贫穷的方式"
+       ],
+       [
+        "",
+        "2. 财产的管理"
+       ],
+       [
+        "",
+        "3. 财务报告"
+       ],
+       [
+        "",
+        "4. 行政行为"
+       ],
+       [
+        "",
+        "5. 文件"
+       ],
+       [
+        "",
+        "6. 什一奉献"
+       ],
+       [
+        "",
+        "7. 恩人"
+       ],
+       [
+        "",
+        "附件：放弃财产、遗嘱、让予管理权及声明的可能范本"
+       ],
+       [
+        "",
+        "附件2　建筑工程议定书"
+       ]
       ]
      },
      "excerpt": {
@@ -31058,7 +31137,8 @@
       "de": "In Nummer 68 unserer Konstitutionen heißt es, dass wir danach streben, den vierten Grad der Armut intensiver zu leben, das heißt, uns von allem loszulösen, nicht nur von den materiellen Gütern, sondern von allem, was nicht Gott selbst ist. So wollen wir die vollkommene Armut leben, jede Einzelne und alle zusammen als Kongregation. Es ist wichtig hervorzuheben, wie wir die Armut tatsächlich leben. Früher besaßen die Abteien und Klöster große Ländereien und Besitzungen, von deren Ertrag sie lebten. Die Bettelorden brachten in diesem Punkt eine Umwälzung: Sie gaben solche Besitzungen auf und lebten von den Almosen der Gläubigen. Diese Lebensweise weckte die Zuneigung der Christen, gewann viele Seelen für Christus und rief große Bewunderung hervor. Doch wie immer weckte sie auch den Neid vieler anderer, sodass diese neu entstehenden Orden vor allem wegen der Art, wie sie die Armut lebten, […]",
       "uk": "У пункті 68 наших Конституцій сказано, що ми прагнемо інтенсивніше жити четвертим ступенем убогості, тобто відрікаючись від усього, не лише від матеріальних благ, а й від усього, що не є самим Богом. Отже, ми хочемо жити досконалою убогістю, кожна і всі разом як Конгрегація. Важливо підкреслити, як ми фактично живемо убогістю. Колись абатства і монастирі мали у своєму володінні великі поля й маєтки, з доходу яких жили. Жебрущі ордени здійснили в цьому переворот і, покинувши ці маєтки, жили з милостині вірних. Такий спосіб життя збудив симпатію християн, здобуваючи для Христа багато душ і викликаючи велике захоплення. Але, як завжди буває, він збудив і заздрість багатьох інших, тож ці новонароджені ордени зазнавали нападів передусім через те, як вони жили убогістю. Одне із заперечень полягало в тому, що ті, хто нічого не має, мали б набагато більше турбот у пошуках щоденного прожитку, […]",
       "ar": "يُقال في الرقم 68 من دساتيرنا إنّنا نتوق إلى أن نعيش بشدّة أكبر الدرجة الرابعة من الفقر، أي بالتجرّد من كلّ شيء، لا من الخيرات المادّيّة فقط بل من كلّ ما ليس الله نفسه. فنحن نريد أن نعيش الفقر الكامل، كلّ واحد منّا وجميعنا كجمعيّة. ومن المهمّ إبراز الطريقة التي نعيش بها الفقر فعلًا. قديمًا كانت للأديرة حقول وأملاك واسعة تعيش من ريعها. والرهبانيّات المتسوّلة أحدثت ثورة في هذا الجانب، فتخلّت عن هذه الأملاك وعاشت من صدقات المؤمنين. وأيقظ هذا النمط من الحياة مودّة المسيحيّين، فربح للمسيح نفوسًا كثيرة وأثار إعجابًا كبيرًا. لكنّه، كما يحصل دائمًا، أيقظ أيضًا حسد كثيرين آخرين، فهوجمت هذه الرهبانيّات الناشئة خصوصًا في طريقة عيشها الفقر. ومن الاعتراضات أنّ الذين لا يملكون شيئًا يكون لهم من الهموم في طلب القوت اليوميّ أكثر كثيرًا ممّا للذين أمّنوه بريع ملك ما، للدلالة على أنّ هذا الأخير يخالف ما في الإنجيل: «لا تهتمّوا لحياتكم بما تأكلون، ولا لجسدكم بما تلبسون» (لو 12: 22). ويجيب القدّيس توما عن […]",
-      "pt": "No número 68 das nossas Constituições diz-se que aspiramos a viver mais intensamente o quarto grau de pobreza, isto é, desprendendo-nos de tudo, não só dos bens materiais, mas de tudo o que não seja o próprio Deus. De modo que queremos viver a perfeita pobreza, cada uma e todas como Congregação. É importante ressaltar o modo como, de fato, nós vivemos a pobreza. Antigamente as abadias e mosteiros tinham em seu poder grandes campos e propriedades de cuja renda viviam. As ordens mendicantes revolucionaram este aspecto e, abandonando estas propriedades, viviam da esmola dos fiéis. Tal gênero de vida despertou a simpatia dos cristãos, conquistando para Cristo muitas almas e suscitando grande admiração. Mas também, como sempre acontece, despertou a inveja de muitos outros, de modo que estas ordens que nasciam foram atacadas principalmente no modo como viviam a pobreza. Uma das objeções era […]"
+      "pt": "No número 68 das nossas Constituições diz-se que aspiramos a viver mais intensamente o quarto grau de pobreza, isto é, desprendendo-nos de tudo, não só dos bens materiais, mas de tudo o que não seja o próprio Deus. De modo que queremos viver a perfeita pobreza, cada uma e todas como Congregação. É importante ressaltar o modo como, de fato, nós vivemos a pobreza. Antigamente as abadias e mosteiros tinham em seu poder grandes campos e propriedades de cuja renda viviam. As ordens mendicantes revolucionaram este aspecto e, abandonando estas propriedades, viviam da esmola dos fiéis. Tal gênero de vida despertou a simpatia dos cristãos, conquistando para Cristo muitas almas e suscitando grande admiração. Mas também, como sempre acontece, despertou a inveja de muitos outros, de modo que estas ordens que nasciam foram atacadas principalmente no modo como viviam a pobreza. Uma das objeções era […]",
+      "zh": "在我们《会宪》第68号中说，我们渴望更热切地实践第四级的贫穷，即割舍一切，不仅割舍物质财物，也割舍凡不是天主自己的一切。因此，我们愿意实践完美的贫穷，每一个人如此，作为修会的全体也如此。重要的是要强调我们事实上实践贫穷的方式。古时，修道院和隐修院拥有大片田地和产业，靠其租金为生。托钵修会在这方面带来了变革，他们放弃了这些产业，靠信友的施舍为生。这样的生活方式唤起了基督徒的好感，为基督赢得了许多灵魂，并引起极大的赞叹。但也如时常发生的那样，它引起了许多其他人的嫉妒，因此，这些新生的修会主要在其实践贫穷的方式上受到攻击。反对意见之一是，那些一无所有的人，为寻求每日的生计，会比那些藉着某项财产的租金而已有所准备的人，有更多得多的忧虑；这就表明，后者会违反福音所说的：你们不要为生命思虑吃什么，也不要为身体思虑穿什么（路12:22）。圣多玛斯对此答复说，第一，这违反基督的榜样，祂没有枕头的地方⁠；第二，这违反我们的主的教导，祂拣选了十二人之后，派遣他们去宣讲，并在其他劝谕中，首先向他们灌输了贫穷的教导：你们不要在腰带里备下金、银、铜钱，路上也不要带口袋（玛10:9）；第三，这违反初期基督徒所度的生活方式，他们一切公用，正如《宗徒大事录》所载：凡有田地和房屋的，卖了以后，都把卖得的价钱带来，放在宗徒们脚前（宗4:34）。这种生活方式之所以可能，是因为，如圣多玛斯所说，教会在起初，其全体成员都具有后来只在少数人身上才有的成全；因此，宗徒们顾及信友的这种状况，订立了有利于成全的生活身份。随着时间的推移，许多人会远离这种成全；这事发生之后，教会判断拥有田地和产业是适宜的，这不是为了较成全的人，而是为了较软弱的人，他们达不到初期基督徒的成全。然而，后来有效法这原初成全的人，他们不拥有任何种类的产业，只靠施舍⁠为⁠生。"
      },
      "year": {
       "first": 2016,
@@ -32038,7 +32118,7 @@
       "uk": "Поступ техніки глибоко впливає на сучасне суспільство, постійно пропонуючи нові знаряддя, які поступово змінюють спосіб праці, мислення, дозвілля, одним словом, звичаї. Цей поступ особливо помітний в електронній техніці, яка надає суспільству дедалі потужніші й універсальніші засоби комунікації. Чернече життя не вільне від впливу цих технічних досягнень, які, безперечно, можуть впливати на спосіб життя і на критерії мислення в спільнотах.",
       "ar": "يؤثّر تقدّم التكنولوجيا تأثيرًا عميقًا في مجتمع أيّامنا، إذ يقدّم باستمرار أدوات جديدة تغيّر شيئًا فشيئًا طريقة العمل والذهنيّة ووسائل التسلية، وبكلمة واحدة: العادات. وهذا التقدّم ظاهر بنوع خاصّ في التكنولوجيا الإلكترونيّة، التي تضع في تصرّف المجتمع وسائل اتّصال تزداد قوّة وشمولًا. والحياة الرهبانيّة ليست في منأى عن تأثير هذه التطوّرات التكنولوجيّة، التي يمكن حقًّا أن تؤثّر في نمط الحياة وفي معايير التفكير داخل الجماعات.",
       "pt": "O progresso da tecnologia influi profundamente na sociedade dos nossos dias ao oferecer constantemente novos instrumentos que pouco a pouco vão modificando o modo de trabalhar, a mentalidade, os passatempos, numa palavra, os costumes. Este progresso é particularmente notável na tecnologia eletrônica, que vai pondo à disposição da sociedade meios de comunicação cada vez mais potentes e universais. A vida religiosa não está isenta do influxo destes avanços tecnológicos, que podem certamente influir no modo de vida e nos critérios de pensamento dentro das comunidades.",
-      "zh": "科技的进步深深影响今日的社会，它不断提供新的工具，逐渐改变人们的工作方式、心态、消遣，总而言之，改变人们的习俗。这种进步在电子科技方面尤为显著，它使社会能够使用越来越强大、越来越普及的传播工具。修会生活也不能免于这些科技进展的影响，它们确实能够影响团体内的生活方式和思⁠想⁠准⁠则。"
+      "zh": "科技的进步深深影响今日的社会，它不断提供新的工具，逐渐改变人们的工作方式、心态、消遣，总而言之，改变人们的习俗。这种进步在电子科技方面尤为显著，它使社会能够使用越来越强大、越来越普及的传播工具。修会生活也不能免于这些科技进展的影响，它们确实能够影响团体内的生活方式和思想⁠准⁠则。"
      },
      "year": {
       "first": 2016,
@@ -32267,7 +32347,7 @@
       "uk": "З огляду на зростання кількості членів Інституту, а отже, і збільшення кількості поїздок і транспортних засобів, видається необхідним установити деякі норми, щоб гарантувати безпеку й уникнути, наскільки це можливо, того, щоб члени Інституту або треті особи постраждали в аваріях. Водночас ідеться про те, щоб Інститут або хтось із його членів не опинилися заплутаними в правових справах такого роду.",
       "ar": "نظرًا إلى تزايد عدد أعضاء الرهبنة، وما يتبعه من تكاثر الأسفار والمركبات، ظهرت الحاجة إلى وضع بعض القواعد لضمان السلامة وتجنيب أعضاء الرهبنة أو الغير، قدر الإمكان، أضرار الحوادث. ويُراد في الوقت نفسه تجنّب تورّط الرهبنة أو أحد أعضائها في مسائل قانونيّة من هذا النوع.",
       "pt": "Dado o número crescente dos membros do Instituto e, por conseguinte, a multiplicação das viagens e dos veículos, mostra-se necessário estabelecer algumas normas para garantir a segurança e evitar, na medida do possível, que os membros do Instituto ou terceiros sejam atingidos por acidentes. Ao mesmo tempo, quer-se evitar que o Instituto ou algum dos seus membros fiquem envolvidos em questões legais desta espécie.",
-      "zh": "鉴于本修会成员人数日益增长，旅行和车辆也随之增多，有必要订立若干规范，以保障安全，并尽可能避免本修会成员或第三者因交通事故而受害。同时，也要避免本修会或其任何成员卷入此类法⁠律⁠纠⁠纷。"
+      "zh": "鉴于本修会成员人数日益增长，旅行和车辆也随之增多，有必要订立若干规范，以保障安全，并尽可能避免本修会成员或第三者因交通事故而受害。同时，也要避免本修会或其任何成员卷入此类法律⁠纠⁠纷。"
      },
      "year": {
       "first": 2016,
@@ -32528,7 +32608,7 @@
       "uk": "a. Про призначення місцевої Настоятельки і прийняття з боку Настоятельки.",
       "ar": "* تصدره الرئيسة العامّة إذا تعلّق الأمر ببيوت التنشئة أو الأديرة، أو الرئيسة الإقليميّة إذا تعلّق بسائر البيوت.",
       "pt": "a. De nomeação da Superiora local e aceitação por parte da Superiora.",
-      "zh": "d. 会省的活动日程表，详列法定视察、参议会会议、上司会议、会省代表大会、假期和共聚活动、学习日、持续培育会议等⁠的⁠日⁠期。"
+      "zh": "d. 会省的活动日程表，详列法定视察、参议会会议、上司会议、会省代表大会、假期和共聚活动、学习日、持续培育会议等的⁠日⁠期。"
      },
      "year": {
       "first": 2016,
@@ -32545,7 +32625,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "lineamientos",
@@ -32557,7 +32638,8 @@
       "de": "leitlinien-minderjaehrige",
       "uk": "nastanovy-nepovnolitni",
       "ar": "tawjihat-al-qasirin",
-      "pt": "diretrizes-menores"
+      "pt": "diretrizes-menores",
+      "zh": "weichengnianren-gongzuo-zhunze"
      },
      "title": {
       "es": "Lineamientos para el trabajo con menores y ante acusaciones",
@@ -32567,7 +32649,8 @@
       "de": "Leitlinien für die Arbeit mit Minderjährigen und bei Anschuldigungen",
       "uk": "Настанови щодо праці з неповнолітніми і щодо звинувачень",
       "ar": "توجيهات للعمل مع القاصرين وأمام الاتّهامات",
-      "pt": "Diretrizes para o trabalho com menores e diante de acusações"
+      "pt": "Diretrizes para o trabalho com menores e diante de acusações",
+      "zh": "从事未成年人工作及面对指控的准则"
      },
      "subtitle": {
       "es": "",
@@ -32577,7 +32660,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Lineamientos-para-el-trabajo-con-menores-y-ante-acusaciones-ES.pdf",
@@ -32587,7 +32671,8 @@
       "de": "documenta/pdf/Leitlinien-fuer-die-Arbeit-mit-Minderjaehrigen-DE.pdf",
       "uk": "documenta/pdf/Nastanovy-dlia-pratsi-z-nepovnolitnimy-UK.pdf",
       "ar": "documenta/pdf/Tawjihat-lil-amal-maa-al-qasirin-AR.pdf",
-      "pt": "documenta/pdf/Diretrizes-para-o-trabalho-com-menores-PT.pdf"
+      "pt": "documenta/pdf/Diretrizes-para-o-trabalho-com-menores-PT.pdf",
+      "zh": "documenta/pdf/Weichengnianren-gongzuo-zhunze-ZH.pdf"
      },
      "pages": {
       "es": 25,
@@ -32597,7 +32682,8 @@
       "de": 26,
       "uk": 25,
       "ar": 20,
-      "pt": 24
+      "pt": 24,
+      "zh": 22
      },
      "cover": {
       "es": "documenta/img/lineamientos-menores-es.jpg",
@@ -32607,7 +32693,8 @@
       "de": "documenta/img/lineamientos-menores-de.jpg",
       "uk": "documenta/img/lineamientos-menores-uk.jpg",
       "ar": "documenta/img/lineamientos-menores-ar.jpg",
-      "pt": "documenta/img/lineamientos-menores-pt.jpg"
+      "pt": "documenta/img/lineamientos-menores-pt.jpg",
+      "zh": "documenta/img/lineamientos-menores-zh.jpg"
      },
      "toc": {
       "es": [
@@ -32753,6 +32840,24 @@
         "",
         "3. Procedimento público"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 预防准则"
+       ],
+       [
+        "",
+        "2. 内部程序"
+       ],
+       [
+        "",
+        "3. 公开程序"
+       ]
       ]
      },
      "excerpt": {
@@ -32763,7 +32868,8 @@
       "de": "„Die Ordensfrau muss vor allem Mutter sein, denn sie bringt Kinder hervor durch das Kreuz, durch das Gebet, durch den apostolischen Eifer, durch das Beispiel, durch die Verkündigung“.",
       "uk": "«Черниця насамперед повинна бути матір’ю, бо народжує дітей через хрест, через молитву, через апостольську ревність, через приклад, через проповідь».",
       "ar": "«على الراهبة قبل كلّ شيء أن تكون أمًّا، لأنّها تلد أبناء بالصليب، وبالصلاة، وبالغيرة الرسوليّة، وبالمثال، وبالإعلان».",
-      "pt": "“A Religiosa deve ser sobretudo mãe, já que gera filhos pela cruz, pela oração, pelo zelo apostólico, pelo exemplo, pelo anúncio”."
+      "pt": "“A Religiosa deve ser sobretudo mãe, já que gera filhos pela cruz, pela oração, pelo zelo apostólico, pelo exemplo, pelo anúncio”.",
+      "zh": "实践我们《会宪》的这一点，召唤每一位婢女会修女向每一个灵魂、在每一个地方反映基督的爱，深切尊重生命的恩赐和人的尊严，因为人是按天主的肖像和模样受造的。这使本修会有义务对任何指控作出回应，凡指控本修会的修女对任何人——无论未成年人或成年人——施行身体、性、道德或心理上的侵害者，皆属此列，因为这样的行为违反天主的法律，主要损害人的尊严，并侵犯他人的个人⁠权⁠利。"
      },
      "year": {
       "first": 2016,
@@ -34703,7 +34809,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "otros",
@@ -34715,7 +34822,8 @@
       "de": "gespraech-oberin",
       "uk": "rozmova-z-nastoiatelkoiu",
       "ar": "al-muhadatha-maa-al-raisa",
-      "pt": "coloquio-superiora"
+      "pt": "coloquio-superiora",
+      "zh": "yu-shangsi-tanhua"
      },
      "title": {
       "es": "El coloquio con la Superiora",
@@ -34725,7 +34833,8 @@
       "de": "Das Gespräch mit der Oberin",
       "uk": "Розмова з Настоятелькою",
       "ar": "المحادثة مع الرئيسة",
-      "pt": "O colóquio com a Superiora"
+      "pt": "O colóquio com a Superiora",
+      "zh": "与上司的谈话"
      },
      "subtitle": {
       "es": "",
@@ -34735,7 +34844,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/El-coloquio-con-la-Superiora-ES.pdf",
@@ -34745,7 +34855,8 @@
       "de": "documenta/pdf/Das-Gespraech-mit-der-Oberin-DE.pdf",
       "uk": "documenta/pdf/Rozmova-z-Nastoiatelkoiu-UK.pdf",
       "ar": "documenta/pdf/Al-muhadatha-maa-al-raisa-AR.pdf",
-      "pt": "documenta/pdf/O-coloquio-com-a-Superiora-PT.pdf"
+      "pt": "documenta/pdf/O-coloquio-com-a-Superiora-PT.pdf",
+      "zh": "documenta/pdf/Yu-shangsi-tanhua-ZH.pdf"
      },
      "pages": {
       "es": 20,
@@ -34755,7 +34866,8 @@
       "de": 22,
       "uk": 20,
       "ar": 17,
-      "pt": 20
+      "pt": 20,
+      "zh": 19
      },
      "cover": {
       "es": "documenta/img/coloquio-es.jpg",
@@ -34765,7 +34877,8 @@
       "de": "documenta/img/coloquio-de.jpg",
       "uk": "documenta/img/coloquio-uk.jpg",
       "ar": "documenta/img/coloquio-ar.jpg",
-      "pt": "documenta/img/coloquio-pt.jpg"
+      "pt": "documenta/img/coloquio-pt.jpg",
+      "zh": "documenta/img/coloquio-zh.jpg"
      },
      "toc": {
       "es": [
@@ -34975,6 +35088,32 @@
         "",
         "Limites do colóquio"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "性质和重要性"
+       ],
+       [
+        "",
+        "基本要求"
+       ],
+       [
+        "",
+        "频率"
+       ],
+       [
+        "",
+        "谈话的内容和方式"
+       ],
+       [
+        "",
+        "谈话的界限"
+       ]
       ]
      },
      "excerpt": {
@@ -34985,7 +35124,8 @@
       "de": "Die Konstitutionen der Dienerinnen des Herrn und der Jungfrau von Matará legen in Nummer 146 die Praxis des Dialogs oder Gesprächs fest, das die Mitglieder einer Gemeinschaft regelmäßig mit der eigenen Oberin führen müssen. Die vorliegende Schrift will erklären, worin diese Praxis besteht, und ihren Nutzen und ihre Grenzen aufzeigen, damit sowohl die Oberinnen als auch die anderen Schwestern sie richtig und segensreich gebrauchen und die erhofften Früchte der Heiligkeit erlangen.",
       "uk": "Конституції Сестер Служебниць Господа і Діви Марії з Матару встановлюють у пункті 146 практику діалогу, або розмови, яку члени спільноти мають регулярно провадити з власною Настоятелькою. Мета цього писання — пояснити, в чому полягає ця практика, і показати її користь і межі, щоб і настоятельки, і інші сестри могли користуватися нею правильно й корисно, здобуваючи очікувані плоди святості.",
       "ar": "تقرّر دساتير خادمات الربّ وعذراء ماتارا في الرقم 146 ممارسة الحوار أو المحادثة التي يجب أن يُجريها أعضاء الجماعة بانتظام مع رئيستهم. وغرض هذه الكتابة شرح قوام هذه الممارسة وإظهار فائدتها وحدودها، حتّى تتمكّن الرئيسات وسائر الأخوات من استعمالها على نحو صحيح ونافع، فيجنين ثمار القداسة المرجوّة.",
-      "pt": "As Constituições das Servidoras do Senhor e da Virgem de Matará estabelecem no número 146 a prática do diálogo ou colóquio que os membros de uma comunidade devem ter regularmente com a própria Superiora. O presente escrito tem por objeto explicar em que consiste esta prática e mostrar a sua utilidade e os seus limites, de modo que tanto as superioras como as demais irmãs possam servir-se dela de maneira correta e benéfica, obtendo os frutos de santidade esperados."
+      "pt": "As Constituições das Servidoras do Senhor e da Virgem de Matará estabelecem no número 146 a prática do diálogo ou colóquio que os membros de uma comunidade devem ter regularmente com a própria Superiora. O presente escrito tem por objeto explicar em que consiste esta prática e mostrar a sua utilidade e os seus limites, de modo que tanto as superioras como as demais irmãs possam servir-se dela de maneira correta e benéfica, obtendo os frutos de santidade esperados.",
+      "zh": "上主及玛塔拉圣母婢女会的《会宪》在第146号规定了团体成员应定期与自己的上司进行对话或谈话的做法⁠。本文旨在说明这一做法的内容，并指出其效用和界限，使上司和其他修女都能正确而有益地运用它，获得所期望的圣德⁠果⁠实。"
      },
      "year": {
       "first": 2016,
@@ -35350,7 +35490,7 @@
       "uk": "Кодекс канонічного права, утверджуючи особливу роль Настоятеля, водночас вимагає і відповідальності всіх членів за життя Інституту та їхньої участі в ньому.",
       "ar": "إنّ مجموعة الحقّ القانونيّ، فيما تؤكّد الدور الخاصّ بالرئيس، تطالب أيضًا بمسؤوليّة جميع الأعضاء عن حياة المعهد وبالمشاركة.",
       "pt": "O Código de Direito Canônico, ao mesmo tempo que reivindica o papel específico do Superior, reclama também a responsabilidade de todos os membros na vida do Instituto e na participação.",
-      "zh": "应当注意，设置参议会的规定涉及所有上司，因此也包括地方上司。《法典》在第627条1项中嘱咐，上司应依照会宪的规定设置自己的参议会，并在执行职务时运用⁠其⁠协⁠助。"
+      "zh": "应当注意，设置参议会的规定涉及所有上司，因此也包括地方上司。《法典》在第627条1项中嘱咐，上司应依照会宪的规定设置自己的参议会，并在执行职务时运用其⁠协⁠助。"
      },
      "year": {
       "first": 2016,
@@ -35367,7 +35507,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "otros",
@@ -35379,7 +35520,8 @@
       "de": "instruktion-provinzraete",
       "uk": "instruktsiia-provintsiini-rady",
       "ar": "talimat-fi-al-majalis-al-iqlimiyya",
-      "pt": "instrucao-conselhos-provinciais"
+      "pt": "instrucao-conselhos-provinciais",
+      "zh": "huisheng-canyihui-xunling"
      },
      "title": {
       "es": "Instrucción sobre los Consejos Provinciales",
@@ -35389,7 +35531,8 @@
       "de": "Instruktion über die Provinzräte",
       "uk": "Інструкція про Провінційні ради",
       "ar": "تعليمات في المجالس الإقليميّة",
-      "pt": "Instrução sobre os Conselhos Provinciais"
+      "pt": "Instrução sobre os Conselhos Provinciais",
+      "zh": "会省参议会训令"
      },
      "subtitle": {
       "es": "",
@@ -35399,7 +35542,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Instruccion-sobre-los-Consejos-Provinciales-ES.pdf",
@@ -35409,7 +35553,8 @@
       "de": "documenta/pdf/Instruktion-ueber-die-Provinzraete-DE.pdf",
       "uk": "documenta/pdf/Instruktsiia-pro-provintsiini-rady-UK.pdf",
       "ar": "documenta/pdf/Talimat-fi-al-majalis-al-iqlimiyya-AR.pdf",
-      "pt": "documenta/pdf/Instrucao-sobre-os-Conselhos-Provinciais-PT.pdf"
+      "pt": "documenta/pdf/Instrucao-sobre-os-Conselhos-Provinciais-PT.pdf",
+      "zh": "documenta/pdf/Huisheng-canyihui-xunling-ZH.pdf"
      },
      "pages": {
       "es": 34,
@@ -35419,7 +35564,8 @@
       "de": 34,
       "uk": 32,
       "ar": 26,
-      "pt": 33
+      "pt": 33,
+      "zh": 29
      },
      "cover": {
       "es": "documenta/img/instruccion-consejos-provinciales-es.jpg",
@@ -35429,7 +35575,8 @@
       "de": "documenta/img/instruccion-consejos-provinciales-de.jpg",
       "uk": "documenta/img/instruccion-consejos-provinciales-uk.jpg",
       "ar": "documenta/img/instruccion-consejos-provinciales-ar.jpg",
-      "pt": "documenta/img/instruccion-consejos-provinciales-pt.jpg"
+      "pt": "documenta/img/instruccion-consejos-provinciales-pt.jpg",
+      "zh": "documenta/img/instruccion-consejos-provinciales-zh.jpg"
      },
      "toc": {
       "es": [
@@ -35643,6 +35790,32 @@
         "",
         "Apêndice: dificuldades particulares"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 《天主教法典》中的会省参议会"
+       ],
+       [
+        "",
+        "2. 上主及玛塔拉圣母婢女会《会宪》和各《指南》中的会省参议会"
+       ],
+       [
+        "",
+        "3. 会省参议员"
+       ],
+       [
+        "",
+        "4. 会省参议会的会议"
+       ],
+       [
+        "",
+        "附录：特别的困难"
+       ]
       ]
      },
      "excerpt": {
@@ -35653,7 +35826,8 @@
       "de": "Die Ausübung der Leitung im Ordensleben ist ein heiliges Amt, denn sie ist hauptsächlich und vorzüglich auf die Heiligung der Ordensleute hingeordnet, die eine Gemeinschaft bilden. In besonderer Weise kommt es dem Ordensoberen zu, durch die Ausübung seiner Leitung – unter Mitwirkung seiner Untergebenen – zu gewährleisten, dass das Ordensleben gemäß dem Charisma und der eigenen Art des Instituts gelebt wird, in dem die Ordensleute ihr Leben hingegeben haben mit dem erhabenen Ziel, die Vollkommenheit der Liebe zu erlangen. Deshalb hat die Leitung eines Instituts transzendente Dimensionen, denn von der guten, richtigen und wirksamen Ausübung der Leitung durch die Oberen hängt in hohem Maß die Lebenskraft des Instituts selbst ab, dessen Hauptzweck die Heiligung seiner Mitglieder ist.",
       "uk": "Здійснення управління в чернечому житті — священний уряд, бо воно спрямоване головним чином і передусім на освячення ченців, які складають спільноту. Саме чернечому Настоятелеві особливим чином належить через здійснення свого управління — за співпраці своїх підлеглих — забезпечувати, щоб чернечим життям жили згідно з харизмою і власним способом інституту, в якому ченці віддали своє життя з високою метою досягти досконалості любові. Тому управління інститутом має трансцендентні виміри, бо від доброго, правильного і дієвого здійснення управління настоятелями значною мірою залежить життєвість самого інституту, головна мета якого — освячення його членів.",
       "ar": "ممارسة الحكم في الحياة الرهبانيّة وظيفة مقدّسة، لأنّها تتوجّه في الدرجة الأولى وبامتياز إلى تقديس الرهبان الذين تتألّف منهم الجماعة. وإلى الرئيس الرهبانيّ يعود على نحو خاصّ، بممارسة حكمه، وبمعاونة مرؤوسيه، أن يضمن أن تُعاش الحياة الرهبانيّة وفق الموهبة والنمط الخاصّ بالمعهد الذي بذل فيه الرهبان حياتهم لغاية سامية هي بلوغ كمال المحبّة. لذلك كان لحكم المعهد أبعاد خطيرة الشأن، إذ على حسن تنفيذ الرؤساء للحكم وصحّته وفاعليّته تتوقّف، إلى حدّ كبير، حيويّة المعهد نفسه، وغايته الرئيسيّة تقديس أعضائه.",
-      "pt": "O exercício do governo na vida religiosa é um ofício sagrado, já que se dirige principal e eminentemente à santificação dos religiosos que compõem uma comunidade. É ao Superior religioso que compete, de maneira particular, mediante o exercício do seu governo – contando com a colaboração dos seus súditos –, garantir que se viva a vida religiosa de acordo com o carisma e a modalidade própria do instituto no qual os religiosos entregaram as suas vidas com o sublime fim de alcançar a perfeição da caridade. É por isso que o governo de um instituto tem dimensões transcendentes, já que de uma boa, correta e eficaz execução do governo por parte dos superiores depende em grande medida a vitalidade do próprio instituto, cujo fim principal é a santificação dos seus membros."
+      "pt": "O exercício do governo na vida religiosa é um ofício sagrado, já que se dirige principal e eminentemente à santificação dos religiosos que compõem uma comunidade. É ao Superior religioso que compete, de maneira particular, mediante o exercício do seu governo – contando com a colaboração dos seus súditos –, garantir que se viva a vida religiosa de acordo com o carisma e a modalidade própria do instituto no qual os religiosos entregaram as suas vidas com o sublime fim de alcançar a perfeição da caridade. É por isso que o governo de um instituto tem dimensões transcendentes, já que de uma boa, correta e eficaz execução do governo por parte dos superiores depende em grande medida a vitalidade do próprio instituto, cujo fim principal é a santificação dos seus membros.",
+      "zh": "修会生活中治理的执行，是一项神圣的职务，因为它主要并卓越地以组成团体的会士的圣化为目标。藉着执行其治理——并依靠其属下的合作——，保证按照该修会的神恩和固有方式度修会生活，这特别是修会上司的权限；在该修会中，会士们为达到爱德的成全这一崇高目的，奉献了自己的生命。因此，修会的治理具有超越的幅度，因为修会本身的活力，在很大程度上取决于上司方面良好、正确而有效地执行治理；而修会的首要宗旨，就是其成员的⁠圣⁠化。"
      },
      "year": {
       "first": 2016,
