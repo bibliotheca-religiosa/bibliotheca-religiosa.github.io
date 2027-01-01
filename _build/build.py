@@ -11,13 +11,13 @@ import json, os, html, hashlib, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8'))
 SITE = 'https://bibliotheca-religiosa.github.io'
-LANGS = ['es', 'it', 'fr', 'en', 'de', 'pt', 'uk', 'ar']
+LANGS = ['es', 'it', 'fr', 'en', 'de', 'pt', 'uk', 'ar', 'zh']
 RTL = {'ar'}  # lenguas que se escriben de derecha a izquierda
 
 def ver(path):
     # sufijo ?v=… para que el navegador no use una hoja de estilo vieja
     return hashlib.md5(open(os.path.join(ROOT, path), 'rb').read()).hexdigest()[:8]
-LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English', 'de': 'Deutsch', 'pt': 'Português', 'uk': 'Українська', 'ar': 'العربية'}
+LNAME = {'es': 'Español', 'it': 'Italiano', 'fr': 'Français', 'en': 'English', 'de': 'Deutsch', 'pt': 'Português', 'uk': 'Українська', 'ar': 'العربية', 'zh': '中文'}
 
 T = {
  'tagline': {'de': 'Studien zum Ordensleben und zum Kirchenrecht', 'es': 'Estudios sobre la vida religiosa y el derecho canónico',
@@ -263,6 +263,64 @@ T['opuscula_intro'] = {
  'uk': 'Коротші твори бібліотеки виходять друком як <i>opuscula</i>, у тематичних серіях; більші праці — у <i>Libri</i>.',
  'ar': 'تُنشر المؤلفات القصيرة في المكتبة بصفة <i>opuscula</i> (كتيّبات)، في سلاسل بحسب الموضوع؛ أما المؤلفات المطوّلة ففي <i>Libri</i>.'}
 
+# Chino mandarín (zh), añadido el 1-1-2027 (Maria). Caracteres simplificados; terminología católica de
+# las versiones chinas publicadas por la Santa Sede (CIC, Vita consecrata); Biblia: siglas de Sigao (思高).
+T_ZH = {
+ 'tagline': '修会生活与教会法研究',
+ 'tr_pending': '译本准备中',
+ 'pending': '中文版准备中',
+ 'collections': 'Opuscula · 系列',
+ 'all_series': '全部系列',
+ 'opus': 'Opusculum',
+ 'n_opus': ('opusculum', 'opuscula'),
+ 'download': '下载 PDF',
+ 'ed1': '初版',
+ 'ed2': '本版',
+ 'pages': '页',
+ 'other': '其他语言',
+ 'toc': '目录',
+ 'part': '部分',
+ 'chapter': '章',
+ 'excerpt': '导言开头',
+ 'about': '关于作者',
+ 'orig': '原文',
+ 'transl': {'fr': '译自法文', 'it': '译自意大利文', 'es': '译自西班牙文'},
+ 'browse': '翻阅',
+ 'search': '检索文献',
+ 'search_ph': '词语或“完整短语”',
+ 'search_btn': '检索',
+ 'search_lang': '文献语言',
+ 'search_help': '检索范围为文献全文，不区分大小写及重音符号。',
+ 'search_js': {'loading': '正在载入索引…', 'none': '没有结果。', 'n1': '条结果', 'nn': '条结果', 'in': '，见于', 'docs1': '份文献', 'docsn': '份文献', 'para': '编号', 'page': '页', 'open': '打开', 'more': '更多结果'},
+ 'browse_doc': '翻阅文献',
+ 'zin': '放大',
+ 'zout': '缩小',
+ 'prev': '上一页',
+ 'next': '下一页',
+ 'back': '返回简介',
+ 'home': '首页',
+ 'motto_ref': '弗 1:10',
+ 'see_coll': '查看系列',
+ 'read': '查看简介',
+ 'excerpt_doc': '正文开头',
+ 'doc': '文献',
+ 'n_doc': ('份文献', '份文献'),
+ 'cover': '封面：',
+ 'langs': '出版语言：中文、意大利文、西班牙文、法文、英文、德文、葡萄牙文、乌克兰文和阿拉伯文。',
+ 'liber': '书籍',
+ 'n_lib': ('本书', '本书'),
+ 'opuscula_intro': '本文库的短篇著作以 <i>opuscula</i>（小册子）形式按主题系列出版；篇幅较长的著作收入 <i>Libri</i>（书籍）。',
+}
+DOCTYPES_ZH = {
+ 'constituciones': '会宪', 'directorios': '指南', 'reglamentos': '规章', 'instructivo': '工作指引',
+ 'lineamientos': '准则', 'ratio': 'Ratio', 'praxis': 'Praxis', 'otros': '其他文献',
+ 'conclusiones': '大会决议', 'cartas': '通函', 'boletin': '公报', 'fundador': '创会人著作',
+}
+for k, v in T_ZH.items():
+    T[k]['zh'] = v
+for k, v in DOCTYPES_ZH.items():
+    T['doctypes'][k]['zh'] = v
+
 def numlabel(c, lang):
     return T['liber' if c.get('kind') == 'libri' else 'opus'][lang]
 
@@ -288,7 +346,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
     hreflang = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}/{alts[l]}">' for l in alts)
     og = f'<meta property="og:image" content="{SITE}/{ogimg}">' if ogimg else ''
     return f'''<!DOCTYPE html>
-<html lang="{lang}"{' dir="rtl"' if lang in RTL else ''}>
+<html lang="{'zh-Hans' if lang == 'zh' else lang}"{' dir="rtl"' if lang in RTL else ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -310,7 +368,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
 <header class="top">
 <a class="brand" href="{p(lang + '/')}">Bibliotheca Religiosa</a>
 <nav class="menu">{menu(lang, depth)}</nav>
-<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language','de':'Sprache','pt':'Idioma','uk':'Мова','ar':'اللغة'}[lang] }">{switch}</nav>
+<nav class="langs" aria-label="{ {'es':'Idioma','it':'Lingua','fr':'Langue','en':'Language','de':'Sprache','pt':'Idioma','uk':'Мова','ar':'اللغة','zh':'语言'}[lang] }">{switch}</nav>
 </header>
 <main>
 {body}
@@ -336,7 +394,7 @@ COPY_ITEM_YEAR = '2027'
 SHORT = 'M. Simmermacher'  # Maria, 16-12: nombre abreviado en las líneas ©
 RIGHTS = {'es': 'Todos los derechos reservados.', 'it': 'Tutti i diritti riservati.',
           'fr': 'Tous droits réservés.', 'en': 'All rights reserved.', 'de': 'Alle Rechte vorbehalten.',
-          'pt': 'Todos os direitos reservados.', 'uk': 'Усі права застережено.', 'ar': 'جميع الحقوق محفوظة.'}
+          'pt': 'Todos os direitos reservados.', 'uk': 'Усі права застережено.', 'ar': 'جميع الحقوق محفوظة.', 'zh': '保留所有权利。'}
 
 def copyright_line(lang, year, who=AUTHOR):
     return f'© {year} {e(who.replace(AUTHOR, SHORT))}. {RIGHTS[lang]}'
@@ -456,10 +514,25 @@ for k, v in {'gob': 'الحكم', 'cg': 'المجمع العام', 'cp': 'الم
              'com': 'الاتصالات', 'est': 'الدراسات', 'sec': 'الأمانة العامة', 'ref': 'تأمّلات وأخبار', 'var': 'متفرّقات'}.items():
     CC['temas'][k]['ar'] = v
 
+CC_ZH = {
+ 'intro': '本修会历任总会长的通函，按任期分组，并按年份排列。选择一个主题，即可只看该主题的通函；每封通函都会在阅览器中打开，显示其在该卷中的页面。',
+ 'all': '全部', 'sg': '总会长', 'n': '封通函', 'vol': '该卷简介及 PDF', 'p': '页',
+ 'orig': '通函为西班牙文原文；译本准备中。',
+ 'link': '按年份和主题查看通函',
+ 'month': '1月 2月 3月 4月 5月 6月 7月 8月 9月 10月 11月 12月',
+}
+for k, v in CC_ZH.items():
+    CC[k]['zh'] = v
+for k, v in {'gob': '治理', 'cg': '总会代表大会', 'cp': '会省代表大会', 'conf': '总会会议', 'vc': '默观生活',
+             'com': '通讯', 'est': '学业', 'sec': '秘书处', 'ref': '省思与纪事', 'var': '其他'}.items():
+    CC['temas'][k]['zh'] = v
+
 def cc_date(x, lang):
     y, m, d = x['iso'].split('-')
     mo = CC['month'][lang].split()[int(m) - 1]
-    if x['prec'] == 'y':
+    if lang == 'zh':
+        s = y + '年' + ('' if x['prec'] == 'y' else mo + ('' if x['prec'] == 'm' else f'{int(d)}日'))
+    elif x['prec'] == 'y':
         s = y
     elif x['prec'] == 'm':
         s = f'{mo} de {y}' if lang in ('es', 'pt') else (y if lang == 'uk' else f'{mo} {y}')

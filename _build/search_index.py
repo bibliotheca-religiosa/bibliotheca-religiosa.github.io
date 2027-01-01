@@ -16,6 +16,8 @@ DATA = json.load(open(os.path.join(ROOT, '_build', 'data.json'), encoding='utf-8
 SKIP = 2                                  # tapa + blanca
 PARA = re.compile(r'^\s*(\d{1,4})\)\s+')  # párrafos numerados: «13) …»
 
+CJK = re.compile('[\u2014\u2018-\u201d\u2026\u3000-\u9fff\uff00-\uffef]')
+
 def plain(s):
     return re.sub(r'<[^>]+>', '', s)
 
@@ -41,6 +43,8 @@ def join(lines):
     for l in lines:
         if t.endswith(('-', '‐')) and l[:1].islower():
             t = t[:-1] + l
+        elif t and CJK.match(t[-1]) and CJK.match(l[:1]) and max(t[-1], l[0]) > '\u3000':   # chino: sin espacio entre líneas
+            t += l
         else:
             t = (t + ' ' + l) if t else l
     return re.sub(r'\s+', ' ', t).strip()
