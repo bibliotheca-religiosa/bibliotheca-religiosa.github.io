@@ -42094,6 +42094,55 @@
      "noindex": true
     },
     {
+     "num": "LI",
+     "author": {
+      "es": "P. Carlos Miguel Buela, IVE",
+      "it": "P. Carlos Miguel Buela, IVE",
+      "fr": "P. Carlos Miguel Buela, IVE",
+      "en": "P. Carlos Miguel Buela, IVE",
+      "de": "P. Carlos Miguel Buela, IVE",
+      "uk": "P. Carlos Miguel Buela, IVE",
+      "pt": "P. Carlos Miguel Buela, IVE",
+      "ar": "P. Carlos Miguel Buela, IVE"
+     },
+     "orig": "es",
+     "type": "reminiscencias",
+     "slug": {
+      "es": "reminiscencias-anexos-ii"
+     },
+     "title": {
+      "es": "Reminiscencias · Anexos 91-149"
+     },
+     "subtitle": {
+      "es": ""
+     },
+     "pdf": {
+      "es": "documenta/pdf/Reminiscencias-Anexos-91-149-ES.pdf"
+     },
+     "pages": {
+      "es": 174
+     },
+     "cover": {
+      "es": "documenta/img/reminiscencias-anexos-ii-es.jpg"
+     },
+     "toc": {
+      "es": [
+       [
+        "",
+        "Nota a esta edición"
+       ]
+      ]
+     },
+     "excerpt": {
+      "es": "Este volumen reproduce en facsímil los anexos 91-149 de las Reminiscencias del P. Carlos Miguel Buela (1994), tomados de una copia encuadernada. Los números son los del original y corresponden a los que citan las notas del volumen de texto. La obra remite también a anexos posteriores al 149, que no figuran en la copia utilizada."
+     },
+     "year": {
+      "first": "Villa de Luján, 1994 (ad usum privatum)",
+      "this": 2027
+     },
+     "noindex": true
+    },
+    {
      "num": "XLIII",
      "author": {
       "es": "P. Carlos Miguel Buela, IVE",
