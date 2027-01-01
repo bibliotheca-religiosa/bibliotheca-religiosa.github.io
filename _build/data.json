@@ -16346,7 +16346,8 @@
       "de": "die-wiederaufnahme-in-das-ordensinstitut",
       "uk": "povtorne-pryiniattia-do-chernechoho-instytutu",
       "ar": "iadat-al-qubul-fi-al-mahad-al-rahbani",
-      "pt": "a-readmissao-no-instituto-religioso"
+      "pt": "a-readmissao-no-instituto-religioso",
+      "zh": "chongxin-jiena-ru-xiuhui"
      },
      "title": {
       "es": "La readmisión al instituto religioso",
@@ -16356,7 +16357,8 @@
       "de": "Die Wiederaufnahme in das Ordensinstitut",
       "uk": "Повторне прийняття до чернечого інституту",
       "ar": "إعادة القبول في المعهد الرهباني",
-      "pt": "A readmissão no instituto religioso"
+      "pt": "A readmissão no instituto religioso",
+      "zh": "重新接纳入修会"
      },
      "subtitle": {
       "es": "Comentario al can. 690 del Código de Derecho Canónico",
@@ -16366,7 +16368,8 @@
       "de": "Kommentar zu can. 690 des Codex des kanonischen Rechtes",
       "uk": "Коментар до кан. 690 Кодексу канонічного права",
       "ar": "تعليق على القانون 690 من مجموعة الحقّ القانوني",
-      "pt": "Comentário ao cân. 690 do Código de Direito Canônico"
+      "pt": "Comentário ao cân. 690 do Código de Direito Canônico",
+      "zh": "《天主教法典》第690条释义"
      },
      "pdf": {
       "es": "iure/pdf/La-readmision-al-instituto-religioso-ES.pdf",
@@ -16376,7 +16379,8 @@
       "de": "iure/pdf/Die-Wiederaufnahme-in-das-Ordensinstitut-DE.pdf",
       "uk": "iure/pdf/Povtorne-pryiniattia-UK.pdf",
       "ar": "iure/pdf/Iadat-al-qubul-AR.pdf",
-      "pt": "iure/pdf/A-readmissao-no-instituto-religioso-PT.pdf"
+      "pt": "iure/pdf/A-readmissao-no-instituto-religioso-PT.pdf",
+      "zh": "iure/pdf/Chongxin-jiena-ru-xiuhui-ZH.pdf"
      },
      "pages": {
       "es": 27,
@@ -16386,7 +16390,8 @@
       "de": 28,
       "uk": "26",
       "ar": "23",
-      "pt": "27"
+      "pt": "27",
+      "zh": 25
      },
      "cover": {
       "es": "iure/img/iv-es.jpg",
@@ -16396,7 +16401,8 @@
       "de": "iure/img/iv-de.jpg",
       "uk": "iure/img/iv-uk.jpg",
       "ar": "iure/img/iv-ar.jpg",
-      "pt": "iure/img/iv-pt.jpg"
+      "pt": "iure/img/iv-pt.jpg",
+      "zh": "iure/img/iv-zh.jpg"
      },
      "toc": {
       "es": [
@@ -16766,6 +16772,52 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 第690条的文本"
+       ],
+       [
+        "",
+        "2. 前例和来源"
+       ],
+       [
+        "",
+        "3. 法律性质：是权能，不是权利"
+       ],
+       [
+        "",
+        "4. 谁能被重新接纳"
+       ],
+       [
+        "",
+        "5. 主管的权威"
+       ],
+       [
+        "",
+        "6. 程序"
+       ],
+       [
+        "",
+        "7. 考验和暂时宣愿"
+       ],
+       [
+        "",
+        "8. 上主及玛塔拉圣母婢女会固有法中的重新接纳"
+       ],
+       [
+        "",
+        "9. 东方的纪律"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -16776,7 +16828,8 @@
       "de": "Wer ein Ordensinstitut rechtmäßig verlassen hat, kann mit der Zeit den Wunsch haben, dorthin zurückzukehren. Der Codex von 1983 regelt diese Lage in can. 690, der dem obersten Leiter erlaubt, mit Zustimmung seines Rates ein früheres Mitglied wieder aufzunehmen, ohne ihm die Wiederholung des Noviziats aufzuerlegen. Die Norm ist kurz, wirft aber mehrere Fragen auf: wer sie in Anspruch nehmen kann, welche Natur die Entscheidung des Oberen hat, wie die Erprobungszeit bestimmt wird und ob die vor dem Austritt verbrachten Professjahre berücksichtigt werden können.\n\nDie vorliegende Studie stellt den Text des Canons (§ 1) und seine Vorgeschichte (§ 2) dar, die rechtliche Natur der Wiederaufnahme (§ 3), die Personen, die sie erbitten können (§ 4), die zuständige Autorität (§ 5), das Verfahren (§ 6) sowie die Regelung der Erprobung und der zeitlichen Profess (§ 7). Anschließend wird untersucht, wie das Eigenrecht der Dienerinnen des Herrn und der Jungfrau von Matará die Norm aufnimmt (§ 8), und sie wird mit der Disziplin des Codex der Kanones der Ostkirchen verglichen (§ 9).",
       "uk": "Той, хто законно залишив чернечий інститут, може з часом захотіти до нього повернутися. Кодекс 1983 року регулює цю ситуацію в кан. 690, який дозволяє Генеральному настоятелеві за згодою його ради повторно прийняти колишнього члена, не зобов’язуючи його знову проходити новіціат. Норма коротка, але порушує кілька питань: хто може нею скористатися, яку природу має рішення настоятеля, як визначається час випробування і чи можна врахувати роки професії, що передували виходові.\n\nЦе дослідження викладає текст канону (§ 1) та його попередники (§ 2), юридичну природу повторного прийняття (§ 3), осіб, які можуть про нього просити (§ 4), компетентну владу (§ 5), процедуру (§ 6) і режим випробування та тимчасової професії (§ 7). Далі розглянуто, як цю норму сприймає власне право Служебниць Господа і Діви Марії з Матару (§ 8), і її порівняно з дисципліною Кодексу канонів Східних Церков (§ 9).",
       "ar": "مَن ترك معهدًا رهبانيًّا تركًا شرعيًّا قد يرغب، مع مرور الوقت، في العودة إليه. وتنظّم مجموعة الحقّ القانوني لسنة 1983 هذه الحالة في القانون 690، الذي يجيز للرئيس العامّ، بموافقة مجلسه، أن يعيد قبول عضو سابق من غير أن يُلزمه بتكرار الابتداء. والقاعدة قصيرة، لكنّها تطرح مسائل عدّة: مَن يستطيع أن يستفيد منها، وما طبيعة قرار الرئيس، وكيف تُحدَّد مدّة الاختبار، وهل يمكن أن تُحتسب سنوات النذر السابقة للخروج.\n\nتعرض هذه الدراسة نصّ القانون (§ 1) وسوابقه (§ 2)، والطبيعة القانونية لإعادة القبول (§ 3)، والأشخاص الذين يمكنهم طلبها (§ 4)، والسلطة المختصّة (§ 5)، والإجراء (§ 6)، ونظام الاختبار والنذر المؤقّت (§ 7). ثمّ تتناول كيف يتلقّى الحقّ الخاصّ برهبنة خادمات الرب وعذراء ماتارا هذه القاعدة (§ 8)، وتقارنها بنظام مجموعة قوانين الكنائس الشرقية (§ 9).",
-      "pt": "Quem deixou legitimamente um instituto religioso pode, com o tempo, desejar voltar a ele. O Código de 1983 regula esta situação no cân. 690, que permite ao Superior geral, com o consentimento do seu conselho, readmitir um antigo membro sem obrigá-lo a repetir o noviciado. A norma é breve, mas levanta várias questões: quem pode beneficiar-se dela, que natureza tem a decisão do superior, como se determina o tempo de prova e se os anos de profissão anteriores à saída podem ser levados em conta.\n\nEste estudo expõe o texto do cânon (§ 1) e os seus antecedentes (§ 2), a natureza jurídica da readmissão (§ 3), os sujeitos que podem pedi-la (§ 4), a autoridade competente (§ 5), o procedimento (§ 6) e o regime da prova e da profissão temporária (§ 7). Em seguida examina-se como o direito próprio das Servidoras do Senhor e da Virgem de Matará acolhe a norma (§ 8) e compara-se esta com a disciplina do Código dos Cânones das Igrejas Orientais (§ 9)."
+      "pt": "Quem deixou legitimamente um instituto religioso pode, com o tempo, desejar voltar a ele. O Código de 1983 regula esta situação no cân. 690, que permite ao Superior geral, com o consentimento do seu conselho, readmitir um antigo membro sem obrigá-lo a repetir o noviciado. A norma é breve, mas levanta várias questões: quem pode beneficiar-se dela, que natureza tem a decisão do superior, como se determina o tempo de prova e se os anos de profissão anteriores à saída podem ser levados em conta.\n\nEste estudo expõe o texto do cânon (§ 1) e os seus antecedentes (§ 2), a natureza jurídica da readmissão (§ 3), os sujeitos que podem pedi-la (§ 4), a autoridade competente (§ 5), o procedimento (§ 6) e o regime da prova e da profissão temporária (§ 7). Em seguida examina-se como o direito próprio das Servidoras do Senhor e da Virgem de Matará acolhe a norma (§ 8) e compara-se esta com a disciplina do Código dos Cânones das Igrejas Orientais (§ 9).",
+      "zh": "合法地离开了修会的人，随着时间，能愿望返回它。1983年的《法典》，在第690条中规范这处境，它准许总会长以其参议会的同意，重新接纳以前的成员，而不使他有重复初学的义务。规范是简短的，但提出好几个问题：谁能受益于它、上司的决定具有什么性质、怎样确定考验的时间，以及离开以前的宣愿年数是否能被计算。\n\n这研究陈述法典条文的文本（第1节）和它的前例（第2节）、重新接纳的法律性质（第3节）、能请求它的主体（第4节）、主管的权威（第5节）、程序（第6节），以及考验和暂时宣愿的制度（第7节）。以后考察上主及玛塔拉圣母婢女会的固有法怎样采纳这规范（第8节），并与《东方教会法典》的纪律相比较（第9节）。"
      },
      "about": {
       "es": [
@@ -16818,6 +16871,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -16856,6 +16914,10 @@
       "pt": {
        "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/pt",
        "n": 25
+      },
+      "zh": {
+       "dir": "iure/hojas/la-readmission-dans-l-institut-religieux/zh",
+       "n": 23
       }
      }
     },
@@ -16916,7 +16978,7 @@
       "uk": 35,
       "ar": "31",
       "pt": 34,
-      "zh": 32
+      "zh": 33
      },
      "cover": {
       "es": "iure/img/v-es.jpg",
@@ -17406,7 +17468,7 @@
       },
       "zh": {
        "dir": "iure/hojas/le-chapitre-des-coulpes/zh",
-       "n": 30
+       "n": 31
       }
      }
     },
