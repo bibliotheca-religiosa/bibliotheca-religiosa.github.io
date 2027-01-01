@@ -21859,7 +21859,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -21871,7 +21872,8 @@
       "de": "direktorium-staendige-weiterbildung",
       "uk": "dyrektorii-postiinoi-formatsii",
       "ar": "dalil-al-tanshia-al-daima",
-      "pt": "diretorio-formacao-permanente"
+      "pt": "diretorio-formacao-permanente",
+      "zh": "chixu-peiyu-zhinan"
      },
      "title": {
       "es": "Directorio de Formación permanente",
@@ -21881,7 +21883,8 @@
       "de": "Direktorium der ständigen Weiterbildung",
       "uk": "Директорій постійної формації",
       "ar": "دليل التنشئة الدائمة",
-      "pt": "Diretório de Formação Permanente"
+      "pt": "Diretório de Formação Permanente",
+      "zh": "持续培育指南"
      },
      "subtitle": {
       "es": "",
@@ -21891,7 +21894,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Formacion-permanente-ES.pdf",
@@ -21901,7 +21905,8 @@
       "de": "documenta/pdf/Direktorium-der-staendigen-Weiterbildung-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-postiinoi-formatsii-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-tanshia-al-daima-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Formacao-Permanente-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Formacao-Permanente-PT.pdf",
+      "zh": "documenta/pdf/Chixu-peiyu-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 41,
@@ -21911,7 +21916,8 @@
       "de": 43,
       "uk": 39,
       "ar": 32,
-      "pt": 40
+      "pt": 40,
+      "zh": 37
      },
      "cover": {
       "es": "documenta/img/directorio-formacion-permanente-es.jpg",
@@ -21921,7 +21927,8 @@
       "de": "documenta/img/directorio-formacion-permanente-de.jpg",
       "uk": "documenta/img/directorio-formacion-permanente-uk.jpg",
       "ar": "documenta/img/directorio-formacion-permanente-ar.jpg",
-      "pt": "documenta/img/directorio-formacion-permanente-pt.jpg"
+      "pt": "documenta/img/directorio-formacion-permanente-pt.jpg",
+      "zh": "documenta/img/directorio-formacion-permanente-zh.jpg"
      },
      "toc": {
       "es": [
@@ -22227,6 +22234,28 @@
         "",
         "As religiosas"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 持续培育的性质"
+       ],
+       [
+        "",
+        "2. 持续培育的理由"
+       ],
+       [
+        "",
+        "3. 持续培育的幅度和内容"
+       ],
+       [
+        "",
+        "4. 持续培育的时间"
+       ],
+       [
+        "",
+        "5. 持续培育的负责人"
+       ]
       ]
      },
      "excerpt": {
@@ -22237,7 +22266,8 @@
       "de": "„Wir streben danach, für die katholische Kirche Ordensfrauen heranzubilden (…), die nach ständiger Weiterbildung verlangen.“ Das „Verlangen zu wachsen“ muss unsere Ordensfrauen kennzeichnen, in Nachahmung Christi, der an Weisheit, Alter und Gnade zunahm (Lk 2,52), in der Überzeugung, dass es möglich ist, sich unter dem Wirken des Heiligen Geistes in größerer Fülle und Intensität hinzugeben: „Ihr habt nicht nur eine glorreiche Geschichte, an die ihr euch erinnern und die ihr erzählen könnt, sondern eine große Geschichte, die noch aufzubauen ist! Blickt in die Zukunft, in die der Geist euch führt, um mit euch noch große Dinge zu vollbringen.“",
       "uk": "«Прагнемо формувати для Католицької Церкви черниць (…), які прагнуть постійної формації». «Жага зростання» повинна характеризувати наших черниць, за прикладом Христа, який зростав мудрістю, віком і благодаттю (Лк 2,52), переконаних, що можна віддавати себе щораз повніше й інтенсивніше під дією Святого Духа: «Ви маєте не тільки славну історію, яку треба згадувати й розповідати, а й велику історію, яку треба будувати! Спрямуйте погляд у майбутнє, до якого вас спонукає Дух, щоб і далі чинити з вами великі речі».",
       "ar": "«نطمح إلى أن ننشّئ للكنيسة الكاثوليكيّة راهبات (…) راغبات في التنشئة الدائمة». و«التوق إلى النموّ» يجب أن يميّز راهباتنا، اقتداءً بالمسيح الذي كان ينمو «في الحكمة والقامة والنعمة» (لو 2: 52)، وهنّ مقتنعات بأنّه ممكن بذل الذات بملء وشدّة أكبر، بعمل الروح القدس: «ليس لكم تاريخ مجيد تذكرونه وتروونه فقط، بل تاريخ عظيم تبنونه! ضعوا عيونكم على المستقبل الذي يدفعكم إليه الروح ليواصل معكم صنع أمور عظيمة»..",
-      "pt": "“Aspiramos a formar para a Igreja Católica religiosas (…) desejosas da formação permanente”. O “anseio de crescer” deve caracterizar as nossas religiosas, à imitação de Cristo, que crescia em sabedoria, em estatura e em graça (Lc 2,52), convencidas de que é possível doar-se com maior plenitude e intensidade, sob a ação do Espírito Santo: “Vós não tendes apenas uma história gloriosa para recordar e narrar, mas uma grande história a construir! Olhai para o futuro, para o qual o Espírito vos impele a fim de realizar ainda convosco grandes coisas”."
+      "pt": "“Aspiramos a formar para a Igreja Católica religiosas (…) desejosas da formação permanente”. O “anseio de crescer” deve caracterizar as nossas religiosas, à imitação de Cristo, que crescia em sabedoria, em estatura e em graça (Lc 2,52), convencidas de que é possível doar-se com maior plenitude e intensidade, sob a ação do Espírito Santo: “Vós não tendes apenas uma história gloriosa para recordar e narrar, mas uma grande história a construir! Olhai para o futuro, para o qual o Espírito vos impele a fim de realizar ainda convosco grandes coisas”.",
+      "zh": "“我们渴望为天主教会培育（……）渴望持续培育的修女”⁠。“成长的渴求”⁠应成为我们修女的特征，效法基督，祂在智慧和身量上，并在恩宠上，渐渐地增长（路2:52），并深信在圣神的推动下，能以更大的圆满和强度奉献自己：“你们不仅有可以回忆和讲述的光荣历史，而且有一部伟大的历史有待建立！你们要把目光投向未来，圣神推动你们走向未来，为继续与你们一起成就大事”⁠。"
      },
      "year": {
       "first": 2017,
@@ -22254,7 +22284,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -22266,7 +22297,8 @@
       "de": "direktorium-leitung",
       "uk": "dyrektorii-upravlinnia",
       "ar": "dalil-al-hukm",
-      "pt": "diretorio-governo"
+      "pt": "diretorio-governo",
+      "zh": "zhili-zhinan"
      },
      "title": {
       "es": "Directorio de Gobierno",
@@ -22276,7 +22308,8 @@
       "de": "Direktorium der Leitung",
       "uk": "Директорій управління",
       "ar": "دليل الحكم",
-      "pt": "Diretório de Governo"
+      "pt": "Diretório de Governo",
+      "zh": "治理指南"
      },
      "subtitle": {
       "es": "",
@@ -22286,7 +22319,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Gobierno-ES.pdf",
@@ -22296,7 +22330,8 @@
       "de": "documenta/pdf/Direktorium-der-Leitung-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-upravlinnia-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-hukm-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Governo-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Governo-PT.pdf",
+      "zh": "documenta/pdf/Zhili-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 51,
@@ -22306,7 +22341,8 @@
       "de": 53,
       "uk": 51,
       "ar": 40,
-      "pt": 49
+      "pt": 49,
+      "zh": 44
      },
      "cover": {
       "es": "documenta/img/directorio-gobierno-es.jpg",
@@ -22316,7 +22352,8 @@
       "de": "documenta/img/directorio-gobierno-de.jpg",
       "uk": "documenta/img/directorio-gobierno-uk.jpg",
       "ar": "documenta/img/directorio-gobierno-ar.jpg",
-      "pt": "documenta/img/directorio-gobierno-pt.jpg"
+      "pt": "documenta/img/directorio-gobierno-pt.jpg",
+      "zh": "documenta/img/directorio-gobierno-zh.jpg"
      },
      "toc": {
       "es": [
@@ -22670,6 +22707,48 @@
         "",
         "10. Junta coordenadora geral"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 总会代表大会"
+       ],
+       [
+        "",
+        "2. 总会联席会议"
+       ],
+       [
+        "",
+        "3. 总会行政当局"
+       ],
+       [
+        "",
+        "4. 会省行政当局"
+       ],
+       [
+        "",
+        "5. 法定视察"
+       ],
+       [
+        "",
+        "6. 地方团体"
+       ],
+       [
+        "",
+        "7. 默观支系"
+       ],
+       [
+        "",
+        "8. 男性支系"
+       ],
+       [
+        "",
+        "9. 第三会"
+       ],
+       [
+        "",
+        "10. 总会协调委员会"
+       ]
       ]
      },
      "excerpt": {
@@ -22680,7 +22759,8 @@
       "de": "Die Ausübung der Leitung im Ordensleben ist ein heiliges Amt, da sie hauptsächlich und vorzüglich auf die Heiligung der Ordensleute ausgerichtet ist, die eine Gemeinschaft bilden. Dem Ordensoberen kommt es in besonderer Weise zu, durch die Ausübung seiner Leitung –unter Mitwirkung seiner Untergebenen– zu gewährleisten, dass das Ordensleben gemäß dem Charisma und der eigenen Prägung des Instituts gelebt wird, in dem die Ordensleute ihr Leben hingegeben haben mit dem erhabenen Ziel, die Vollkommenheit der Liebe zu erreichen.",
       "uk": "Здійснення управління в чернечому житті є священним урядом, бо воно спрямоване головно і насамперед на освячення ченців, які складають спільноту. Саме чернечому Настоятелеві особливо належить через здійснення свого управління – за співпраці своїх підлеглих – забезпечувати, щоб чернечим життям жили згідно з харизмою і власним способом Інституту, в якому ченці віддали своє життя з піднесеною метою досягти досконалості любові.",
       "ar": "ممارسة الحكم في الحياة الرهبانيّة وظيفة مقدّسة، لأنّها تتوجّه أوّلًا وبامتياز إلى تقديس الرهبان الذين يؤلّفون جماعة. وإلى الرئيس الرهبانيّ يعود على نحو خاصّ، بممارسة حكمه، وبمعاونة مرؤوسيه، أن يضمن أن تُعاش الحياة الرهبانيّة وفق موهبة الرهبنة وكيفيّتها الخاصّة، تلك الرهبنة التي بذل فيها الرهبان حياتهم للغاية السامية، غاية بلوغ كمال المحبّة.",
-      "pt": "O exercício do governo na vida religiosa é um ofício sagrado, já que se dirige principal e eminentemente à santificação dos religiosos que compõem uma comunidade. É ao Superior religioso que compete de maneira particular, mediante o exercício do seu governo – contando com a colaboração dos seus súditos –, garantir que se viva a vida religiosa de acordo com o carisma e com a modalidade própria do Instituto no qual os religiosos entregaram a sua vida com o sublime fim de alcançar a perfeição da caridade."
+      "pt": "O exercício do governo na vida religiosa é um ofício sagrado, já que se dirige principal e eminentemente à santificação dos religiosos que compõem uma comunidade. É ao Superior religioso que compete de maneira particular, mediante o exercício do seu governo – contando com a colaboração dos seus súditos –, garantir que se viva a vida religiosa de acordo com o carisma e com a modalidade própria do Instituto no qual os religiosos entregaram a sua vida com o sublime fim de alcançar a perfeição da caridade.",
+      "zh": "修会生活中治理的行使是一项神圣的职务，因为它主要而卓越地指向组成一个团体之会士们的圣化。以特别的方式，正是修会上司有责任藉着行使自己的治理——依靠其属下的合作——保证按照修会的神恩和固有的方式度修会生活，会士们以达到爱德之成全的崇高目的，在这修会中奉献了自己的⁠生⁠命。"
      },
      "year": {
       "first": 2015,
@@ -29892,7 +29972,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -29904,7 +29985,8 @@
       "de": "direktorium-bruederliches-leben",
       "uk": "dyrektorii-braterskoho-zhyttia",
       "ar": "dalil-al-hayat-al-akhawiyya-al-mushtaraka",
-      "pt": "diretorio-vida-fraterna"
+      "pt": "diretorio-vida-fraterna",
+      "zh": "gongtong-youai-shenghuo-zhinan"
      },
      "title": {
       "es": "Directorio de Vida fraterna en común",
@@ -29914,7 +29996,8 @@
       "de": "Direktorium des brüderlichen Lebens in Gemeinschaft",
       "uk": "Директорій братерського життя у спільноті",
       "ar": "دليل الحياة الأخويّة المشتركة",
-      "pt": "Diretório de Vida Fraterna em Comum"
+      "pt": "Diretório de Vida Fraterna em Comum",
+      "zh": "共同友爱生活指南"
      },
      "subtitle": {
       "es": "",
@@ -29924,7 +30007,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Vida-fraterna-en-comun-ES.pdf",
@@ -29934,7 +30018,8 @@
       "de": "documenta/pdf/Direktorium-des-bruederlichen-Lebens-in-Gemeinschaft-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-braterskoho-zhyttia-u-spilnoti-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-hayat-al-akhawiyya-al-mushtaraka-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-de-Vida-Fraterna-em-Comum-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-de-Vida-Fraterna-em-Comum-PT.pdf",
+      "zh": "documenta/pdf/Gongtong-youai-shenghuo-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 44,
@@ -29944,7 +30029,8 @@
       "de": 47,
       "uk": 42,
       "ar": 33,
-      "pt": 43
+      "pt": 43,
+      "zh": 39
      },
      "cover": {
       "es": "documenta/img/directorio-vida-fraterna-es.jpg",
@@ -29954,7 +30040,8 @@
       "de": "documenta/img/directorio-vida-fraterna-de.jpg",
       "uk": "documenta/img/directorio-vida-fraterna-uk.jpg",
       "ar": "documenta/img/directorio-vida-fraterna-ar.jpg",
-      "pt": "documenta/img/directorio-vida-fraterna-pt.jpg"
+      "pt": "documenta/img/directorio-vida-fraterna-pt.jpg",
+      "zh": "documenta/img/directorio-vida-fraterna-zh.jpg"
      },
      "toc": {
       "es": [
@@ -30224,6 +30311,28 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 必要性和重要性"
+       ],
+       [
+        "",
+        "2. 团体生活的性质"
+       ],
+       [
+        "",
+        "3. 团体生活的成长"
+       ],
+       [
+        "",
+        "4. 团体生活的效果"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -30234,7 +30343,8 @@
       "de": "In unseren Konstitutionen stellen wir das brüderliche Leben in Gemeinschaft als ein Unterscheidungsmerkmal unseres Instituts dar, das ihm seine Eigenart verleiht: „Gerade durch das brüderliche Leben zeigen wir uns, in Christus vereint: denn ihr alle seid einer in Christus Jesus (Gal 3,28), als eine besondere Ordensfamilie …“.",
       "uk": "У наших Конституціях ми представляємо братнє життя у спільноті як відмінну рису нашого Інституту, що робить його особливим: «Саме через братнє життя ми показуємо себе, з’єднані в Христі: усі ви одне в Христі Ісусі (Гал 3,28), як особлива Чернеча родина…».",
       "ar": "في دساتيرنا نضع الحياة الأخويّة المشتركة علامة مميِّزة لرهبنتنا، تجعلها خاصّة: «بالحياة الأخويّة بالذات نَظهر، متّحدين في المسيح: «فإنّكم جميعًا واحد في المسيح يسوع» (غل 3: 28)، عائلةً رهبانيّة خاصّة…».",
-      "pt": "Nas nossas Constituições apresentamos a vida fraterna em comum como uma nota distintiva do nosso Instituto, que o torna peculiar: “É justamente pela vida fraterna que nos mostramos, unidos em Cristo – todos vós sois um só em Cristo Jesus (Gl 3,28) –, como uma Família Religiosa peculiar…”."
+      "pt": "Nas nossas Constituições apresentamos a vida fraterna em comum como uma nota distintiva do nosso Instituto, que o torna peculiar: “É justamente pela vida fraterna que nos mostramos, unidos em Cristo – todos vós sois um só em Cristo Jesus (Gl 3,28) –, como uma Família Religiosa peculiar…”.",
+      "zh": "在我们的《会宪》中，我们把共同的友爱生活定为我们修会的一项显著标记，它使本修会成为特殊的：“正是藉着友爱生活，我们显出自己结合于基督：你们众人在基督耶稣内已成了一个（迦3:28），如同一个特殊的修会大家庭……”⁠。"
      },
      "year": {
       "first": 2016,
