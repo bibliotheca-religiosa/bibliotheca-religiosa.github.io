@@ -33580,7 +33580,8 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
-      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará"
+      "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "directorios",
@@ -33592,7 +33593,8 @@
       "de": "direktorium-dritter-orden",
       "uk": "dyrektorii-tretoho-ordenu",
       "ar": "dalil-al-rahbana-al-thalitha",
-      "pt": "diretorio-da-terceira-ordem"
+      "pt": "diretorio-da-terceira-ordem",
+      "zh": "zaisu-disanhui-zhinan"
      },
      "title": {
       "es": "Directorio de Tercera Orden",
@@ -33602,7 +33604,8 @@
       "de": "Direktorium des Dritten Ordens",
       "uk": "Директорій Третього ордену",
       "ar": "دليل الرهبنة الثالثة",
-      "pt": "Diretório da Terceira Ordem"
+      "pt": "Diretório da Terceira Ordem",
+      "zh": "在俗第三会指南"
      },
      "subtitle": {
       "es": "",
@@ -33612,7 +33615,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Directorio-de-Tercera-Orden-ES.pdf",
@@ -33622,7 +33626,8 @@
       "de": "documenta/pdf/Direktorium-des-Dritten-Ordens-DE.pdf",
       "uk": "documenta/pdf/Dyrektorii-Tretoho-ordenu-UK.pdf",
       "ar": "documenta/pdf/Dalil-al-rahbana-al-thalitha-AR.pdf",
-      "pt": "documenta/pdf/Diretorio-da-Terceira-Ordem-PT.pdf"
+      "pt": "documenta/pdf/Diretorio-da-Terceira-Ordem-PT.pdf",
+      "zh": "documenta/pdf/Zaisu-disanhui-zhinan-ZH.pdf"
      },
      "pages": {
       "es": 237,
@@ -33632,7 +33637,8 @@
       "de": 261,
       "uk": 237,
       "ar": 182,
-      "pt": 238
+      "pt": 238,
+      "zh": 224
      },
      "cover": {
       "es": "documenta/img/directorio-tercera-orden-es.jpg",
@@ -33642,7 +33648,8 @@
       "de": "documenta/img/directorio-tercera-orden-de.jpg",
       "uk": "documenta/img/directorio-tercera-orden-uk.jpg",
       "ar": "documenta/img/directorio-tercera-orden-ar.jpg",
-      "pt": "documenta/img/directorio-tercera-orden-pt.jpg"
+      "pt": "documenta/img/directorio-tercera-orden-pt.jpg",
+      "zh": "documenta/img/directorio-tercera-orden-zh.jpg"
      },
      "toc": {
       "es": [
@@ -34172,6 +34179,72 @@
         "",
         "Apêndice 1"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 本性和目的"
+       ],
+       [
+        "",
+        "2. 灵修：圣言的奥迹"
+       ],
+       [
+        "",
+        "降生圣言的奥迹"
+       ],
+       [
+        "",
+        "结语"
+       ],
+       [
+        "",
+        "3. 圣召"
+       ],
+       [
+        "",
+        "4. 兄弟生活"
+       ],
+       [
+        "",
+        "5. 使徒工作"
+       ],
+       [
+        "",
+        "6. 培育"
+       ],
+       [
+        "",
+        "7. 治理"
+       ],
+       [
+        "",
+        "附录 补充规范"
+       ],
+       [
+        "",
+        "1. 关于在俗第三会本性的说明"
+       ],
+       [
+        "",
+        "2. 在俗第三会的成员和降生圣言大家庭"
+       ],
+       [
+        "",
+        "3. 降生圣言大家庭和在俗第三会的成员"
+       ],
+       [
+        "",
+        "礼规"
+       ],
+       [
+        "",
+        "附录 1"
+       ]
       ]
      },
      "excerpt": {
@@ -34182,7 +34255,8 @@
       "de": "Um auf die vielen und verschiedenen „Berufungen, das heißt auf die verschiedenen geistlichen und apostolischen Wege, die jeden einzelnen der Laien betreffen“, zu antworten, wie die Kirche und der Papst uns eindringlich auffordern, rufen wir den Säkularen Dritten Orden oder Laienorden der Ordensfamilie des Inkarnierten Wortes ins Leben.",
       "uk": "Щоб відповісти на численні й різні «покликання, тобто на різні духовні та апостольські шляхи, які стосуються кожного окремого мирянина», як настійно закликають нас Церква і Папа, ми засновуємо Третій світський орден, або Мирянський орден, Чернечої родини Воплоченого Слова.",
       "ar": "لكي نجيب عن «الدعوات» الكثيرة المتنوّعة، «أي عن الطرق الروحيّة والرسوليّة المختلفة التي تخصّ كلّ واحد من العلمانيّين».، كما تحثّنا الكنيسة والبابا بإلحاح، ننشئ الرهبنة الثالثة العلمانيّة أو رهبنة العلمانيّين في العائلة الرهبانيّة للكلمة المتجسّد.",
-      "pt": "A fim de dar uma resposta às múltiplas e multiformes “vocações, isto é, aos diversos caminhos espirituais e apostólicos que dizem respeito a cada um dos fiéis leigos”, tal como nos urgem insistentemente a Igreja e o Papa, damos origem à Terceira Ordem Secular ou ordem laical da Família Religiosa do Verbo Encarnado."
+      "pt": "A fim de dar uma resposta às múltiplas e multiformes “vocações, isto é, aos diversos caminhos espirituais e apostólicos que dizem respeito a cada um dos fiéis leigos”, tal como nos urgem insistentemente a Igreja e o Papa, damos origem à Terceira Ordem Secular ou ordem laical da Família Religiosa do Verbo Encarnado.",
+      "zh": "为回应多样而多面的“圣召，就是影响每一位平信徒的不同灵性和使徒道路”⁠，正如教会和教宗坚持地催促我们的，我们建立降生圣言修会大家庭的在俗第三会，或平信徒⁠修⁠会。"
      },
      "year": {
       "first": 2016,
