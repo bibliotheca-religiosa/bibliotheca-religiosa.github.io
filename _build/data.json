@@ -18134,22 +18134,64 @@
      "orig": "es",
      "pdfview": true,
      "slug": {
-      "es": "la-eclesialidad-de-nuestro-carisma"
+      "es": "la-eclesialidad-de-nuestro-carisma",
+      "it": "l-ecclesialita-del-nostro-carisma",
+      "fr": "l-ecclesialite-de-notre-charisme",
+      "en": "the-ecclesial-character-of-our-charism",
+      "de": "die-ekklesialitaet-unseres-charismas",
+      "pt": "a-eclesialidade-do-nosso-carisma",
+      "uk": "ekleziialnist-nashoi-kharyzmy",
+      "ar": "kanasiyyat-karizmana"
      },
      "title": {
-      "es": "La eclesialidad de nuestro Carisma"
+      "es": "La eclesialidad de nuestro Carisma",
+      "it": "L’ecclesialità del nostro Carisma",
+      "fr": "L’ecclésialité de notre Charisme",
+      "en": "The Ecclesial Character of Our Charism",
+      "de": "Die Ekklesialität unseres Charismas",
+      "pt": "A eclesialidade do nosso Carisma",
+      "uk": "Еклезіальність нашої харизми",
+      "ar": "كنسيّة كاريزمانا"
      },
      "subtitle": {
-      "es": "El decreto de erección canónica y aprobación de las Constituciones del Instituto Servidoras del Señor y de la Virgen de Matará. Reflexión canónica en el 20.º aniversario (2004-2024)"
+      "es": "El decreto de erección canónica y aprobación de las Constituciones del Instituto Servidoras del Señor y de la Virgen de Matará. Reflexión canónica en el 20.º aniversario (2004-2024)",
+      "it": "Il decreto di erezione canonica e di approvazione delle Costituzioni dell’Istituto Serve del Signore e della Vergine di Matará. Riflessione canonica nel 20° anniversario (2004-2024)",
+      "fr": "Le décret d’érection canonique et d’approbation des Constitutions de l’Institut des Servantes du Seigneur et de la Vierge de Matará. Réflexion canonique au 20e anniversaire (2004-2024)",
+      "en": "The Decree of Canonical Erection and Approval of the Constitutions of the Institute of the Servants of the Lord and of the Virgin of Matará. A Canonical Reflection on the 20th Anniversary (2004-2024)",
+      "de": "Das Dekret der kanonischen Errichtung und der Approbation der Konstitutionen des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará. Kanonistische Überlegung zum 20. Jahrestag (2004-2024)",
+      "pt": "O decreto de ereção canônica e aprovação das Constituições do Instituto Servidoras do Senhor e da Virgem de Matará. Reflexão canônica no 20.º aniversário (2004-2024)",
+      "uk": "Декрет про канонічне еригування та схвалення Конституцій Інституту Служебниць Господа і Діви Марії з Матару. Канонічні роздуми у 20-ту річницю (2004-2024)",
+      "ar": "مرسوم الإنشاء القانونيّ وإقرار الدساتير لرهبنة خادمات الربّ وعذراء ماتارا. تأمّل قانونيّ في الذكرى العشرين (2004-2024)"
      },
      "pdf": {
-      "es": "iure/pdf/La-eclesialidad-de-nuestro-Carisma-ES.pdf"
+      "es": "iure/pdf/La-eclesialidad-de-nuestro-Carisma-ES.pdf",
+      "it": "iure/pdf/L-ecclesialita-del-nostro-Carisma-IT.pdf",
+      "fr": "iure/pdf/L-ecclesialite-de-notre-Charisme-FR.pdf",
+      "en": "iure/pdf/The-Ecclesial-Character-of-Our-Charism-EN.pdf",
+      "de": "iure/pdf/Die-Ekklesialitaet-unseres-Charismas-DE.pdf",
+      "pt": "iure/pdf/A-eclesialidade-do-nosso-Carisma-PT.pdf",
+      "uk": "iure/pdf/Ekleziialnist-nashoi-kharyzmy-UK.pdf",
+      "ar": "iure/pdf/Kanasiyyat-karizmana-AR.pdf"
      },
      "pages": {
-      "es": 56
+      "es": 55,
+      "it": 53,
+      "fr": 55,
+      "en": 54,
+      "de": 58,
+      "pt": 53,
+      "uk": 54,
+      "ar": 43
      },
      "cover": {
-      "es": "iure/img/eclesialidad-es.jpg"
+      "es": "iure/img/eclesialidad-es.jpg",
+      "it": "iure/img/eclesialidad-it.jpg",
+      "fr": "iure/img/eclesialidad-fr.jpg",
+      "en": "iure/img/eclesialidad-en.jpg",
+      "de": "iure/img/eclesialidad-de.jpg",
+      "pt": "iure/img/eclesialidad-pt.jpg",
+      "uk": "iure/img/eclesialidad-uk.jpg",
+      "ar": "iure/img/eclesialidad-ar.jpg"
      },
      "toc": {
       "es": [
@@ -18169,16 +18211,212 @@
         "",
         "Eclesialidad del carisma: autonomía del instituto y dependencia de la jerarquía"
        ]
+      ],
+      "it": [
+       [
+        "",
+        "Introduzione"
+       ],
+       [
+        "",
+        "L’erezione canonica"
+       ],
+       [
+        "",
+        "L’approvazione delle Costituzioni"
+       ],
+       [
+        "",
+        "Ecclesialità del carisma: autonomia dell’istituto e dipendenza dalla gerarchia"
+       ],
+       [
+        "",
+        "Conclusione"
+       ]
+      ],
+      "fr": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "L’érection canonique"
+       ],
+       [
+        "",
+        "L’approbation des Constitutions"
+       ],
+       [
+        "",
+        "Ecclésialité du charisme : autonomie de l’institut et dépendance à l’égard de la hiérarchie"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
+      ],
+      "en": [
+       [
+        "",
+        "Introduction"
+       ],
+       [
+        "",
+        "Canonical Erection"
+       ],
+       [
+        "",
+        "The Approval of the Constitutions"
+       ],
+       [
+        "",
+        "The Ecclesial Character of the Charism: The Autonomy of the Institute and Its Dependence on the Hierarchy"
+       ],
+       [
+        "",
+        "Conclusion"
+       ]
+      ],
+      "de": [
+       [
+        "",
+        "Einleitung"
+       ],
+       [
+        "",
+        "Die kanonische Errichtung"
+       ],
+       [
+        "",
+        "Die Approbation der Konstitutionen"
+       ],
+       [
+        "",
+        "Ekklesialität des Charismas: Autonomie des Instituts und Abhängigkeit von der Hierarchie"
+       ],
+       [
+        "",
+        "Schluss"
+       ]
+      ],
+      "pt": [
+       [
+        "",
+        "Introdução"
+       ],
+       [
+        "",
+        "A ereção canônica"
+       ],
+       [
+        "",
+        "A aprovação das Constituições"
+       ],
+       [
+        "",
+        "Eclesialidade do carisma: autonomia do instituto e dependência da hierarquia"
+       ],
+       [
+        "",
+        "Conclusão"
+       ]
+      ],
+      "uk": [
+       [
+        "",
+        "Вступ"
+       ],
+       [
+        "",
+        "Канонічне еригування"
+       ],
+       [
+        "",
+        "Схвалення Конституцій"
+       ],
+       [
+        "",
+        "Еклезіальність харизми: автономія інституту і залежність від ієрархії"
+       ],
+       [
+        "",
+        "Висновок"
+       ]
+      ],
+      "ar": [
+       [
+        "",
+        "مقدّمة"
+       ],
+       [
+        "",
+        "الإنشاء القانونيّ"
+       ],
+       [
+        "",
+        "إقرار الدساتير"
+       ],
+       [
+        "",
+        "كنسيّة الكاريزما: استقلاليّة المؤسّسة وتبعيّتها للسلطة الكنسيّة"
+       ],
+       [
+        "",
+        "خاتمة"
+       ]
       ]
      },
      "excerpt": {
-      "es": "Con número de protocolo [Prot. VSC 09/2003], el 24 de marzo de 2004, fue firmado por el Obispo de la Diócesis de Velletri-Segni (Italia), Mons. Andrea Maria Erba, el decreto de erección canónica del instituto religioso femenino de las “Servidoras del Señor y de la Virgen de Matará”. Celebramos este año el 20 aniversario de este documento.\n\nEste documento tiene una importancia fundamental en la vida de nuestro instituto y de la Iglesia. Es, sobre todo, una importancia teológica, más allá de la importancia canónica. Se trata del momento en el cual se “encuentran” los dones carismáticos y jerárquicos, originados por el mismo Espíritu Santo y cuya finalidad es la misma: la gloria de Dios y la edificación de la Iglesia."
+      "es": "Con número de protocolo [Prot. VSC 09/2003], el 24 de marzo de 2004, fue firmado por el Obispo de la Diócesis de Velletri-Segni (Italia), Mons. Andrea Maria Erba, el decreto de erección canónica del instituto religioso femenino de las “Servidoras del Señor y de la Virgen de Matará”. Celebramos este año el 20 aniversario de este documento.\n\nEste documento tiene una importancia fundamental en la vida de nuestro instituto y de la Iglesia. Es, sobre todo, una importancia teológica, más allá de la importancia canónica. Se trata del momento en el cual se “encuentran” los dones carismáticos y jerárquicos, originados por el mismo Espíritu Santo y cuya finalidad es la misma: la gloria de Dios y la edificación de la Iglesia.",
+      "it": "Con numero di protocollo \\[Prot. VSC 09/2003\\], il 24 marzo 2004 fu firmato dal Vescovo della Diocesi di Velletri-Segni (Italia), Mons. Andrea Maria Erba, il decreto di erezione canonica dell’istituto religioso femminile delle “Serve del Signore e della Vergine di Matará”. Celebriamo quest’anno il 20° anniversario di questo documento.\n\nQuesto documento ha un’importanza fondamentale nella vita del nostro istituto e della Chiesa. È soprattutto un’importanza teologica, al di là dell’importanza canonica. Si tratta del momento in cui si “incontrano” i doni carismatici e quelli gerarchici, originati dallo stesso Spirito Santo e aventi la stessa finalità: la gloria di Dio e l’edificazione della Chiesa.",
+      "fr": "Sous le numéro de protocole \\[Prot. VSC 09/2003\\], le 24 mars 2004, l’Évêque du diocèse de Velletri-Segni (Italie), Mgr Andrea Maria Erba, signa le décret d’érection canonique de l’institut religieux féminin des “Servantes du Seigneur et de la Vierge de Matará”. Nous célébrons cette année le 20e anniversaire de ce document.\n\nCe document a une importance fondamentale dans la vie de notre institut et de l’Église. C’est surtout une importance théologique, au-delà de l’importance canonique. Il s’agit du moment où se “rencontrent” les dons charismatiques et les dons hiérarchiques, suscités par le même Esprit Saint et ayant la même finalité : la gloire de Dieu et l’édification de l’Église.",
+      "en": "Under protocol number \\[Prot. VSC 09/2003\\], on March 24, 2004, the Bishop of the Diocese of Velletri-Segni (Italy), Msgr. Andrea Maria Erba, signed the decree of canonical erection of the female religious institute of the “Servants of the Lord and of the Virgin of Matará.” This year we celebrate the 20th anniversary of this document.\n\nThis document has fundamental importance in the life of our institute and of the Church. It is, above all, a theological importance, beyond its canonical importance. It is the moment in which the charismatic and the hierarchical gifts “meet,” both originating from the same Holy Spirit and having the same purpose: the glory of God and the building up of the Church.",
+      "de": "Unter der Protokollnummer \\[Prot. VSC 09/2003\\] unterzeichnete der Bischof der Diözese Velletri-Segni (Italien), Mgr. Andrea Maria Erba, am 24. März 2004 das Dekret der kanonischen Errichtung des weiblichen Ordensinstituts der „Dienerinnen des Herrn und der Jungfrau von Matará“. In diesem Jahr begehen wir den 20. Jahrestag dieses Dokuments.\n\nDieses Dokument hat eine grundlegende Bedeutung im Leben unseres Instituts und der Kirche. Es handelt sich vor allem um eine theologische Bedeutung, über die kanonische Bedeutung hinaus. Es ist der Augenblick, in dem die charismatischen und die hierarchischen Gaben einander „begegnen“, die von demselben Heiligen Geist hervorgerufen sind und dasselbe Ziel haben: die Ehre Gottes und den Aufbau der Kirche.",
+      "pt": "Sob o número de protocolo \\[Prot. VSC 09/2003\\], em 24 de março de 2004, o Bispo da Diocese de Velletri-Segni (Itália), Mons. Andrea Maria Erba, assinou o decreto de ereção canônica do instituto religioso feminino das “Servidoras do Senhor e da Virgem de Matará”. Celebramos neste ano o 20.º aniversário desse documento.\n\nEsse documento tem uma importância fundamental na vida do nosso instituto e da Igreja. Trata-se, sobretudo, de uma importância teológica, para além da importância canônica. É o momento em que se “encontram” os dons carismáticos e os hierárquicos, originados pelo mesmo Espírito Santo e com a mesma finalidade: a glória de Deus e a edificação da Igreja.",
+      "uk": "Під номером протоколу \\[Prot. VSC 09/2003\\] 24 березня 2004 року єпископ єпархії Веллетрі-Сеньї (Італія) монс. Andrea Maria Erba підписав декрет про канонічне еригування, тобто заснування актом церковної влади, жіночого чернечого інституту «Служебниць Господа і Діви Марії з Матару». Цього року ми святкуємо 20-ту річницю цього документа.\n\nЦей документ має основоположне значення в житті нашого інституту й Церкви. Ідеться передусім про богословське значення, понад канонічне. Це мить, коли «зустрічаються» харизматичні та ієрархічні дари, що походять від того самого Святого Духа й мають ту саму мету: славу Божу і збудування Церкви.",
+      "ar": "تحت رقم البروتوكول [\\[Prot. VSC 09/2003\\]]{dir=ltr}، في 24 آذار 2004، وقّع أسقف أبرشيّة فيلّيتري-سينيي (إيطاليا)، المطران أندريا ماريا إربا، مرسوم الإنشاء القانونيّ للمؤسّسة الرهبانيّة النسائيّة «خادمات الربّ وعذراء ماتارا». ونحتفل هذه السنة بالذكرى العشرين لهذه الوثيقة.\n\nلهذه الوثيقة أهمّيّة أساسيّة في حياة رهبنتنا وفي حياة الكنيسة. وهي قبل كلّ شيء أهمّيّة لاهوتيّة، تتجاوز الأهمّيّة القانونيّة. إنّها اللحظة التي «تلتقي» فيها المواهب الكاريزميّة والمواهب التراتبيّة، وقد صدرت عن الروح القدس نفسه ولها الغاية نفسها: مجد الله وبنيان الكنيسة."
      },
      "about": {
       "es": [
        "María Vergine dei Tramonti Simmermacher es religiosa de las Servidoras del Señor y de la Virgen de Matará. Es doctora en Derecho Canónico por la Pontificia Universidad Urbaniana de Roma (2019). Su tesis doctoral, <i>L’ecclesialità della vita consacrata</i>, obtuvo la calificación <i>Summa cum laude</i>.",
        "Es asimismo licenciada en Economía por la Universidad Católica Argentina (2006) y bachiller en Filosofía (2015). Obtuvo un Máster en Teología por la Universidad de Friburgo, en Suiza (2026). Cursó el Studium de la Congregación para los Institutos de Vida Consagrada y las Sociedades de Vida Apostólica (CIVCSVA), donde obtuvo, en 2021, el título de experta en magisterio eclesial y en normas canónicas relativas a la vida consagrada. Actualmente realiza estudios de doctorado en Teología, con un proyecto de investigación titulado provisionalmente <i>La distinción entre las dos potestades y los <span class=\"r\">tria munera</span> en la teología posconciliar</i>.",
        "Es directora del Foyer Bon Accueil, residencia universitaria católica para jóvenes en Lausana, Suiza, y enseña Derecho de la vida consagrada en el Centro Alti Studi «San Bruno»."
+      ],
+      "it": [
+       "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
+       "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
+       "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
+      ],
+      "en": [
+       "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
+       "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
+       "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
+      ],
+      "pt": [
+       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
+       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
+       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
+      ],
+      "uk": [
+       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
+       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
+       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
+      ],
+      "ar": [
+       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
+       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
+       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
       ]
      },
      "year": {
