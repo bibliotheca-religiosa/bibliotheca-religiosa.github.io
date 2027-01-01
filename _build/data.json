@@ -45221,42 +45221,48 @@
       "it": "ars-participandi-religiosos",
       "fr": "ars-participandi-religiosos",
       "en": "ars-participandi-religiosos",
-      "de": "ars-participandi-religiosos"
+      "de": "ars-participandi-religiosos",
+      "pt": "ars-participandi-religiosos"
      },
      "title": {
       "es": "Ars participandi para Religiosos",
       "it": "Ars participandi per Religiosi",
       "fr": "Ars participandi pour Religieux",
       "en": "Ars participandi for Religious",
-      "de": "Ars participandi für Ordensleute"
+      "de": "Ars participandi für Ordensleute",
+      "pt": "Ars participandi para Religiosos"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
       "en": "",
-      "de": ""
+      "de": "",
+      "pt": ""
      },
      "pdf": {
       "es": "documenta/pdf/Ars-participandi-para-Religiosos-ES.pdf",
       "it": "documenta/pdf/Ars-participandi-Religiosi-IT.pdf",
       "fr": "documenta/pdf/Ars-participandi-FR.pdf",
       "en": "documenta/pdf/Ars-participandi-EN.pdf",
-      "de": "documenta/pdf/Ars-participandi-DE.pdf"
+      "de": "documenta/pdf/Ars-participandi-DE.pdf",
+      "pt": "documenta/pdf/Ars-participandi-PT.pdf"
      },
      "pages": {
       "es": 774,
       "it": 768,
       "fr": 796,
       "en": 788,
-      "de": 851
+      "de": 851,
+      "pt": 760
      },
      "cover": {
       "es": "documenta/img/ars-participandi-religiosos-es.jpg",
       "it": "documenta/img/ars-participandi-religiosos-it.jpg",
       "fr": "documenta/img/ars-participandi-religiosos-fr.jpg",
       "en": "documenta/img/ars-participandi-religiosos-en.jpg",
-      "de": "documenta/img/ars-participandi-religiosos-de.jpg"
+      "de": "documenta/img/ars-participandi-religiosos-de.jpg",
+      "pt": "documenta/img/ars-participandi-religiosos-pt.jpg"
      },
      "toc": {
       "es": [
@@ -45428,6 +45434,40 @@
         "",
         "Sachregister"
        ]
+      ],
+      "pt": [
+       [
+        "",
+        "Algumas siglas e abreviaturas"
+       ],
+       [
+        "",
+        "Prólogo"
+       ],
+       [
+        "",
+        "Primeira Parte — Preparação remota"
+       ],
+       [
+        "",
+        "Temas principais — Introdução"
+       ],
+       [
+        "",
+        "Segunda Parte — Preparação próxima"
+       ],
+       [
+        "",
+        "Participação dos Religiosos e das Religiosas"
+       ],
+       [
+        "",
+        "Epílogo"
+       ],
+       [
+        "",
+        "Índice de matérias"
+       ]
       ]
      },
      "excerpt": {
@@ -45435,7 +45475,8 @@
       "it": "SC Costituzione dogmatica sulla sacra liturgia <i>Sacrosanctum Concilium</i>, 1963.",
       "fr": "SC Constitution dogmatique sur la sainte liturgie <i>Sacrosanctum Concilium</i>, 1963.",
       "en": "SC Dogmatic Constitution on the Sacred Liturgy <i>Sacrosanctum Concilium</i>, 1963.",
-      "de": "SC Dogmatische Konstitution über die heilige Liturgie <i>Sacrosanctum Concilium</i>, 1963."
+      "de": "SC Dogmatische Konstitution über die heilige Liturgie <i>Sacrosanctum Concilium</i>, 1963.",
+      "pt": "SC Constituição Dogmática sobre a Sagrada Liturgia <i>Sacrosanctum Concilium</i>, 1963."
      },
      "year": {
       "first": "Roma, mayo de 2018",
