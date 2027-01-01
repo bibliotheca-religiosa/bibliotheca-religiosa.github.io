@@ -10575,37 +10575,49 @@
       "es": "la-fuerza-virginizante",
       "it": "la-forza-verginizzante",
       "fr": "la-force-virginisante",
-      "en": "the-virginizing-power"
+      "en": "the-virginizing-power",
+      "de": "die-virginisierende-kraft",
+      "pt": "a-forca-virginizante"
      },
      "title": {
       "es": "La fuerza virginizante",
       "it": "La forza verginizzante",
       "fr": "La force virginisante",
-      "en": "The Virginizing Power"
+      "en": "The Virginizing Power",
+      "de": "Die virginisierende Kraft",
+      "pt": "A força virginizante"
      },
      "subtitle": {
       "es": "De María, de los santos y de las vírgenes de Cristo",
       "it": "Di Maria, dei santi e delle vergini di Cristo",
       "fr": "De Marie, des saints et des vierges du Christ",
-      "en": "Of Mary, of the Saints and of the Virgins of Christ"
+      "en": "Of Mary, of the Saints and of the Virgins of Christ",
+      "de": "Mariens, der Heiligen und der Jungfrauen Christi",
+      "pt": "De Maria, dos santos e das virgens de Cristo"
      },
      "pdf": {
       "es": "opuscula/pdf/La-fuerza-virginizante-ES.pdf",
       "it": "opuscula/pdf/La-forza-verginizzante-IT.pdf",
       "fr": "opuscula/pdf/La-force-virginisante-FR.pdf",
-      "en": "opuscula/pdf/The-Virginizing-Power-EN.pdf"
+      "en": "opuscula/pdf/The-Virginizing-Power-EN.pdf",
+      "de": "opuscula/pdf/Die-virginisierende-Kraft-DE.pdf",
+      "pt": "opuscula/pdf/A-forca-virginizante-PT.pdf"
      },
      "pages": {
       "es": 49,
       "it": 50,
       "fr": 51,
-      "en": 51
+      "en": 51,
+      "de": 55,
+      "pt": 49
      },
      "cover": {
       "es": "opuscula/img/virginizante-es.jpg",
       "it": "opuscula/img/virginizante-it.jpg",
       "fr": "opuscula/img/virginizante-fr.jpg",
-      "en": "opuscula/img/virginizante-en.jpg"
+      "en": "opuscula/img/virginizante-en.jpg",
+      "de": "opuscula/img/virginizante-de.jpg",
+      "pt": "opuscula/img/virginizante-pt.jpg"
      },
      "toc": {
       "es": [
@@ -10919,13 +10931,171 @@
         "",
         "Bibliography"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Zur Einführung"
+       ],
+       [
+        "",
+        "1. Ein neues Wort für einen alten Gedanken"
+       ],
+       [
+        "",
+        "2. Die jungfräuliche Mutter des jungfräulichen Sohnes"
+       ],
+       [
+        "",
+        "3. Die Grundlage in der Schrift"
+       ],
+       [
+        "",
+        "4. Die virginisierende Kraft Mariens"
+       ],
+       [
+        "",
+        "5. Maria, Form des christlichen Lebens"
+       ],
+       [
+        "",
+        "6. „Wird besser tun“"
+       ],
+       [
+        "",
+        "7. Jungfräulichkeit und Ehe: untrennbar"
+       ],
+       [
+        "",
+        "8. Jungfräulichkeit und Erlösung"
+       ],
+       [
+        "",
+        "9. Die Jungfrau und die Kirche"
+       ],
+       [
+        "",
+        "10. Jungfrau der Jungfrauen"
+       ],
+       [
+        "",
+        "11. Opfergabe und Altar"
+       ],
+       [
+        "",
+        "12. Jungfräulichkeit und Martyrium"
+       ],
+       [
+        "",
+        "13. Die virginisierende Kraft in den Heiligen"
+       ],
+       [
+        "",
+        "14. In der Jungfrauenweihe und im Ordensleben"
+       ],
+       [
+        "",
+        "15. Die Kraft der Jungfräulichkeit in der modernen Gesellschaft"
+       ],
+       [
+        "",
+        "16. Wie man sie bewahrt und wie man sie mitteilt"
+       ],
+       [
+        "",
+        "17. Feierliches Gebet des heiligen Ambrosius"
+       ],
+       [
+        "",
+        "Literatur"
+       ]
+      ],
+      "pt": [
+       [
+        "",
+        "Apresentação"
+       ],
+       [
+        "",
+        "1. Uma palavra nova para uma ideia antiga"
+       ],
+       [
+        "",
+        "2. A Mãe virgem do Filho virgem"
+       ],
+       [
+        "",
+        "3. O fundamento na Escritura"
+       ],
+       [
+        "",
+        "4. A força virginizante de Maria"
+       ],
+       [
+        "",
+        "5. Maria, forma da vida cristã"
+       ],
+       [
+        "",
+        "6. “Fará melhor”"
+       ],
+       [
+        "",
+        "7. Virgindade e matrimônio: inseparáveis"
+       ],
+       [
+        "",
+        "8. Virgindade e redenção"
+       ],
+       [
+        "",
+        "9. A Virgem e a Igreja"
+       ],
+       [
+        "",
+        "10. Virgem das virgens"
+       ],
+       [
+        "",
+        "11. Vítima e altar"
+       ],
+       [
+        "",
+        "12. A virgindade e o martírio"
+       ],
+       [
+        "",
+        "13. A força virginizante nos santos"
+       ],
+       [
+        "",
+        "14. Na consagração das virgens e na vida religiosa"
+       ],
+       [
+        "",
+        "15. A força da virgindade na sociedade moderna"
+       ],
+       [
+        "",
+        "16. Como se guarda e como se comunica"
+       ],
+       [
+        "",
+        "17. Prece solene de santo Ambrósio"
+       ],
+       [
+        "",
+        "Bibliografia"
+       ]
       ]
      },
      "excerpt": {
       "es": "El adjetivo «virginizante» no está en los diccionarios. Con él se quiere decir que la virginidad de María no se queda en ella: la contagia. Quien se acerca a la Virgen se vuelve más puro. A unos les da el deseo de la virginidad, a otros la castidad de su estado, y a los que han caído, las ganas de levantarse.\n\nLa expresión «fuerza virginizante de María» la tomo del título de unas páginas de <i>Ars participandi</i>. Allí se atribuye la idea al beato Ramón Llull, a partir de un estudio de Juan María Cascante. He ido a los textos, y conviene distinguir: el adjetivo no aparece en el beato Llull ni en las páginas de Cascante, pero la idea sí, y con una claridad que sorprende. Dice el beato Ramón Llull: «La virginidad de Nuestra Señora es fuente y luz y cumplimiento de todas las virginidades en todos aquellos y aquellas que la aman; y no solamente la virginidad de Nuestra Señora ilumina e informa la virginidad en los vírgenes y en las vírgenes, sino que se convierte en castidad en todos aquellos y aquellas que son castos por amor de Nuestra Señora».",
       "it": "L’aggettivo «verginizzante» non si trova nei dizionari. Con esso si vuol dire che la verginità di Maria non resta chiusa in lei: lei la contagia. Chi si avvicina alla Vergine diventa più puro. Agli uni dà il desiderio della verginità, ad altri la castità del loro stato, e a quelli che sono caduti la voglia di rialzarsi.\n\nL’espressione «forza verginizzante di Maria» la prendo dal titolo di alcune pagine di <i>Ars participandi</i>. Lì l’idea è attribuita al beato Raimondo Lullo, sulla base di uno studio di Juan María Cascante. Sono andata ai testi, e conviene distinguere: l’aggettivo non compare nel beato Lullo né nelle pagine di Cascante, ma l’idea sì, e con una chiarezza che sorprende. Dice il beato Raimondo Lullo: «La verginità di Nostra Signora è fonte e luce e compimento di tutte le verginità in tutti quelli e quelle che la amano; e non soltanto la verginità di Nostra Signora illumina e informa la verginità nei vergini e nelle vergini, ma si converte in castità in tutti quelli e quelle che sono casti per amore di Nostra Signora».",
       "fr": "L’adjectif « virginisant » n’est pas dans les dictionnaires. On veut dire par là que la virginité de Marie ne reste pas en elle : elle la communique comme par contagion. Qui s’approche de la Vierge devient plus pur. Aux uns elle donne le désir de la virginité, à d’autres la chasteté de leur état, et à ceux qui sont tombés, l’envie de se relever.\n\nL’expression « force virginisante de Marie », je la tire du titre de quelques pages d’<i>Ars participandi</i>. L’idée y est attribuée au bienheureux Raymond Lulle, à partir d’une étude de Juan María Cascante. Je suis allée aux textes, et il convient de distinguer : l’adjectif n’apparaît ni chez le bienheureux Lulle ni dans les pages de Cascante, mais l’idée y est bien, et avec une clarté qui surprend. Le bienheureux Raymond Lulle dit : « La virginité de Notre-Dame est source et lumière et accomplissement de toutes les virginités en tous ceux et toutes celles qui l’aiment ; et la virginité de Notre-Dame n’illumine et n’informe pas seulement la virginité chez les hommes et les femmes vierges, mais elle se convertit en chasteté en tous ceux et toutes celles qui sont chastes par amour de Notre-Dame ».",
-      "en": "The adjective “virginizing” is not in the dictionaries. It means that Mary’s virginity does not remain in her: it is contagious. Whoever draws near to the Virgin becomes purer. To some she gives the desire for virginity, to others the chastity of their state, and to those who have fallen, the will to rise again.\n\nI take the expression “virginizing power of Mary” from the title of some pages of <i>Ars participandi</i>. There the idea is attributed to Blessed Ramon Llull, on the basis of a study by Juan María Cascante. I have gone to the texts, and a distinction is in order: the adjective appears neither in Blessed Llull nor in Cascante’s pages, but the idea does, and with surprising clarity. Blessed Ramon Llull says: “The virginity of Our Lady is the fountain and light and fulfillment of all virginities in all those men and women who love her; and the virginity of Our Lady not only illumines and informs virginity in virgins, men and women, but is turned into chastity in all those men and women who are chaste for love of Our Lady.”"
+      "en": "The adjective “virginizing” is not in the dictionaries. It means that Mary’s virginity does not remain in her: it is contagious. Whoever draws near to the Virgin becomes purer. To some she gives the desire for virginity, to others the chastity of their state, and to those who have fallen, the will to rise again.\n\nI take the expression “virginizing power of Mary” from the title of some pages of <i>Ars participandi</i>. There the idea is attributed to Blessed Ramon Llull, on the basis of a study by Juan María Cascante. I have gone to the texts, and a distinction is in order: the adjective appears neither in Blessed Llull nor in Cascante’s pages, but the idea does, and with surprising clarity. Blessed Ramon Llull says: “The virginity of Our Lady is the fountain and light and fulfillment of all virginities in all those men and women who love her; and the virginity of Our Lady not only illumines and informs virginity in virgins, men and women, but is turned into chastity in all those men and women who are chaste for love of Our Lady.”",
+      "de": "Das Eigenschaftswort „virginisierend“ steht nicht in den Wörterbüchern. Es will sagen, dass die Jungfräulichkeit Mariens nicht bei ihr bleibt: Sie steckt an. Wer sich der Jungfrau nähert, wird reiner. Den einen gibt sie das Verlangen nach der Jungfräulichkeit, den anderen die Keuschheit ihres Standes, und denen, die gefallen sind, die Lust, wieder aufzustehen.\n\nDen Ausdruck „virginisierende Kraft Mariens“ entnehme ich dem Titel einiger Seiten von <i>Ars participandi</i>. Dort wird der Gedanke, ausgehend von einer Studie von Juan María Cascante, dem seligen Ramon Llull zugeschrieben. Ich bin zu den Texten gegangen, und man muss unterscheiden: Das Eigenschaftswort kommt weder beim seligen Llull noch auf den Seiten Cascantes vor, der Gedanke aber sehr wohl, und mit überraschender Klarheit. Der selige Ramon Llull sagt: „Die Jungfräulichkeit Unserer Lieben Frau ist Quelle und Licht und Vollendung aller Jungfräulichkeiten in allen Männern und Frauen, die sie lieben; und die Jungfräulichkeit Unserer Lieben Frau erleuchtet und formt nicht nur die Jungfräulichkeit in den jungfräulichen Männern und Frauen, sondern sie verwandelt sich in Keuschheit in allen Männern und Frauen, die aus Liebe zu Unserer Lieben Frau keusch sind“.",
+      "pt": "O adjetivo “virginizante” não está nos dicionários. Com ele se quer dizer que a virgindade de Maria não fica nela: ela a contagia. Quem se aproxima da Virgem torna-se mais puro. A uns dá o desejo da virgindade, a outros a castidade do seu estado, e aos que caíram, a vontade de se levantar.\n\nA expressão “força virginizante de Maria” eu a tomo do título de umas páginas de <i>Ars participandi</i>. Ali se atribui a ideia ao beato Raimundo Lúlio, a partir de um estudo de Juan María Cascante. Fui aos textos, e convém distinguir: o adjetivo não aparece no beato Lúlio nem nas páginas de Cascante, mas a ideia sim, e com uma clareza que surpreende. Diz o beato Raimundo Lúlio: “A virgindade de Nossa Senhora é fonte e luz e cumprimento de todas as virgindades em todos aqueles e aquelas que a amam; e não somente a virgindade de Nossa Senhora ilumina e informa a virgindade nos virgens e nas virgens, mas se converte em castidade em todos aqueles e aquelas que são castos por amor de Nossa Senhora”."
      },
      "about": {
       "es": [
@@ -10947,6 +11117,16 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
+      ],
+      "pt": [
+       "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
+       "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
+       "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
