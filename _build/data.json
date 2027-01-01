@@ -44629,33 +44629,42 @@
       "de": "Institut der Dienerinnen des Herrn und der Jungfrau von Matará",
       "uk": "Інститут Сестер Служебниць Господа і Діви Марії з Матару",
       "pt": "Instituto Servidoras do Senhor e da Virgem de Matará",
-      "ar": "رهبنة خادمات الربّ وعذراء ماتارا"
+      "ar": "رهبنة خادمات الربّ وعذراء ماتارا",
+      "zh": "上主及玛塔拉圣母婢女会"
      },
      "orig": "es",
      "type": "cartas",
      "slug": {
-      "es": "carta-20-anos-aprobacion"
+      "es": "carta-20-anos-aprobacion",
+      "zh": "jiaoqu-pizhun-ershinian"
      },
      "title": {
-      "es": "Veinte años de la aprobación diocesana"
+      "es": "Veinte años de la aprobación diocesana",
+      "zh": "教区批准二十周年"
      },
      "subtitle": {
-      "es": "Carta circular de la M. María Corredentora · Roma, 24 de marzo de 2024"
+      "es": "Carta circular de la M. María Corredentora · Roma, 24 de marzo de 2024",
+      "zh": "María Corredentora姆姆通函 · 2024年3月24日"
      },
      "pdf": {
-      "es": "documenta/pdf/Carta-M-Maria-Corredentora-20-anos-aprobacion-diocesana-2024-ES.pdf"
+      "es": "documenta/pdf/Carta-M-Maria-Corredentora-20-anos-aprobacion-diocesana-2024-ES.pdf",
+      "zh": "documenta/pdf/Jiaoqu-pizhun-ershinian-2024-ZH.pdf"
      },
      "pages": {
-      "es": 17
+      "es": 17,
+      "zh": 16
      },
      "cover": {
-      "es": "documenta/img/carta-20-anos-aprobacion-es.jpg"
+      "es": "documenta/img/carta-20-anos-aprobacion-es.jpg",
+      "zh": "documenta/img/carta-20-anos-aprobacion-zh.jpg"
      },
      "toc": {
-      "es": []
+      "es": [],
+      "zh": []
      },
      "excerpt": {
-      "es": "Veinte años atrás “nacimos canónicamente en la Iglesia por un acto soberano y en algún sentido creador de un sucesor de los apóstoles”. Un 24 de marzo, en las primeras vísperas de la Solemnidad del Verbo Encarnado, recibíamos la aprobación diocesana de manos de Mons. Andrea Maria Erba (†), obispo de la diócesis de Velletri-Segni."
+      "es": "Veinte años atrás “nacimos canónicamente en la Iglesia por un acto soberano y en algún sentido creador de un sucesor de los apóstoles”. Un 24 de marzo, en las primeras vísperas de la Solemnidad del Verbo Encarnado, recibíamos la aprobación diocesana de manos de Mons. Andrea Maria Erba (†), obispo de la diócesis de Velletri-Segni.",
+      "zh": "二十年以前，“我们藉着一位宗徒继承人的至高而在某种意义上创造性的行为，在教会内按照法典诞生”⁠。在一个3月24日，在降生圣言节庆的第一晚祷中，我们从韦莱特里-塞尼教区主教，Andrea Maria Erba主教（†）的手中，领受了教区⁠批⁠准。"
      },
      "year": {
       "first": 2024,

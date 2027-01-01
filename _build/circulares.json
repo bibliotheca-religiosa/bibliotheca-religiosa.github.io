@@ -4759,8 +4759,12 @@
 "title": "Veinte años de la aprobación diocesana",
 "tema": "ref",
 "page": 7,
-"t": {},
-"pg": {},
+"t": {
+"zh": "教区批准二十周年"
+},
+"pg": {
+"zh": 7
+},
 "item": "carta-20-anos-aprobacion"
 }
 ]
