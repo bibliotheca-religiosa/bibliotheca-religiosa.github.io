@@ -21252,27 +21252,33 @@
      "pdfview": true,
      "slug": {
       "es": "derecho-y-teologia-de-la-vida-consagrada",
-      "it": "diritto-e-teologia-della-vita-consacrata"
+      "it": "diritto-e-teologia-della-vita-consacrata",
+      "fr": "droit-et-theologie-de-la-vie-consacree"
      },
      "title": {
       "es": "Derecho y teología de la vida consagrada",
-      "it": "Diritto e teologia della vita consacrata"
+      "it": "Diritto e teologia della vita consacrata",
+      "fr": "Droit et théologie de la vie consacrée"
      },
      "subtitle": {
       "es": "Manual para las Servidoras · borrador provisional",
-      "it": "Manuale per le Serve del Signore · bozza provvisoria"
+      "it": "Manuale per le Serve del Signore · bozza provvisoria",
+      "fr": "Manuel pour les Servantes du Seigneur · ébauche provisoire"
      },
      "pdf": {
       "es": "libri/pdf/Derecho-y-teologia-de-la-vida-consagrada-ES-provisional.pdf",
-      "it": "libri/pdf/Diritto-e-teologia-della-vita-consacrata-IT-provvisorio.pdf"
+      "it": "libri/pdf/Diritto-e-teologia-della-vita-consacrata-IT-provvisorio.pdf",
+      "fr": "libri/pdf/Droit-et-theologie-de-la-vie-consacree-FR-provisoire.pdf"
      },
      "pages": {
       "es": 659,
-      "it": 653
+      "it": 653,
+      "fr": 671
      },
      "cover": {
       "es": "libri/img/iii-es.jpg",
-      "it": "libri/img/iii-it.jpg"
+      "it": "libri/img/iii-it.jpg",
+      "fr": "libri/img/iii-fr.jpg"
      },
      "toc": {
       "es": [
@@ -21790,11 +21796,270 @@
         "",
         "F. Documenti della Chiesa sulla vita consacrata"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Partie I. Fondements théologiques de la vie consacrée"
+       ],
+       [
+        "",
+        "1. Brève histoire de la vie consacrée"
+       ],
+       [
+        "",
+        "2. La vie consacrée dans le mystère de l’Église"
+       ],
+       [
+        "",
+        "3. Le « religieux » chez saint Thomas"
+       ],
+       [
+        "",
+        "4. La consécration"
+       ],
+       [
+        "",
+        "5. La vocation"
+       ],
+       [
+        "",
+        "6. Les conseils évangéliques et les vœux"
+       ],
+       [
+        "",
+        "7. La perfection de la charité et les états de vie"
+       ],
+       [
+        "",
+        "8. La règle et les constitutions"
+       ],
+       [
+        "",
+        "Partie II. Introduction au droit canonique"
+       ],
+       [
+        "",
+        "9. Le droit canonique"
+       ],
+       [
+        "",
+        "10. Brève histoire du droit canonique"
+       ],
+       [
+        "",
+        "11. Le Code de droit canonique de 1983"
+       ],
+       [
+        "",
+        "12. Le concile Vatican II et la réforme du Code"
+       ],
+       [
+        "",
+        "13. Le Code des canons des Églises orientales"
+       ],
+       [
+        "",
+        "14. Comment lire un canon"
+       ],
+       [
+        "",
+        "Partie III. La vie consacrée dans le Code : normes communes"
+       ],
+       [
+        "",
+        "15. La place de la vie consacrée dans le Code"
+       ],
+       [
+        "",
+        "16. Les formes de vie consacrée"
+       ],
+       [
+        "",
+        "17. La vie consacrée dans l’Église"
+       ],
+       [
+        "",
+        "18. La notion de vie consacrée"
+       ],
+       [
+        "",
+        "19. L’état de vie consacrée"
+       ],
+       [
+        "",
+        "20. Les conseils évangéliques"
+       ],
+       [
+        "",
+        "21. La variété des instituts et le patrimoine"
+       ],
+       [
+        "",
+        "22. Érection, modification et suppression des instituts"
+       ],
+       [
+        "",
+        "23. La juste autonomie et le code fondamental"
+       ],
+       [
+        "",
+        "24. Les instituts et l’autorité suprême de l’Église"
+       ],
+       [
+        "",
+        "25. Le pouvoir, l’admission, la vie fraternelle et l’égalité des instituts"
+       ],
+       [
+        "",
+        "Partie IV. Les instituts religieux"
+       ],
+       [
+        "",
+        "26. Éléments essentiels de l’institut religieux"
+       ],
+       [
+        "",
+        "27. Les maisons religieuses"
+       ],
+       [
+        "",
+        "28. Le pouvoir des supérieures"
+       ],
+       [
+        "",
+        "29. L’autorité comme service"
+       ],
+       [
+        "",
+        "30. Les supérieures"
+       ],
+       [
+        "",
+        "31. Les conseils"
+       ],
+       [
+        "",
+        "32. Les chapitres"
+       ],
+       [
+        "",
+        "33. La visite canonique et la liberté de conscience"
+       ],
+       [
+        "",
+        "34. Les biens temporels et leur administration"
+       ],
+       [
+        "",
+        "35. L’admission au noviciat"
+       ],
+       [
+        "",
+        "36. Le noviciat"
+       ],
+       [
+        "",
+        "37. La profession religieuse"
+       ],
+       [
+        "",
+        "38. La formation des religieuses"
+       ],
+       [
+        "",
+        "39. La suite du Christ et la vie de prière"
+       ],
+       [
+        "",
+        "40. La résidence dans la maison religieuse et l’absence"
+       ],
+       [
+        "",
+        "41. Les moyens de communication, la clôture et l’habit"
+       ],
+       [
+        "",
+        "42. La pauvreté et les autres obligations des religieuses"
+       ],
+       [
+        "",
+        "43. L’apostolat des instituts"
+       ],
+       [
+        "",
+        "44. Le passage à un autre institut"
+       ],
+       [
+        "",
+        "45. L’exclaustration"
+       ],
+       [
+        "",
+        "46. La sortie de l’institut"
+       ],
+       [
+        "",
+        "47. La réadmission"
+       ],
+       [
+        "",
+        "48. Le renvoi"
+       ],
+       [
+        "",
+        "Partie V. La vie consacrée dans le Code des Églises orientales"
+       ],
+       [
+        "",
+        "49. Le Code oriental et la vie consacrée"
+       ],
+       [
+        "",
+        "50. Le titre XII du Code oriental"
+       ],
+       [
+        "",
+        "51. Les deux Codes comparés"
+       ],
+       [
+        "",
+        "52. Les Servantes dans les Églises orientales"
+       ],
+       [
+        "",
+        "Appendices"
+       ],
+       [
+        "",
+        "A. Travail pratique"
+       ],
+       [
+        "",
+        "B. Formulaires et modèles du droit propre"
+       ],
+       [
+        "",
+        "C. Table de correspondances CIC – CCEO"
+       ],
+       [
+        "",
+        "D. Choix de textes"
+       ],
+       [
+        "",
+        "E. Bibliographie"
+       ],
+       [
+        "",
+        "F. Documents de l’Église sur la vie consacrée"
+       ]
       ]
      },
      "excerpt": {
       "es": "Este capítulo recorre la historia de las formas de vida consagrada y el camino doctrinal que llevó del Concilio Vaticano II a la exhortación *Vita consecrata*. No pretende ser una historia completa. Busca dar el marco que hace falta para entender los capítulos siguientes: por qué el Código de 1983 habla de «vida consagrada» y no solo de «religiosos», por qué hay formas tan diversas, y qué cuestiones quedaron abiertas después del Concilio.",
-      "it": "Questo capitolo percorre la storia delle forme di vita consacrata e il cammino dottrinale che portò dal Concilio Vaticano II all’esortazione *Vita consecrata*. Non pretende di essere una storia completa. Vuole offrire il quadro necessario per capire i capitoli seguenti: perché il Codice del 1983 parla di «vita consacrata» e non soltanto di «religiosi», perché vi sono forme tanto diverse, e quali questioni rimasero aperte dopo il Concilio."
+      "it": "Questo capitolo percorre la storia delle forme di vita consacrata e il cammino dottrinale che portò dal Concilio Vaticano II all’esortazione *Vita consecrata*. Non pretende di essere una storia completa. Vuole offrire il quadro necessario per capire i capitoli seguenti: perché il Codice del 1983 parla di «vita consacrata» e non soltanto di «religiosi», perché vi sono forme tanto diverse, e quali questioni rimasero aperte dopo il Concilio.",
+      "fr": "Ce chapitre parcourt l’histoire des formes de vie consacrée et le chemin doctrinal qui a conduit du concile Vatican II à l’exhortation *Vita consecrata*. Il ne prétend pas être une histoire complète. Il cherche à donner le cadre nécessaire pour comprendre les chapitres suivants : pourquoi le Code de 1983 parle de « vie consacrée » et non plus seulement de « religieux », pourquoi il existe des formes si diverses, et quelles questions sont restées ouvertes après le Concile."
      },
      "about": {
       "es": [
@@ -21806,6 +22071,11 @@
        "María Vergine dei Tramonti Simmermacher è religiosa delle Serve del Signore e della Vergine di Matará. È dottore in diritto canonico della Pontificia Università Urbaniana di Roma (2019). La sua tesi di dottorato, <i>L’ecclesialità della vita consacrata</i>, ha ottenuto la menzione <i>Summa cum laude</i>.",
        "È inoltre laureata in economia presso l’Università Cattolica Argentina (2006) e baccelliera in filosofia (2015). Ha conseguito un Master in teologia presso l’Università di Friburgo, in Svizzera (2026). Ha frequentato lo Studium della Congregazione per gli Istituti di Vita Consacrata e le Società di Vita Apostolica (CIVCSVA), dove ha ottenuto, nel 2021, il titolo di esperta in magistero ecclesiale e in norme canoniche relative alla vita consacrata. Attualmente prosegue gli studi di dottorato in teologia, con un progetto di ricerca provvisoriamente intitolato <i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>.",
        "È direttrice del Foyer Bon Accueil, residenza universitaria cattolica per giovani donne a Losanna, in Svizzera, e insegna diritto della vita consacrata presso il Centro Alti Studi «San Bruno»."
+      ],
+      "fr": [
+       "María Vergine dei Tramonti Simmermacher est religieuse des Servantes du Seigneur et de la Vierge de Matará. Elle est docteure en droit canonique de l’Université pontificale urbanienne de Rome (2019). Sa thèse de doctorat, <i>L’ecclesialità della vita consacrata</i>, a obtenu la mention <i>Summa cum laude</i>.",
+       "Elle est également licenciée en économie de l’Université catholique argentine (2006) et titulaire d’un baccalauréat en philosophie (2015). Elle possède un Master en théologie de l’Université de Fribourg, en Suisse (2026). Elle a suivi le Studium de la Congrégation pour les instituts de vie consacrée et les sociétés de vie apostolique (CIVCSVA), où elle a obtenu, en 2021, le titre d’experte en magistère ecclésial et en normes canoniques relatives à la vie consacrée. Elle poursuit actuellement des études doctorales en théologie, avec un projet de recherche provisoirement intitulé <i>La distinction entre les deux pouvoirs et les <span class=\"r\">tria munera</span> dans la théologie postconciliaire</i>.",
+       "Elle exerce les fonctions de directrice du Foyer Bon Accueil, résidence universitaire catholique pour jeunes femmes à Lausanne, en Suisse, et enseigne le droit de la vie consacrée au Centro Alti Studi « San Bruno »."
       ]
      },
      "year": {
