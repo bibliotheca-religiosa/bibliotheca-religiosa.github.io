@@ -11324,37 +11324,43 @@
       "es": "la-eclesialidad-de-la-vida-religiosa-segun-bandera",
       "it": "l-ecclesialita-della-vita-religiosa-secondo-bandera",
       "fr": "l-ecclesialite-de-la-vie-religieuse-selon-bandera",
-      "en": "the-ecclesiality-of-religious-life-according-to-bandera"
+      "en": "the-ecclesiality-of-religious-life-according-to-bandera",
+      "de": "die-ekklesialitaet-des-ordenslebens-nach-bandera"
      },
      "title": {
       "es": "La eclesialidad de la vida religiosa según Armando Bandera, O.P.",
       "it": "L’ecclesialità della vita religiosa secondo Armando Bandera, O.P.",
       "fr": "L’ecclésialité de la vie religieuse selon Armando Bandera, O.P.",
-      "en": "The Ecclesiality of Religious Life according to Armando Bandera, O.P."
+      "en": "The Ecclesiality of Religious Life according to Armando Bandera, O.P.",
+      "de": "Die Ekklesialität des Ordenslebens nach Armando Bandera OP"
      },
      "subtitle": {
       "es": "Análisis teológico-canónico",
       "it": "Analisi teologico-canonica",
       "fr": "Analyse théologico-canonique",
-      "en": "A Theological and Canonical Analysis"
+      "en": "A Theological and Canonical Analysis",
+      "de": "Eine theologisch-kanonistische Untersuchung"
      },
      "pdf": {
       "es": "opuscula/pdf/La-eclesialidad-de-la-vida-religiosa-segun-Bandera-ES.pdf",
       "it": "opuscula/pdf/L-ecclesialita-della-vita-religiosa-secondo-Bandera-IT.pdf",
       "fr": "opuscula/pdf/L-ecclesialite-de-la-vie-religieuse-selon-Bandera-FR.pdf",
-      "en": "opuscula/pdf/The-Ecclesiality-of-Religious-Life-according-to-Bandera-EN.pdf"
+      "en": "opuscula/pdf/The-Ecclesiality-of-Religious-Life-according-to-Bandera-EN.pdf",
+      "de": "opuscula/pdf/Die-Ekklesialitaet-des-Ordenslebens-nach-Bandera-DE.pdf"
      },
      "pages": {
       "es": 122,
       "it": 121,
       "fr": 125,
-      "en": 126
+      "en": 126,
+      "de": 130
      },
      "cover": {
       "es": "opuscula/img/eclesialidad-bandera-es.jpg",
       "it": "opuscula/img/eclesialidad-bandera-it.jpg",
       "fr": "opuscula/img/eclesialidad-bandera-fr.jpg",
-      "en": "opuscula/img/eclesialidad-bandera-en.jpg"
+      "en": "opuscula/img/eclesialidad-bandera-en.jpg",
+      "de": "opuscula/img/eclesialidad-bandera-de.jpg"
      },
      "toc": {
       "es": [
@@ -11556,13 +11562,64 @@
         "",
         "Bibliography"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Zur Einführung"
+       ],
+       [
+        "",
+        "1. Der Autor, seine Werke und seine Methode"
+       ],
+       [
+        "",
+        "2. Die Kirche als Geheimnis und Sakrament"
+       ],
+       [
+        "",
+        "3. Ein konstitutiver Stand des Gottesvolkes"
+       ],
+       [
+        "",
+        "4. Der göttliche Ursprung"
+       ],
+       [
+        "",
+        "5. Die Heiligkeit der Kirche und die Heiligkeit des Ordensstandes"
+       ],
+       [
+        "",
+        "6. Die Vermittlung der Kirche"
+       ],
+       [
+        "",
+        "7. Bandera vor dem Codex von 1983"
+       ],
+       [
+        "",
+        "8. Von der Synode 1994 zu <i>Vita consecrata</i>"
+       ],
+       [
+        "",
+        "9. Kritische Würdigung"
+       ],
+       [
+        "",
+        "Schluss"
+       ],
+       [
+        "",
+        "Literatur"
+       ]
       ]
      },
      "excerpt": {
       "es": "El canon 207 del Código de Derecho Canónico dice en su primer parágrafo que por institución divina hay en la Iglesia clérigos y laicos. En el segundo añade que de ambos grupos proceden fieles que profesan los consejos evangélicos, y que su estado, «aunque no afecta a la estructura jerárquica de la Iglesia, pertenece, sin embargo, a la vida y santidad de la misma». La cuestión que plantea ese «sin embargo» ocupó al padre Armando Bandera durante más de treinta años. ¿Es la vida religiosa una parte de la Iglesia, querida por Cristo al fundarla, o es una forma de vida que la Iglesia encontró después y acogió en su interior?\n\nDediqué mi tesis doctoral a la eclesialidad de la vida consagrada y al canon 207. En ella el padre Bandera aparece varias veces, y escribí entonces que sus obras ofrecen «una buona base e una guida sicura». Una tesis tiene su propio plan y no permite detenerse en cada autor. Aquí he querido hacerlo. He vuelto a sus libros sobre la vida religiosa y los he leído por orden, desde el de 1984 hasta el de 1999, para exponer lo que enseña, ver cómo cambió su juicio sobre el Código y valorar sus argumentos.",
       "it": "Il canone 207 del Codice di Diritto Canonico dice nel primo paragrafo che per istituzione divina vi sono nella Chiesa chierici e laici. Nel secondo aggiunge che dagli uni e dagli altri provengono fedeli che professano i consigli evangelici, e che il loro stato, «quantunque non riguardi la struttura gerarchica della Chiesa, appartiene tuttavia alla sua vita e alla sua santità». La questione posta da quel «tuttavia» ha occupato padre Armando Bandera per più di trent’anni. La vita religiosa è una parte della Chiesa, voluta da Cristo nel fondarla, oppure è una forma di vita che la Chiesa ha trovato in seguito e ha accolto al suo interno?\n\nHo dedicato la mia tesi di dottorato all’ecclesialità della vita consacrata e al canone 207. In essa padre Bandera compare più volte, e scrissi allora che le sue opere offrono «una buona base e una guida sicura». Una tesi ha il suo piano e non permette di fermarsi su ogni autore. Qui ho voluto farlo. Sono tornata ai suoi libri sulla vita religiosa e li ho letti in ordine, da quello del 1984 a quello del 1999, per esporre ciò che insegna, vedere come è cambiato il suo giudizio sul Codice e valutare i suoi argomenti.",
       "fr": "Le canon 207 du Code de droit canonique dit dans son premier paragraphe que, par institution divine, il y a dans l’Église des clercs et des laïcs. Dans le second, il ajoute que des fidèles de l’une et l’autre catégorie professent les conseils évangéliques, et que leur état, « même s’il ne concerne pas la structure hiérarchique de l’Église, appartient cependant à sa vie et à sa sainteté ». La question que pose ce « cependant » a occupé le père Armando Bandera pendant plus de trente ans. La vie religieuse est-elle une partie de l’Église, voulue par le Christ lorsqu’il l’a fondée, ou est-elle une forme de vie que l’Église a rencontrée ensuite et accueillie en son sein ?\n\nJ’ai consacré ma thèse de doctorat à l’ecclésialité de la vie consacrée et au canon 207. Le père Bandera y apparaît plusieurs fois, et j’écrivais alors que ses œuvres offrent « una buona base e una guida sicura ». Une thèse a son propre plan et ne permet pas de s’arrêter à chaque auteur. C’est ce que j’ai voulu faire ici. Je suis revenue à ses livres sur la vie religieuse et je les ai lus dans l’ordre, de celui de 1984 à celui de 1999, pour exposer ce qu’il enseigne, voir comment a changé son jugement sur le Code et apprécier ses arguments.",
-      "en": "Canon 207 of the Code of Canon Law says in its first paragraph that by divine institution there are clerics and lay persons in the Church. In the second it adds that members of the faithful from both groups profess the evangelical counsels, and that, although their state does not belong to the hierarchical structure of the Church, \"it nevertheless belongs to its life and holiness\". The question raised by that \"nevertheless\" occupied Father Armando Bandera for more than thirty years. Is religious life a part of the Church, willed by Christ when he founded her, or is it a form of life that the Church came upon later and welcomed into her bosom?\n\nI devoted my doctoral thesis to the ecclesiality of consecrated life and to canon 207. Father Bandera appears there several times, and I wrote then that his works offer «una buona base e una guida sicura». A thesis has its own plan and does not allow one to linger over each author. That is what I have wished to do here. I have gone back to his books on religious life and read them in order, from that of 1984 to that of 1999, in order to set out what he teaches, to see how his judgement on the Code changed and to weigh his reasons."
+      "en": "Canon 207 of the Code of Canon Law says in its first paragraph that by divine institution there are clerics and lay persons in the Church. In the second it adds that members of the faithful from both groups profess the evangelical counsels, and that, although their state does not belong to the hierarchical structure of the Church, \"it nevertheless belongs to its life and holiness\". The question raised by that \"nevertheless\" occupied Father Armando Bandera for more than thirty years. Is religious life a part of the Church, willed by Christ when he founded her, or is it a form of life that the Church came upon later and welcomed into her bosom?\n\nI devoted my doctoral thesis to the ecclesiality of consecrated life and to canon 207. Father Bandera appears there several times, and I wrote then that his works offer «una buona base e una guida sicura». A thesis has its own plan and does not allow one to linger over each author. That is what I have wished to do here. I have gone back to his books on religious life and read them in order, from that of 1984 to that of 1999, in order to set out what he teaches, to see how his judgement on the Code changed and to weigh his reasons.",
+      "de": "Can. 207 des Codex des kanonischen Rechtes sagt in seinem ersten Paragraphen, dass es in der Kirche kraft göttlicher Weisung Kleriker und Laien gibt. Im zweiten fügt er hinzu, dass es in beiden Gruppen Gläubige gibt, die sich zu den evangelischen Räten bekennen; „auch wenn deren Stand nicht zur hierarchischen Struktur der Kirche gehört, ist er dennoch für ihr Leben und ihre Heiligkeit bedeutsam“. Die Frage, die dieses „dennoch“ aufwirft, hat Pater Armando Bandera mehr als dreißig Jahre lang beschäftigt. Ist das Ordensleben ein Teil der Kirche, von Christus bei ihrer Gründung gewollt, oder ist es eine Lebensform, auf die die Kirche später gestoßen ist und die sie in sich aufgenommen hat?\n\nMeine Doktorarbeit habe ich der Ekklesialität des geweihten Lebens und dem can. 207 gewidmet. Pater Bandera kommt darin mehrmals vor, und ich schrieb damals, seine Werke böten „una buona base e una guida sicura“. Eine Doktorarbeit hat ihren eigenen Plan und erlaubt es nicht, bei jedem Autor zu verweilen. Hier wollte ich es tun. Ich habe seine Bücher über das Ordensleben noch einmal vorgenommen und der Reihe nach gelesen, vom ersten aus dem Jahr 1984 bis zum letzten von 1999, um darzulegen, was er lehrt, um zu sehen, wie sich sein Urteil über den Codex gewandelt hat, und um seine Argumente zu prüfen."
      },
      "about": {
       "es": [
@@ -11584,6 +11641,11 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
