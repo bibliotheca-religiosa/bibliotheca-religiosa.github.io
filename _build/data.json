@@ -18268,7 +18268,7 @@
       "es": 55,
       "it": 53,
       "fr": 55,
-      "en": 54,
+      "en": 55,
       "de": 58,
       "pt": 53,
       "uk": 54,
@@ -18519,7 +18519,8 @@
        "dir": "iure/hojas/la-eclesialidad-de-nuestro-carisma/es",
        "n": 54
       }
-     }
+     },
+     "revision": true
     },
     {
      "num": "XII",
@@ -20389,7 +20390,7 @@
       "es": "libri/pdf/Derecho-y-teologia-de-la-vida-consagrada-ES-provisional.pdf"
      },
      "pages": {
-      "es": 601
+      "es": 661
      },
      "cover": {
       "es": "libri/img/iii-es.jpg"
