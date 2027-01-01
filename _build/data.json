@@ -15341,7 +15341,8 @@
       "de": "das-verwaltungsdekret-bei-der-entlassung",
       "uk": "administratyvnyi-dekret-pry-zvilnenni",
       "ar": "al-marsum-al-idari-fi-sarf-al-rahib",
-      "pt": "o-decreto-administrativo-na-demissao"
+      "pt": "o-decreto-administrativo-na-demissao",
+      "zh": "huishi-kaichu-xingzheng-faling"
      },
      "title": {
       "it": "Il decreto amministrativo nella dimissione di un religioso",
@@ -15351,7 +15352,8 @@
       "de": "Das Verwaltungsdekret bei der Entlassung eines Ordensangehörigen",
       "uk": "Адміністративний декрет при звільненні ченця",
       "ar": "المرسوم الإداريّ في صرف الراهب",
-      "pt": "O decreto administrativo na demissão de um religioso"
+      "pt": "O decreto administrativo na demissão de um religioso",
+      "zh": "会士开除中的行政法令"
      },
      "subtitle": {
       "it": "Cann. 699 e 700",
@@ -15361,7 +15363,8 @@
       "de": "Cann. 699 und 700",
       "uk": "Кан. 699 і 700",
       "ar": "القانونان 699 و700",
-      "pt": "Cânn. 699 e 700"
+      "pt": "Cânn. 699 e 700",
+      "zh": "《天主教法典》第699和700条"
      },
      "pdf": {
       "it": "iure/pdf/Il-decreto-amministrativo-nella-dimissione-IT.pdf",
@@ -15371,7 +15374,8 @@
       "de": "iure/pdf/Das-Verwaltungsdekret-bei-der-Entlassung-DE.pdf",
       "uk": "iure/pdf/Administratyvnyi-dekret-pry-zvilnenni-UK.pdf",
       "ar": "iure/pdf/Al-marsum-al-idari-fi-sarf-al-rahib-AR.pdf",
-      "pt": "iure/pdf/O-decreto-administrativo-na-demissao-PT.pdf"
+      "pt": "iure/pdf/O-decreto-administrativo-na-demissao-PT.pdf",
+      "zh": "iure/pdf/Huishi-kaichu-xingzheng-faling-ZH.pdf"
      },
      "pages": {
       "it": 29,
@@ -15381,7 +15385,8 @@
       "de": 31,
       "uk": 29,
       "ar": "25",
-      "pt": 29
+      "pt": 29,
+      "zh": 27
      },
      "cover": {
       "it": "iure/img/ii-it.jpg",
@@ -15391,7 +15396,8 @@
       "de": "iure/img/ii-de.jpg",
       "uk": "iure/img/ii-uk.jpg",
       "ar": "iure/img/ii-ar.jpg",
-      "pt": "iure/img/ii-pt.jpg"
+      "pt": "iure/img/ii-pt.jpg",
+      "zh": "iure/img/ii-zh.jpg"
      },
      "toc": {
       "it": [
@@ -15569,6 +15575,28 @@
         "",
         "Nota de atualização (2026)"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 会士开除的总论"
+       ],
+       [
+        "",
+        "2. 开除的法令"
+       ],
+       [
+        "",
+        "3. 开除：行政程序或刑事司法诉讼？"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "",
+        "更新的说明（2026年）"
+       ]
       ]
      },
      "excerpt": {
@@ -15579,7 +15607,8 @@
       "de": "Die Trennung der Mitglieder vom Institut ist im <i>Codex Iuris Canonici</i> (CIC 1983) in den cann. 684-704 geregelt. Die verschiedenen Formen der Trennung sind in den drei Artikeln kodifiziert und beschrieben, in die der Stoff des VI. Kapitels unter dem Titel über die Ordensleute gegliedert ist: der Übertritt in ein anderes Institut (Art. 1: cann. 684-685), das Ausscheiden aus dem Institut (Art. 2: cann. 686-693) und die Entlassung von Ordensleuten (Art. 3: cann. 694-704). In diesem Kapitel des CIC werden sehr unterschiedliche Situationen berücksichtigt, sowohl in rechtlicher Hinsicht als auch im Blick auf das sittliche und geistliche Leben der Person. Eine tiefere Analyse auf theologischer und ekklesiologischer Ebene zeigt uns den weiteren Zusammenhang, der bei der Trennung der Mitglieder zu beachten ist: Das Ordensleben betrifft nicht nur die Beziehung des einzelnen Ordensangehörigen zu seinem Institut, sondern auch und vor allem die ganze Kirche. Da das geweihte Leben eine „auf Dauer angelegte Lebensweise“ ist (can. 573) und es sich besonders beim Ordensangehörigen um eine „Weihe der ganzen Person“ und um eine „völlige Hingabe gleichsam als ein Gott dargebrachtes Opfer“ handelt, „wodurch sein ganzes Dasein zu einer beständigen Verehrung Gottes in der Liebe wird“ (can. 607), muss die rechtliche Regelung „den Schaden berücksichtigen, der daraus der ganzen Kirche entstehen kann, und den Schutz ihres Gemeinwohls“.",
       "uk": "Відокремлення членів від Інституту регулює <i>Codex Iuris Canonici</i> (CIC 1983) у кан. 684–704. Різні способи відокремлення кодифіковано й описано в трьох статтях, на які поділено матерію глави VI під титулом про ченців: перехід до іншого Інституту (ст. 1: кан. 684–685), вихід з Інституту (ст. 2: кан. 686–693) і звільнення ченців (ст. 3: кан. 694–704). У цій главі CIC розглянуто дуже різні ситуації, як з юридичного погляду, так і щодо морального й духовного життя особи. Глибший аналіз у богословському й еклезіологічному плані вказує нам ширший контекст, який слід брати до уваги при відокремленні членів: чернече життя стосується не лише стосунку окремого ченця з його Інститутом, а також і насамперед усієї Церкви. Оскільки богопосвячене життя є «стабільною формою життя» (кан. 573), а зокрема у випадку ченця йдеться про «посвяту всієї особи» і про «повне дарування себе як жертву, принесену Богові», у якій «усе його існування стає безперервним культом Богові в любові» (кан. 607), юридичне регулювання має «брати до уваги шкоду, яка може з цього постати для всієї Церкви, і захист її спільного блага».",
       "ar": "ينظّم <i>Codex Iuris Canonici</i> (مجموعة الحقّ القانونيّ 1983) انفصال الأعضاء عن المعهد في القوانين 684-704. وطرق الانفصال المختلفة مقنّنة وموصوفة في المقالات الثلاث التي تنقسم إليها مادّة الفصل السادس، تحت العنوان المتعلّق بالرهبان: الانتقال إلى معهد آخر (المقالة 1: ق. 684-685)، والخروج من المعهد (المقالة 2: ق. 686-693)، وصرف الرهبان (المقالة 3: ق. 694-704). ويتناول هذا الفصل من المجموعة أوضاعًا مختلفة جدًّا بعضها عن بعض، سواء من الناحية القانونيّة أو في ما يخصّ الحياة الأخلاقيّة والروحيّة للشخص. ويدلّنا تحليل أعمق على الصعيدين اللاهوتيّ والكنسيّ على السياق الأوسع الذي ينبغي مراعاته في انفصال الأعضاء: فالحياة الرهبانيّة لا تخصّ علاقة الراهب الفرد بمعهده فحسب، بل تخصّ أيضًا، بل قبل كلّ شيء، الكنيسة كلّها. وبما أنّ الحياة المكرّسة «نمط ثابت من الحياة» (ق. 573)، ولا سيّما، في حالة الراهب، بما أنّها «تكريس للشخص كلّه» و«بذل كامل للذات ذبيحةً مقدَّمة لله»، فيه «يصير وجوده كلّه عبادة متواصلة لله في المحبّة» (ق. 607)، فإنّ التنظيم القانونيّ يجب أن «يراعي الضرر الذي قد يلحق بالكنيسة كلّها وحماية خيرها العامّ».",
-      "pt": "A separação dos membros do instituto é regulada pelo <i>Codex Iuris Canonici</i> (CIC 1983) nos cânn. 684-704. Os diversos modos de separação estão codificados e descritos nos três artigos em que se divide a matéria do capítulo VI, sob o título que se refere aos religiosos: a transferência para outro instituto (art. 1: cânn. 684-685), a saída do instituto (art. 2: cânn. 686-693) e a demissão dos religiosos (art. 3: cânn. 694-704). Neste capítulo do CIC consideram-se situações muito diferentes entre si, tanto do ponto de vista jurídico como no que diz respeito à vida moral e espiritual da pessoa. Uma análise mais profunda no plano teológico e eclesiológico indica-nos o contexto mais amplo que se deve ter em conta na separação dos membros: a vida religiosa não diz respeito apenas à relação de cada religioso com o seu instituto, mas também, e sobretudo, à Igreja inteira. Visto que a vida consagrada é uma “forma estável de viver” (cân. 573) e, em particular, no caso do religioso, se trata de uma “consagração da pessoa toda” e da “doação total de si mesmo como sacrifício oferecido a Deus”, pela qual “a sua existência toda se torna culto contínuo a Deus na caridade” (cân. 607), a regulação jurídica deve “ter em conta o dano que daí pode advir a toda a Igreja e a proteção do seu bem comum”."
+      "pt": "A separação dos membros do instituto é regulada pelo <i>Codex Iuris Canonici</i> (CIC 1983) nos cânn. 684-704. Os diversos modos de separação estão codificados e descritos nos três artigos em que se divide a matéria do capítulo VI, sob o título que se refere aos religiosos: a transferência para outro instituto (art. 1: cânn. 684-685), a saída do instituto (art. 2: cânn. 686-693) e a demissão dos religiosos (art. 3: cânn. 694-704). Neste capítulo do CIC consideram-se situações muito diferentes entre si, tanto do ponto de vista jurídico como no que diz respeito à vida moral e espiritual da pessoa. Uma análise mais profunda no plano teológico e eclesiológico indica-nos o contexto mais amplo que se deve ter em conta na separação dos membros: a vida religiosa não diz respeito apenas à relação de cada religioso com o seu instituto, mas também, e sobretudo, à Igreja inteira. Visto que a vida consagrada é uma “forma estável de viver” (cân. 573) e, em particular, no caso do religioso, se trata de uma “consagração da pessoa toda” e da “doação total de si mesmo como sacrifício oferecido a Deus”, pela qual “a sua existência toda se torna culto contínuo a Deus na caridade” (cân. 607), a regulação jurídica deve “ter em conta o dano que daí pode advir a toda a Igreja e a proteção do seu bem comum”.",
+      "zh": "成员与修会的分离，由《<i>Codex Iuris Canonici</i>》（CIC 1983）第684-704条所规范。分离的各种方式，在第六章的材料所分成的三节中，在涉及会士的标题之下，被编纂并描述：转到另一修会（第1节：第684-685条）、离开修会（第2节：第686-693条）和会士的开除（第3节：第694-704条）。在《天主教法典》的这一章中，考虑彼此很不同的处境，既从法律的观点，也关于人的道德和神修生活。在神学和教会学层面上更深的分析，向我们指出在成员分离上必须留意的更广泛上下文：修会生活不只涉及个别会士与自己修会的关系，而且也并特别涉及整个教会。既然献身生活是“稳定的生活方式”（第573条），并特别在会士的情况中，既然涉及“整个人的奉献”和“如同献给天主的牺牲的完全奉献”，在那里“他整个的存在，成为在爱德中对天主不间断的敬礼”（第607条），法律的规范就应“留意由此能给整个教会带来的损害，和对它公益的保护”。"
      },
      "about": {
       "es": [
@@ -15621,6 +15650,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -15659,6 +15693,10 @@
       "pt": {
        "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/pt",
        "n": 27
+      },
+      "zh": {
+       "dir": "iure/hojas/le-decret-administratif-dans-le-renvoi/zh",
+       "n": 25
       }
      }
     },
