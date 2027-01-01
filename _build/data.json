@@ -39105,27 +39105,33 @@
      "type": "fundador",
      "slug": {
       "es": "servidoras-tomo-ii",
-      "it": "servidoras-tomo-ii"
+      "it": "servidoras-tomo-ii",
+      "fr": "servidoras-tomo-ii"
      },
      "title": {
       "es": "Las Servidoras · Tomo II",
-      "it": "Le Serve · Tomo II"
+      "it": "Le Serve · Tomo II",
+      "fr": "Les Servantes · Tome II"
      },
      "subtitle": {
       "es": "",
-      "it": ""
+      "it": "",
+      "fr": ""
      },
      "pdf": {
       "es": "documenta/pdf/Las-Servidoras-II-ES.pdf",
-      "it": "documenta/pdf/Le-Serve-II-IT.pdf"
+      "it": "documenta/pdf/Le-Serve-II-IT.pdf",
+      "fr": "documenta/pdf/Les-Servantes-II-FR.pdf"
      },
      "pages": {
       "es": 477,
-      "it": 477
+      "it": 477,
+      "fr": 495
      },
      "cover": {
       "es": "documenta/img/servidoras-tomo-ii-es.jpg",
-      "it": "documenta/img/servidoras-tomo-ii-it.jpg"
+      "it": "documenta/img/servidoras-tomo-ii-it.jpg",
+      "fr": "documenta/img/servidoras-tomo-ii-fr.jpg"
      },
      "toc": {
       "es": [
@@ -39203,11 +39209,50 @@
         "",
         "Indice tematico"
        ]
+      ],
+      "fr": [
+       [
+        "",
+        "Prologue"
+       ],
+       [
+        "",
+        "Première Partie — La Très Sainte Trinité"
+       ],
+       [
+        "",
+        "Deuxième Partie — Jésus-Christ"
+       ],
+       [
+        "",
+        "Troisième Partie — Les saints"
+       ],
+       [
+        "",
+        "Quatrième Partie — Épouses du Verbe"
+       ],
+       [
+        "",
+        "Cinquième Partie — Le cantique nouveau"
+       ],
+       [
+        "",
+        "Épilogue"
+       ],
+       [
+        "",
+        "Abréviations bibliques"
+       ],
+       [
+        "",
+        "Index thématique"
+       ]
       ]
      },
      "excerpt": {
       "es": "El Autor de este libro, segundo tomo de «Las Servidoras», R. P. Carlos Miguel Buela, es el Fundador y actual Superior General del Instituto del Verbo Encarnado –248 sacerdotes y 300 seminaristas– y de su Rama femenina Servidoras del Señor y de la Virgen de Matará –600 religiosas–, además de ser autor de «Sacerdotes para siempre», «Modernos Ataques contra la Familia», «Jóvenes hacia el tercer Milenio», «El Catecismo de los Jóvenes», «El Libro de la Pasión»; «R. P. Julio Meinvielle», «Fátima ¡Y el Sol bailó!», «María de Luján, el Misterio de la Mujer que espera»; y colaborador de la revista «Diálogo». Con esta trayectoria sacerdotal e intelectual ya queda suficientemente presentado para los que aún no lo conocen.",
-      "it": "L’Autore di questo libro, secondo tomo di «Le Serve», R. P. Carlos Miguel Buela, è il Fondatore e attuale Superiore Generale dell’Istituto del Verbo Incarnato –248 sacerdoti e 300 seminaristi– e del suo Ramo femminile, le Serve del Signore e della Vergine di Matará –600 religiose–, oltre a essere autore di «Sacerdoti per sempre», «Moderni attacchi contro la famiglia», «Giovani verso il terzo Millennio», «Il Catechismo dei giovani», «Il Libro della Passione»; «R. P. Julio Meinvielle», «Fatima, e il Sole danzò!», «Maria di Luján, il Mistero della Donna che attende»; e collaboratore della rivista «Diálogo». Con questa traiettoria sacerdotale e intellettuale resta già sufficientemente presentato a quanti ancora non lo conoscono."
+      "it": "L’Autore di questo libro, secondo tomo di «Le Serve», R. P. Carlos Miguel Buela, è il Fondatore e attuale Superiore Generale dell’Istituto del Verbo Incarnato –248 sacerdoti e 300 seminaristi– e del suo Ramo femminile, le Serve del Signore e della Vergine di Matará –600 religiose–, oltre a essere autore di «Sacerdoti per sempre», «Moderni attacchi contro la famiglia», «Giovani verso il terzo Millennio», «Il Catechismo dei giovani», «Il Libro della Passione»; «R. P. Julio Meinvielle», «Fatima, e il Sole danzò!», «Maria di Luján, il Mistero della Donna che attende»; e collaboratore della rivista «Diálogo». Con questa traiettoria sacerdotale e intellettuale resta già sufficientemente presentato a quanti ancora non lo conoscono.",
+      "fr": "L’auteur de ce livre, deuxième tome des « Servantes », le R. P. Carlos Miguel Buela, est le Fondateur et l’actuel Supérieur général de l’Institut du Verbe Incarné –248 prêtres et 300 séminaristes– et de sa branche féminine, les Servantes du Seigneur et de la Vierge de Matará –600 religieuses–, et il est en outre l’auteur de « Sacerdotes para siempre », « Modernos Ataques contra la Familia », « Jóvenes hacia el tercer Milenio », « El Catecismo de los Jóvenes », « El Libro de la Pasión », « R. P. Julio Meinvielle », « Fátima ¡Y el Sol bailó ! », « María de Luján, el Misterio de la Mujer que espera » ; et collaborateur de la revue « Diálogo ». Avec ce parcours sacerdotal et intellectuel, il est déjà suffisamment présenté à ceux qui ne le connaissent pas encore."
      },
      "year": {
       "first": "San Rafael, julio de 2004",
