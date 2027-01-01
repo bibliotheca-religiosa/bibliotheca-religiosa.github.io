@@ -363,6 +363,7 @@ def page(lang, depth, title, desc, body, alts, ogimg=None, canon='', cls='', acc
 <link rel="apple-touch-icon" href="{p('assets/img/favicon-180.png')}">
 <link rel="stylesheet" href="{p('assets/fonts.css')}?v={ver('assets/fonts.css')}?v={ver('assets/fonts.css')}">
 <link rel="stylesheet" href="{p('assets/site.css')}?v={ver('assets/site.css')}?v={ver('assets/site.css')}">
+<script defer src="{p('assets/visitas.js')}"></script>
 </head>
 <body class="{cls}"{accent_style(accent)}>
 <header class="top">
@@ -612,6 +613,7 @@ def build_root():
 <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
 <link rel="stylesheet" href="assets/fonts.css?v={ver('assets/fonts.css')}">
 <link rel="stylesheet" href="assets/site.css?v={ver('assets/site.css')}">
+<script defer src="assets/visitas.js"></script>
 </head>
 <body class="root">
 <main>
@@ -636,6 +638,7 @@ def build_root():
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/fonts.css?v={ver('assets/fonts.css')}">
 <link rel="stylesheet" href="../assets/site.css?v={ver('assets/site.css')}">
+<script defer src="../assets/visitas.js"></script>
 </head>
 <body class="root">
 <main>
