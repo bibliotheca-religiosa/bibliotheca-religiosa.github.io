@@ -21575,37 +21575,43 @@
       "es": "derecho-y-teologia-de-la-vida-consagrada",
       "it": "diritto-e-teologia-della-vita-consacrata",
       "fr": "droit-et-theologie-de-la-vie-consacree",
-      "en": "law-and-theology-of-consecrated-life"
+      "en": "law-and-theology-of-consecrated-life",
+      "de": "recht-und-theologie-des-geweihten-lebens"
      },
      "title": {
       "es": "Derecho y teología de la vida consagrada",
       "it": "Diritto e teologia della vita consacrata",
       "fr": "Droit et théologie de la vie consacrée",
-      "en": "Law and Theology of Consecrated Life"
+      "en": "Law and Theology of Consecrated Life",
+      "de": "Recht und Theologie des geweihten Lebens"
      },
      "subtitle": {
       "es": "Manual para las Servidoras · borrador provisional",
       "it": "Manuale per le Serve del Signore · bozza provvisoria",
       "fr": "Manuel pour les Servantes du Seigneur · ébauche provisoire",
-      "en": "A Manual for the Servants of the Lord · provisional draft"
+      "en": "A Manual for the Servants of the Lord · provisional draft",
+      "de": "Handbuch für die Dienerinnen des Herrn · Vorläufiger Entwurf"
      },
      "pdf": {
       "es": "libri/pdf/Derecho-y-teologia-de-la-vida-consagrada-ES-provisional.pdf",
       "it": "libri/pdf/Diritto-e-teologia-della-vita-consacrata-IT-provvisorio.pdf",
       "fr": "libri/pdf/Droit-et-theologie-de-la-vie-consacree-FR-provisoire.pdf",
-      "en": "libri/pdf/Law-and-Theology-of-Consecrated-Life-EN-provisional.pdf"
+      "en": "libri/pdf/Law-and-Theology-of-Consecrated-Life-EN-provisional.pdf",
+      "de": "libri/pdf/Recht-und-Theologie-des-geweihten-Lebens-DE-vorlaeufig.pdf"
      },
      "pages": {
-      "es": 659,
-      "it": 653,
-      "fr": 671,
-      "en": 669
+      "es": 653,
+      "it": 647,
+      "fr": 659,
+      "en": 661,
+      "de": 695
      },
      "cover": {
       "es": "libri/img/iii-es.jpg",
       "it": "libri/img/iii-it.jpg",
       "fr": "libri/img/iii-fr.jpg",
-      "en": "libri/img/iii-en.jpg"
+      "en": "libri/img/iii-en.jpg",
+      "de": "libri/img/iii-de.jpg"
      },
      "toc": {
       "es": [
@@ -22639,13 +22645,272 @@
         "",
         "F. Documents of the Church on Consecrated Life"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Teil I. Theologische Grundlagen des geweihten Lebens"
+       ],
+       [
+        "",
+        "1. Kurze Geschichte des geweihten Lebens"
+       ],
+       [
+        "",
+        "2. Das geweihte Leben im Geheimnis der Kirche"
+       ],
+       [
+        "",
+        "3. Der „religiosus“ beim hl. Thomas"
+       ],
+       [
+        "",
+        "4. Die Weihe"
+       ],
+       [
+        "",
+        "5. Die Berufung"
+       ],
+       [
+        "",
+        "6. Die evangelischen Räte und die Gelübde"
+       ],
+       [
+        "",
+        "7. Die Vollkommenheit der Liebe und die Lebensstände"
+       ],
+       [
+        "",
+        "8. Die Regel und die Konstitutionen"
+       ],
+       [
+        "",
+        "Teil II. Einführung in das kanonische Recht"
+       ],
+       [
+        "",
+        "9. Das kanonische Recht"
+       ],
+       [
+        "",
+        "10. Kurze Geschichte des kanonischen Rechts"
+       ],
+       [
+        "",
+        "11. Der Codex des kanonischen Rechtes von 1983"
+       ],
+       [
+        "",
+        "12. Das Zweite Vatikanische Konzil und die Reform des Codex"
+       ],
+       [
+        "",
+        "13. Der Codex der Canones der Orientalischen Kirchen"
+       ],
+       [
+        "",
+        "14. Wie man einen Canon liest"
+       ],
+       [
+        "",
+        "Teil III. Das geweihte Leben im Codex: gemeinsame Normen"
+       ],
+       [
+        "",
+        "15. Der Platz des geweihten Lebens im Codex"
+       ],
+       [
+        "",
+        "16. Die Formen des geweihten Lebens"
+       ],
+       [
+        "",
+        "17. Das geweihte Leben in der Kirche"
+       ],
+       [
+        "",
+        "18. Der Begriff des geweihten Lebens"
+       ],
+       [
+        "",
+        "19. Der Stand des geweihten Lebens"
+       ],
+       [
+        "",
+        "20. Die evangelischen Räte"
+       ],
+       [
+        "",
+        "21. Die Vielfalt der Institute und das Erbgut"
+       ],
+       [
+        "",
+        "22. Errichtung, Änderung und Aufhebung der Institute"
+       ],
+       [
+        "",
+        "23. Die gebührende Autonomie und das grundlegende Rechtsbuch"
+       ],
+       [
+        "",
+        "24. Die Institute und die höchste Autorität der Kirche"
+       ],
+       [
+        "",
+        "25. Vollmacht, Zulassung, brüderliches Leben und Gleichstellung der Institute"
+       ],
+       [
+        "",
+        "Teil IV. Die Ordensinstitute"
+       ],
+       [
+        "",
+        "26. Wesentliche Elemente des Ordensinstituts"
+       ],
+       [
+        "",
+        "27. Die Ordenshäuser"
+       ],
+       [
+        "",
+        "28. Die Vollmacht der Oberinnen"
+       ],
+       [
+        "",
+        "29. Die Autorität als Dienst"
+       ],
+       [
+        "",
+        "30. Die Oberinnen"
+       ],
+       [
+        "",
+        "31. Die Räte"
+       ],
+       [
+        "",
+        "32. Die Kapitel"
+       ],
+       [
+        "",
+        "33. Die kanonische Visitation und die Gewissensfreiheit"
+       ],
+       [
+        "",
+        "34. Das Vermögen und seine Verwaltung"
+       ],
+       [
+        "",
+        "35. Die Zulassung zum Noviziat"
+       ],
+       [
+        "",
+        "36. Das Noviziat"
+       ],
+       [
+        "",
+        "37. Die Ordensprofess"
+       ],
+       [
+        "",
+        "38. Die Ausbildung der Ordensfrauen"
+       ],
+       [
+        "",
+        "39. Die Nachfolge Christi und das Gebetsleben"
+       ],
+       [
+        "",
+        "40. Die Residenz im Ordenshaus und die Abwesenheit"
+       ],
+       [
+        "",
+        "41. Die Kommunikationsmittel, die Klausur und das Ordenskleid"
+       ],
+       [
+        "",
+        "42. Die Armut und andere Pflichten der Ordensfrauen"
+       ],
+       [
+        "",
+        "43. Das Apostolat der Institute"
+       ],
+       [
+        "",
+        "44. Der Übertritt in ein anderes Institut"
+       ],
+       [
+        "",
+        "45. Die Exklaustration"
+       ],
+       [
+        "",
+        "46. Der Austritt aus dem Institut"
+       ],
+       [
+        "",
+        "47. Die Wiederaufnahme"
+       ],
+       [
+        "",
+        "48. Die Entlassung"
+       ],
+       [
+        "",
+        "Teil V. Das geweihte Leben im Codex der Orientalischen Kirchen"
+       ],
+       [
+        "",
+        "49. Der östliche Codex und das geweihte Leben"
+       ],
+       [
+        "",
+        "50. Titel XII des östlichen Codex"
+       ],
+       [
+        "",
+        "51. Die beiden Codices im Vergleich"
+       ],
+       [
+        "",
+        "52. Die Dienerinnen in den Ostkirchen"
+       ],
+       [
+        "",
+        "Anhänge"
+       ],
+       [
+        "",
+        "A. Praktische Arbeit"
+       ],
+       [
+        "",
+        "B. Formulare und Muster des Eigenrechts"
+       ],
+       [
+        "",
+        "C. Tabelle der Entsprechungen CIC – CCEO"
+       ],
+       [
+        "",
+        "D. Ausgewählte Texte"
+       ],
+       [
+        "",
+        "E. Bibliographie"
+       ],
+       [
+        "",
+        "F. Dokumente der Kirche über das geweihte Leben"
+       ]
       ]
      },
      "excerpt": {
       "es": "Este capítulo recorre la historia de las formas de vida consagrada y el camino doctrinal que llevó del Concilio Vaticano II a la exhortación *Vita consecrata*. No pretende ser una historia completa. Busca dar el marco que hace falta para entender los capítulos siguientes: por qué el Código de 1983 habla de «vida consagrada» y no solo de «religiosos», por qué hay formas tan diversas, y qué cuestiones quedaron abiertas después del Concilio.",
       "it": "Questo capitolo percorre la storia delle forme di vita consacrata e il cammino dottrinale che portò dal Concilio Vaticano II all’esortazione *Vita consecrata*. Non pretende di essere una storia completa. Vuole offrire il quadro necessario per capire i capitoli seguenti: perché il Codice del 1983 parla di «vita consacrata» e non soltanto di «religiosi», perché vi sono forme tanto diverse, e quali questioni rimasero aperte dopo il Concilio.",
       "fr": "Ce chapitre parcourt l’histoire des formes de vie consacrée et le chemin doctrinal qui a conduit du concile Vatican II à l’exhortation *Vita consecrata*. Il ne prétend pas être une histoire complète. Il cherche à donner le cadre nécessaire pour comprendre les chapitres suivants : pourquoi le Code de 1983 parle de « vie consacrée » et non plus seulement de « religieux », pourquoi il existe des formes si diverses, et quelles questions sont restées ouvertes après le Concile.",
-      "en": "This chapter goes through the history of the forms of consecrated life and the doctrinal path that led from the Second Vatican Council to the exhortation *Vita consecrata*. It does not claim to be a complete history. It seeks to give the framework needed to understand the chapters that follow: why the 1983 Code speaks of “consecrated life” and not only of “religious,” why there are such diverse forms, and what questions were left open after the Council."
+      "en": "This chapter goes through the history of the forms of consecrated life and the doctrinal path that led from the Second Vatican Council to the exhortation *Vita consecrata*. It does not claim to be a complete history. It seeks to give the framework needed to understand the chapters that follow: why the 1983 Code speaks of “consecrated life” and not only of “religious,” why there are such diverse forms, and what questions were left open after the Council.",
+      "de": "Dieses Kapitel durchläuft die Geschichte der Formen des geweihten Lebens und den Weg der Lehre, der vom Zweiten Vatikanischen Konzil zum Apostolischen Schreiben *Vita consecrata* geführt hat. Eine vollständige Geschichte will es nicht sein. Es soll den Rahmen geben, der zum Verständnis der folgenden Kapitel nötig ist: warum der Codex von 1983 vom „geweihten Leben“ spricht und nicht nur von „Ordensleuten“, warum es so verschiedene Formen gibt und welche Fragen nach dem Konzil offen geblieben sind."
      },
      "about": {
       "es": [
@@ -22667,6 +22932,11 @@
        "María Vergine dei Tramonti Simmermacher is a religious of the Servants of the Lord and the Virgin of Matará. She holds a doctorate in canon law from the Pontifical Urbaniana University in Rome (2019). Her doctoral thesis, <i>L’ecclesialità della vita consacrata</i>, was awarded the distinction <i>Summa cum laude</i>.",
        "She also holds a licentiate in economics from the Catholic University of Argentina (2006) and a baccalaureate in philosophy (2015). She holds a Master’s degree in theology from the University of Fribourg, Switzerland (2026). She attended the Studium of the Congregation for Institutes of Consecrated Life and Societies of Apostolic Life (CICLSAL), where in 2021 she obtained the title of expert in ecclesial magisterium and in canonical norms concerning consecrated life. She is currently pursuing doctoral studies in theology, with a research project provisionally entitled <i>The Distinction between the Two Powers and the <span class=\"r\">tria munera</span> in Post-Conciliar Theology</i>.",
        "She serves as director of the Foyer Bon Accueil, a Catholic university residence for young women in Lausanne, Switzerland, and teaches the law of consecrated life at the Centro Alti Studi “San Bruno”."
+      ],
+      "de": [
+       "María Vergine dei Tramonti Simmermacher ist Ordensfrau der Dienerinnen des Herrn und der Jungfrau von Matará. Sie ist Doktorin des kanonischen Rechts der Päpstlichen Universität Urbaniana in Rom (2019). Ihre Doktorarbeit, <i>L’ecclesialità della vita consacrata</i>, wurde mit dem Prädikat <i>Summa cum laude</i> ausgezeichnet.",
+       "Sie hat außerdem ein Lizenziat in Wirtschaftswissenschaften der Katholischen Universität Argentiniens (2006) und ein Bakkalaureat in Philosophie (2015). Sie besitzt einen Master in Theologie der Universität Freiburg in der Schweiz (2026). Sie hat das Studium der Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens (CIVCSVA) absolviert, wo sie 2021 den Titel einer Expertin für das kirchliche Lehramt und die kanonischen Normen zum geweihten Leben erworben hat. Derzeit verfolgt sie ein Doktoratsstudium in Theologie mit einem Forschungsprojekt unter dem vorläufigen Titel <i>Die Unterscheidung zwischen den beiden Gewalten und den <span class=\"r\">tria munera</span> in der nachkonziliaren Theologie</i>.",
+       "Sie ist Direktorin des Foyer Bon Accueil, eines katholischen Studentinnenwohnheims für junge Frauen in Lausanne in der Schweiz, und lehrt das Recht des geweihten Lebens am Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
