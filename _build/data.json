@@ -15936,7 +15936,8 @@
       "de": "die-einheit-der-potestas-sacra",
       "uk": "yednist-potestas-sacra",
       "ar": "wahdat-al-potestas-sacra",
-      "pt": "a-unidade-da-potestas-sacra"
+      "pt": "a-unidade-da-potestas-sacra",
+      "zh": "potestas-sacra-de-tongyixing"
      },
      "title": {
       "fr": "L’unité de la <i>potestas sacra</i> dans l’ecclésiologie de Charles Journet",
@@ -15946,7 +15947,8 @@
       "de": "Die Einheit der <i>potestas sacra</i> in der Ekklesiologie von Charles Journet",
       "uk": "Єдність <i>potestas sacra</i> в еклезіології Шарля Журне",
       "ar": "وحدة <i>potestas sacra</i> في لاهوت الكنيسة عند شارل جورنيه",
-      "pt": "A unidade da <i>potestas sacra</i> na eclesiologia de Charles Journet"
+      "pt": "A unidade da <i>potestas sacra</i> na eclesiologia de Charles Journet",
+      "zh": "Charles Journet教会学中<i>potestas sacra</i>的统一性"
      },
      "subtitle": {
       "fr": "Pouvoir d’ordre, pouvoir de juridiction et participation aux <i>munera Christi</i>",
@@ -15956,7 +15958,8 @@
       "de": "Weihegewalt, Jurisdiktionsgewalt und Teilhabe an den <i>munera Christi</i>",
       "uk": "Влада свячень, влада юрисдикції і участь у <i>munera Christi</i>",
       "ar": "سلطان الرسامة وسلطان الولاية والمشاركة في <i>munera Christi</i>",
-      "pt": "Poder de ordem, poder de jurisdição e participação nos <i>munera Christi</i>"
+      "pt": "Poder de ordem, poder de jurisdição e participação nos <i>munera Christi</i>",
+      "zh": "圣秩权、管辖权和对<i>munera Christi</i>的分享"
      },
      "pdf": {
       "fr": "iure/pdf/L-unite-de-la-potestas-sacra-FR.pdf",
@@ -15966,7 +15969,8 @@
       "de": "iure/pdf/Die-Einheit-der-potestas-sacra-DE.pdf",
       "uk": "iure/pdf/Yednist-potestas-sacra-UK.pdf",
       "ar": "iure/pdf/Wahdat-al-potestas-sacra-AR.pdf",
-      "pt": "iure/pdf/A-unidade-da-potestas-sacra-PT.pdf"
+      "pt": "iure/pdf/A-unidade-da-potestas-sacra-PT.pdf",
+      "zh": "iure/pdf/Potestas-sacra-de-tongyixing-ZH.pdf"
      },
      "pages": {
       "fr": 80,
@@ -15976,7 +15980,8 @@
       "de": 84,
       "uk": 76,
       "ar": "60",
-      "pt": 76
+      "pt": 76,
+      "zh": 65
      },
      "cover": {
       "fr": "iure/img/i-fr.jpg",
@@ -15986,7 +15991,8 @@
       "de": "iure/img/i-de.jpg",
       "uk": "iure/img/i-uk.jpg",
       "ar": "iure/img/i-ar.jpg",
-      "pt": "iure/img/i-pt.jpg"
+      "pt": "iure/img/i-pt.jpg",
+      "zh": "iure/img/i-zh.jpg"
      },
      "toc": {
       "fr": [
@@ -16196,6 +16202,28 @@
         "",
         "Bibliografia"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "I",
+        "权力的区分在神学传统中：起源、张力和重构"
+       ],
+       [
+        "II",
+        "Charles Journet思想中权力统一性的基督学基础"
+       ],
+       [
+        "III",
+        "对基督之munera的分享和potestas在教会中的统一性"
+       ],
+       [
+        "",
+        "总结论"
+       ]
       ]
      },
      "excerpt": {
@@ -16206,7 +16234,8 @@
       "de": "Die Frage nach der <i>potestas sacra</i> in der Kirche ist ein besonders bedeutsamer Berührungspunkt zwischen dogmatischer Theologie und Kirchenrecht. Sie betrifft das Verständnis des geweihten Amtes, die hierarchische Struktur der Kirche und die innere Kohärenz ihres Handelns, insofern dieses von Christus ausgeht und sich in sichtbaren und rechtlich bestimmten Formen entfaltet. In dieser Hinsicht bleibt die klassische Unterscheidung zwischen <i>potestas ordinis</i> und <i>potestas iurisdictionis</i>, die in der kanonistischen Tradition rezipiert und in der nachtridentinischen Theologie systematisiert wurde, ein wichtiger Interpretationsschlüssel. Ihre geschichtliche Entwicklung hat oft dazu geführt, die Unterscheidung so stark zu betonen, dass ihre theologische Einheit verdunkelt wurde.",
       "uk": "Питання <i>potestas sacra</i> в Церкві — особливо промовиста точка зустрічі догматичного богослов’я і канонічного права. Воно стосується розуміння рукоположеного служіння, ієрархічної структури Церкви і внутрішньої послідовності її діяння, оскільки воно походить від Христа і розгортається у видимих та юридично визначених формах. У цьому відношенні класичне розрізнення між <i>potestas ordinis</i> і <i>potestas iurisdictionis</i>, прийняте в канонічній традиції і систематизоване в посттридентському богослов’ї, залишається головним ключем тлумачення. Їхній історичний розвиток часто вів до того, що розрізнення підкреслювали аж так, що затемнювали їхню богословську єдність.",
       "ar": "إنّ مسألة <i>potestas sacra</i> في الكنيسة نقطة التقاء بالغة الدلالة بين اللاهوت العقائديّ والحقّ القانونيّ.",
-      "pt": "A questão da <i>potestas sacra</i> na Igreja constitui um ponto de convergência particularmente significativo entre a teologia dogmática e o direito canônico. Envolve a inteligência do ministério ordenado, a estrutura hierárquica da Igreja e a coerência interna do seu agir, enquanto procede de Cristo e se desdobra em formas visíveis e juridicamente determinadas. A este respeito, a distinção clássica entre <i>potestas ordinis</i> e <i>potestas iurisdictionis</i>, recebida na tradição canônica e sistematizada na teologia pós-tridentina, continua a ser uma chave de interpretação principal. O seu desenvolvimento histórico levou muitas vezes a acentuar a sua distinção a ponto de obscurecer a sua unidade teológica."
+      "pt": "A questão da <i>potestas sacra</i> na Igreja constitui um ponto de convergência particularmente significativo entre a teologia dogmática e o direito canônico. Envolve a inteligência do ministério ordenado, a estrutura hierárquica da Igreja e a coerência interna do seu agir, enquanto procede de Cristo e se desdobra em formas visíveis e juridicamente determinadas. A este respeito, a distinção clássica entre <i>potestas ordinis</i> e <i>potestas iurisdictionis</i>, recebida na tradição canônica e sistematizada na teologia pós-tridentina, continua a ser uma chave de interpretação principal. O seu desenvolvimento histórico levou muitas vezes a acentuar a sua distinção a ponto de obscurecer a sua unidade teológica.",
+      "zh": "<i>Potestas sacra</i>在教会中的问题，是信理神学与教会法之间一个特别有意义的汇合点。它涉及对领受圣秩之职务的理解，涉及教会的圣统结构，也涉及她行动的内在一贯性，因为这行动出自基督，并以可见的和在法律上确定的形式展开。在这方面，<i>potestas ordinis</i>与<i>potestas iurisdictionis</i>的经典区分，为教会法传统所接纳，并在特伦多大公会议以后的神学中得到系统化，仍是一把主要的诠释钥匙。它们的历史发展，时常导致强调它们的区分，以致使它们的神学统一性变得模糊。\n\n这种处境要求澄清教会中权力的概念本身。Raoul Naz所主编的<i>Dictionnaire de droit canonique</i>，在法律的意义上界定“权力”为“命令的权能，与它相应的是服从的义务”。应用于教会，这概念取得一种真正属神的性质，因为教会的权力在救恩的秩序中行使。如同教会法传统所提醒的，“灵魂的得救，在教会内应始终是最高的法律”。这定义阐明教会权威的神圣起源，它的属神目的，以及它以教会公益为依归的圣统结构。这样，<i>potestas sacra</i>显示为对基督本身使命的分享。"
      },
      "about": {
       "es": [
@@ -16248,6 +16277,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -16286,6 +16320,10 @@
       "pt": {
        "dir": "iure/hojas/l-unite-de-la-potestas-sacra/pt",
        "n": 74
+      },
+      "zh": {
+       "dir": "iure/hojas/l-unite-de-la-potestas-sacra/zh",
+       "n": 63
       }
      }
     },
