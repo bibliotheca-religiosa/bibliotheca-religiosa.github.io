@@ -536,7 +536,8 @@
       "de": "die-kirchlichkeit-des-geweihten-lebens",
       "uk": "tserkovnist-bohoposviachenoho-zhyttia",
       "ar": "kanasiyyat-al-hayat-al-mukarrasa",
-      "pt": "a-eclesialidade-da-vida-consagrada"
+      "pt": "a-eclesialidade-da-vida-consagrada",
+      "zh": "xianshen-shenghuo-de-jiaohuixing"
      },
      "title": {
       "it": "L’ecclesialità della vita consacrata",
@@ -546,7 +547,8 @@
       "de": "Die Kirchlichkeit des geweihten Lebens",
       "uk": "Церковність богопосвяченого життя",
       "ar": "كنسيّة الحياة المكرّسة",
-      "pt": "A eclesialidade da vida consagrada"
+      "pt": "A eclesialidade da vida consagrada",
+      "zh": "献身生活的教会性"
      },
      "subtitle": {
       "it": "Con particolare riferimento alla problematica del can. 207 del CIC 1983",
@@ -556,7 +558,8 @@
       "de": "Unter besonderer Berücksichtigung der Problematik von can. 207 CIC 1983",
       "uk": "З особливим посиланням на проблематику кан. 207 CIC 1983",
       "ar": "مع إشارة خاصّة إلى إشكاليّة القانون 207 من مجموعة الحقّ القانونيّ لسنة 1983",
-      "pt": "Com particular referência à problemática do cân. 207 do CIC 1983"
+      "pt": "Com particular referência à problemática do cân. 207 do CIC 1983",
+      "zh": "特别关于1983年《天主教法典》第207条的问题"
      },
      "preface": {
       "it": "Prefazione di don Andrea D’Auria",
@@ -566,7 +569,8 @@
       "de": "Vorwort von Don Andrea D’Auria",
       "uk": "Передмова дона Андреа Д’Аурія",
       "ar": "تقديم الأب أندريا داوريا",
-      "pt": "Prefácio de don Andrea D’Auria"
+      "pt": "Prefácio de don Andrea D’Auria",
+      "zh": "Andrea D’Auria神父作序"
      },
      "pdf": {
       "it": "opuscula/pdf/L-ecclesialita-della-vita-consacrata-IT.pdf",
@@ -576,7 +580,8 @@
       "de": "opuscula/pdf/Die-Kirchlichkeit-des-geweihten-Lebens-DE.pdf",
       "uk": "opuscula/pdf/Tserkovnist-bohoposviachenoho-zhyttia-UK.pdf",
       "ar": "opuscula/pdf/Kanasiyyat-al-hayat-al-mukarrasa-AR.pdf",
-      "pt": "opuscula/pdf/A-eclesialidade-da-vida-consagrada-PT.pdf"
+      "pt": "opuscula/pdf/A-eclesialidade-da-vida-consagrada-PT.pdf",
+      "zh": "opuscula/pdf/Xianshen-shenghuo-de-jiaohuixing-ZH.pdf"
      },
      "pages": {
       "it": 336,
@@ -586,7 +591,8 @@
       "de": 368,
       "uk": 330,
       "ar": "264",
-      "pt": 336
+      "pt": 336,
+      "zh": 295
      },
      "cover": {
       "it": "opuscula/img/ii-it.jpg",
@@ -596,7 +602,8 @@
       "de": "opuscula/img/ii-de.jpg",
       "uk": "opuscula/img/ii-uk.jpg",
       "ar": "opuscula/img/ii-ar.jpg",
-      "pt": "opuscula/img/ii-pt.jpg"
+      "pt": "opuscula/img/ii-pt.jpg",
+      "zh": "opuscula/img/ii-zh.jpg"
      },
      "toc": {
       "it": [
@@ -838,6 +845,36 @@
         "",
         "Bibliografia"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "序言"
+       ],
+       [
+        "",
+        "导言"
+       ],
+       [
+        "I",
+        "1983年《天主教法典》形成<i>iter</i>中的教会性问题"
+       ],
+       [
+        "II",
+        "1983年<i>Codex Iuris Canonici</i>中“献身生活身份”的教会性：法典条文中的“不协调”"
+       ],
+       [
+        "III",
+        "论献身生活的教会性：重新编排拉丁法典的提议"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "",
+        "参考书目"
+       ]
       ]
      },
      "excerpt": {
@@ -848,7 +885,8 @@
       "de": "Gegenstand der vorliegenden Studie ist die Kirchlichkeit des geweihten Lebens in der nachkonziliaren Debatte, mit besonderem Bezug auf den Kodex des kanonischen Rechtes von 1983. Wenn wir von der „Kirchlichkeit des geweihten Lebens“ sprechen, meinen wir den Platz, den das geweihte Leben in der Verfassung der Kirche einnimmt, und die Rolle, die es darin spielt. Offensichtlich betrifft dies – in verbundener und untrennbarer Weise – die Theologie und die Ekklesiologie, die ihrerseits Grundlage des kanonischen Rechtes sind.",
       "uk": "Предметом цього дослідження є церковність богопосвяченого життя в післясоборовій дискусії з особливим урахуванням Кодексу канонічного права 1983 року. Говорячи про «церковність богопосвяченого життя», ми маємо на увазі місце, яке богопосвячене життя посідає, — і роль, яку воно відіграє, — в устрої Церкви. Очевидно, це стосується — спільно й нероздільно — богослов’я та еклезіології, які, своєю чергою, є основою канонічного права.",
       "ar": "موضوع هذه الدراسة كنسيّة الحياة المكرّسة في النقاش الذي تلا المجمع، مع إشارة خاصّة إلى مجموعة الحقّ القانونيّ لسنة 1983. وحين نتكلّم على ”كنسيّة الحياة المكرّسة“ نقصد المكان الذي تحتلّه الحياة المكرّسة – والدور الذي تؤدّيه – في بنية الكنيسة. وبديهيّ أنّ ذلك يخصّ – على نحو متلازم لا ينفصل – اللاهوت وعلم الكنيسة، وهما بدورهما أساس الحقّ القانونيّ.",
-      "pt": "O presente estudo tem por objeto a eclesialidade da vida consagrada no debate pós-conciliar, com especial referência ao Código de Direito Canônico de 1983. Quando falamos de “eclesialidade da vida consagrada” queremos referir-nos ao lugar que a vida consagrada ocupa – e ao papel que ela desempenha – na constituição da Igreja. Evidentemente, isso diz respeito – de modo conjunto e inseparável – à teologia e à eclesiologia, que por sua vez são fundamento do direito canônico."
+      "pt": "O presente estudo tem por objeto a eclesialidade da vida consagrada no debate pós-conciliar, com especial referência ao Código de Direito Canônico de 1983. Quando falamos de “eclesialidade da vida consagrada” queremos referir-nos ao lugar que a vida consagrada ocupa – e ao papel que ela desempenha – na constituição da Igreja. Evidentemente, isso diz respeito – de modo conjunto e inseparável – à teologia e à eclesiologia, que por sua vez são fundamento do direito canônico.",
+      "zh": "本研究的对象，是大公会议后讨论中献身生活的教会性，特别关系到1983年的《天主教法典》。我们谈论“献身生活的教会性”时，是指献身生活在教会的构成中所占的位置，以及它所担当的角色。显然，这一点同时而不可分地涉及神学和教会学，而二者又是教会法的基础。"
      },
      "about": {
       "it": [
@@ -890,6 +928,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "motto": {
@@ -928,6 +971,10 @@
       "pt": {
        "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/pt",
        "n": 334
+      },
+      "zh": {
+       "dir": "opuscula/hojas/l-ecclesialite-de-la-vie-consacree/zh",
+       "n": 293
       }
      },
      "year": {
