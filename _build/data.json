@@ -14496,7 +14496,8 @@
       "de": "die-heilige-katharina-von-siena-und-unser-eigenrecht",
       "uk": "sviata-kateryna-siienska-i-nashe-vlasne-pravo",
       "ar": "al-qiddisa-katarina-wa-haqquna-al-khass",
-      "pt": "santa-catarina-de-sena-e-o-nosso-direito-proprio"
+      "pt": "santa-catarina-de-sena-e-o-nosso-direito-proprio",
+      "zh": "sheng-nu-jiadalina-yu-women-de-guyoufa"
      },
      "title": {
       "es": "Santa Catalina de Siena y nuestro Derecho Propio",
@@ -14506,7 +14507,8 @@
       "de": "Die heilige Katharina von Siena und unser Eigenrecht",
       "uk": "Свята Катерина Сієнська і наше Власне право",
       "ar": "القديسة كاترينا السيانيّة وحقّنا الخاصّ",
-      "pt": "Santa Catarina de Sena e o nosso Direito Próprio"
+      "pt": "Santa Catarina de Sena e o nosso Direito Próprio",
+      "zh": "圣女加大利纳·锡耶纳与我们的固有法"
      },
      "subtitle": {
       "es": "",
@@ -14516,7 +14518,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-y-nuestro-Derecho-Propio-ES.pdf",
@@ -14526,7 +14529,8 @@
       "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-und-unser-Eigenrecht-DE.pdf",
       "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-i-nashe-Vlasne-pravo-UK.pdf",
       "ar": "sanctis/pdf/Al-qiddisa-Katarina-wa-haqquna-al-khass-AR.pdf",
-      "pt": "sanctis/pdf/Santa-Catarina-de-Sena-e-o-nosso-Direito-Proprio-PT.pdf"
+      "pt": "sanctis/pdf/Santa-Catarina-de-Sena-e-o-nosso-Direito-Proprio-PT.pdf",
+      "zh": "sanctis/pdf/Sheng-nu-Jiadalina-yu-women-de-guyoufa-ZH.pdf"
      },
      "pages": {
       "es": 30,
@@ -14536,7 +14540,8 @@
       "de": 34,
       "uk": 30,
       "ar": "25",
-      "pt": 30
+      "pt": 30,
+      "zh": 28
      },
      "cover": {
       "es": "sanctis/img/iii-es.jpg",
@@ -14546,7 +14551,8 @@
       "de": "sanctis/img/iii-de.jpg",
       "uk": "sanctis/img/iii-uk.jpg",
       "ar": "sanctis/img/iii-ar.jpg",
-      "pt": "sanctis/img/iii-pt.jpg"
+      "pt": "sanctis/img/iii-pt.jpg",
+      "zh": "sanctis/img/iii-zh.jpg"
      },
      "toc": {
       "es": [
@@ -14788,6 +14794,36 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "法律和神恩的序言"
+       ],
+       [
+        "",
+        "1. 圣女加大利纳在我们的会宪和灵修指南中"
+       ],
+       [
+        "",
+        "2. 圣女加大利纳在《献身生活指南》中"
+       ],
+       [
+        "",
+        "3. 圣女加大利纳在《神修辅导指南》中"
+       ],
+       [
+        "",
+        "4. 圣女加大利纳在《持续培育指南》和<i>Ratio</i>中"
+       ],
+       [
+        "",
+        "5. 圣女加大利纳在会祖的著作中"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -14798,7 +14834,8 @@
       "de": "Die göttliche Vorsehung hat gewollt, dass unser Eigenrecht in bestimmten Punkten durch die Lehre der heiligen Katharina von Siena bereichert wird. In gewisser Weise könnte man sagen, dass die Heilige aus Siena zum geistlichen Erbe unserer Ordensfamilie gehört.",
       "uk": "Божественне Провидіння захотіло, щоб наше Власне право було збагачене в певних аспектах наукою святої Катерини Сієнської. У певному сенсі можна сказати, що сієнська свята належить до духовної спадщини нашої чернечої Родини.",
       "ar": "شاءت العناية الإلهيّة أن يغتني حقّنا الخاصّ في جوانب معيّنة بعقيدة القديسة كاترينا السيانيّة. ويمكن القول، بنحو ما، إنّ القدّيسة السيانيّة جزء من التراث الروحيّ لعائلتنا الرهبانيّة.",
-      "pt": "A Divina Providência quis que o nosso Direito Próprio fosse enriquecido em determinados aspectos pela doutrina de Santa Catarina de Sena. Estas páginas percorrem os textos das Constituições, dos Diretórios e dos escritos do Fundador que citam a santa de Sena."
+      "pt": "A Divina Providência quis que o nosso Direito Próprio fosse enriquecido em determinados aspectos pela doutrina de Santa Catarina de Sena. Estas páginas percorrem os textos das Constituições, dos Diretórios e dos escritos do Fundador que citam a santa de Sena.",
+      "zh": "天主的照顾愿意我们的固有法，在某些方面，由圣女加大利纳·锡耶纳的道理所充实。在某种意义上，可以说，锡耶纳的圣女属于我们修会家庭的精神遗产。"
      },
      "about": {
       "es": [
@@ -14840,6 +14877,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -14878,6 +14920,10 @@
       "pt": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/pt",
        "n": 28
+      },
+      "zh": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-et-notre-droit-propre/zh",
+       "n": 26
       }
      }
     },
