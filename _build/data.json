@@ -19194,7 +19194,8 @@
       "de": "zulassungen-und-dauer-des-noviziats",
       "uk": "pryiniattia-ta-tryvalist-noviciatu",
       "ar": "al-qubul-wa-muddat-al-ibtida",
-      "pt": "admissoes-e-duracao-do-noviciado"
+      "pt": "admissoes-e-duracao-do-noviciado",
+      "zh": "zhunxu-yu-chuxue-de-qixian"
      },
      "title": {
       "es": "Admisiones y duración del noviciado",
@@ -19204,7 +19205,8 @@
       "de": "Zulassungen und Dauer des Noviziats",
       "uk": "Прийняття та тривалість новіціату",
       "ar": "القبول ومدّة الابتداء",
-      "pt": "Admissões e duração do noviciado"
+      "pt": "Admissões e duração do noviciado",
+      "zh": "准许与初学的期限"
      },
      "subtitle": {
       "es": "La competencia para admitir, la intimidad de las candidatas y el tiempo de prueba",
@@ -19214,7 +19216,8 @@
       "de": "Die Zuständigkeit für die Zulassung, der Schutz der Intimsphäre der Kandidatinnen und die Probezeit",
       "uk": "Компетенція приймати, приватність кандидаток і час випробування",
       "ar": "صلاحية القبول، وخصوصية المرشّحات، وزمن الاختبار",
-      "pt": "A competência para admitir, a intimidade das candidatas e o tempo de prova"
+      "pt": "A competência para admitir, a intimidade das candidatas e o tempo de prova",
+      "zh": "准许的权限、女候选人的隐私和考验的时期"
      },
      "pdf": {
       "es": "iure/pdf/Admisiones-y-duracion-del-noviciado-ES.pdf",
@@ -19224,7 +19227,8 @@
       "de": "iure/pdf/Zulassungen-und-Dauer-des-Noviziats-DE.pdf",
       "uk": "iure/pdf/Pryiniattia-ta-tryvalist-noviciatu-UK.pdf",
       "ar": "iure/pdf/Al-qubul-wa-muddat-al-ibtida-AR.pdf",
-      "pt": "iure/pdf/Admissoes-e-duracao-do-noviciado-PT.pdf"
+      "pt": "iure/pdf/Admissoes-e-duracao-do-noviciado-PT.pdf",
+      "zh": "iure/pdf/Zhunxu-yu-chuxue-de-qixian-ZH.pdf"
      },
      "pages": {
       "es": 26,
@@ -19234,7 +19238,8 @@
       "de": 27,
       "uk": 26,
       "ar": "22",
-      "pt": 26
+      "pt": 26,
+      "zh": 23
      },
      "cover": {
       "es": "iure/img/viii-es.jpg",
@@ -19244,7 +19249,8 @@
       "de": "iure/img/viii-de.jpg",
       "uk": "iure/img/viii-uk.jpg",
       "ar": "iure/img/viii-ar.jpg",
-      "pt": "iure/img/viii-pt.jpg"
+      "pt": "iure/img/viii-pt.jpg",
+      "zh": "iure/img/viii-zh.jpg"
      },
      "toc": {
       "es": [
@@ -19390,6 +19396,24 @@
         "",
         "3. A duração do noviciado"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 准许进入初学和宣愿的权限"
+       ],
+       [
+        "",
+        "2. 女候选人的隐私：个人报告和求助于专家"
+       ],
+       [
+        "",
+        "3. 初学的期限"
+       ]
       ]
      },
      "excerpt": {
@@ -19400,7 +19424,8 @@
       "de": "Diese Studie behandelt drei kanonische Fragen, die sich im Leben eines Ordensinstituts stellen, wenn die Art und Weise überprüft wird, wie Kandidatinnen aufgenommen und ausgebildet werden. Die erste lautet, wem die Zulassung zum Noviziat, zur zeitlichen und zur ewigen Profess zusteht und welche Vor- und Nachteile es hätte, diese Zulassungen der Generaloberin und ihrem Rat vorzubehalten (§ 1). Die zweite betrifft die Achtung der Intimsphäre der Kandidatinnen bei der Abfassung und Verwendung persönlicher Berichte und bei der Hinzuziehung von Sachverständigen (§ 2). Die dritte ist die Dauer des Noviziats: ob es ratsam ist, zwei Jahre statt des Mindestmaßes von einem Jahr zu verlangen (§ 3).\n\nAls Beispiel für Eigenrecht werden die Konstitutionen der Dienerinnen des Herrn und der Jungfrau von Matará (SSVM) angeführt. Neben den Canones des Codex von 1983 werden die entsprechenden Canones des Gesetzbuches der Katholischen Ostkirchen (CCEO, 1990) wiedergegeben, die zeigen, wie die andere Kodifikation der Kirche dieselben Fragen löst.",
       "uk": "У цьому дослідженні зібрано три канонічні питання, що постають у житті чернечого інституту, коли переглядають спосіб приймати й формувати кандидаток. Перше: кому належить допускати до новіціату, до тимчасової професії та до вічної професії і які переваги й недоліки мало б застереження цих допусків за Генеральною настоятелькою та її радою (§ 1). Друге: повага до приватності кандидаток під час укладання й використання особових звітів і залучення експертів (§ 2). Третє: тривалість новіціату, тобто чи варто вимагати двох років замість мінімального одного (§ 3).\n\nЯк приклад власного права наводяться Конституції Служебниць Господа і Діви Марії з Матару (SSVM). Поряд із канонами Кодексу 1983 року подано відповідні канони Кодексу канонів Східних Церков (CCEO, 1990), які показують, як ті самі питання розв’язує інша кодифікація Церкви.",
       "ar": "تجمع هذه الدراسة ثلاث مسائل قانونية تُطرح في حياة معهد رهباني حين يُعاد النظر في طريقة استقبال المرشّحات وتنشئتهنّ. الأولى: لمن تعود صلاحية القبول في الابتداء، وفي النذر المؤقّت، وفي النذر الدائم، وما مزايا حصر هذا القبول في الرئيسة العامّة ومجلسها وما مساوئه (§ 1). والثانية: احترام خصوصية المرشّحات في إعداد التقارير الشخصية واستعمالها وفي الاستعانة بالخبراء (§ 2). والثالثة: مدّة الابتداء، وهل يُستحسن اشتراط سنتين بدلًا من الحدّ الأدنى، أي سنة واحدة (§ 3).\n\nونورد مثالًا على الحقّ الخاصّ قوانينَ (دستورَ) رهبنة خادمات الرب وعذراء ماتارا (SSVM). وإلى جانب قوانين مجموعة 1983 نذكر القوانين المقابلة في مجموعة قوانين الكنائس الشرقية (CCEO، 1990)، التي تتيح أن نرى كيف تعالج التقنينةُ الأخرى في الكنيسة المسائلَ نفسها.",
-      "pt": "Este estudo reúne três questões canônicas que se apresentam na vida de um instituto religioso quando se revê o modo de receber e formar as candidatas. A primeira é a quem compete admitir ao noviciado, à profissão temporária e à profissão perpétua, e que vantagens e desvantagens teria reservar essas admissões à superiora geral e ao seu conselho (§ 1). A segunda é o respeito à intimidade das candidatas na elaboração e no uso dos relatórios pessoais e no recurso a peritos (§ 2). A terceira é a duração do noviciado: se convém exigir dois anos em vez do mínimo de um (§ 3).\n\nComo exemplo de direito próprio citam-se as Constituições das Servidoras do Senhor e da Virgem de Matará (SSVM). Junto aos cânones do Código de 1983 recolhem-se os cânones correspondentes do Código dos Cânones das Igrejas Orientais (CCEO, 1990), que permitem ver como a outra codificação da Igreja resolve as mesmas questões."
+      "pt": "Este estudo reúne três questões canônicas que se apresentam na vida de um instituto religioso quando se revê o modo de receber e formar as candidatas. A primeira é a quem compete admitir ao noviciado, à profissão temporária e à profissão perpétua, e que vantagens e desvantagens teria reservar essas admissões à superiora geral e ao seu conselho (§ 1). A segunda é o respeito à intimidade das candidatas na elaboração e no uso dos relatórios pessoais e no recurso a peritos (§ 2). A terceira é a duração do noviciado: se convém exigir dois anos em vez do mínimo de um (§ 3).\n\nComo exemplo de direito próprio citam-se as Constituições das Servidoras do Senhor e da Virgem de Matará (SSVM). Junto aos cânones do Código de 1983 recolhem-se os cânones correspondentes do Código dos Cânones das Igrejas Orientais (CCEO, 1990), que permitem ver como a outra codificação da Igreja resolve as mesmas questões.",
+      "zh": "本研究汇集三个教会法问题，它们在一个修会审视接纳和培育女候选人的方式时，在它的生活中提出。第一个是，准许进入初学、准许暂时宣愿和终身宣愿，属于谁的权限，以及把这些准许保留给总会长及其参议会，会有什么利弊（第1节）。第二个是，在编写和使用个人报告时，以及在求助于专家时，对女候选人隐私的尊重（第2节）。第三个是初学的期限：是否宜于要求两年，而不是最低限度的一年（第3节）。\n\n作为固有法的例子，引用上主及玛塔拉圣母婢女会（SSVM）的《会宪》。在1983年《法典》的条文旁边，收录《东方教会法典》（CCEO，1990年）的相应条文，它们使人看到，教会的另一部法典怎样解决同样的问题。"
      },
      "about": {
       "es": [
@@ -19442,6 +19467,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -19472,6 +19502,10 @@
       "ar": {
        "dir": "iure/hojas/admissions-et-duree-du-noviciat/ar",
        "n": 20
+      },
+      "zh": {
+       "dir": "iure/hojas/admissions-et-duree-du-noviciat/zh",
+       "n": 21
       }
      }
     },
