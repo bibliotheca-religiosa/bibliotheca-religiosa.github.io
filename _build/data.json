@@ -47923,7 +47923,8 @@
       "de": "rundschreiben-anima-christi",
       "uk": "tsyrkuliarni-lysty-anima-christi",
       "pt": "cartas-circulares-anima-christi",
-      "ar": "al-rasail-al-tamimiyya-anima-christi"
+      "ar": "al-rasail-al-tamimiyya-anima-christi",
+      "zh": "anima-christi-tonghan"
      },
      "title": {
       "es": "Cartas circulares de la M. María de Anima Christi",
@@ -47933,7 +47934,8 @@
       "de": "Rundschreiben der M. María de Anima Christi",
       "uk": "Циркулярні листи М. María de Anima Christi",
       "pt": "Cartas circulares da M. María de Anima Christi",
-      "ar": "الرسائل التعميميّة للأمّ María de Anima Christi"
+      "ar": "الرسائل التعميميّة للأمّ María de Anima Christi",
+      "zh": "María de Anima Christi姆姆通函"
      },
      "subtitle": {
       "es": "Superiora General · 1998–2014",
@@ -47943,7 +47945,8 @@
       "de": "Generaloberin · 1998–2014",
       "uk": "Генеральна Настоятелька · 1998–2014",
       "pt": "Superiora Geral · 1998–2014",
-      "ar": "الرئيسة العامّة · 1998–2014"
+      "ar": "الرئيسة العامّة · 1998–2014",
+      "zh": "总会长 · 1998–2014"
      },
      "pdf": {
       "es": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-ES.pdf",
@@ -47953,7 +47956,8 @@
       "de": "documenta/pdf/Rundschreiben-M-Maria-de-Anima-Christi-1998-2014-DE.pdf",
       "uk": "documenta/pdf/Tsyrkuliarni-lysty-M-Maria-de-Anima-Christi-1998-2014-UK.pdf",
       "pt": "documenta/pdf/Cartas-circulares-M-Maria-de-Anima-Christi-1998-2014-PT.pdf",
-      "ar": "documenta/pdf/Al-rasail-al-tamimiyya-M-Maria-de-Anima-Christi-1998-2014-AR.pdf"
+      "ar": "documenta/pdf/Al-rasail-al-tamimiyya-M-Maria-de-Anima-Christi-1998-2014-AR.pdf",
+      "zh": "documenta/pdf/Anima-Christi-tonghan-1998-2014-ZH.pdf"
      },
      "pages": {
       "es": 548,
@@ -47963,7 +47967,8 @@
       "de": 612,
       "uk": 555,
       "pt": 557,
-      "ar": 506
+      "ar": 506,
+      "zh": 501
      },
      "cover": {
       "es": "documenta/img/cartas-circulares-anima-christi-es.jpg",
@@ -47973,7 +47978,8 @@
       "de": "documenta/img/cartas-circulares-anima-christi-de.jpg",
       "uk": "documenta/img/cartas-circulares-anima-christi-uk.jpg",
       "pt": "documenta/img/cartas-circulares-anima-christi-pt.jpg",
-      "ar": "documenta/img/cartas-circulares-anima-christi-ar.jpg"
+      "ar": "documenta/img/cartas-circulares-anima-christi-ar.jpg",
+      "zh": "documenta/img/cartas-circulares-anima-christi-zh.jpg"
      },
      "toc": {
       "es": [
@@ -48535,6 +48541,76 @@
         "",
         "2014"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1998年"
+       ],
+       [
+        "",
+        "1999年"
+       ],
+       [
+        "",
+        "2000年"
+       ],
+       [
+        "",
+        "2001年"
+       ],
+       [
+        "",
+        "2002年"
+       ],
+       [
+        "",
+        "2003年"
+       ],
+       [
+        "",
+        "2004年"
+       ],
+       [
+        "",
+        "2005年"
+       ],
+       [
+        "",
+        "2006年"
+       ],
+       [
+        "",
+        "2007年"
+       ],
+       [
+        "",
+        "2008年"
+       ],
+       [
+        "",
+        "2009年"
+       ],
+       [
+        "",
+        "2010年"
+       ],
+       [
+        "",
+        "2011年"
+       ],
+       [
+        "",
+        "2012年"
+       ],
+       [
+        "",
+        "2013年"
+       ],
+       [
+        "",
+        "2014年"
+       ]
       ]
      },
      "excerpt": {
@@ -48545,7 +48621,8 @@
       "de": "aufgrund einer Anfrage, die man an mich gerichtet hat, schien es mir wichtig, einen Punkt über die Versetzung einer Schwester von einem Kloster in ein anderes zu klären und auch einige Kriterien für die Gesuche um Erlaubnis zum Verlassen der Klausur zu geben.",
       "uk": "У зв’язку з одним запитом, який мені поставили, я вважала важливим з’ясувати одне питання щодо переведення сестри з одного монастиря до іншого, а також дати деякі критерії щодо прохань про дозвіл вийти з клаузури.",
       "pt": "Com base numa consulta que me fizeram, pareceu-me importante esclarecer um ponto sobre a transferência de uma irmã de um mosteiro para outro, bem como dar alguns critérios acerca dos pedidos de permissão para sair da clausura.",
-      "ar": "بناءً على استشارة وُجّهت إليّ، رأيت من المهمّ توضيح نقطة في شأن نقل أخت من دير إلى آخر، وإعطاء بعض المعايير في شأن طلبات الإذن بالخروج من الحصن."
+      "ar": "بناءً على استشارة وُجّهت إليّ، رأيت من المهمّ توضيح نقطة في شأن نقل أخت من دير إلى آخر، وإعطاء بعض المعايير في شأن طلبات الإذن بالخروج من الحصن.",
+      "zh": "由于有人向我提出一个询问，我觉得有必要澄清关于修女从一座隐修院调到另一座隐修院的一点，也给出关于请求准许离开禁地的一些⁠准⁠则。"
      },
      "year": {
       "first": "1998-2014",
