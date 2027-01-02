@@ -7329,7 +7329,8 @@
       "en": "catecheses-on-the-consecrated-life",
       "uk": "katekhyzy-pro-bohoposviachene-zhyttia",
       "ar": "taalim-fi-al-hayat-al-mukarrasa",
-      "pt": "catequeses-sobre-a-vida-consagrada"
+      "pt": "catequeses-sobre-a-vida-consagrada",
+      "zh": "lun-xianshen-shenghuo-de-yaoli-jiangshou"
      },
      "title": {
       "it": "Catechesi sulla vita consacrata",
@@ -7339,7 +7340,8 @@
       "en": "Catecheses on the Consecrated Life",
       "uk": "Катехизи про богопосвячене життя",
       "ar": "تعاليم في الحياة المكرّسة",
-      "pt": "Catequeses sobre a vida consagrada"
+      "pt": "Catequeses sobre a vida consagrada",
+      "zh": "论献身生活的要理讲授"
      },
      "subtitle": {
       "it": "Settembre 1994 – marzo 1995, con le omelie e gli Angelus del Sinodo dei Vescovi. Edizione e presentazione di María Vergine dei Tramonti Simmermacher, SSVM",
@@ -7349,7 +7351,8 @@
       "en": "September 1994 – March 1995, with the homilies and Angelus addresses of the Synod of Bishops. Edited and introduced by María Vergine dei Tramonti Simmermacher, SSVM",
       "uk": "Вересень 1994 – березень 1995, з проповідями і молитвами «Angelus» Синоду єпископів. Видання і передмова: María Vergine dei Tramonti Simmermacher, SSVM",
       "ar": "أيلول/سبتمبر 1994 – آذار/مارس 1995، مع عظات سينودس الأساقفة وصلوات التبشير الملائكيّ فيه. إعداد وتقديم: María Vergine dei Tramonti Simmermacher, SSVM",
-      "pt": "Setembro de 1994 – março de 1995, com as homilias e os Angelus do Sínodo dos Bispos. Edição e apresentação: María Vergine dei Tramonti Simmermacher, SSVM"
+      "pt": "Setembro de 1994 – março de 1995, com as homilias e os Angelus do Sínodo dos Bispos. Edição e apresentação: María Vergine dei Tramonti Simmermacher, SSVM",
+      "zh": "1994年9月至1995年3月，附世界主教会议期间的讲道和三钟经讲话。María Vergine dei Tramonti Simmermacher, SSVM 编辑并作介绍"
      },
      "pdf": {
       "it": "opuscula/pdf/Catechesi-sulla-vita-consacrata-IT.pdf",
@@ -7359,7 +7362,8 @@
       "en": "opuscula/pdf/Catecheses-on-the-Consecrated-Life-EN.pdf",
       "uk": "opuscula/pdf/Katekhyzy-pro-bohoposviachene-zhyttia-UK.pdf",
       "ar": "opuscula/pdf/Taalim-fi-al-hayat-al-mukarrasa-AR.pdf",
-      "pt": "opuscula/pdf/Catequeses-sobre-a-vida-consagrada-PT.pdf"
+      "pt": "opuscula/pdf/Catequeses-sobre-a-vida-consagrada-PT.pdf",
+      "zh": "opuscula/pdf/Lun-xianshen-shenghuo-de-yaoli-jiangshou-ZH.pdf"
      },
      "pages": {
       "it": "125",
@@ -7369,7 +7373,8 @@
       "en": "127",
       "uk": "122",
       "ar": "92",
-      "pt": "125"
+      "pt": "125",
+      "zh": 111
      },
      "cover": {
       "it": "opuscula/img/x-it.jpg",
@@ -7379,7 +7384,8 @@
       "en": "opuscula/img/x-en.jpg",
       "uk": "opuscula/img/x-uk.jpg",
       "ar": "opuscula/img/x-ar.jpg",
-      "pt": "opuscula/img/x-pt.jpg"
+      "pt": "opuscula/img/x-pt.jpg",
+      "zh": "opuscula/img/x-zh.jpg"
      },
      "toc": {
       "it": [
@@ -8229,6 +8235,112 @@
         "Angelus",
         "No encerramento do Sínodo dos Bispos dedicado à vida consagrada"
        ]
+      ],
+      "zh": [
+       [
+        "要理讲授 1",
+        "教会中的献身生活"
+       ],
+       [
+        "要理讲授 2",
+        "献身生活的形式：献身生活在近代的发展和趋势"
+       ],
+       [
+        "要理讲授 3",
+        "基督的创立意愿"
+       ],
+       [
+        "要理讲授 4",
+        "献身生活圣召的促进"
+       ],
+       [
+        "要理讲授 5",
+        "献身生活的本质价值：圣愿"
+       ],
+       [
+        "要理讲授 6",
+        "成全之路：福音劝谕的道路，成全的身份或爱德的成全"
+       ],
+       [
+        "要理讲授 7",
+        "奉献的贞洁：贞洁和独身的恩赐"
+       ],
+       [
+        "要理讲授 8",
+        "基督新郎：在基督和教会的婚姻结合中的奉献贞洁"
+       ],
+       [
+        "要理讲授 9",
+        "贫穷圣愿：福音的贫穷，献身生活的本质条件"
+       ],
+       [
+        "要理讲授 10",
+        "献身生活中的福音服从"
+       ],
+       [
+        "要理讲授 11",
+        "在福音光照下的共同生活"
+       ],
+       [
+        "要理讲授 12",
+        "默观生活：献身生活中祈祷的承诺"
+       ],
+       [
+        "要理讲授 13",
+        "使徒生活：为教会服务的献身生活"
+       ],
+       [
+        "要理讲授 14",
+        "献身生活，基督之国的标记和见证"
+       ],
+       [
+        "要理讲授 15",
+        "会士司铎"
+       ],
+       [
+        "要理讲授 16",
+        "非司铎弟兄的献身生活"
+       ],
+       [
+        "要理讲授 17",
+        "女性的献身生活"
+       ],
+       [
+        "要理讲授 18",
+        "圣神在献身生活中的影响"
+       ],
+       [
+        "要理讲授 19",
+        "至圣童贞玛利亚和献身生活"
+       ],
+       [
+        "讲道",
+        "世界主教会议第九届常规大会隆重开幕"
+       ],
+       [
+        "三钟经",
+        "世界主教会议开幕感恩祭后"
+       ],
+       [
+        "讲道",
+        "世界主教会议期间五位会士列真福品"
+       ],
+       [
+        "三钟经",
+        "世界主教会议期间，五位会士列真福品感恩祭后"
+       ],
+       [
+        "三钟经",
+        "世界主教会议期间，在世界传教节"
+       ],
+       [
+        "讲道",
+        "世界主教会议第九届常规大会闭幕隆重共祭"
+       ],
+       [
+        "三钟经",
+        "专论献身生活的世界主教会议结束时"
+       ]
       ]
      },
      "excerpt": {
@@ -8239,7 +8351,8 @@
       "en": "The Ordinary General Assembly of the Synod of Bishops, which met in Rome in October 1994 under the presidency of the Holy Father John Paul II to reflect on the theme “The consecrated life and its mission in the Church and in the world”, bore precious fruit in the Post-Synodal Apostolic Exhortation Vita consecrata (VC). On the occasion of the 25th anniversary of the publication of this extraordinary document, we present here other valuable doctrinal texts on the consecrated life, which are one of the principal sources of the Exhortation: his Catecheses on the consecrated life.",
       "uk": "Звичайна Генеральна асамблея Синоду єпископів, що зібралася в Римі в жовтні 1994 року під головуванням Святішого Отця Івана Павла II, щоб роздумувати над темою «Богопосвячене життя та його місія в Церкві і у світі», принесла дорогоцінний плід — посинодальний апостольський адгортацій Vita consecrata (VC). З нагоди 25-ї річниці публікації цього надзвичайного документа ми подаємо тут інші цінні доктринальні тексти про богопосвячене життя, що становлять одне з головних джерел Адгортації: його Катехизи про богопосвячене…",
       "ar": "الجمعيّة العامّة العاديّة لسينودس الأساقفة، التي انعقدت في روما في شهر تشرين الأوّل/أكتوبر 1994 برئاسة الأب الأقدس يوحنّا بولس الثاني للتأمّل في موضوع «الحياة المكرّسة ورسالتها في الكنيسة وفي العالم»، كان من ثمارها الثمينة الإرشاد الرسوليّ ما بعد السينودس Vita consecrata (VC). وبمناسبة الذكرى الخامسة والعشرين لصدور هذه الوثيقة الفريدة، نقدّم هنا نصوصًا قيّمة أخرى في تعليم الحياة المكرّسة، هي من أهمّ مصادر الإرشاد: تعاليمه في الحياة…",
-      "pt": "A Assembleia Geral Ordinária do Sínodo dos Bispos, reunida em Roma no mês de outubro de 1994 e presidida pelo Santo Padre João Paulo II para refletir sobre o tema “A vida consagrada e sua missão na Igreja e no mundo”, teve como precioso fruto a Exortação apostólica pós-sinodal Vita consecrata (VC). Por ocasião do 25.º aniversário da publicação deste extraordinário documento, apresentamos aqui outros valiosos textos de matéria doutrinal sobre a vida consagrada, os quais constituem uma das fontes principais da Exortação: suas…"
+      "pt": "A Assembleia Geral Ordinária do Sínodo dos Bispos, reunida em Roma no mês de outubro de 1994 e presidida pelo Santo Padre João Paulo II para refletir sobre o tema “A vida consagrada e sua missão na Igreja e no mundo”, teve como precioso fruto a Exortação apostólica pós-sinodal Vita consecrata (VC). Por ocasião do 25.º aniversário da publicação deste extraordinário documento, apresentamos aqui outros valiosos textos de matéria doutrinal sobre a vida consagrada, os quais constituem uma das fontes principais da Exortação: suas…",
+      "zh": "世界主教会议常规大会，于1994年10月在罗马召开，由教宗若望保禄二世主持，为反省“献身生活及其在教会和世界中的使命”这主题，其宝贵的果实，就是会后宗座劝谕《献身生活》（<i>Vita consecrata</i>，VC）。在这份非凡文件发表二十五周年之际，我们在这里介绍在献身生活的道理方面其他有价值的文本，它们构成该劝谕的主要泉源之一：他关于献身生活的要理讲授。"
      },
      "about": {},
      "motto": {},
@@ -8255,7 +8368,8 @@
       "en": "First edition of the collection (in Spanish): 2021. Texts of John Paul II © Libreria Editrice Vaticana; originals at www.vatican.va. The catecheses, homilies and Angelus addresses were translated from the Italian for this edition, the introduction from the Spanish.",
       "uk": "Перше видання збірки (іспанською мовою): 2021. Тексти Івана Павла II © Libreria Editrice Vaticana; оригінали на www.vatican.va. Для цього видання їх перекладено з італійського оригіналу.",
       "ar": "الطبعة الأولى للمجموعة (بالإسبانيّة): 2021. نصوص يوحنّا بولس الثاني © <bdi>Libreria Editrice Vaticana</bdi>؛ الأصول في <bdi>www.vatican.va</bdi>. تُرجمت لهذه الطبعة عن الأصل الإيطاليّ.",
-      "pt": "Primeira edição da coletânea (em espanhol): 2021. Textos de João Paulo II © Libreria Editrice Vaticana; originais em www.vatican.va. As catequeses, homilias e Angelus foram traduzidos do italiano para esta edição; a apresentação, do espanhol."
+      "pt": "Primeira edição da coletânea (em espanhol): 2021. Textos de João Paulo II © Libreria Editrice Vaticana; originais em www.vatican.va. As catequeses, homilias e Angelus foram traduzidos do italiano para esta edição; a apresentação, do espanhol.",
+      "zh": "汇编第一版（西班牙文）：2021年。若望保禄二世的文本：© Libreria Editrice Vaticana；原文见 www.vatican.va。"
      },
      "leaves": {
       "it": {
@@ -8289,6 +8403,10 @@
       "pt": {
        "dir": "opuscula/hojas/catecheses-sur-la-vie-consacree/pt",
        "n": 123
+      },
+      "zh": {
+       "dir": "opuscula/hojas/catecheses-sur-la-vie-consacree/zh",
+       "n": 109
       }
      }
     },
