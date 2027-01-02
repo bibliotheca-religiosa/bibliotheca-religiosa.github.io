@@ -50,14 +50,14 @@
       "pt": "opuscula/pdf/Autoridade-e-obediencia-PT.pdf"
      },
      "pages": {
-      "es": 152,
-      "it": 152,
-      "fr": 154,
-      "en": 150,
-      "de": 166,
-      "uk": 146,
-      "ar": "126",
-      "pt": "148"
+      "es": 156,
+      "it": 156,
+      "fr": 158,
+      "en": 152,
+      "de": 168,
+      "uk": 148,
+      "ar": "128",
+      "pt": "152"
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
@@ -434,35 +434,35 @@
      "leaves": {
       "es": {
        "dir": "opuscula/hojas/autorite-et-obeissance/es",
-       "n": 150
+       "n": 154
       },
       "it": {
        "dir": "opuscula/hojas/autorite-et-obeissance/it",
-       "n": 150
+       "n": 154
       },
       "fr": {
        "dir": "opuscula/hojas/autorite-et-obeissance/fr",
-       "n": 152
+       "n": 156
       },
       "en": {
        "dir": "opuscula/hojas/autorite-et-obeissance/en",
-       "n": 148
+       "n": 150
       },
       "de": {
        "dir": "opuscula/hojas/autorite-et-obeissance/de",
-       "n": 164
+       "n": 166
       },
       "uk": {
        "dir": "opuscula/hojas/autorite-et-obeissance/uk",
-       "n": 144
+       "n": 146
       },
       "ar": {
        "dir": "opuscula/hojas/autorite-et-obeissance/ar",
-       "n": 124
+       "n": 126
       },
       "pt": {
        "dir": "opuscula/hojas/autorite-et-obeissance/pt",
-       "n": 146
+       "n": 150
       }
      },
      "year": {
