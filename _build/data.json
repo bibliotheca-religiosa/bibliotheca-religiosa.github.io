@@ -46402,37 +46402,43 @@
       "es": "reminiscencias-anexos-i",
       "it": "reminiscenze-allegati-i",
       "fr": "reminiscences-annexes-i",
-      "en": "reminiscences-annexes-i"
+      "en": "reminiscences-annexes-i",
+      "de": "erinnerungen-anhaenge-i"
      },
      "title": {
       "es": "Reminiscencias · Anexos 1-90",
       "it": "Reminiscenze · Allegati 1-90",
       "fr": "Réminiscences · Annexes 1-90",
-      "en": "Reminiscences · Annexes 1-90"
+      "en": "Reminiscences · Annexes 1-90",
+      "de": "Erinnerungen · Anhänge 1-90"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reminiscencias-Anexos-1-90-ES.pdf",
       "it": "documenta/pdf/Reminiscenze-Allegati-1-90-IT.pdf",
       "fr": "documenta/pdf/Reminiscences-Annexes-1-90-FR.pdf",
-      "en": "documenta/pdf/Reminiscences-Annexes-1-90-EN.pdf"
+      "en": "documenta/pdf/Reminiscences-Annexes-1-90-EN.pdf",
+      "de": "documenta/pdf/Erinnerungen-Anhaenge-1-90-DE.pdf"
      },
      "pages": {
       "es": 187,
       "it": 213,
       "fr": 219,
-      "en": 217
+      "en": 217,
+      "de": 232
      },
      "cover": {
       "es": "documenta/img/reminiscencias-anexos-i-es.jpg",
       "it": "documenta/img/reminiscencias-anexos-i-it.jpg",
       "fr": "documenta/img/reminiscencias-anexos-i-fr.jpg",
-      "en": "documenta/img/reminiscencias-anexos-i-en.jpg"
+      "en": "documenta/img/reminiscencias-anexos-i-en.jpg",
+      "de": "documenta/img/reminiscencias-anexos-i-de.jpg"
      },
      "toc": {
       "es": [
@@ -46458,13 +46464,20 @@
         "",
         "Note on this edition"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Zu dieser Ausgabe"
+       ]
       ]
      },
      "excerpt": {
       "es": "Este volumen reproduce en facsímil los anexos 1-90 de las Reminiscencias del P. Carlos Miguel Buela (1994), tomados de una copia encuadernada. Los números son los del original y corresponden a los que citan las notas del volumen de texto.",
       "it": "Questo volume dà in italiano il testo degli allegati 1-90 delle Reminiscenze del P. Carlos Miguel Buela (1994). La traduzione segue una trascrizione fatta su una copia rilegata dell’originale; le pagine in facsimile si trovano nel volume in spagnolo. I numeri sono quelli dell’originale e corrispondono a quelli citati nelle note del volume di testo.",
       "fr": "Ce volume donne en français le texte des annexes 1-90 des Réminiscences du P. Carlos Miguel Buela (1994). La traduction suit une transcription faite sur une copie reliée de l’original ; les pages en fac-similé se trouvent dans le volume en espagnol. Les numéros sont ceux de l’original et correspondent à ceux que citent les notes du volume de texte.",
-      "en": "This volume gives in English the text of annexes 1-90 of the Reminiscences of Fr. Carlos Miguel Buela (1994). The translation follows a transcription made from a bound copy of the original; the facsimile pages are in the Spanish volume. The numbers are those of the original and correspond to those cited in the notes of the volume of text."
+      "en": "This volume gives in English the text of annexes 1-90 of the Reminiscences of Fr. Carlos Miguel Buela (1994). The translation follows a transcription made from a bound copy of the original; the facsimile pages are in the Spanish volume. The numbers are those of the original and correspond to those cited in the notes of the volume of text.",
+      "de": "Dieser Band gibt den Text der Anhänge 1-90 der Erinnerungen von P. Carlos Miguel Buela (1994) auf Deutsch wieder. Die Übersetzung folgt einer Transkription, die nach einer gebundenen Kopie des Originals angefertigt wurde; die Faksimileseiten stehen im spanischen Band. Die Nummern sind die des Originals und entsprechen denen, die in den Anmerkungen des Textbandes angeführt werden."
      },
      "year": {
       "first": "Villa de Luján, 1994 (ad usum privatum)",
@@ -46490,37 +46503,43 @@
       "es": "reminiscencias-anexos-ii",
       "it": "reminiscenze-allegati-ii",
       "fr": "reminiscences-annexes-ii",
-      "en": "reminiscences-annexes-ii"
+      "en": "reminiscences-annexes-ii",
+      "de": "erinnerungen-anhaenge-ii"
      },
      "title": {
       "es": "Reminiscencias · Anexos 91-149",
       "it": "Reminiscenze · Allegati 91-149",
       "fr": "Réminiscences · Annexes 91-149",
-      "en": "Reminiscences · Annexes 91-149"
+      "en": "Reminiscences · Annexes 91-149",
+      "de": "Erinnerungen · Anhänge 91-149"
      },
      "subtitle": {
       "es": "",
       "it": "",
       "fr": "",
-      "en": ""
+      "en": "",
+      "de": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reminiscencias-Anexos-91-149-ES.pdf",
       "it": "documenta/pdf/Reminiscenze-Allegati-91-149-IT.pdf",
       "fr": "documenta/pdf/Reminiscences-Annexes-91-149-FR.pdf",
-      "en": "documenta/pdf/Reminiscences-Annexes-91-149-EN.pdf"
+      "en": "documenta/pdf/Reminiscences-Annexes-91-149-EN.pdf",
+      "de": "documenta/pdf/Erinnerungen-Anhaenge-91-149-DE.pdf"
      },
      "pages": {
       "es": 174,
       "it": 149,
       "fr": 157,
-      "en": 152
+      "en": 152,
+      "de": 165
      },
      "cover": {
       "es": "documenta/img/reminiscencias-anexos-ii-es.jpg",
       "it": "documenta/img/reminiscencias-anexos-ii-it.jpg",
       "fr": "documenta/img/reminiscencias-anexos-ii-fr.jpg",
-      "en": "documenta/img/reminiscencias-anexos-ii-en.jpg"
+      "en": "documenta/img/reminiscencias-anexos-ii-en.jpg",
+      "de": "documenta/img/reminiscencias-anexos-ii-de.jpg"
      },
      "toc": {
       "es": [
@@ -46546,13 +46565,20 @@
         "",
         "Note on this edition"
        ]
+      ],
+      "de": [
+       [
+        "",
+        "Zu dieser Ausgabe"
+       ]
       ]
      },
      "excerpt": {
       "es": "Este volumen reproduce en facsímil los anexos 91-149 de las Reminiscencias del P. Carlos Miguel Buela (1994), tomados de una copia encuadernada. Los números son los del original y corresponden a los que citan las notas del volumen de texto. La obra remite también a anexos posteriores al 149, que no figuran en la copia utilizada.",
       "it": "Questo volume dà in italiano il testo degli allegati 91-149 delle Reminiscenze del P. Carlos Miguel Buela (1994). La traduzione segue una trascrizione fatta su una copia rilegata dell’originale; le pagine in facsimile si trovano nel volume in spagnolo. I numeri sono quelli dell’originale e corrispondono a quelli citati nelle note del volume di testo. L’opera rinvia anche ad allegati posteriori al 149, che non figurano nella copia utilizzata.",
       "fr": "Ce volume donne en français le texte des annexes 91-149 des Réminiscences du P. Carlos Miguel Buela (1994). La traduction suit une transcription faite sur une copie reliée de l’original ; les pages en fac-similé se trouvent dans le volume en espagnol. Les numéros sont ceux de l’original et correspondent à ceux que citent les notes du volume de texte. L’ouvrage renvoie aussi à des annexes postérieures à la 149, qui ne figurent pas dans la copie utilisée.",
-      "en": "This volume gives in English the text of annexes 91-149 of the Reminiscences of Fr. Carlos Miguel Buela (1994). The translation follows a transcription made from a bound copy of the original; the facsimile pages are in the Spanish volume. The numbers are those of the original and correspond to those cited in the notes of the volume of text. The work also refers to annexes after number 149, which are not in the copy used."
+      "en": "This volume gives in English the text of annexes 91-149 of the Reminiscences of Fr. Carlos Miguel Buela (1994). The translation follows a transcription made from a bound copy of the original; the facsimile pages are in the Spanish volume. The numbers are those of the original and correspond to those cited in the notes of the volume of text. The work also refers to annexes after number 149, which are not in the copy used.",
+      "de": "Dieser Band gibt den Text der Anhänge 91-149 der Erinnerungen von P. Carlos Miguel Buela (1994) auf Deutsch wieder. Die Übersetzung folgt einer Transkription, die nach einer gebundenen Kopie des Originals angefertigt wurde; die Faksimileseiten stehen im spanischen Band. Die Nummern sind die des Originals und entsprechen denen, die in den Anmerkungen des Textbandes angeführt werden. Das Werk verweist auch auf Anhänge nach Nummer 149, die in der verwendeten Kopie nicht enthalten sind."
      },
      "year": {
       "first": "Villa de Luján, 1994 (ad usum privatum)",
