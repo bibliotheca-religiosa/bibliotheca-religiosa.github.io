@@ -8878,7 +8878,8 @@
       "de": "freiheit-und-weihe",
       "uk": "svoboda-i-posviata",
       "ar": "al-hurriyya-wa-al-takris",
-      "pt": "liberdade-e-consagracao"
+      "pt": "liberdade-e-consagracao",
+      "zh": "ziyou-yu-fengxian"
      },
      "title": {
       "es": "Libertad y consagración",
@@ -8888,7 +8889,8 @@
       "de": "Freiheit und Weihe",
       "uk": "Свобода і посвята",
       "ar": "الحرّيّة والتكريس",
-      "pt": "Liberdade e consagração"
+      "pt": "Liberdade e consagração",
+      "zh": "自由与奉献"
      },
      "subtitle": {
       "es": "Raíces protestantes de la crisis de la vida religiosa",
@@ -8898,7 +8900,8 @@
       "de": "Die protestantischen Wurzeln der Krise des Ordenslebens",
       "uk": "Протестантське коріння кризи чернечого життя",
       "ar": "الجذور البروتستانتيّة لأزمة الحياة الرهبانيّة",
-      "pt": "Raízes protestantes da crise da vida religiosa"
+      "pt": "Raízes protestantes da crise da vida religiosa",
+      "zh": "修会生活危机的新教根源"
      },
      "pdf": {
       "es": "opuscula/pdf/Libertad-y-consagracion-ES.pdf",
@@ -8908,7 +8911,8 @@
       "de": "opuscula/pdf/Freiheit-und-Weihe-DE.pdf",
       "uk": "opuscula/pdf/Svoboda-i-posviata-UK.pdf",
       "ar": "opuscula/pdf/Al-hurriyya-wa-al-takris-AR.pdf",
-      "pt": "opuscula/pdf/Liberdade-e-consagracao-PT.pdf"
+      "pt": "opuscula/pdf/Liberdade-e-consagracao-PT.pdf",
+      "zh": "opuscula/pdf/Ziyou-yu-fengxian-ZH.pdf"
      },
      "pages": {
       "es": 106,
@@ -8918,7 +8922,8 @@
       "de": 119,
       "uk": 108,
       "ar": "90",
-      "pt": 106
+      "pt": 106,
+      "zh": 105
      },
      "cover": {
       "es": "opuscula/img/xii-es.jpg",
@@ -8928,7 +8933,8 @@
       "de": "opuscula/img/xii-de.jpg",
       "uk": "opuscula/img/xii-uk.jpg",
       "ar": "opuscula/img/xii-ar.jpg",
-      "pt": "opuscula/img/xii-pt.jpg"
+      "pt": "opuscula/img/xii-pt.jpg",
+      "zh": "opuscula/img/xii-zh.jpg"
      },
      "toc": {
       "es": [
@@ -10866,6 +10872,248 @@
         "",
         "Índice de assuntos"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "缩写表"
+       ],
+       [
+        "",
+        "导言"
+       ],
+       [
+        "sub",
+        "为什么重返路德"
+       ],
+       [
+        "sub",
+        "论点"
+       ],
+       [
+        "sub",
+        "方法和资料来源"
+       ],
+       [
+        "sub",
+        "本小书的计划"
+       ],
+       [
+        "",
+        "第一章　反对自己身份的会士"
+       ],
+       [
+        "sub",
+        "1.1. 十五世纪末的修会生活"
+       ],
+       [
+        "sub",
+        "1.2. 马丁会士：圣召和危机"
+       ],
+       [
+        "sub",
+        "1.3. 反对严规派"
+       ],
+       [
+        "sub",
+        "1.4. 沃尔姆斯和瓦尔特堡：《圣愿评断》"
+       ],
+       [
+        "sub",
+        "1.5. 1522年的出走和结婚"
+       ],
+       [
+        "sub",
+        "1.6. 总结：废除，而不是改革"
+       ],
+       [
+        "",
+        "第二章　根源：唯独信德、唯独圣经和无形的教会"
+       ],
+       [
+        "sub",
+        "2.1. 奥卡姆：无差别的自由和唯意志论"
+       ],
+       [
+        "sub",
+        "2.2. 唯独信德：归算的义和倾注的义"
+       ],
+       [
+        "sub",
+        "2.3. 十字架：基督的补赎和刑罚性的解读"
+       ],
+       [
+        "sub",
+        "2.4. 唯独圣经：权威转移到解释者"
+       ],
+       [
+        "sub",
+        "2.5. 一个没有中介的教会"
+       ],
+       [
+        "sub",
+        "2.6. 为修会生活剩下什么"
+       ],
+       [
+        "",
+        "第三章　《隐修圣愿评断》的论证"
+       ],
+       [
+        "sub",
+        "3.1. 写作的机缘和致父亲的信"
+       ],
+       [
+        "sub",
+        "3.2. 第一部分：圣愿违反天主的圣言"
+       ],
+       [
+        "sub",
+        "3.3. 第二部分：圣愿违反信德"
+       ],
+       [
+        "sub",
+        "3.4. 第三部分：圣愿违反福音的自由"
+       ],
+       [
+        "sub",
+        "3.5. 第四部分：圣愿违反天主的诫命"
+       ],
+       [
+        "sub",
+        "3.6. 第五部分：隐修生活违反理性，以及著作的结论"
+       ],
+       [
+        "sub",
+        "3.7. 意见：路德所让步的和所拒绝的"
+       ],
+       [
+        "",
+        "第四章　面对天主教道理的圣愿"
+       ],
+       [
+        "sub",
+        "4.1. 路德的提法：靶子是圣愿"
+       ],
+       [
+        "sub",
+        "4.2. 第一个论证：圣愿违反天主的圣言"
+       ],
+       [
+        "sub",
+        "4.3. 第二个论证：圣愿违反信德"
+       ],
+       [
+        "sub",
+        "4.4. 第三个论证：圣愿违反福音的自由"
+       ],
+       [
+        "sub",
+        "4.5. 第四个论证：圣愿违反诫命和爱德"
+       ],
+       [
+        "sub",
+        "4.6. 第五个论证：隐修生活违反理性"
+       ],
+       [
+        "sub",
+        "4.7. 教会学的根底和本章的总结"
+       ],
+       [
+        "",
+        "第五章　修会生活属于教会"
+       ],
+       [
+        "sub",
+        "5.1. 路德的教会学和圣愿的位置"
+       ],
+       [
+        "sub",
+        "5.2. 修会身份是在教会内的身份：圣多玛斯"
+       ],
+       [
+        "sub",
+        "5.3. 教会接受圣愿"
+       ],
+       [
+        "sub",
+        "5.4. 教会维护修会身份：从圣阿穆尔的威廉到皮斯托亚"
+       ],
+       [
+        "sub",
+        "5.5. 一个在教会内不能缺少的身份"
+       ],
+       [
+        "sub",
+        "5.6. 共融和中介"
+       ],
+       [
+        "sub",
+        "5.7. 本章的总结"
+       ],
+       [
+        "",
+        "第六章　从路德到大公会议后的危机"
+       ],
+       [
+        "sub",
+        "6.1. 问题和方法"
+       ],
+       [
+        "sub",
+        "6.2. 对中介者的厌恶：从新教到美洲主义"
+       ],
+       [
+        "sub",
+        "6.3. 没有基础的自由"
+       ],
+       [
+        "sub",
+        "6.4. 大公会议和对它的接受"
+       ],
+       [
+        "sub",
+        "6.5. 1983年法典和“平面化”"
+       ],
+       [
+        "sub",
+        "6.6. 对路德的明确接受：<i>CONFER</i> 2017"
+       ],
+       [
+        "sub",
+        "6.7. 教会训导当局的答复：服从和自由"
+       ],
+       [
+        "sub",
+        "6.8. 总结：能肯定的和不能肯定的"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "sub",
+        "所已显示的"
+       ],
+       [
+        "sub",
+        "恢复修会身份及其教会性"
+       ],
+       [
+        "sub",
+        "在连续性中阅读大公会议"
+       ],
+       [
+        "sub",
+        "为培育"
+       ],
+       [
+        "",
+        "作者索引"
+       ],
+       [
+        "",
+        "主题索引"
+       ]
       ]
      },
      "excerpt": {
@@ -10876,7 +11124,8 @@
       "de": "Im November 1521 widmete Martin Luther von der Wartburg aus seinem Vater ein Buch mit dem Titel Urteil über die Mönchsgelübde. In dem Brief, der ihm vorangeht, beschrieb er sich selbst mit einer Formel, die das Buch zusammenfasst: «jetzt bin ich Mönch und zugleich bin ich es nicht; ich bin eine neue Kreatur, nicht des Papstes, sondern Christi». Das Buch vertrat die These, die Mönchsgelübde stünden im Widerspruch zum Wort Gottes, zum Glauben, zur christlichen Freiheit, zu den Geboten und zur Vernunft, und folgerte, sie seien «zu meiden und ganz und gar abzuschaffen». 1522 stellten die Augustiner von Wittenberg es dem Gewissen jedes Einzelnen anheim, das Kloster zu verlassen, und sie verließen es in großer Zahl; in Norddeutschland, schreibt Sáenz, blieb kaum ein Benediktinerkloster übrig (Kap. 1.5).",
       "uk": "У листопаді 1521 року в замку Вартбург Мартін Лютер присвятив своєму батькові книжку під назвою Судження про чернечі обіти. У листі, що її відкриває, він описував себе формулою, яка підсумовує книжку: «тепер я чернець і водночас не чернець; я нове створіння, не папи, а Христа». Книжка стверджувала, що чернечі обіти суперечать Божому слову, вірі, християнській свободі, заповідям і розумові, і робила висновок, що їх слід «цілком уникати і скасувати». 1522 року августинці у Віттенберзі залишили на сумління кожного вихід з монастиря, і вийшло їх багато; на півночі Німеччини, пише Саенс, ледве залишився якийсь бенедиктинський монастир (розд. 1.5).",
       "ar": "في تشرين الثاني/نوفمبر 1521، من قلعة فارتبورغ، أهدى مارتن لوثر إلى أبيه كتابًا عنوانه الحكم في النذور الرهبانيّة. وفي الرسالة التي تتصدّره وصف نفسه بعبارة تختصر الكتاب: «أنا الآن راهب ولست راهبًا في آنٍ معًا؛ أنا خليقة جديدة، لا للبابا بل للمسيح». وكان الكتاب يذهب إلى أنّ النذور الرهبانيّة مخالفة لكلمة الله وللإيمان وللحرّيّة المسيحيّة وللوصايا وللعقل، ويخلص إلى أنّه يجب «تجنّبها وإلغاؤها كلّيًّا». وفي 1522 ترك أغسطينيّو فيتنبرغ لضمير كلّ واحد أمر الخروج من الدير، فخرج عدد كبير منهم؛ وفي شمال ألمانيا، يكتب ساينس، لم يكد يبقى دير بندكتيّ واحد (الفصل 1.5).",
-      "pt": "Em novembro de 1521, do castelo de Wartburg, Martinho Lutero dedicou ao pai um livro intitulado Juízo sobre os votos monásticos. Na carta que o encabeça descrevia-se a si mesmo com uma fórmula que resume o livro: «agora sou monge e ao mesmo tempo não o sou; sou uma nova criatura, não do papa, mas de Cristo». O livro sustentava que os votos monásticos eram contrários à palavra de Deus, à fé, à liberdade cristã, aos mandamentos e à razão, e concluía que deviam «ser evitados e suprimidos por completo». Em 1522 os agostinianos de Wittenberg deixaram à consciência de cada um sair do convento, e saíram em grande número; no norte da Alemanha, escreve Sáenz, mal restou algum mosteiro beneditino (cap. 1.5)."
+      "pt": "Em novembro de 1521, do castelo de Wartburg, Martinho Lutero dedicou ao pai um livro intitulado Juízo sobre os votos monásticos. Na carta que o encabeça descrevia-se a si mesmo com uma fórmula que resume o livro: «agora sou monge e ao mesmo tempo não o sou; sou uma nova criatura, não do papa, mas de Cristo». O livro sustentava que os votos monásticos eram contrários à palavra de Deus, à fé, à liberdade cristã, aos mandamentos e à razão, e concluía que deviam «ser evitados e suprimidos por completo». Em 1522 os agostinianos de Wittenberg deixaram à consciência de cada um sair do convento, e saíram em grande número; no norte da Alemanha, escreve Sáenz, mal restou algum mosteiro beneditino (cap. 1.5).",
+      "zh": "1521年11月，马丁·路德从瓦尔特堡，把一部题为《论隐修圣愿的评断》的书献给他的父亲。在置于书首的信中，他以一句概括全书的话描述自己：“现在我是隐修士，同时又不是；我是一个新受造物，不是教宗的，而是基督的”。这书主张，隐修圣愿违反天主的圣言、信德、基督徒的自由、诫命和理性，并结论说，它们应“避免并完全废除”。1522年，维滕贝格的奥斯定会士，让每人按自己的良心决定是否离开会院，而离开的人为数众多；在德国北部，Sáenz写道，几乎没有剩下一座本笃会隐修院（1.5节）。"
      },
      "about": {
       "es": [
@@ -10918,6 +11167,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "motto": {
@@ -10949,6 +11203,10 @@
       "de": {
        "dir": "opuscula/hojas/liberte-et-consecration/de",
        "n": 117
+      },
+      "zh": {
+       "dir": "opuscula/hojas/liberte-et-consecration/zh",
+       "n": 103
       }
      }
     },
