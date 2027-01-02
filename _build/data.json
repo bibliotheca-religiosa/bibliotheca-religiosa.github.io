@@ -19433,7 +19433,8 @@
       "de": "die-abwesenheit-vom-ordenshaus",
       "pt": "a-ausencia-da-casa-religiosa",
       "uk": "vidsutnist-u-chernechomu-domi",
-      "ar": "al-ghiyab-an-al-bayt-al-rahbani"
+      "ar": "al-ghiyab-an-al-bayt-al-rahbani",
+      "zh": "likai-xiuhui-huiyuan"
      },
      "title": {
       "es": "La ausencia de la casa religiosa",
@@ -19443,7 +19444,8 @@
       "de": "Die Abwesenheit vom Ordenshaus",
       "pt": "A ausência da casa religiosa",
       "uk": "Відсутність у чернечому домі",
-      "ar": "الغياب عن البيت الرهبانيّ"
+      "ar": "الغياب عن البيت الرهبانيّ",
+      "zh": "离开修会会院"
      },
      "subtitle": {
       "es": "Comentario al can. 665 y a sus modificaciones posteriores",
@@ -19453,7 +19455,8 @@
       "de": "Kommentar zu can. 665 und zu seinen späteren Änderungen",
       "pt": "Comentário ao cân. 665 e às suas modificações posteriores",
       "uk": "Коментар до кан. 665 та його пізніших змін",
-      "ar": "تعليق على ق. 665 وعلى تعديلاته اللاحقة"
+      "ar": "تعليق على ق. 665 وعلى تعديلاته اللاحقة",
+      "zh": "对第665条及其以后修改的注解"
      },
      "pdf": {
       "es": "iure/pdf/La-ausencia-de-la-casa-religiosa-ES.pdf",
@@ -19463,7 +19466,8 @@
       "de": "iure/pdf/Die-Abwesenheit-vom-Ordenshaus-DE.pdf",
       "pt": "iure/pdf/A-ausencia-da-casa-religiosa-PT.pdf",
       "uk": "iure/pdf/Vidsutnist-u-chernechomu-domi-UK.pdf",
-      "ar": "iure/pdf/Al-ghiyab-an-al-bayt-al-rahbani-AR.pdf"
+      "ar": "iure/pdf/Al-ghiyab-an-al-bayt-al-rahbani-AR.pdf",
+      "zh": "iure/pdf/Likai-xiuhui-huiyuan-ZH.pdf"
      },
      "pages": {
       "es": 37,
@@ -19473,7 +19477,8 @@
       "de": 40,
       "pt": 37,
       "uk": 38,
-      "ar": 32
+      "ar": 32,
+      "zh": 34
      },
      "cover": {
       "es": "iure/img/ix-es.jpg",
@@ -19483,7 +19488,8 @@
       "de": "iure/img/ix-de.jpg",
       "pt": "iure/img/ix-pt.jpg",
       "uk": "iure/img/ix-uk.jpg",
-      "ar": "iure/img/ix-ar.jpg"
+      "ar": "iure/img/ix-ar.jpg",
+      "zh": "iure/img/ix-zh.jpg"
      },
      "toc": {
       "es": [
@@ -19885,6 +19891,56 @@
         "",
         "ملحق: نموذج إذن بالغياب"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 条文的文本和它的来源"
+       ],
+       [
+        "",
+        "2. 居住在自己的修会会院"
+       ],
+       [
+        "",
+        "3. 长期离开"
+       ],
+       [
+        "",
+        "4. 没有时间限制的三种原因"
+       ],
+       [
+        "",
+        "5. 离开会士的法律地位"
+       ],
+       [
+        "",
+        "6. 离开和在外居住"
+       ],
+       [
+        "",
+        "7. 不合法的离开"
+       ],
+       [
+        "",
+        "8. 禁地隐修女"
+       ],
+       [
+        "",
+        "9. 固有法：SSVM《会宪》的例子"
+       ],
+       [
+        "",
+        "对咨询的答复"
+       ],
+       [
+        "",
+        "附录：离开准许的范本"
+       ]
       ]
      },
      "excerpt": {
@@ -19895,7 +19951,8 @@
       "de": "Diese Studie ist aus einer Anfrage entstanden: Gibt es eine Grenze für die Erlaubnis zur längeren Abwesenheit? Wie lange darf eine Ordensfrau ihrer Kommunität fernbleiben? Die Frage wird oft gestellt, und die Antwort ist weniger einfach, als es scheint, denn der Canon, der die Materie regelt, can. 665, unterscheidet unter ein und demselben Wort sehr verschiedene Situationen.\n\nDer Canon enthält eine Pflicht, nämlich unter Wahrung des gemeinsamen Lebens im eigenen Haus zu wohnen, und drei Erlaubnisse von unterschiedlicher Reichweite: die gewöhnliche Erlaubnis des Oberen, das Haus zu verlassen, die Erlaubnis des höheren Oberen, bis zu einem Jahr außerhalb der Häuser des Instituts zu leben, und dieselbe Erlaubnis ohne zeitliche Grenze, wenn der Grund Krankheit, Studium oder Apostolat im Namen des Instituts ist. § 2 befasst sich mit dem gegenteiligen Fall: mit dem Ordensmitglied, das sich ohne Erlaubnis entfernt, um sich dem Gehorsam zu entziehen.",
       "pt": "Este estudo nasceu de uma consulta: há um limite para a licença de ausência prolongada? Por quanto tempo uma religiosa pode estar ausente da sua comunidade? A pergunta é frequente e a resposta menos simples do que parece, porque o cânon que regula a matéria, o cân. 665, distingue situações muito diversas sob uma mesma palavra.\n\nO cânon contém uma obrigação, residir na própria casa observando a vida comum, e três licenças de alcance distinto: a licença ordinária do superior para sair de casa, a licença do superior maior para viver fora das casas do instituto até um ano, e a mesma licença sem limite de tempo quando a causa é a doença, os estudos ou o apostolado em nome do instituto. O § 2 ocupa-se do caso contrário: o religioso que se ausenta sem licença para se subtrair à obediência.",
       "uk": "Це дослідження виникло із запиту: чи є межа для дозволу на довшу відсутність? Як довго черниця може бути відсутньою у своїй спільноті? Питання ставлять часто, а відповідь не така проста, як здається, бо канон, що регулює цю матерію, кан. 665, розрізняє під одним словом дуже різні ситуації.\n\nКанон містить один обов’язок — жити у власному домі, провадячи спільне життя, — і три дозволи різного обсягу: звичайний дозвіл настоятеля вийти з дому, дозвіл вищого настоятеля жити поза домами інституту до одного року і такий самий дозвіл без часової межі, коли причиною є хвороба, навчання чи апостолят від імені інституту. § 2 стосується протилежного випадку: ченця, який відсутній без дозволу, щоб ухилитися від послуху.",
-      "ar": "نشأت هذه الدراسة من استشارة: هل من حدّ للإذن بالغياب الطويل؟ وكم من الوقت يمكن لراهبة أن تغيب عن جماعتها؟ السؤال متكرّر، والجواب أقلّ بساطة ممّا يبدو، لأنّ القانون الذي ينظّم هذه المادّة، أي ق. 665، يميّز تحت كلمة واحدة أوضاعًا شديدة الاختلاف.\n\nيتضمّن القانون واجبًا واحدًا، هو الإقامة في البيت الخاصّ مع المحافظة على الحياة المشتركة، وثلاثة أذون متفاوتة المدى: إذن الرئيس العاديّ للخروج من البيت، وإذن الرئيس الكبير للعيش خارج بيوت المؤسّسة حتّى سنة، والإذن نفسه بلا حدّ زمنيّ حين يكون السبب المرض أو الدراسة أو العمل الرسوليّ باسم المؤسّسة. ويعالج البند 2 الحالة المعاكسة: الراهب الذي يتغيّب بلا إذن ليتملّص من الطاعة."
+      "ar": "نشأت هذه الدراسة من استشارة: هل من حدّ للإذن بالغياب الطويل؟ وكم من الوقت يمكن لراهبة أن تغيب عن جماعتها؟ السؤال متكرّر، والجواب أقلّ بساطة ممّا يبدو، لأنّ القانون الذي ينظّم هذه المادّة، أي ق. 665، يميّز تحت كلمة واحدة أوضاعًا شديدة الاختلاف.\n\nيتضمّن القانون واجبًا واحدًا، هو الإقامة في البيت الخاصّ مع المحافظة على الحياة المشتركة، وثلاثة أذون متفاوتة المدى: إذن الرئيس العاديّ للخروج من البيت، وإذن الرئيس الكبير للعيش خارج بيوت المؤسّسة حتّى سنة، والإذن نفسه بلا حدّ زمنيّ حين يكون السبب المرض أو الدراسة أو العمل الرسوليّ باسم المؤسّسة. ويعالج البند 2 الحالة المعاكسة: الراهب الذي يتغيّب بلا إذن ليتملّص من الطاعة.",
+      "zh": "这研究诞生于一项咨询：长期离开的准许，有期限吗？一位修女能离开自己的团体多久？这问题是常见的，而它的答复，不如看来的那样简单，因为规范这事项的条文，即第665条，在同一个词下，区分十分不同的处境。\n\n这条文包含一项义务，即居住在自己的会院并度共同生活，和三种范围不同的准许：上司为外出会院的通常准许；高级上司为在会的会院以外生活直到一年的准许；和当原因是疾病、研究或以会的名义所执行的使徒工作时，没有时间限制的同一准许。第2项论述相反的情况：没有准许而离开，以逃避服从的会士。"
      },
      "about": {
       "es": [
@@ -19937,6 +19994,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -19947,6 +20009,10 @@
       "es": {
        "dir": "iure/hojas/la-ausencia-de-la-casa-religiosa/es",
        "n": 35
+      },
+      "zh": {
+       "dir": "iure/hojas/l-absence-de-la-maison-religieuse/zh",
+       "n": 32
       }
      }
     },
