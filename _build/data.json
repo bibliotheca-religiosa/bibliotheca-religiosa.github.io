@@ -20517,7 +20517,8 @@
       "de": "die-ekklesialitaet-unseres-charismas",
       "pt": "a-eclesialidade-do-nosso-carisma",
       "uk": "ekleziialnist-nashoi-kharyzmy",
-      "ar": "kanasiyyat-karizmana"
+      "ar": "kanasiyyat-karizmana",
+      "zh": "women-shenen-de-jiaohuixing"
      },
      "title": {
       "es": "La eclesialidad de nuestro Carisma",
@@ -20527,7 +20528,8 @@
       "de": "Die Ekklesialität unseres Charismas",
       "pt": "A eclesialidade do nosso Carisma",
       "uk": "Еклезіальність нашої харизми",
-      "ar": "كنسيّة كاريزمانا"
+      "ar": "كنسيّة كاريزمانا",
+      "zh": "我们神恩的教会性"
      },
      "subtitle": {
       "es": "El decreto de erección canónica y aprobación de las Constituciones del Instituto Servidoras del Señor y de la Virgen de Matará. Reflexión canónica en el 20.º aniversario (2004-2024)",
@@ -20537,7 +20539,8 @@
       "de": "Das Dekret der kanonischen Errichtung und der Approbation der Konstitutionen des Instituts der Dienerinnen des Herrn und der Jungfrau von Matará. Kanonistische Überlegung zum 20. Jahrestag (2004-2024)",
       "pt": "O decreto de ereção canônica e aprovação das Constituições do Instituto Servidoras do Senhor e da Virgem de Matará. Reflexão canônica no 20.º aniversário (2004-2024)",
       "uk": "Декрет про канонічне еригування та схвалення Конституцій Інституту Служебниць Господа і Діви Марії з Матару. Канонічні роздуми у 20-ту річницю (2004-2024)",
-      "ar": "مرسوم الإنشاء القانونيّ وإقرار الدساتير لرهبنة خادمات الربّ وعذراء ماتارا. تأمّل قانونيّ في الذكرى العشرين (2004-2024)"
+      "ar": "مرسوم الإنشاء القانونيّ وإقرار الدساتير لرهبنة خادمات الربّ وعذراء ماتارا. تأمّل قانونيّ في الذكرى العشرين (2004-2024)",
+      "zh": "上主及玛塔拉圣母婢女会的法定建立和《会宪》批准法令。二十周年的教会法反省（2004-2024年）"
      },
      "pdf": {
       "es": "iure/pdf/La-eclesialidad-de-nuestro-Carisma-ES.pdf",
@@ -20547,7 +20550,8 @@
       "de": "iure/pdf/Die-Ekklesialitaet-unseres-Charismas-DE.pdf",
       "pt": "iure/pdf/A-eclesialidade-do-nosso-Carisma-PT.pdf",
       "uk": "iure/pdf/Ekleziialnist-nashoi-kharyzmy-UK.pdf",
-      "ar": "iure/pdf/Kanasiyyat-karizmana-AR.pdf"
+      "ar": "iure/pdf/Kanasiyyat-karizmana-AR.pdf",
+      "zh": "iure/pdf/Women-shenen-de-jiaohuixing-ZH.pdf"
      },
      "pages": {
       "es": 55,
@@ -20557,7 +20561,8 @@
       "de": 58,
       "pt": 53,
       "uk": 54,
-      "ar": 43
+      "ar": 43,
+      "zh": 47
      },
      "cover": {
       "es": "iure/img/eclesialidad-es.jpg",
@@ -20567,7 +20572,8 @@
       "de": "iure/img/eclesialidad-de.jpg",
       "pt": "iure/img/eclesialidad-pt.jpg",
       "uk": "iure/img/eclesialidad-uk.jpg",
-      "ar": "iure/img/eclesialidad-ar.jpg"
+      "ar": "iure/img/eclesialidad-ar.jpg",
+      "zh": "iure/img/eclesialidad-zh.jpg"
      },
      "toc": {
       "es": [
@@ -20741,6 +20747,28 @@
         "",
         "خاتمة"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "法定建立"
+       ],
+       [
+        "",
+        "《会宪》的批准"
+       ],
+       [
+        "",
+        "神恩的教会性：修会的自治和对圣统的从属"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -20751,7 +20779,8 @@
       "de": "Unter der Protokollnummer \\[Prot. VSC 09/2003\\] unterzeichnete der Bischof der Diözese Velletri-Segni (Italien), Mgr. Andrea Maria Erba, am 24. März 2004 das Dekret der kanonischen Errichtung des weiblichen Ordensinstituts der „Dienerinnen des Herrn und der Jungfrau von Matará“. In diesem Jahr begehen wir den 20. Jahrestag dieses Dokuments.\n\nDieses Dokument hat eine grundlegende Bedeutung im Leben unseres Instituts und der Kirche. Es handelt sich vor allem um eine theologische Bedeutung, über die kanonische Bedeutung hinaus. Es ist der Augenblick, in dem die charismatischen und die hierarchischen Gaben einander „begegnen“, die von demselben Heiligen Geist hervorgerufen sind und dasselbe Ziel haben: die Ehre Gottes und den Aufbau der Kirche.",
       "pt": "Sob o número de protocolo \\[Prot. VSC 09/2003\\], em 24 de março de 2004, o Bispo da Diocese de Velletri-Segni (Itália), Mons. Andrea Maria Erba, assinou o decreto de ereção canônica do instituto religioso feminino das “Servidoras do Senhor e da Virgem de Matará”. Celebramos neste ano o 20.º aniversário desse documento.\n\nEsse documento tem uma importância fundamental na vida do nosso instituto e da Igreja. Trata-se, sobretudo, de uma importância teológica, para além da importância canônica. É o momento em que se “encontram” os dons carismáticos e os hierárquicos, originados pelo mesmo Espírito Santo e com a mesma finalidade: a glória de Deus e a edificação da Igreja.",
       "uk": "Під номером протоколу \\[Prot. VSC 09/2003\\] 24 березня 2004 року єпископ єпархії Веллетрі-Сеньї (Італія) монс. Andrea Maria Erba підписав декрет про канонічне еригування, тобто заснування актом церковної влади, жіночого чернечого інституту «Служебниць Господа і Діви Марії з Матару». Цього року ми святкуємо 20-ту річницю цього документа.\n\nЦей документ має основоположне значення в житті нашого інституту й Церкви. Ідеться передусім про богословське значення, понад канонічне. Це мить, коли «зустрічаються» харизматичні та ієрархічні дари, що походять від того самого Святого Духа й мають ту саму мету: славу Божу і збудування Церкви.",
-      "ar": "تحت رقم البروتوكول [\\[Prot. VSC 09/2003\\]]{dir=ltr}، في 24 آذار 2004، وقّع أسقف أبرشيّة فيلّيتري-سينيي (إيطاليا)، المطران أندريا ماريا إربا، مرسوم الإنشاء القانونيّ للمؤسّسة الرهبانيّة النسائيّة «خادمات الربّ وعذراء ماتارا». ونحتفل هذه السنة بالذكرى العشرين لهذه الوثيقة.\n\nلهذه الوثيقة أهمّيّة أساسيّة في حياة رهبنتنا وفي حياة الكنيسة. وهي قبل كلّ شيء أهمّيّة لاهوتيّة، تتجاوز الأهمّيّة القانونيّة. إنّها اللحظة التي «تلتقي» فيها المواهب الكاريزميّة والمواهب التراتبيّة، وقد صدرت عن الروح القدس نفسه ولها الغاية نفسها: مجد الله وبنيان الكنيسة."
+      "ar": "تحت رقم البروتوكول [\\[Prot. VSC 09/2003\\]]{dir=ltr}، في 24 آذار 2004، وقّع أسقف أبرشيّة فيلّيتري-سينيي (إيطاليا)، المطران أندريا ماريا إربا، مرسوم الإنشاء القانونيّ للمؤسّسة الرهبانيّة النسائيّة «خادمات الربّ وعذراء ماتارا». ونحتفل هذه السنة بالذكرى العشرين لهذه الوثيقة.\n\nلهذه الوثيقة أهمّيّة أساسيّة في حياة رهبنتنا وفي حياة الكنيسة. وهي قبل كلّ شيء أهمّيّة لاهوتيّة، تتجاوز الأهمّيّة القانونيّة. إنّها اللحظة التي «تلتقي» فيها المواهب الكاريزميّة والمواهب التراتبيّة، وقد صدرت عن الروح القدس نفسه ولها الغاية نفسها: مجد الله وبنيان الكنيسة.",
+      "zh": "2004年3月24日，韦莱特里-塞尼（意大利）教区主教Andrea Maria Erba蒙席，以\\[Prot. VSC 09/2003\\]的文号，签署了“上主及玛塔拉圣母婢女会”这女修会法定建立的法令。今年我们庆祝这文件的二十周年。\n\n这文件在我们修会和教会的生活中，具有根本的重要性。它首先是一种神学的重要性，超出教会法的重要性。这是神恩性的恩赐和圣统性的恩赐“相遇”的时刻，它们由同一圣神所产生，而它们的目的是同一的：天主的光荣和教会的建树。"
      },
      "about": {
       "es": [
@@ -20793,6 +20822,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -20803,6 +20837,10 @@
       "es": {
        "dir": "iure/hojas/la-eclesialidad-de-nuestro-carisma/es",
        "n": 54
+      },
+      "zh": {
+       "dir": "iure/hojas/l-ecclesialite-de-notre-charisme/zh",
+       "n": 45
       }
      },
      "revision": true
