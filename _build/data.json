@@ -13674,7 +13674,8 @@
       "de": "johannes-vom-kreuz-doctor-mysticus",
       "uk": "ivan-vid-khresta-doctor-mysticus",
       "ar": "yuhanna-al-salib-doctor-mysticus",
-      "pt": "sao-joao-da-cruz-doctor-mysticus"
+      "pt": "sao-joao-da-cruz-doctor-mysticus",
+      "zh": "sheng-shizi-ruowang-doctor-mysticus"
      },
      "title": {
       "es": "San Juan de la Cruz, <i>doctor mysticus</i>",
@@ -13684,7 +13685,8 @@
       "de": "Johannes vom Kreuz, <i>doctor mysticus</i>",
       "uk": "Іван від Хреста, <i>doctor mysticus</i>",
       "ar": "يوحنّا الصليب، <i>doctor mysticus</i>",
-      "pt": "São João da Cruz, <i>doctor mysticus</i>"
+      "pt": "São João da Cruz, <i>doctor mysticus</i>",
+      "zh": "圣十字若望，<i>doctor mysticus</i>"
      },
      "subtitle": {
       "es": "Fundamentos canónicos y teológicos del doctorado eclesial (1926–2026)",
@@ -13694,7 +13696,8 @@
       "de": "Kanonische und theologische Grundlagen der Erhebung zum Kirchenlehrer (1926–2026)",
       "uk": "Канонічні й богословські підстави проголошення Учителем Церкви (1926–2026)",
       "ar": "الأسس القانونيّة واللاهوتيّة لإعلانه ملفانًا للكنيسة (1926–2026)",
-      "pt": "Fundamentos canônicos e teológicos do doutorado eclesial (1926–2026)"
+      "pt": "Fundamentos canônicos e teológicos do doutorado eclesial (1926–2026)",
+      "zh": "教会圣师职衔的教会法和神学基础（1926–2026）"
      },
      "pdf": {
       "es": "sanctis/pdf/San-Juan-de-la-Cruz-doctor-mysticus-ES.pdf",
@@ -13704,7 +13707,8 @@
       "de": "sanctis/pdf/Johannes-vom-Kreuz-doctor-mysticus-DE.pdf",
       "uk": "sanctis/pdf/Ivan-vid-Khresta-doctor-mysticus-UK.pdf",
       "ar": "sanctis/pdf/Yuhanna-al-Salib-doctor-mysticus-AR.pdf",
-      "pt": "sanctis/pdf/Sao-Joao-da-Cruz-doctor-mysticus-PT.pdf"
+      "pt": "sanctis/pdf/Sao-Joao-da-Cruz-doctor-mysticus-PT.pdf",
+      "zh": "sanctis/pdf/Sheng-Shizi-Ruowang-doctor-mysticus-ZH.pdf"
      },
      "pages": {
       "es": 73,
@@ -13714,7 +13718,8 @@
       "de": 77,
       "uk": 68,
       "ar": "60",
-      "pt": 70
+      "pt": 70,
+      "zh": 61
      },
      "cover": {
       "es": "sanctis/img/i-es.jpg",
@@ -13724,7 +13729,8 @@
       "de": "sanctis/img/i-de.jpg",
       "uk": "sanctis/img/i-uk.jpg",
       "ar": "sanctis/img/i-ar.jpg",
-      "pt": "sanctis/img/i-pt.jpg"
+      "pt": "sanctis/img/i-pt.jpg",
+      "zh": "sanctis/img/i-zh.jpg"
      },
      "toc": {
       "es": [
@@ -13934,6 +13940,32 @@
         "",
         "6. Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 引言"
+       ],
+       [
+        "",
+        "2. 圣十字若望圣师职衔的历史和法律前提"
+       ],
+       [
+        "",
+        "3. 教会圣师职衔的现行法律框架"
+       ],
+       [
+        "",
+        "4. 宣布一位教会圣师的教会法程序"
+       ],
+       [
+        "",
+        "5. 宣布圣十字若望的历史iter"
+       ],
+       [
+        "",
+        "6. 结论"
+       ]
       ]
      },
      "excerpt": {
@@ -13944,7 +13976,8 @@
       "de": "Wir begehen den hundertsten Jahrestag der Erhebung des heiligen Johannes vom Kreuz zum Kirchenlehrer der universalen Kirche durch Papst Pius XI. am 24. August 1926. Hundert Jahre nach diesem Akt ist es angebracht, sich seinen kanonischen und theologischen Grundlagen erneut zuzuwenden und dabei den rechtlichen Sinn des Titels <i>doctor Ecclesiae universalis</i> zu untersuchen, insbesondere die besondere Prägung als <i>doctor mysticus</i>, die durch die päpstliche Erklärung in Kontinuität mit einer bereits gefestigten Lehrtradition bestätigt wurde.",
       "uk": "Ми відзначаємо сторіччя проголошення святого Івана від Хреста Учителем вселенської Церкви, яке здійснив папа Пій XI 24 серпня 1926 року.",
       "ar": "نحتفل بالمئويّة الأولى لإعلان القدّيس يوحنّا الصليب ملفانًا للكنيسة الجامعة، الذي أصدره البابا بيوس الحادي عشر في 24 آب/أغسطس 1926.",
-      "pt": "Estamos celebrando o centenário da proclamação de São João da Cruz como doutor da Igreja universal pelo papa Pio XI, realizada em 24 de agosto de 1926. Cem anos depois desse ato, convém voltar aos seus fundamentos canônicos e teológicos, examinando o sentido jurídico do título <i>doctor Ecclesiae universalis</i> e, em particular, a conotação singular de <i>doctor mysticus</i> que a declaração papal veio confirmar, em continuidade com uma tradição doutrinal já consolidada."
+      "pt": "Estamos celebrando o centenário da proclamação de São João da Cruz como doutor da Igreja universal pelo papa Pio XI, realizada em 24 de agosto de 1926. Cem anos depois desse ato, convém voltar aos seus fundamentos canônicos e teológicos, examinando o sentido jurídico do título <i>doctor Ecclesiae universalis</i> e, em particular, a conotação singular de <i>doctor mysticus</i> que a declaração papal veio confirmar, em continuidade com uma tradição doutrinal já consolidada.",
+      "zh": "我们正在庆祝教宗庇护十一世宣布圣十字若望为普世教会圣师的一百周年，这宣布于1926年8月24日完成。\n\n在这行为一百年以后，适宜重新审视它的教会法和神学基础，考察<i>doctor Ecclesiae universalis</i>这称号的法律意义，特别是<i>doctor mysticus</i>的独特含义，教宗的宣布确认了它，并与一个已经稳固的道理传统相连续。"
      },
      "about": {
       "es": [
@@ -13986,6 +14019,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -14032,6 +14070,10 @@
       "pt": {
        "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/pt",
        "n": 68
+      },
+      "zh": {
+       "dir": "sanctis/hojas/saint-jean-de-la-croix-doctor-mysticus/zh",
+       "n": 59
       }
      }
     },
