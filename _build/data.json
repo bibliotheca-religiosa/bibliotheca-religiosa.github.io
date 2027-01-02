@@ -947,7 +947,8 @@
       "de": "das-geweihte-leben-spur-der-dreifaltigkeit",
       "uk": "bohoposviachene-zhyttia-slid-triitsi",
       "ar": "al-hayat-al-mukarrasa-atharan-lil-thaluth",
-      "pt": "a-vida-consagrada-como-vestigio-da-trindade"
+      "pt": "a-vida-consagrada-como-vestigio-da-trindade",
+      "zh": "xianshen-shenghuo-sanyi-de-zuji"
      },
      "title": {
       "es": "La vida consagrada como huella de la Trinidad en la historia",
@@ -957,7 +958,8 @@
       "de": "Das geweihte Leben als Spur der Dreifaltigkeit in der Geschichte",
       "uk": "Богопосвячене життя як слід Трійці в історії",
       "ar": "الحياة المكرّسة أثرًا للثالوث في التاريخ",
-      "pt": "A vida consagrada como vestígio da Trindade na história"
+      "pt": "A vida consagrada como vestígio da Trindade na história",
+      "zh": "献身生活：天主圣三在历史中的足迹"
      },
      "subtitle": {
       "es": "Versión provisional (diciembre de 2026)",
@@ -967,7 +969,8 @@
       "de": "Vorläufige Fassung (Dezember 2026)",
       "uk": "Попередня версія (грудень 2026)",
       "ar": "نسخة مؤقّتة، كانون الأوّل/ديسمبر 2026",
-      "pt": "Versão provisória (dezembro de 2026)"
+      "pt": "Versão provisória (dezembro de 2026)",
+      "zh": "暂定版（2026年12月）"
      },
      "pdf": {
       "es": "opuscula/pdf/La-vida-consagrada-huella-de-la-Trinidad-ES-provisional.pdf",
@@ -977,7 +980,8 @@
       "de": "opuscula/pdf/Das-geweihte-Leben-Spur-der-Dreifaltigkeit-DE-vorlaeufig.pdf",
       "uk": "opuscula/pdf/Bohoposviachene-zhyttia-slid-Triitsi-UK-poperednia.pdf",
       "ar": "opuscula/pdf/Al-hayat-al-mukarrasa-athar-al-thaluth-AR-muaqqata.pdf",
-      "pt": "opuscula/pdf/A-vida-consagrada-como-vestigio-da-Trindade-PT.pdf"
+      "pt": "opuscula/pdf/A-vida-consagrada-como-vestigio-da-Trindade-PT.pdf",
+      "zh": "opuscula/pdf/Xianshen-shenghuo-Sanyi-de-zuji-ZH.pdf"
      },
      "pages": {
       "es": 111,
@@ -987,7 +991,8 @@
       "de": 115,
       "uk": 111,
       "ar": "95",
-      "pt": 111
+      "pt": 111,
+      "zh": 105
      },
      "cover": {
       "es": "opuscula/img/iii-es.jpg",
@@ -997,7 +1002,8 @@
       "de": "opuscula/img/iii-de.jpg",
       "uk": "opuscula/img/iii-uk.jpg",
       "ar": "opuscula/img/iii-ar.jpg",
-      "pt": "opuscula/img/iii-pt.jpg"
+      "pt": "opuscula/img/iii-pt.jpg",
+      "zh": "opuscula/img/iii-zh.jpg"
      },
      "toc": {
       "es": [
@@ -1623,6 +1629,84 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "导言"
+       ],
+       [
+        "1",
+        "减少的数据"
+       ],
+       [
+        "2",
+        "De Paolis所见的原因"
+       ],
+       [
+        "3",
+        "《献身生活》早已提醒的事"
+       ],
+       [
+        "4",
+        "神圣的起源和降生的逻辑"
+       ],
+       [
+        "5",
+        "福音劝谕的圣三幅度"
+       ],
+       [
+        "6",
+        "两千年的足迹"
+       ],
+       [
+        "7",
+        "革新就是回到泉源"
+       ],
+       [
+        "8",
+        "忠信与丰产"
+       ],
+       [
+        "9",
+        "本质、教会性和使命"
+       ],
+       [
+        "10",
+        "按照圣多玛斯的成全身份"
+       ],
+       [
+        "11",
+        "推动圣召"
+       ],
+       [
+        "12",
+        "修会生活的各阶段"
+       ],
+       [
+        "13",
+        "分辨时代的征兆"
+       ],
+       [
+        "14",
+        "面对享乐主义的贞洁"
+       ],
+       [
+        "15",
+        "面对唯物主义和财富的贫穷"
+       ],
+       [
+        "16",
+        "面对权威和自由危机的服从"
+       ],
+       [
+        "17",
+        "在每个阶段活出每个圣愿"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -1633,7 +1717,8 @@
       "de": "1996 schrieb Johannes Paul II., das geweihte Leben werde „zu einer der greifbaren Spuren, welche die Dreifaltigkeit in der Geschichte hinterlässt, damit die Menschen die Anziehungskraft der göttlichen Schönheit und die Sehnsucht nach ihr entdecken können“ (VC 20). Dreißig Jahre später sieht, wer auf das Ordensleben in Europa blickt, vor allem, dass es abnimmt. Dieses Buch fragt, wie eine Lebensform, die zu verschwinden scheint, Spur der Dreifaltigkeit bleiben kann und was sie tun muss, um es zu sein.",
       "uk": "1996 року Іван Павло II писав, що богопосвячене життя «стає одним із конкретних слідів, які Трійця залишає в історії, щоб люди могли відкрити принадність Божественної краси і тугу за нею» (VC 20). Через тридцять років той, хто дивиться на чернече життя в Європі, бачить передусім, що воно зменшується. Ця книжка ставить питання, як може й далі бути слідом Трійці форма життя, що, здається, зникає, і що вона має робити, щоб ним бути.",
       "ar": "في سنة 1996 كتب يوحنّا بولس الثاني أنّ الحياة المكرّسة «تصير أحد الآثار الملموسة التي يتركها الثالوث في التاريخ، لكي يستطيع البشر أن يكتشفوا جاذبيّة الجمال الإلهيّ والحنين إليه» (VC 20؛ ترجمتنا). وبعد ثلاثين سنة، من ينظر إلى الحياة الرهبانيّة في أوروبا يرى قبل كلّ شيء أنّها تتناقص. يتساءل هذا الكتاب كيف يمكن لشكل من الحياة يبدو أنّه يزول أن يبقى أثرًا للثالوث، وماذا عليه أن يفعل ليكون كذلك.",
-      "pt": "Em 1996, João Paulo II escreveu que a vida consagrada “torna-se um dos vestígios concretos que a Trindade deixa na história, para que os homens possam descobrir o encanto e a saudade da beleza divina” (VC 20). Trinta anos depois, quem olha para a vida religiosa na Europa vê, antes de tudo, que ela diminui. Este livro pergunta-se como pode continuar a ser vestígio da Trindade uma forma de vida que parece desaparecer, e o que deve fazer para sê-lo."
+      "pt": "Em 1996, João Paulo II escreveu que a vida consagrada “torna-se um dos vestígios concretos que a Trindade deixa na história, para que os homens possam descobrir o encanto e a saudade da beleza divina” (VC 20). Trinta anos depois, quem olha para a vida religiosa na Europa vê, antes de tudo, que ela diminui. Este livro pergunta-se como pode continuar a ser vestígio da Trindade uma forma de vida que parece desaparecer, e o que deve fazer para sê-lo.",
+      "zh": "1996年，若望保禄二世写道，献身生活“成为天主圣三在历史中留下的具体足迹之一，使人能够发现天主之美的吸引力和对它的怀念”（VC 20）。三十年后，注视欧洲修会生活的人，首先看到的是它在减少。本书要问的是：一种似乎正在消失的生活方式，怎样能够继续是天主圣三的足迹；为了成为这足迹，它又应当做什么。"
      },
      "motto": {
       "x": "Instaurare omnia in Christo",
@@ -1671,6 +1756,10 @@
       "pt": {
        "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/pt",
        "n": 109
+      },
+      "zh": {
+       "dir": "opuscula/hojas/la-vie-consacree-trace-de-la-trinite/zh",
+       "n": 103
       }
      },
      "year": {
