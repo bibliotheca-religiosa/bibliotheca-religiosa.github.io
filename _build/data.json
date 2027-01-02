@@ -20029,7 +20029,8 @@
       "de": "die-wahl-der-generaloberin",
       "pt": "a-eleicao-da-superiora-geral",
       "uk": "vybory-heneralnoi-nastoiatelky",
-      "ar": "intikhab-al-raisa-al-amma"
+      "ar": "intikhab-al-raisa-al-amma",
+      "zh": "zonghuizhang-de-xuanju"
      },
      "title": {
       "es": "La elección de la superiora general",
@@ -20039,7 +20040,8 @@
       "de": "Die Wahl der Generaloberin",
       "pt": "A eleição da superiora geral",
       "uk": "Вибори генеральної настоятельки",
-      "ar": "انتخاب الرئيسة العامّة"
+      "ar": "انتخاب الرئيسة العامّة",
+      "zh": "总会长的选举"
      },
      "subtitle": {
       "es": "y la designación de los otros superiores",
@@ -20049,7 +20051,8 @@
       "de": "und die Bestellung der übrigen Oberen",
       "pt": "e a designação dos demais superiores",
       "uk": "та призначення інших настоятелів",
-      "ar": "وتعيين سائر الرؤساء"
+      "ar": "وتعيين سائر الرؤساء",
+      "zh": "和其他上司的指定"
      },
      "pdf": {
       "es": "iure/pdf/La-eleccion-de-la-superiora-general-ES.pdf",
@@ -20059,7 +20062,8 @@
       "de": "iure/pdf/Die-Wahl-der-Generaloberin-DE.pdf",
       "pt": "iure/pdf/A-eleicao-da-superiora-geral-PT.pdf",
       "uk": "iure/pdf/Vybory-heneralnoi-nastoiatelky-UK.pdf",
-      "ar": "iure/pdf/Intikhab-al-raisa-al-amma-AR.pdf"
+      "ar": "iure/pdf/Intikhab-al-raisa-al-amma-AR.pdf",
+      "zh": "iure/pdf/Zonghuizhang-de-xuanju-ZH.pdf"
      },
      "pages": {
       "es": 39,
@@ -20069,7 +20073,8 @@
       "de": 41,
       "pt": 38,
       "uk": 39,
-      "ar": 32
+      "ar": 32,
+      "zh": 35
      },
      "cover": {
       "es": "iure/img/x-es.jpg",
@@ -20079,7 +20084,8 @@
       "de": "iure/img/x-de.jpg",
       "pt": "iure/img/x-pt.jpg",
       "uk": "iure/img/x-uk.jpg",
-      "ar": "iure/img/x-ar.jpg"
+      "ar": "iure/img/x-ar.jpg",
+      "zh": "iure/img/x-zh.jpg"
      },
      "toc": {
       "es": [
@@ -20385,6 +20391,44 @@
         "",
         "خلاصة الشروط"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 上司的职务和它的授予"
+       ],
+       [
+        "",
+        "2. 能当选之人的条件"
+       ],
+       [
+        "",
+        "3. 职务的时间（第624条）"
+       ],
+       [
+        "",
+        "4. 总会长的选举"
+       ],
+       [
+        "",
+        "5. 其他上司的指定"
+       ],
+       [
+        "",
+        "6. 选举真正相称而适合的人（第626条）"
+       ],
+       [
+        "",
+        "7. 善于选择：分辨的准则"
+       ],
+       [
+        "",
+        "条件的综合"
+       ]
       ]
      },
      "excerpt": {
@@ -20395,7 +20439,8 @@
       "de": "Die Bestellung der Person, die ein Ordensinstitut leiten soll, ist einer der gewichtigsten Akte seines Lebens. Von der guten Wahl der Generaloberin hängt in hohem Maß der Gang des ganzen Instituts für mehrere Jahre ab; von der guten Bestellung der Provinz- und Lokaloberinnen hängen der Friede der Kommunitäten, die Ausbildung der Schwestern und die Fruchtbarkeit der Apostolate ab.\n\nDiese Studie stellt die Bedingungen zusammen, die in jedem Ordensinstitut allgemein zu beachten sind, um die Generaloberin zu wählen und die übrigen Oberen zu bestellen. Sie folgt der Ordnung der Canones des Codex Iuris Canonici von 1983, die von den Oberen (cann. 617-626) und vom Generalkapitel (can. 631) handeln, zusammen mit den allgemeinen Normen über die Kirchenämter und die Wahlen (cann. 145-196). Als Kommentar dient der des Kardinals Velasio De Paolis, <i>La vida consagrada en la Iglesia</i>. Für die praktischen Kriterien der Unterscheidung wird das Kapitel „Saber elegir“ („Zu wählen wissen“) von P. Carlos Miguel Buela herangezogen, das im fünften Band von <i>Las Servidoras</i> erschienen ist und mit Einfachheit die Fragen stellt, die sich die Wählenden stellen sollten.",
       "pt": "A designação de quem há de governar um instituto religioso é um dos atos mais graves da sua vida. Da boa eleição da superiora geral depende em grande parte o andamento de todo o instituto durante vários anos; da boa designação das superioras provinciais e locais dependem a paz das comunidades, a formação das irmãs e a fecundidade dos apostolados.\n\nEste estudo reúne as condições que, em geral, devem ser levadas em conta em qualquer instituto religioso para eleger a superiora geral e para designar os demais superiores. Segue a ordem dos cânones do Código de Direito Canônico de 1983 que tratam dos superiores (cânn. 617-626) e do capítulo geral (cân. 631), juntamente com as normas gerais sobre os ofícios eclesiásticos e sobre as eleições (cânn. 145-196). Como comentário, segue-se o do cardeal Velasio De Paolis, <i>La vida consagrada en la Iglesia</i>. Para os critérios práticos de discernimento, recolhe-se o capítulo “Saber elegir” (“Saber eleger”) do P. Carlos Miguel Buela, publicado no quinto volume de <i>Las Servidoras</i>, que propõe com simplicidade as perguntas que os que elegem deveriam fazer a si mesmos.",
       "uk": "Визначення особи, яка має керувати чернечим інститутом, — один із найважливіших актів його життя. Від доброго вибору генеральної настоятельки значною мірою залежить хід усього інституту протягом кількох років; від доброго визначення провінційних і місцевих настоятельок залежать мир спільнот, формація сестер і плідність апостольських діл.\n\nЦя праця збирає умови, на які загалом слід зважати в кожному чернечому інституті, щоб обрати генеральну настоятельку й визначити інших настоятелів. Вона йде за порядком канонів Кодексу канонічного права 1983 року, що говорять про настоятелів (кан. 617-626) і про генеральну капітулу (кан. 631), разом із загальними нормами про церковні уряди та вибори (кан. 145-196). Коментарем служить праця кардинала Velasio De Paolis <i>La vida consagrada en la Iglesia</i>. Щодо практичних критеріїв розпізнавання використано розділ «Saber elegir» («Уміти обирати») о. Карлоса Мігеля Буели, опублікований у п’ятому томі <i>Las Servidoras</i>, де просто поставлено запитання, які повинні були б ставити собі ті, хто обирає.",
-      "ar": "تعيين مَن يحكم رهبنةً هو من أخطر أفعال حياتها. فعلى حسن انتخاب الرئيسة العامّة يتوقّف إلى حدّ بعيد سير الرهبنة كلّها مدّةَ سنين؛ وعلى حسن تعيين الرئيسات الإقليميّات والمحلّيّات يتوقّف سلام الجماعات وتنشئة الأخوات وخصب الرسالات.\n\nتجمع هذه الدراسة الشروط التي يجب مراعاتها عمومًا في كلّ رهبنة لانتخاب الرئيسة العامّة ولتعيين سائر الرؤساء. وهي تتبع ترتيب قوانين مجموعة الحقّ القانونيّ لسنة 1983 التي تتناول الرؤساء (ق. 617-626) والمجمع العامّ (ق. 631)، مع القواعد العامّة في الوظائف الكنسيّة وفي الانتخابات (ق. 145-196). والشرح المعتمد هو شرح الكردينال <bdi>Velasio De Paolis</bdi>، <bdi><i>La vida consagrada en la Iglesia</i></bdi>. أمّا المعايير العمليّة للتمييز فيُستند فيها إلى فصل <bdi>«Saber elegir»</bdi> («حسن الاختيار») للأب كارلوس ميغيل بويلا، المنشور في المجلّد الخامس من <bdi><i>Las Servidoras</i></bdi>، وهو يطرح ببساطة الأسئلة التي ينبغي أن يطرحها الناخبون على أنفسهم."
+      "ar": "تعيين مَن يحكم رهبنةً هو من أخطر أفعال حياتها. فعلى حسن انتخاب الرئيسة العامّة يتوقّف إلى حدّ بعيد سير الرهبنة كلّها مدّةَ سنين؛ وعلى حسن تعيين الرئيسات الإقليميّات والمحلّيّات يتوقّف سلام الجماعات وتنشئة الأخوات وخصب الرسالات.\n\nتجمع هذه الدراسة الشروط التي يجب مراعاتها عمومًا في كلّ رهبنة لانتخاب الرئيسة العامّة ولتعيين سائر الرؤساء. وهي تتبع ترتيب قوانين مجموعة الحقّ القانونيّ لسنة 1983 التي تتناول الرؤساء (ق. 617-626) والمجمع العامّ (ق. 631)، مع القواعد العامّة في الوظائف الكنسيّة وفي الانتخابات (ق. 145-196). والشرح المعتمد هو شرح الكردينال <bdi>Velasio De Paolis</bdi>، <bdi><i>La vida consagrada en la Iglesia</i></bdi>. أمّا المعايير العمليّة للتمييز فيُستند فيها إلى فصل <bdi>«Saber elegir»</bdi> («حسن الاختيار») للأب كارلوس ميغيل بويلا، المنشور في المجلّد الخامس من <bdi><i>Las Servidoras</i></bdi>، وهو يطرح ببساطة الأسئلة التي ينبغي أن يطرحها الناخبون على أنفسهم.",
+      "zh": "指定那应治理一个修会的人，是修会生活中最重大的行为之一。整个修会在若干年中的进展，在很大程度上取决于总会长选举的得当；团体的平安、修女们的培育和使徒工作的丰产，取决于省会长和地方院长指定的得当。\n\n这研究汇集了在任何修会中，为选举总会长和指定其他上司，一般地应顾及的条件。它跟随1983年《天主教法典》中论上司（第617-626条）和论总会代表大会（第631条）之条文的次序，连同关于教会职务和选举的一般规范（第145-196条）。作为注解，跟随Velasio De Paolis枢机的注解，<i>La vida consagrada en la Iglesia</i>。为分辨的实际准则，采用Carlos Miguel Buela神父的一章«Saber elegir»（善于选择），它发表在<i>Las Servidoras</i>第五卷中，并简单地提出那些作选择的人应向自己提出的问题。"
      },
      "about": {
       "es": [
@@ -20437,6 +20482,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -20447,6 +20497,10 @@
       "es": {
        "dir": "iure/hojas/la-eleccion-de-la-superiora-general/es",
        "n": 34
+      },
+      "zh": {
+       "dir": "iure/hojas/l-election-de-la-superieure-generale/zh",
+       "n": 33
       }
      }
     },
