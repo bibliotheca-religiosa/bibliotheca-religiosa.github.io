@@ -22406,7 +22406,8 @@
       "en": "law-and-theology-of-consecrated-life",
       "de": "recht-und-theologie-des-geweihten-lebens",
       "pt": "direito-e-teologia-da-vida-consagrada",
-      "uk": "pravo-i-bohoslovia-bohoposviachenoho-zhyttia"
+      "uk": "pravo-i-bohoslovia-bohoposviachenoho-zhyttia",
+      "ar": "haqq-al-hayat-al-mukarrasa-wa-lahutuha"
      },
      "title": {
       "es": "Derecho y teología de la vida consagrada",
@@ -22415,7 +22416,8 @@
       "en": "Law and Theology of Consecrated Life",
       "de": "Recht und Theologie des geweihten Lebens",
       "pt": "Direito e teologia da vida consagrada",
-      "uk": "Право і богослов’я богопосвяченого життя"
+      "uk": "Право і богослов’я богопосвяченого життя",
+      "ar": "حقّ الحياة المكرّسة ولاهوتها"
      },
      "subtitle": {
       "es": "Manual para las Servidoras · borrador provisional",
@@ -22424,7 +22426,8 @@
       "en": "A Manual for the Servants of the Lord · provisional draft",
       "de": "Handbuch für die Dienerinnen des Herrn · Vorläufiger Entwurf",
       "pt": "Manual para as Servidoras do Senhor · rascunho provisório",
-      "uk": "Підручник для Служебниць Господа · попередній текст"
+      "uk": "Підручник для Служебниць Господа · попередній текст",
+      "ar": "كتاب للخادمات · نصّ مؤقّت"
      },
      "pdf": {
       "es": "libri/pdf/Derecho-y-teologia-de-la-vida-consagrada-ES-provisional.pdf",
@@ -22433,7 +22436,8 @@
       "en": "libri/pdf/Law-and-Theology-of-Consecrated-Life-EN-provisional.pdf",
       "de": "libri/pdf/Recht-und-Theologie-des-geweihten-Lebens-DE-vorlaeufig.pdf",
       "pt": "libri/pdf/Direito-e-teologia-da-vida-consagrada-PT-provisorio.pdf",
-      "uk": "libri/pdf/Pravo-i-bohoslovia-bohoposviachenoho-zhyttia-UK-provisional.pdf"
+      "uk": "libri/pdf/Pravo-i-bohoslovia-bohoposviachenoho-zhyttia-UK-provisional.pdf",
+      "ar": "libri/pdf/Haqq-al-hayat-al-mukarrasa-wa-lahutuha-AR-provisional.pdf"
      },
      "pages": {
       "es": 653,
@@ -22442,7 +22446,8 @@
       "en": 661,
       "de": 695,
       "pt": 645,
-      "uk": 647
+      "uk": 647,
+      "ar": 555
      },
      "cover": {
       "es": "libri/img/iii-es.jpg",
@@ -22451,7 +22456,8 @@
       "en": "libri/img/iii-en.jpg",
       "de": "libri/img/iii-de.jpg",
       "pt": "libri/img/iii-pt.jpg",
-      "uk": "libri/img/iii-uk.jpg"
+      "uk": "libri/img/iii-uk.jpg",
+      "ar": "libri/img/iii-ar.jpg"
      },
      "toc": {
       "es": [
@@ -24259,6 +24265,264 @@
         "",
         "F. Документи Церкви про богопосвячене життя"
        ]
+      ],
+      "ar": [
+       [
+        "",
+        "القسم الأوّل. الأسس اللاهوتيّة للحياة المكرّسة"
+       ],
+       [
+        "",
+        "1. تاريخ موجز للحياة المكرّسة"
+       ],
+       [
+        "",
+        "2. الحياة المكرّسة في سرّ الكنيسة"
+       ],
+       [
+        "",
+        "3. «الراهب» عند القدّيس توما"
+       ],
+       [
+        "",
+        "4. التكريس"
+       ],
+       [
+        "",
+        "5. الدعوة"
+       ],
+       [
+        "",
+        "6. المشورات الإنجيليّة والنذور"
+       ],
+       [
+        "",
+        "7. كمال المحبّة وحالات الحياة"
+       ],
+       [
+        "",
+        "8. القانون الرهبانيّ والدساتير"
+       ],
+       [
+        "",
+        "القسم الثاني. مدخل إلى الحقّ القانونيّ"
+       ],
+       [
+        "",
+        "9. الحقّ القانونيّ"
+       ],
+       [
+        "",
+        "10. تاريخ موجز للحقّ القانونيّ"
+       ],
+       [
+        "",
+        "11. مجموعة الحقّ القانونيّ لسنة 1983"
+       ],
+       [
+        "",
+        "12. المجمع الفاتيكانيّ الثاني وإصلاح المجموعة"
+       ],
+       [
+        "",
+        "13. مجموعة قوانين الكنائس الشرقيّة"
+       ],
+       [
+        "",
+        "14. كيف نقرأ قانونًا"
+       ],
+       [
+        "",
+        "القسم الثالث. الحياة المكرّسة في المجموعة: القواعد المشتركة"
+       ],
+       [
+        "",
+        "15. مكان الحياة المكرّسة في المجموعة"
+       ],
+       [
+        "",
+        "16. أشكال الحياة المكرّسة"
+       ],
+       [
+        "",
+        "17. الحياة المكرّسة في الكنيسة"
+       ],
+       [
+        "",
+        "18. مفهوم الحياة المكرّسة"
+       ],
+       [
+        "",
+        "19. حالة الحياة المكرّسة"
+       ],
+       [
+        "",
+        "20. المشورات الإنجيليّة"
+       ],
+       [
+        "",
+        "21. تنوّع المؤسّسات والتراث"
+       ],
+       [
+        "",
+        "22. إنشاء المؤسّسات وتعديلها وإلغاؤها"
+       ],
+       [
+        "",
+        "23. الاستقلال العادل والمجموعة الأساسيّة"
+       ],
+       [
+        "",
+        "24. المؤسّسات وسلطة الكنيسة العليا"
+       ],
+       [
+        "",
+        "25. السلطان والقبول والحياة الأخويّة ومساواة المؤسّسات"
+       ],
+       [
+        "",
+        "القسم الرابع. المؤسّسات الرهبانيّة"
+       ],
+       [
+        "",
+        "26. العناصر الجوهريّة للمؤسّسة الرهبانيّة"
+       ],
+       [
+        "",
+        "27. البيوت الرهبانيّة"
+       ],
+       [
+        "",
+        "28. سلطان الرئيسات"
+       ],
+       [
+        "",
+        "29. السلطة خدمةً"
+       ],
+       [
+        "",
+        "30. الرئيسات"
+       ],
+       [
+        "",
+        "31. المجالس"
+       ],
+       [
+        "",
+        "32. المجامع"
+       ],
+       [
+        "",
+        "33. الزيارة القانونيّة وحرّيّة الضمير"
+       ],
+       [
+        "",
+        "34. الأموال الزمنيّة وإدارتها"
+       ],
+       [
+        "",
+        "35. القبول في الابتداء"
+       ],
+       [
+        "",
+        "36. الابتداء"
+       ],
+       [
+        "",
+        "37. الإبراز الرهبانيّ"
+       ],
+       [
+        "",
+        "38. تنشئة الراهبات"
+       ],
+       [
+        "",
+        "39. اتّباع المسيح وحياة الصلاة"
+       ],
+       [
+        "",
+        "40. الإقامة في البيت الرهبانيّ والغياب عنه"
+       ],
+       [
+        "",
+        "41. وسائل الاتّصال والحصن والثوب"
+       ],
+       [
+        "",
+        "42. الفقر وسائر واجبات الراهبات"
+       ],
+       [
+        "",
+        "43. رسالة المؤسّسات"
+       ],
+       [
+        "",
+        "44. الانتقال إلى مؤسّسة أخرى"
+       ],
+       [
+        "",
+        "45. الإقامة خارج الحصن"
+       ],
+       [
+        "",
+        "46. الخروج من المؤسّسة"
+       ],
+       [
+        "",
+        "47. إعادة القبول"
+       ],
+       [
+        "",
+        "48. الصرف"
+       ],
+       [
+        "",
+        "القسم الخامس. الحياة المكرّسة في مجموعة قوانين الكنائس الشرقيّة"
+       ],
+       [
+        "",
+        "49. المجموعة الشرقيّة والحياة المكرّسة"
+       ],
+       [
+        "",
+        "50. الباب الثاني عشر من المجموعة الشرقيّة"
+       ],
+       [
+        "",
+        "51. المجموعتان في مقارنة"
+       ],
+       [
+        "",
+        "52. الخادمات في الكنائس الشرقيّة"
+       ],
+       [
+        "",
+        "الملاحق"
+       ],
+       [
+        "",
+        "A. عمل تطبيقيّ"
+       ],
+       [
+        "",
+        "B. استمارات الحقّ الخاصّ ونماذجه"
+       ],
+       [
+        "",
+        "C. جدول المقابلة بين CIC وCCEO"
+       ],
+       [
+        "",
+        "D. نصوص مختارة"
+       ],
+       [
+        "",
+        "E. المراجع"
+       ],
+       [
+        "",
+        "F. وثائق الكنيسة في الحياة المكرّسة"
+       ]
       ]
      },
      "excerpt": {
@@ -24268,7 +24532,8 @@
       "en": "This chapter goes through the history of the forms of consecrated life and the doctrinal path that led from the Second Vatican Council to the exhortation *Vita consecrata*. It does not claim to be a complete history. It seeks to give the framework needed to understand the chapters that follow: why the 1983 Code speaks of “consecrated life” and not only of “religious,” why there are such diverse forms, and what questions were left open after the Council.",
       "de": "Dieses Kapitel durchläuft die Geschichte der Formen des geweihten Lebens und den Weg der Lehre, der vom Zweiten Vatikanischen Konzil zum Apostolischen Schreiben *Vita consecrata* geführt hat. Eine vollständige Geschichte will es nicht sein. Es soll den Rahmen geben, der zum Verständnis der folgenden Kapitel nötig ist: warum der Codex von 1983 vom „geweihten Leben“ spricht und nicht nur von „Ordensleuten“, warum es so verschiedene Formen gibt und welche Fragen nach dem Konzil offen geblieben sind.",
       "pt": "Este capítulo percorre a história das formas de vida consagrada e o caminho doutrinal que levou do Concílio Vaticano II à exortação *Vita consecrata*. Não pretende ser uma história completa. Procura dar o quadro necessário para entender os capítulos seguintes: por que o Código de 1983 fala de “vida consagrada” e não só de “religiosos”, por que há formas tão diversas e que questões ficaram abertas depois do Concílio.",
-      "uk": "Цей розділ простежує історію форм богопосвяченого життя і шлях учення, який привів від Другого Ватиканського Собору до повчання *Vita consecrata*. Він не претендує бути повною історією, а хоче дати ту рамку, без якої не зрозуміти наступних розділів: чому Кодекс 1983 року говорить про «богопосвячене життя», а не лише про «ченців», чому є такі різні форми і які питання залишилися відкритими після Собору."
+      "uk": "Цей розділ простежує історію форм богопосвяченого життя і шлях учення, який привів від Другого Ватиканського Собору до повчання *Vita consecrata*. Він не претендує бути повною історією, а хоче дати ту рамку, без якої не зрозуміти наступних розділів: чому Кодекс 1983 року говорить про «богопосвячене життя», а не лише про «ченців», чому є такі різні форми і які питання залишилися відкритими після Собору.",
+      "ar": "يعرض هذا الفصل تاريخ أشكال الحياة المكرّسة والطريق العقائديّ الذي قاد من المجمع الفاتيكانيّ الثاني إلى الإرشاد *Vita consecrata*. وهو لا يدّعي أن يكون تاريخًا كاملًا، بل يريد أن يقدّم الإطار اللازم لفهم الفصول التالية: لماذا تتكلّم مجموعة 1983 على «الحياة المكرّسة» لا على «الرهبان» وحدهم، ولماذا توجد أشكال بهذا التنوّع، وأيّ مسائل بقيت مفتوحة بعد المجمع."
      },
      "about": {
       "es": [
@@ -24305,6 +24570,11 @@
        "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
        "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
        "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
+      ],
+      "ar": [
+       "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
+       "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
+       "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
       ]
      },
      "year": {
