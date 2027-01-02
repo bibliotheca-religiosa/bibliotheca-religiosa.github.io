@@ -23752,7 +23752,8 @@
       "de": "recht-und-theologie-des-geweihten-lebens",
       "pt": "direito-e-teologia-da-vida-consagrada",
       "uk": "pravo-i-bohoslovia-bohoposviachenoho-zhyttia",
-      "ar": "haqq-al-hayat-al-mukarrasa-wa-lahutuha"
+      "ar": "haqq-al-hayat-al-mukarrasa-wa-lahutuha",
+      "zh": "xianshen-shenghuo-de-falu-yu-shenxue"
      },
      "title": {
       "es": "Derecho y teología de la vida consagrada",
@@ -23762,7 +23763,8 @@
       "de": "Recht und Theologie des geweihten Lebens",
       "pt": "Direito e teologia da vida consagrada",
       "uk": "Право і богослов’я богопосвяченого життя",
-      "ar": "حقّ الحياة المكرّسة ولاهوتها"
+      "ar": "حقّ الحياة المكرّسة ولاهوتها",
+      "zh": "献身生活的法律与神学"
      },
      "subtitle": {
       "es": "Manual para las Servidoras · borrador provisional",
@@ -23772,7 +23774,8 @@
       "de": "Handbuch für die Dienerinnen des Herrn · Vorläufiger Entwurf",
       "pt": "Manual para as Servidoras do Senhor · rascunho provisório",
       "uk": "Підручник для Служебниць Господа · попередній текст",
-      "ar": "كتاب للخادمات · نصّ مؤقّت"
+      "ar": "كتاب للخادمات · نصّ مؤقّت",
+      "zh": "婢女会手册 · 临时文本"
      },
      "pdf": {
       "es": "libri/pdf/Derecho-y-teologia-de-la-vida-consagrada-ES-provisional.pdf",
@@ -23782,7 +23785,8 @@
       "de": "libri/pdf/Recht-und-Theologie-des-geweihten-Lebens-DE-vorlaeufig.pdf",
       "pt": "libri/pdf/Direito-e-teologia-da-vida-consagrada-PT-provisorio.pdf",
       "uk": "libri/pdf/Pravo-i-bohoslovia-bohoposviachenoho-zhyttia-UK-provisional.pdf",
-      "ar": "libri/pdf/Haqq-al-hayat-al-mukarrasa-wa-lahutuha-AR-provisional.pdf"
+      "ar": "libri/pdf/Haqq-al-hayat-al-mukarrasa-wa-lahutuha-AR-provisional.pdf",
+      "zh": "libri/pdf/Xianshen-shenghuo-de-falu-yu-shenxue-ZH-provisional.pdf"
      },
      "pages": {
       "es": 653,
@@ -23792,7 +23796,8 @@
       "de": 695,
       "pt": 645,
       "uk": 647,
-      "ar": 555
+      "ar": 555,
+      "zh": 620
      },
      "cover": {
       "es": "libri/img/iii-es.jpg",
@@ -23802,7 +23807,8 @@
       "de": "libri/img/iii-de.jpg",
       "pt": "libri/img/iii-pt.jpg",
       "uk": "libri/img/iii-uk.jpg",
-      "ar": "libri/img/iii-ar.jpg"
+      "ar": "libri/img/iii-ar.jpg",
+      "zh": "libri/img/iii-zh.jpg"
      },
      "toc": {
       "es": [
@@ -25868,6 +25874,264 @@
         "",
         "F. وثائق الكنيسة في الحياة المكرّسة"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "第一部分　献身生活的神学基础"
+       ],
+       [
+        "",
+        "1. 献身生活简史"
+       ],
+       [
+        "",
+        "2. 献身生活在教会的奥迹中"
+       ],
+       [
+        "",
+        "3. 圣多玛斯论“会士”"
+       ],
+       [
+        "",
+        "4. 奉献"
+       ],
+       [
+        "",
+        "5. 圣召"
+       ],
+       [
+        "",
+        "6. 福音劝谕与圣愿"
+       ],
+       [
+        "",
+        "7. 爱德的成全与各生活身份"
+       ],
+       [
+        "",
+        "8. 会规与会宪"
+       ],
+       [
+        "",
+        "第二部分　教会法导论"
+       ],
+       [
+        "",
+        "9. 教会法"
+       ],
+       [
+        "",
+        "10. 教会法简史"
+       ],
+       [
+        "",
+        "11. 1983年《天主教法典》"
+       ],
+       [
+        "",
+        "12. 梵蒂冈第二届大公会议与法典的改革"
+       ],
+       [
+        "",
+        "13. 《东方教会法典》"
+       ],
+       [
+        "",
+        "14. 怎样阅读一条条文"
+       ],
+       [
+        "",
+        "第三部分　法典中的献身生活：共同规范"
+       ],
+       [
+        "",
+        "15. 献身生活在法典中的位置"
+       ],
+       [
+        "",
+        "16. 献身生活的各种形式"
+       ],
+       [
+        "",
+        "17. 教会中的献身生活"
+       ],
+       [
+        "",
+        "18. 献身生活的概念"
+       ],
+       [
+        "",
+        "19. 献身生活的身份"
+       ],
+       [
+        "",
+        "20. 福音劝谕"
+       ],
+       [
+        "",
+        "21. 各会的多样性与遗产"
+       ],
+       [
+        "",
+        "22. 会的建立、修改和撤销"
+       ],
+       [
+        "",
+        "23. 正当的自治与基本法典"
+       ],
+       [
+        "",
+        "24. 各会与教会的最高当局"
+       ],
+       [
+        "",
+        "25. 各会的权力、准许、友爱生活和平等"
+       ],
+       [
+        "",
+        "第四部分　修会"
+       ],
+       [
+        "",
+        "26. 修会的本质要素"
+       ],
+       [
+        "",
+        "27. 修会会院"
+       ],
+       [
+        "",
+        "28. 上司的权力"
+       ],
+       [
+        "",
+        "29. 作为服务的权威"
+       ],
+       [
+        "",
+        "30. 上司"
+       ],
+       [
+        "",
+        "31. 参议会"
+       ],
+       [
+        "",
+        "32. 代表大会"
+       ],
+       [
+        "",
+        "33. 法定视察与良心的自由"
+       ],
+       [
+        "",
+        "34. 现世财物及其管理"
+       ],
+       [
+        "",
+        "35. 准许进入初学"
+       ],
+       [
+        "",
+        "36. 初学"
+       ],
+       [
+        "",
+        "37. 修会宣愿"
+       ],
+       [
+        "",
+        "38. 修女的培育"
+       ],
+       [
+        "",
+        "39. 跟随基督和祈祷生活"
+       ],
+       [
+        "",
+        "40. 居住在修会会院和离开"
+       ],
+       [
+        "",
+        "41. 传播工具、禁地和会服"
+       ],
+       [
+        "",
+        "42. 贫穷和修女的其他义务"
+       ],
+       [
+        "",
+        "43. 各会的使徒工作"
+       ],
+       [
+        "",
+        "44. 转入另一修会"
+       ],
+       [
+        "",
+        "45. 在外居住"
+       ],
+       [
+        "",
+        "46. 离开会"
+       ],
+       [
+        "",
+        "47. 重新接纳"
+       ],
+       [
+        "",
+        "48. 开除"
+       ],
+       [
+        "",
+        "第五部分　《东方教会法典》中的献身生活"
+       ],
+       [
+        "",
+        "49. 东方法典和献身生活"
+       ],
+       [
+        "",
+        "50. 东方法典第十二题"
+       ],
+       [
+        "",
+        "51. 两部法典的比较"
+       ],
+       [
+        "",
+        "52. 婢女会在东方教会中"
+       ],
+       [
+        "",
+        "附录"
+       ],
+       [
+        "",
+        "附录A　实习作业"
+       ],
+       [
+        "",
+        "附录B　固有法的表格和范本"
+       ],
+       [
+        "",
+        "附录C　CIC与CCEO对应表"
+       ],
+       [
+        "",
+        "附录D　文本选集"
+       ],
+       [
+        "",
+        "附录E　参考书目"
+       ],
+       [
+        "",
+        "附录F　教会关于献身生活的文件"
+       ]
       ]
      },
      "excerpt": {
@@ -25878,7 +26142,8 @@
       "de": "Dieses Kapitel durchläuft die Geschichte der Formen des geweihten Lebens und den Weg der Lehre, der vom Zweiten Vatikanischen Konzil zum Apostolischen Schreiben *Vita consecrata* geführt hat. Eine vollständige Geschichte will es nicht sein. Es soll den Rahmen geben, der zum Verständnis der folgenden Kapitel nötig ist: warum der Codex von 1983 vom „geweihten Leben“ spricht und nicht nur von „Ordensleuten“, warum es so verschiedene Formen gibt und welche Fragen nach dem Konzil offen geblieben sind.",
       "pt": "Este capítulo percorre a história das formas de vida consagrada e o caminho doutrinal que levou do Concílio Vaticano II à exortação *Vita consecrata*. Não pretende ser uma história completa. Procura dar o quadro necessário para entender os capítulos seguintes: por que o Código de 1983 fala de “vida consagrada” e não só de “religiosos”, por que há formas tão diversas e que questões ficaram abertas depois do Concílio.",
       "uk": "Цей розділ простежує історію форм богопосвяченого життя і шлях учення, який привів від Другого Ватиканського Собору до повчання *Vita consecrata*. Він не претендує бути повною історією, а хоче дати ту рамку, без якої не зрозуміти наступних розділів: чому Кодекс 1983 року говорить про «богопосвячене життя», а не лише про «ченців», чому є такі різні форми і які питання залишилися відкритими після Собору.",
-      "ar": "يعرض هذا الفصل تاريخ أشكال الحياة المكرّسة والطريق العقائديّ الذي قاد من المجمع الفاتيكانيّ الثاني إلى الإرشاد *Vita consecrata*. وهو لا يدّعي أن يكون تاريخًا كاملًا، بل يريد أن يقدّم الإطار اللازم لفهم الفصول التالية: لماذا تتكلّم مجموعة 1983 على «الحياة المكرّسة» لا على «الرهبان» وحدهم، ولماذا توجد أشكال بهذا التنوّع، وأيّ مسائل بقيت مفتوحة بعد المجمع."
+      "ar": "يعرض هذا الفصل تاريخ أشكال الحياة المكرّسة والطريق العقائديّ الذي قاد من المجمع الفاتيكانيّ الثاني إلى الإرشاد *Vita consecrata*. وهو لا يدّعي أن يكون تاريخًا كاملًا، بل يريد أن يقدّم الإطار اللازم لفهم الفصول التالية: لماذا تتكلّم مجموعة 1983 على «الحياة المكرّسة» لا على «الرهبان» وحدهم، ولماذا توجد أشكال بهذا التنوّع، وأيّ مسائل بقيت مفتوحة بعد المجمع.",
+      "zh": "本章回顾献身生活各种形式的历史，以及从梵蒂冈第二届大公会议通往《献身生活》劝谕的道理历程。它无意成为一部完整的历史，只想提供理解以后各章所需的框架：为什么1983年法典说“献身生活”，而不只说“会士”；为什么有如此不同的形式；大公会议以后，哪些问题仍未解决。"
      },
      "about": {
       "es": [
@@ -25920,6 +26185,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
