@@ -4286,7 +4286,8 @@
       "de": "Heilige Katharina von Siena",
       "uk": "Свята Катерина Сієнська",
       "ar": "القدّيسة كاترينا السيينيّة",
-      "pt": "Santa Catarina de Siena"
+      "pt": "Santa Catarina de Siena",
+      "zh": "圣女加大利纳·锡耶纳"
      },
      "orig": "es",
      "slug": {
@@ -4297,7 +4298,8 @@
       "de": "briefe-ueber-das-ordensleben",
       "uk": "lysty-pro-cherneche-zhyttia",
       "ar": "majmuat-rasail-fi-al-hayat-al-rahbaniyya",
-      "pt": "cartas-sobre-a-vida-religiosa"
+      "pt": "cartas-sobre-a-vida-religiosa",
+      "zh": "lun-xiuhui-shenghuo-shuxinji"
      },
      "title": {
       "es": "Colección de cartas sobre la vida religiosa",
@@ -4307,7 +4309,8 @@
       "de": "Sammlung von Briefen über das Ordensleben",
       "uk": "Збірка листів про чернече життя",
       "ar": "مجموعة رسائل في الحياة الرهبانيّة",
-      "pt": "Coleção de cartas sobre a vida religiosa"
+      "pt": "Coleção de cartas sobre a vida religiosa",
+      "zh": "论修会生活书信集"
      },
      "subtitle": {
       "es": "Selección de María Vergine dei Tramonti Simmermacher, SSVM",
@@ -4317,7 +4320,8 @@
       "de": "Auswahl von María Vergine dei Tramonti Simmermacher, SSVM",
       "uk": "Вибір: María Vergine dei Tramonti Simmermacher, SSVM",
       "ar": "اختيار María Vergine dei Tramonti Simmermacher, SSVM",
-      "pt": "Seleção: María Vergine dei Tramonti Simmermacher, SSVM"
+      "pt": "Seleção: María Vergine dei Tramonti Simmermacher, SSVM",
+      "zh": "María Vergine dei Tramonti Simmermacher, SSVM 选编"
      },
      "pdf": {
       "es": "opuscula/pdf/Cartas-sobre-la-vida-religiosa-ES.pdf",
@@ -4327,7 +4331,8 @@
       "de": "opuscula/pdf/Sammlung-von-Briefen-ueber-das-Ordensleben-DE.pdf",
       "uk": "opuscula/pdf/Zbirka-lystiv-pro-cherneche-zhyttia-UK.pdf",
       "ar": "opuscula/pdf/Majmuat-rasail-fi-al-hayat-al-rahbaniyya-AR.pdf",
-      "pt": "opuscula/pdf/Colecao-de-cartas-sobre-a-vida-religiosa-PT.pdf"
+      "pt": "opuscula/pdf/Colecao-de-cartas-sobre-a-vida-religiosa-PT.pdf",
+      "zh": "opuscula/pdf/Lun-xiuhui-shenghuo-shuxinji-ZH.pdf"
      },
      "pages": {
       "es": "370",
@@ -4337,7 +4342,8 @@
       "de": "412",
       "uk": "372",
       "ar": "269",
-      "pt": "362"
+      "pt": "362",
+      "zh": 342
      },
      "cover": {
       "es": "opuscula/img/ix-es.jpg",
@@ -4347,7 +4353,8 @@
       "de": "opuscula/img/ix-de.jpg",
       "uk": "opuscula/img/ix-uk.jpg",
       "ar": "opuscula/img/ix-ar.jpg",
-      "pt": "opuscula/img/ix-pt.jpg"
+      "pt": "opuscula/img/ix-pt.jpg",
+      "zh": "opuscula/img/ix-zh.jpg"
      },
      "toc": {
       "es": [
@@ -7245,6 +7252,368 @@
         "Carta 366",
         "Sobre o amor a Deus e ao próximo"
        ]
+      ],
+      "zh": [
+       [
+        "书信 4",
+        "痛苦的益处"
+       ],
+       [
+        "书信 12",
+        "照管灵魂"
+       ],
+       [
+        "书信 15",
+        "论恒心的德行"
+       ],
+       [
+        "书信 16",
+        "如同基督一样渴慕灵魂"
+       ],
+       [
+        "书信 17",
+        "在痛苦中接受天主的旨意"
+       ],
+       [
+        "书信 22",
+        "如同良好的园丁照管花园"
+       ],
+       [
+        "书信 25",
+        "怎样从痛苦中得益处"
+       ],
+       [
+        "书信 26",
+        "对修会生活的劝告"
+       ],
+       [
+        "书信 27",
+        "接在被钉的基督上"
+       ],
+       [
+        "书信 30",
+        "对神修生活的劝告"
+       ],
+       [
+        "书信 32",
+        "在痛苦中信赖天主"
+       ],
+       [
+        "书信 33",
+        "论爱德的德行"
+       ],
+       [
+        "书信 34",
+        "如同自己羊群良好而刚毅的牧者"
+       ],
+       [
+        "书信 36",
+        "关于修会生活的神修教导"
+       ],
+       [
+        "书信 37",
+        "为达到对自己和对天主的认识"
+       ],
+       [
+        "书信 38",
+        "与天主的旨意相符"
+       ],
+       [
+        "书信 39",
+        "应当容忍别人的缺点"
+       ],
+       [
+        "书信 47",
+        "恒心和对天主的信赖"
+       ],
+       [
+        "书信 50",
+        "从对天主的爱产生对近人的爱"
+       ],
+       [
+        "书信 52",
+        "达到成全的方式"
+       ],
+       [
+        "书信 53",
+        "对天主的爱与对近人的爱之间的关系"
+       ],
+       [
+        "书信 55",
+        "治理修会的劝告"
+       ],
+       [
+        "书信 56",
+        "对基督宝血的默想"
+       ],
+       [
+        "书信 58",
+        "跟随圣依搦斯谦逊的榜样"
+       ],
+       [
+        "书信 61",
+        "圣玛达肋纳，热爱我们主的门徒"
+       ],
+       [
+        "书信 67",
+        "修会生活和三愿"
+       ],
+       [
+        "书信 69",
+        "信德和对天主的信赖"
+       ],
+       [
+        "书信 71",
+        "怎样达到与天主的结合"
+       ],
+       [
+        "书信 72",
+        "论服从的德行"
+       ],
+       [
+        "书信 73",
+        "默想基督的宝血，圣化的方法"
+       ],
+       [
+        "书信 74",
+        "磨难的重要"
+       ],
+       [
+        "书信 75",
+        "对新院长的服从"
+       ],
+       [
+        "书信 76",
+        "在服从中恒心"
+       ],
+       [
+        "书信 79",
+        "完全献身于天主"
+       ],
+       [
+        "书信 84",
+        "非常恳切地推荐服从"
+       ],
+       [
+        "书信 85",
+        "推荐完全献身于天主"
+       ],
+       [
+        "书信 86",
+        "遵守隐修院的遵守"
+       ],
+       [
+        "书信 87",
+        "恭敬并浸透基督的血"
+       ],
+       [
+        "书信 95",
+        "在圣召中鼓励他们"
+       ],
+       [
+        "书信 96",
+        "劝勉在对天主的爱中成全自己"
+       ],
+       [
+        "书信 97",
+        "劝勉爱天主"
+       ],
+       [
+        "书信 98",
+        "劝勉为天主的爱受苦"
+       ],
+       [
+        "书信 99",
+        "无可估量而可爱的爱德"
+       ],
+       [
+        "书信 102",
+        "劝勉认识自己"
+       ],
+       [
+        "书信 109",
+        "为圣教会的生命"
+       ],
+       [
+        "书信 110",
+        "忍耐和对天主的信赖"
+       ],
+       [
+        "书信 111",
+        "脱去世界并信赖天主"
+       ],
+       [
+        "书信 112",
+        "劝勉跟随修会圣召"
+       ],
+       [
+        "书信 113",
+        "论修会圣召"
+       ],
+       [
+        "书信 114",
+        "不要反对修会圣召"
+       ],
+       [
+        "书信 125",
+        "羊群的益处"
+       ],
+       [
+        "书信 134",
+        "对天主之爱的成全"
+       ],
+       [
+        "书信 154",
+        "关于修会生活的劝告"
+       ],
+       [
+        "书信 165",
+        "怎样跟随耶稣基督"
+       ],
+       [
+        "书信 169",
+        "与诱惑的争斗"
+       ],
+       [
+        "书信 173",
+        "回到羊栈"
+       ],
+       [
+        "书信 184",
+        "为教会的改革祈祷"
+       ],
+       [
+        "书信 194",
+        "邀请作持续的祈祷"
+       ],
+       [
+        "书信 199",
+        "论恒心"
+       ],
+       [
+        "书信 203",
+        "劝勉感恩、服从和祈祷"
+       ],
+       [
+        "书信 213",
+        "身体的补赎是获得成全的方法"
+       ],
+       [
+        "书信 214",
+        "为基督徒世界祈祷"
+       ],
+       [
+        "书信 215",
+        "论一座隐修院的改革"
+       ],
+       [
+        "书信 216",
+        "为教会改革的祈祷"
+       ],
+       [
+        "书信 217",
+        "论修会的成全"
+       ],
+       [
+        "书信 221",
+        "诱惑的益处"
+       ],
+       [
+        "书信 225",
+        "痛苦的益处"
+       ],
+       [
+        "书信 244",
+        "因罪的严重应当憎恶它"
+       ],
+       [
+        "书信 245",
+        "离开罪的机会"
+       ],
+       [
+        "书信 246",
+        "忍受反对的益处"
+       ],
+       [
+        "书信 248",
+        "劝勉对天主的爱"
+       ],
+       [
+        "书信 250",
+        "信德的光"
+       ],
+       [
+        "书信 258",
+        "给一位在俗者的神性劝告"
+       ],
+       [
+        "书信 260",
+        "劝勉想着基督而受苦"
+       ],
+       [
+        "书信 262",
+        "被钉基督的净配"
+       ],
+       [
+        "书信 263",
+        "论神性的爱和基督徒的成全"
+       ],
+       [
+        "书信 266",
+        "论领圣体前的痛悔"
+       ],
+       [
+        "书信 296",
+        "论世界的罪"
+       ],
+       [
+        "书信 314",
+        "对神性慈悲的信赖"
+       ],
+       [
+        "书信 316",
+        "关于她应当跟随天主的召唤或别人意见的咨询"
+       ],
+       [
+        "书信 318",
+        "被钉者，成全的书"
+       ],
+       [
+        "书信 321",
+        "两个葡萄园的工人"
+       ],
+       [
+        "书信 322",
+        "论神性的爱德"
+       ],
+       [
+        "书信 323",
+        "为教会服务"
+       ],
+       [
+        "书信 336",
+        "修会宣愿"
+       ],
+       [
+        "书信 340",
+        "补赎只是得到成全的工具"
+       ],
+       [
+        "书信 342",
+        "藉着爱德与天主结合"
+       ],
+       [
+        "书信 343",
+        "论疑虑"
+       ],
+       [
+        "书信 353",
+        "天使的食物"
+       ],
+       [
+        "书信 366",
+        "论对天主和对近人的爱"
+       ]
       ]
      },
      "excerpt": {
@@ -7255,7 +7624,8 @@
       "de": "Euch, liebster und geliebtester Bruder in Christus Jesus, schreibe ich, Katharina, Dienerin und Sklavin der Diener Gottes, und tröste Euch im kostbaren Blut seines Sohnes, mit dem Wunsch, Euer Herz und Eure Seele vereint und verwandelt zu sehen in der vollendeten Liebe des Sohnes Gottes; denn ohne diese wahre Liebe können wir weder das Leben der Gnade haben noch die Lasten mit guter und vollkommener Geduld tragen. Und ich sehe nicht, wie wir diese wahre Liebe haben könnten, lieber Bruder, wenn die Seele nicht die unschätzbare Liebe betrachtet, die Gott zu Euch gehabt hat; besonders wenn sie ihn ausgeblutet auf dem Holz des heiligsten Kreuzes sieht, wo allein die Liebe ihn angenagelt und durchbohrt festgehalten hat.",
       "uk": "Вам, найдорожчий і дорогий брате в Христі Ісусі, я, Катерина, слугиня і невільниця слуг Божих, пишу і втішаю Вас у дорогоцінній крові Його Сина; з бажанням бачити Ваше серце і душу з’єднаними й перетвореними у довершеній любові Сина Божого, бо без цієї правдивої любові ми не можемо мати життя благодаті, ані нести тягарі з доброю і досконалою терпеливістю. І не бачу, як могли б ми мати цю правдиву любов, дорогий брате, якщо душа не розважає неоціненної любові, яку Бог мав до Вас; особливо бачачи Його знекровленим на дереві пресвятого хреста, де тільки любов тримала Його прибитим і пробитим.",
       "ar": "إليك، أيّها الأخ الأعزّ والعزيز في المسيح يسوع، أنا كاترينا، خادمة وأَمة خدّام الله، أكتب وأعزّيك في دم ابنه الثمين؛ راغبةً في أن أرى قلبك ونفسك متّحدين ومتحوّلين في الحبّ الكامل الذي لابن الله، لأنّنا من دون هذا الحبّ الحقيقيّ لا نستطيع أن تكون لنا حياة النعمة، ولا أن نحمل الأثقال بصبر صالح كامل. ولا أرى كيف يمكن أن تكون لنا هذه المحبّة الحقيقيّة، أيّها الأخ العزيز، إن لم تتأمّل النفس الحبّ الذي لا يُقدَّر الذي أحبّك الله به؛ وخصوصًا أن تراه نازفًا دمه على خشبة الصليب الكلّيّ القداسة.",
-      "pt": "A vós, caríssimo e querido irmão em Cristo Jesus, eu, Catarina, serva e escrava dos servos de Deus, vos escrevo e vos conforto no precioso sangue de seu Filho; com o desejo de ver vosso coração e alma unidos e transformados no amor consumado do Filho de Deus, porque sem esse verdadeiro amor não podemos ter a vida da graça, nem levar os fardos com boa e perfeita paciência. E não vejo como possamos ter essa verdadeira caridade, querido irmão, se a alma não considera o inestimável amor que Deus teve por vós; particularmente vê-lo dessangrado sobre o lenho da santíssima cruz, onde só o amor o manteve cravado e traspassado."
+      "pt": "A vós, caríssimo e querido irmão em Cristo Jesus, eu, Catarina, serva e escrava dos servos de Deus, vos escrevo e vos conforto no precioso sangue de seu Filho; com o desejo de ver vosso coração e alma unidos e transformados no amor consumado do Filho de Deus, porque sem esse verdadeiro amor não podemos ter a vida da graça, nem levar os fardos com boa e perfeita paciência. E não vejo como possamos ter essa verdadeira caridade, querido irmão, se a alma não considera o inestimável amor que Deus teve por vós; particularmente vê-lo dessangrado sobre o lenho da santíssima cruz, onde só o amor o manteve cravado e traspassado.",
+      "zh": "最亲爱、最亲爱的在基督耶稣内的弟兄，我，加大利纳，天主众仆人的婢女和奴婢，在祂圣子的宝血中写信给您，并安慰您；渴望看见您的心和灵魂，与天主子完满的爱结合，并转化于其中，因为没有这真正的爱，我们就不能有恩宠的生命，也不能以良好而完全的忍耐承担重担。亲爱的弟兄，如果灵魂不思量天主对您所怀的无可估量的爱，我不明白我们怎样能有这真正的爱德；特别是看见祂在至圣十字架的木头上流尽鲜血，在那里唯有爱使祂被钉住、被刺透。"
      },
      "about": {},
      "motto": {},
@@ -7271,7 +7641,8 @@
       "de": "Erstausgabe (auf Spanisch): Generalhaus der Dienerinnen des Herrn und der Jungfrau von Matará, Rom 2020 (Reihe „La Mística del Verbo Encarnado“, 6).",
       "uk": "Перше видання (іспанською мовою): Генеральний дім Сестер Служебниць Господа і Діви Марії з Матару, Рим 2020 (серія «La Mística del Verbo Encarnado», 6).",
       "ar": "الطبعة الأولى (بالإسبانيّة): البيت العامّ لرهبنة خادمات الربّ وعذراء ماتارا، روما 2020 (سلسلة <bdi>«La Mística del Verbo Encarnado»</bdi>، 6).",
-      "pt": "Primeira edição (em espanhol): Casa Generalícia das Servidoras do Senhor e da Virgem de Matará, Roma 2020 (coleção «La Mística del Verbo Encarnado», 6)."
+      "pt": "Primeira edição (em espanhol): Casa Generalícia das Servidoras do Senhor e da Virgem de Matará, Roma 2020 (coleção «La Mística del Verbo Encarnado», 6).",
+      "zh": "第一版（西班牙文）：上主及玛塔拉圣母婢女会总会院，罗马，2020年（“La Mística del Verbo Encarnado”丛书，6）。"
      },
      "leaves": {
       "es": {
@@ -7305,6 +7676,10 @@
       "pt": {
        "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/pt",
        "n": 360
+      },
+      "zh": {
+       "dir": "opuscula/hojas/lettres-sur-la-vie-religieuse/zh",
+       "n": 340
       }
      }
     },
