@@ -49634,7 +49634,8 @@
       "de": "P. Carlos Miguel Buela, IVE",
       "uk": "P. Carlos Miguel Buela, IVE",
       "pt": "P. Carlos Miguel Buela, IVE",
-      "ar": "P. Carlos Miguel Buela, IVE"
+      "ar": "P. Carlos Miguel Buela, IVE",
+      "zh": "Carlos Miguel Buela神父，IVE"
      },
      "orig": "es",
      "type": "reminiscencias",
@@ -49646,7 +49647,8 @@
       "de": "erinnerungen-anhaenge-i",
       "uk": "spohady-dodatky-i",
       "pt": "reminiscencias-anexos-i",
-      "ar": "dhikrayat-malahiq-i"
+      "ar": "dhikrayat-malahiq-i",
+      "zh": "huiyilu-fujian-i"
      },
      "title": {
       "es": "Reminiscencias · Anexos 1-90",
@@ -49656,7 +49658,8 @@
       "de": "Erinnerungen · Anhänge 1-90",
       "uk": "Спогади · Додатки 1-90",
       "pt": "Reminiscências · Anexos 1-90",
-      "ar": "ذكريات · الملاحق 1-90"
+      "ar": "ذكريات · الملاحق 1-90",
+      "zh": "回忆录"
      },
      "subtitle": {
       "es": "",
@@ -49666,7 +49669,8 @@
       "de": "",
       "uk": "",
       "pt": "",
-      "ar": ""
+      "ar": "",
+      "zh": "附件 1-90"
      },
      "pdf": {
       "es": "documenta/pdf/Reminiscencias-Anexos-1-90-ES.pdf",
@@ -49676,7 +49680,8 @@
       "de": "documenta/pdf/Erinnerungen-Anhaenge-1-90-DE.pdf",
       "uk": "documenta/pdf/Spohady-Dodatky-1-90-UK.pdf",
       "pt": "documenta/pdf/Reminiscencias-Anexos-1-90-PT.pdf",
-      "ar": "documenta/pdf/Dhikrayat-Malahiq-1-90-AR.pdf"
+      "ar": "documenta/pdf/Dhikrayat-Malahiq-1-90-AR.pdf",
+      "zh": "documenta/pdf/Huiyilu-Fujian-1-90-ZH.pdf"
      },
      "pages": {
       "es": 187,
@@ -49686,7 +49691,8 @@
       "de": 232,
       "uk": 214,
       "pt": 212,
-      "ar": 173
+      "ar": 173,
+      "zh": 201
      },
      "cover": {
       "es": "documenta/img/reminiscencias-anexos-i-es.jpg",
@@ -49696,7 +49702,8 @@
       "de": "documenta/img/reminiscencias-anexos-i-de.jpg",
       "uk": "documenta/img/reminiscencias-anexos-i-uk.jpg",
       "pt": "documenta/img/reminiscencias-anexos-i-pt.jpg",
-      "ar": "documenta/img/reminiscencias-anexos-i-ar.jpg"
+      "ar": "documenta/img/reminiscencias-anexos-i-ar.jpg",
+      "zh": "documenta/img/reminiscencias-anexos-i-zh.jpg"
      },
      "toc": {
       "es": [
@@ -49746,6 +49753,12 @@
         "",
         "ملاحظة على هذه الطبعة"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "本版说明"
+       ]
       ]
      },
      "excerpt": {
@@ -49756,7 +49769,8 @@
       "de": "Dieser Band gibt den Text der Anhänge 1-90 der Erinnerungen von P. Carlos Miguel Buela (1994) auf Deutsch wieder. Die Übersetzung folgt einer Transkription, die nach einer gebundenen Kopie des Originals angefertigt wurde; die Faksimileseiten stehen im spanischen Band. Die Nummern sind die des Originals und entsprechen denen, die in den Anmerkungen des Textbandes angeführt werden.",
       "uk": "Цей том подає українською мовою текст додатків 1-90 Спогадів о. Carlos Miguel Buela (1994). Переклад зроблено з транскрипції переплетеної копії оригіналу; факсимільні сторінки вміщено в іспанському томі. Номери ті самі, що в оригіналі, і відповідають тим, які цитовано в примітках тому з текстом.",
       "pt": "Este volume apresenta em português o texto dos anexos 1-90 das Reminiscências do Pe. Carlos Miguel Buela (1994). A tradução segue uma transcrição feita a partir de uma cópia encadernada do original; as páginas em fac-símile estão no volume espanhol. Os números são os do original e correspondem aos que se citam nas notas do volume de texto.",
-      "ar": "يقدّم هذا المجلّد بالعربيّة نصّ الملاحق 1-90 من ذكريات الأب Carlos Miguel Buela (1994). والترجمة موضوعة عن نقل لنسخة مجلّدة من الأصل؛ أمّا صفحات الصورة طبق الأصل فهي في المجلّد الإسبانيّ. والأرقام هي أرقام الأصل، وتوافق تلك المذكورة في حواشي مجلّد النصّ."
+      "ar": "يقدّم هذا المجلّد بالعربيّة نصّ الملاحق 1-90 من ذكريات الأب Carlos Miguel Buela (1994). والترجمة موضوعة عن نقل لنسخة مجلّدة من الأصل؛ أمّا صفحات الصورة طبق الأصل فهي في المجلّد الإسبانيّ. والأرقام هي أرقام الأصل، وتوافق تلك المذكورة في حواشي مجلّد النصّ.",
+      "zh": "本卷以中文刊出Carlos Miguel Buela神父《回忆录》（1994年）附件1-90的文本。译文依照从原件的一份装订本所作的抄录；影印的页面在西班牙文卷中。编号是原件的编号，与正文卷注释中所引用的⁠相⁠符。"
      },
      "year": {
       "first": "Villa de Luján, 1994 (ad usum privatum)",
@@ -49774,7 +49788,8 @@
       "de": "P. Carlos Miguel Buela, IVE",
       "uk": "P. Carlos Miguel Buela, IVE",
       "pt": "P. Carlos Miguel Buela, IVE",
-      "ar": "P. Carlos Miguel Buela, IVE"
+      "ar": "P. Carlos Miguel Buela, IVE",
+      "zh": "Carlos Miguel Buela神父，IVE"
      },
      "orig": "es",
      "type": "reminiscencias",
@@ -49786,7 +49801,8 @@
       "de": "erinnerungen-anhaenge-ii",
       "uk": "spohady-dodatky-ii",
       "pt": "reminiscencias-anexos-ii",
-      "ar": "dhikrayat-malahiq-ii"
+      "ar": "dhikrayat-malahiq-ii",
+      "zh": "huiyilu-fujian-ii"
      },
      "title": {
       "es": "Reminiscencias · Anexos 91-149",
@@ -49796,7 +49812,8 @@
       "de": "Erinnerungen · Anhänge 91-149",
       "uk": "Спогади · Додатки 91-149",
       "pt": "Reminiscências · Anexos 91-149",
-      "ar": "ذكريات · الملاحق 91-149"
+      "ar": "ذكريات · الملاحق 91-149",
+      "zh": "回忆录"
      },
      "subtitle": {
       "es": "",
@@ -49806,7 +49823,8 @@
       "de": "",
       "uk": "",
       "pt": "",
-      "ar": ""
+      "ar": "",
+      "zh": "附件 91-149"
      },
      "pdf": {
       "es": "documenta/pdf/Reminiscencias-Anexos-91-149-ES.pdf",
@@ -49816,7 +49834,8 @@
       "de": "documenta/pdf/Erinnerungen-Anhaenge-91-149-DE.pdf",
       "uk": "documenta/pdf/Spohady-Dodatky-91-149-UK.pdf",
       "pt": "documenta/pdf/Reminiscencias-Anexos-91-149-PT.pdf",
-      "ar": "documenta/pdf/Dhikrayat-Malahiq-91-149-AR.pdf"
+      "ar": "documenta/pdf/Dhikrayat-Malahiq-91-149-AR.pdf",
+      "zh": "documenta/pdf/Huiyilu-Fujian-91-149-ZH.pdf"
      },
      "pages": {
       "es": 174,
@@ -49826,7 +49845,8 @@
       "de": 165,
       "uk": 151,
       "pt": 150,
-      "ar": 124
+      "ar": 124,
+      "zh": 144
      },
      "cover": {
       "es": "documenta/img/reminiscencias-anexos-ii-es.jpg",
@@ -49836,7 +49856,8 @@
       "de": "documenta/img/reminiscencias-anexos-ii-de.jpg",
       "uk": "documenta/img/reminiscencias-anexos-ii-uk.jpg",
       "pt": "documenta/img/reminiscencias-anexos-ii-pt.jpg",
-      "ar": "documenta/img/reminiscencias-anexos-ii-ar.jpg"
+      "ar": "documenta/img/reminiscencias-anexos-ii-ar.jpg",
+      "zh": "documenta/img/reminiscencias-anexos-ii-zh.jpg"
      },
      "toc": {
       "es": [
@@ -49886,6 +49907,12 @@
         "",
         "ملاحظة على هذه الطبعة"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "本版说明"
+       ]
       ]
      },
      "excerpt": {
@@ -49896,7 +49923,8 @@
       "de": "Dieser Band gibt den Text der Anhänge 91-149 der Erinnerungen von P. Carlos Miguel Buela (1994) auf Deutsch wieder. Die Übersetzung folgt einer Transkription, die nach einer gebundenen Kopie des Originals angefertigt wurde; die Faksimileseiten stehen im spanischen Band. Die Nummern sind die des Originals und entsprechen denen, die in den Anmerkungen des Textbandes angeführt werden. Das Werk verweist auch auf Anhänge nach Nummer 149, die in der verwendeten Kopie nicht enthalten sind.",
       "uk": "Цей том подає українською мовою текст додатків 91-149 Спогадів о. Carlos Miguel Buela (1994). Переклад зроблено з транскрипції переплетеної копії оригіналу; факсимільні сторінки вміщено в іспанському томі. Номери ті самі, що в оригіналі, і відповідають тим, які цитовано в примітках тому з текстом. Твір відсилає також до додатків після номера 149, яких немає у використаній копії.",
       "pt": "Este volume apresenta em português o texto dos anexos 91-149 das Reminiscências do Pe. Carlos Miguel Buela (1994). A tradução segue uma transcrição feita a partir de uma cópia encadernada do original; as páginas em fac-símile estão no volume espanhol. Os números são os do original e correspondem aos que se citam nas notas do volume de texto. A obra remete também a anexos posteriores ao número 149, que não estão na cópia utilizada.",
-      "ar": "يقدّم هذا المجلّد بالعربيّة نصّ الملاحق 91-149 من ذكريات الأب Carlos Miguel Buela (1994). والترجمة موضوعة عن نقل لنسخة مجلّدة من الأصل؛ أمّا صفحات الصورة طبق الأصل فهي في المجلّد الإسبانيّ. والأرقام هي أرقام الأصل، وتوافق تلك المذكورة في حواشي مجلّد النصّ. ويحيل المؤلَّف أيضًا إلى ملاحق بعد الرقم 149 ليست في النسخة المستعملة."
+      "ar": "يقدّم هذا المجلّد بالعربيّة نصّ الملاحق 91-149 من ذكريات الأب Carlos Miguel Buela (1994). والترجمة موضوعة عن نقل لنسخة مجلّدة من الأصل؛ أمّا صفحات الصورة طبق الأصل فهي في المجلّد الإسبانيّ. والأرقام هي أرقام الأصل، وتوافق تلك المذكورة في حواشي مجلّد النصّ. ويحيل المؤلَّف أيضًا إلى ملاحق بعد الرقم 149 ليست في النسخة المستعملة.",
+      "zh": "本卷以中文刊出Carlos Miguel Buela神父《回忆录》（1994年）附件91-149的文本。译文依照从原件的一份装订本所作的抄录；影印的页面在西班牙文卷中。编号是原件的编号，与正文卷注释中所引用的相符。该著作也提及第149号之后的附件，它们不在所使用的那⁠份⁠中。"
      },
      "year": {
       "first": "Villa de Luján, 1994 (ad usum privatum)",
