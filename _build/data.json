@@ -49157,7 +49157,8 @@
       "de": "P. Carlos Miguel Buela, IVE",
       "uk": "P. Carlos Miguel Buela, IVE",
       "pt": "P. Carlos Miguel Buela, IVE",
-      "ar": "P. Carlos Miguel Buela, IVE"
+      "ar": "P. Carlos Miguel Buela, IVE",
+      "zh": "Carlos Miguel Buela神父，IVE"
      },
      "orig": "es",
      "type": "reminiscencias",
@@ -49169,7 +49170,8 @@
       "de": "erinnerungen",
       "uk": "spohady",
       "pt": "reminiscencias",
-      "ar": "dhikrayat"
+      "ar": "dhikrayat",
+      "zh": "huiyilu"
      },
      "title": {
       "es": "Reminiscencias",
@@ -49179,7 +49181,8 @@
       "de": "Erinnerungen",
       "uk": "Спогади",
       "pt": "Reminiscências",
-      "ar": "ذكريات"
+      "ar": "ذكريات",
+      "zh": "回忆录"
      },
      "subtitle": {
       "es": "",
@@ -49189,7 +49192,8 @@
       "de": "",
       "uk": "",
       "pt": "",
-      "ar": ""
+      "ar": "",
+      "zh": ""
      },
      "pdf": {
       "es": "documenta/pdf/Reminiscencias-I-ES.pdf",
@@ -49199,7 +49203,8 @@
       "de": "documenta/pdf/Reminiscencias-I-DE.pdf",
       "uk": "documenta/pdf/Reminiscencias-I-UK.pdf",
       "pt": "documenta/pdf/Reminiscencias-I-PT.pdf",
-      "ar": "documenta/pdf/Reminiscencias-I-AR.pdf"
+      "ar": "documenta/pdf/Reminiscencias-I-AR.pdf",
+      "zh": "documenta/pdf/Reminiscencias-I-ZH.pdf"
      },
      "pages": {
       "es": 149,
@@ -49209,7 +49214,8 @@
       "de": 159,
       "uk": 151,
       "pt": 147,
-      "ar": 130
+      "ar": 130,
+      "zh": 143
      },
      "cover": {
       "es": "documenta/img/reminiscencias-es.jpg",
@@ -49219,7 +49225,8 @@
       "de": "documenta/img/reminiscencias-de.jpg",
       "uk": "documenta/img/reminiscencias-uk.jpg",
       "pt": "documenta/img/reminiscencias-pt.jpg",
-      "ar": "documenta/img/reminiscencias-ar.jpg"
+      "ar": "documenta/img/reminiscencias-ar.jpg",
+      "zh": "documenta/img/reminiscencias-zh.jpg"
      },
      "toc": {
       "es": [
@@ -49557,6 +49564,48 @@
         "",
         "خاتمة"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "本版说明"
+       ],
+       [
+        "",
+        "第一部分"
+       ],
+       [
+        "",
+        "第二部分"
+       ],
+       [
+        "",
+        "第三部分"
+       ],
+       [
+        "",
+        "第四部分"
+       ],
+       [
+        "",
+        "附录：婢女会的危机"
+       ],
+       [
+        "",
+        "第一节：1990年的危机"
+       ],
+       [
+        "",
+        "第二节：1991年的危机"
+       ],
+       [
+        "",
+        "第三节：1992年的危机"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -49567,7 +49616,8 @@
       "de": "Dieser Band gibt vollständig den Text wieder, den P. Carlos Miguel Buela am 29. Juni 1994 in der Villa de Luján unterzeichnet hat, damit er auf dem II. Ordentlichen Generalkapitel gelesen werde. Er wurde im selben Jahr „ad usum privatum“ gedruckt. In Nr. 1 überlässt der Verfasser dem Generalkapitel die Entscheidung, ob er veröffentlicht oder unter Verschluss gehalten werden soll.",
       "uk": "Цей том повністю відтворює текст, який о. Carlos Miguel Buela підписав у Вілья-де-Лухан 29 червня 1994 року для прочитання на II Звичайному Генеральному Капітулі. Того самого року його було надруковано «ad usum privatum». У № 1 автор залишає Генеральному Капітулові рішення, чи опублікувати його, чи зберігати нерозголошеним.",
       "pt": "Este volume reproduz por inteiro o texto que o Pe. Carlos Miguel Buela assinou na Villa de Luján em 29 de junho de 1994, para ser lido no II Capítulo Geral Ordinário. Foi impresso nesse mesmo ano «ad usum privatum». No n. 1 o autor deixa ao Capítulo Geral a decisão de publicá-lo ou de mantê-lo em reserva.",
-      "ar": "يعيد هذا المجلّد كاملًا النصّ الذي وقّعه الأب Carlos Miguel Buela في فيلا دي لوخان في 29 حزيران/يونيو 1994، ليُقرأ في المجمع العامّ العاديّ الثاني. وقد طُبع في السنة نفسها «ad usum privatum»؜. وفي العدد 1 يترك المؤلّف للمجمع العامّ أن يقرّر نشره أو حفظه."
+      "ar": "يعيد هذا المجلّد كاملًا النصّ الذي وقّعه الأب Carlos Miguel Buela في فيلا دي لوخان في 29 حزيران/يونيو 1994، ليُقرأ في المجمع العامّ العاديّ الثاني. وقد طُبع في السنة نفسها «ad usum privatum»؜. وفي العدد 1 يترك المؤلّف للمجمع العامّ أن يقرّر نشره أو حفظه.",
+      "zh": "本卷完整刊出Carlos Miguel Buela神父于1994年6月29日在卢汉别墅签署的文本，它是为在第二届常规总会代表大会中宣读的。同年以“ad usum privatum”印刷。在第1号中，作者把出版它或保留它的决定，留给总会代表⁠大⁠会。"
      },
      "year": {
       "first": "Villa de Luján, 1994 (ad usum privatum)",
