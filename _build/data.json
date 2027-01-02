@@ -46931,6 +46931,7 @@
       "fr": "reminiscences-annexes-i",
       "en": "reminiscences-annexes-i",
       "de": "erinnerungen-anhaenge-i",
+      "uk": "spohady-dodatky-i",
       "pt": "reminiscencias-anexos-i"
      },
      "title": {
@@ -46939,6 +46940,7 @@
       "fr": "Réminiscences · Annexes 1-90",
       "en": "Reminiscences · Annexes 1-90",
       "de": "Erinnerungen · Anhänge 1-90",
+      "uk": "Спогади · Додатки 1-90",
       "pt": "Reminiscências · Anexos 1-90"
      },
      "subtitle": {
@@ -46947,6 +46949,7 @@
       "fr": "",
       "en": "",
       "de": "",
+      "uk": "",
       "pt": ""
      },
      "pdf": {
@@ -46955,6 +46958,7 @@
       "fr": "documenta/pdf/Reminiscences-Annexes-1-90-FR.pdf",
       "en": "documenta/pdf/Reminiscences-Annexes-1-90-EN.pdf",
       "de": "documenta/pdf/Erinnerungen-Anhaenge-1-90-DE.pdf",
+      "uk": "documenta/pdf/Spohady-Dodatky-1-90-UK.pdf",
       "pt": "documenta/pdf/Reminiscencias-Anexos-1-90-PT.pdf"
      },
      "pages": {
@@ -46963,6 +46967,7 @@
       "fr": 219,
       "en": 217,
       "de": 232,
+      "uk": 214,
       "pt": 212
      },
      "cover": {
@@ -46971,6 +46976,7 @@
       "fr": "documenta/img/reminiscencias-anexos-i-fr.jpg",
       "en": "documenta/img/reminiscencias-anexos-i-en.jpg",
       "de": "documenta/img/reminiscencias-anexos-i-de.jpg",
+      "uk": "documenta/img/reminiscencias-anexos-i-uk.jpg",
       "pt": "documenta/img/reminiscencias-anexos-i-pt.jpg"
      },
      "toc": {
@@ -47004,6 +47010,12 @@
         "Zu dieser Ausgabe"
        ]
       ],
+      "uk": [
+       [
+        "",
+        "Примітка до цього видання"
+       ]
+      ],
       "pt": [
        [
         "",
@@ -47017,6 +47029,7 @@
       "fr": "Ce volume donne en français le texte des annexes 1-90 des Réminiscences du P. Carlos Miguel Buela (1994). La traduction suit une transcription faite sur une copie reliée de l’original ; les pages en fac-similé se trouvent dans le volume en espagnol. Les numéros sont ceux de l’original et correspondent à ceux que citent les notes du volume de texte.",
       "en": "This volume gives in English the text of annexes 1-90 of the Reminiscences of Fr. Carlos Miguel Buela (1994). The translation follows a transcription made from a bound copy of the original; the facsimile pages are in the Spanish volume. The numbers are those of the original and correspond to those cited in the notes of the volume of text.",
       "de": "Dieser Band gibt den Text der Anhänge 1-90 der Erinnerungen von P. Carlos Miguel Buela (1994) auf Deutsch wieder. Die Übersetzung folgt einer Transkription, die nach einer gebundenen Kopie des Originals angefertigt wurde; die Faksimileseiten stehen im spanischen Band. Die Nummern sind die des Originals und entsprechen denen, die in den Anmerkungen des Textbandes angeführt werden.",
+      "uk": "Цей том подає українською мовою текст додатків 1-90 Спогадів о. Carlos Miguel Buela (1994). Переклад зроблено з транскрипції переплетеної копії оригіналу; факсимільні сторінки вміщено в іспанському томі. Номери ті самі, що в оригіналі, і відповідають тим, які цитовано в примітках тому з текстом.",
       "pt": "Este volume apresenta em português o texto dos anexos 1-90 das Reminiscências do Pe. Carlos Miguel Buela (1994). A tradução segue uma transcrição feita a partir de uma cópia encadernada do original; as páginas em fac-símile estão no volume espanhol. Os números são os do original e correspondem aos que se citam nas notas do volume de texto."
      },
      "year": {
@@ -47045,6 +47058,7 @@
       "fr": "reminiscences-annexes-ii",
       "en": "reminiscences-annexes-ii",
       "de": "erinnerungen-anhaenge-ii",
+      "uk": "spohady-dodatky-ii",
       "pt": "reminiscencias-anexos-ii"
      },
      "title": {
@@ -47053,6 +47067,7 @@
       "fr": "Réminiscences · Annexes 91-149",
       "en": "Reminiscences · Annexes 91-149",
       "de": "Erinnerungen · Anhänge 91-149",
+      "uk": "Спогади · Додатки 91-149",
       "pt": "Reminiscências · Anexos 91-149"
      },
      "subtitle": {
@@ -47061,6 +47076,7 @@
       "fr": "",
       "en": "",
       "de": "",
+      "uk": "",
       "pt": ""
      },
      "pdf": {
@@ -47069,6 +47085,7 @@
       "fr": "documenta/pdf/Reminiscences-Annexes-91-149-FR.pdf",
       "en": "documenta/pdf/Reminiscences-Annexes-91-149-EN.pdf",
       "de": "documenta/pdf/Erinnerungen-Anhaenge-91-149-DE.pdf",
+      "uk": "documenta/pdf/Spohady-Dodatky-91-149-UK.pdf",
       "pt": "documenta/pdf/Reminiscencias-Anexos-91-149-PT.pdf"
      },
      "pages": {
@@ -47077,6 +47094,7 @@
       "fr": 157,
       "en": 152,
       "de": 165,
+      "uk": 151,
       "pt": 150
      },
      "cover": {
@@ -47085,6 +47103,7 @@
       "fr": "documenta/img/reminiscencias-anexos-ii-fr.jpg",
       "en": "documenta/img/reminiscencias-anexos-ii-en.jpg",
       "de": "documenta/img/reminiscencias-anexos-ii-de.jpg",
+      "uk": "documenta/img/reminiscencias-anexos-ii-uk.jpg",
       "pt": "documenta/img/reminiscencias-anexos-ii-pt.jpg"
      },
      "toc": {
@@ -47118,6 +47137,12 @@
         "Zu dieser Ausgabe"
        ]
       ],
+      "uk": [
+       [
+        "",
+        "Примітка до цього видання"
+       ]
+      ],
       "pt": [
        [
         "",
@@ -47131,6 +47156,7 @@
       "fr": "Ce volume donne en français le texte des annexes 91-149 des Réminiscences du P. Carlos Miguel Buela (1994). La traduction suit une transcription faite sur une copie reliée de l’original ; les pages en fac-similé se trouvent dans le volume en espagnol. Les numéros sont ceux de l’original et correspondent à ceux que citent les notes du volume de texte. L’ouvrage renvoie aussi à des annexes postérieures à la 149, qui ne figurent pas dans la copie utilisée.",
       "en": "This volume gives in English the text of annexes 91-149 of the Reminiscences of Fr. Carlos Miguel Buela (1994). The translation follows a transcription made from a bound copy of the original; the facsimile pages are in the Spanish volume. The numbers are those of the original and correspond to those cited in the notes of the volume of text. The work also refers to annexes after number 149, which are not in the copy used.",
       "de": "Dieser Band gibt den Text der Anhänge 91-149 der Erinnerungen von P. Carlos Miguel Buela (1994) auf Deutsch wieder. Die Übersetzung folgt einer Transkription, die nach einer gebundenen Kopie des Originals angefertigt wurde; die Faksimileseiten stehen im spanischen Band. Die Nummern sind die des Originals und entsprechen denen, die in den Anmerkungen des Textbandes angeführt werden. Das Werk verweist auch auf Anhänge nach Nummer 149, die in der verwendeten Kopie nicht enthalten sind.",
+      "uk": "Цей том подає українською мовою текст додатків 91-149 Спогадів о. Carlos Miguel Buela (1994). Переклад зроблено з транскрипції переплетеної копії оригіналу; факсимільні сторінки вміщено в іспанському томі. Номери ті самі, що в оригіналі, і відповідають тим, які цитовано в примітках тому з текстом. Твір відсилає також до додатків після номера 149, яких немає у використаній копії.",
       "pt": "Este volume apresenta em português o texto dos anexos 91-149 das Reminiscências do Pe. Carlos Miguel Buela (1994). A tradução segue uma transcrição feita a partir de uma cópia encadernada do original; as páginas em fac-símile estão no volume espanhol. Os números são os do original e correspondem aos que se citam nas notas do volume de texto. A obra remete também a anexos posteriores ao número 149, que não estão na cópia utilizada."
      },
      "year": {
