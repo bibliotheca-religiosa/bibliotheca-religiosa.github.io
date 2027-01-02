@@ -18,6 +18,11 @@ RTL = {'ar'}  # lenguas que se escriben de derecha a izquierda
 REVISION = {'es': 'Texto en revisión', 'it': 'Testo in revisione', 'fr': 'Texte en cours de révision', 'en': 'Text under revision',
             'de': 'Text in Überarbeitung', 'pt': 'Texto em revisão', 'uk': 'Текст на доопрацюванні', 'ar': 'نصّ قيد المراجعة', 'zh': '文本修订中'}
 
+def rev_label(it, lang):
+    # "revision": true -> aviso general; {"es": "En corrección"} -> aviso propio, que sale también en la lista de la serie
+    r = it['revision']
+    return r.get(lang, r.get(it['orig'], REVISION[lang])) if isinstance(r, dict) else REVISION[lang]
+
 
 def ver(path):
     # sufijo ?v=… para que el navegador no use una hoja de estilo vieja
@@ -811,7 +816,7 @@ def build_collection(lang, c):
 <div>
 {'' if c.get('kind') == 'documenta' else '<p class="num">' + numlabel(c, lang) + ' ' + it['num'] + '</p>'}
 <h2 class="ititle" lang="{fl}"><a href="{href}">{ti(it['title'][fl])}</a></h2>
-<p class="isub" lang="{fl}">{sub}</p>
+<p class="isub" lang="{fl}">{sub}</p>{('<p class="brev">' + rev_label(it, lang) + '</p>') if isinstance(it.get('revision'), dict) else ''}
 <p class="iauth">{e(it['author'][fl] if isinstance(it['author'],dict) else it['author'])}</p>
 <p class="ilinks">{links}</p>
 </div>
@@ -901,7 +906,7 @@ def build_item(lang, c, it):
 <div class="binfo">
 {'' if c.get('kind') == 'documenta' else '<p class="num">' + numlabel(c, lang) + ' ' + it['num'] + '</p>'}
 <h1 class="btitle">{ti(it['title'][lang])}</h1>
-<p class="bsub">{ti(it['subtitle'][lang])}</p>{('<p class="brev">' + REVISION[lang] + '</p>') if it.get('revision') else ''}
+<p class="bsub">{ti(it['subtitle'][lang])}</p>{('<p class="brev">' + rev_label(it, lang) + '</p>') if it.get('revision') else ''}
 <p class="bauth">{e(it['author'].get(lang,it['author'][it['orig']]) if isinstance(it['author'],dict) else it['author'])}</p>{('<p class="bpref">' + e(it['preface'][lang]) + '</p>') if lang in it.get('preface', {}) else ''}
 <p class="dl"><a class="button" href="{rel(d, it['pdf'][lang])}" download>{T['download'][lang]}</a>{(' <a class="button ghost" href="hojear/">' + T['browse_doc' if c.get('kind') == 'documenta' else 'browse'][lang] + '</a>') if can_view(c, it, lang) else ''}
 <span class="meta">{it['pages'][lang]} {T['pages'][lang]} · {fsize(it['pdf'][lang])}{' · ' + origin if origin else ''}{years}</span></p>{('<p class="firsted">' + (it['firsted'].get(lang, '') if isinstance(it['firsted'], dict) else it['firsted']) + '</p>') if it.get('firsted') and (not isinstance(it['firsted'], dict) or lang in it['firsted']) else ''}
