@@ -22389,7 +22389,8 @@
       "de": "die-natur-des-geweihten-lebens",
       "uk": "pryroda-bohoposviachenoho-zhyttia",
       "ar": "tabiat-al-hayat-al-mukarrasa",
-      "pt": "a-natureza-da-vida-consagrada"
+      "pt": "a-natureza-da-vida-consagrada",
+      "zh": "xianshen-shenghuo-de-benxing"
      },
      "title": {
       "it": "La natura della vita consacrata",
@@ -22399,7 +22400,8 @@
       "de": "Die Natur des geweihten Lebens",
       "uk": "Природа богопосвяченого життя",
       "ar": "طبيعة الحياة المكرّسة",
-      "pt": "A natureza da vida consagrada"
+      "pt": "A natureza da vida consagrada",
+      "zh": "献身生活的本性"
      },
      "subtitle": {
       "it": "Uno studio teologico-giuridico sull’ecclesialità della vita consacrata (can. 207, CIC 1983) · Versione provvisoria (dicembre 2026)",
@@ -22409,7 +22411,8 @@
       "de": "Eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens (can. 207, CIC 1983) · Vorläufige Fassung (Dezember 2026)",
       "uk": "Богословсько-правове дослідження церковності богопосвяченого життя (кан. 207, CIC 1983) · Попередня версія (грудень 2026)",
       "ar": "دراسة لاهوتيّة-قانونيّة في كنسيّة الحياة المكرّسة (ق. 207، مجموعة 1983) · صيغة أوّليّة (كانون الأوّل/ديسمبر 2026)",
-      "pt": "Estudo teológico-jurídico sobre a eclesialidade da vida consagrada (cân. 207, CIC 1983) · Versão provisória (dezembro de 2026)"
+      "pt": "Estudo teológico-jurídico sobre a eclesialidade da vida consagrada (cân. 207, CIC 1983) · Versão provisória (dezembro de 2026)",
+      "zh": "关于献身生活教会性的神学与法律研究（1983年《天主教法典》第207条） · 临时版本（2027年1月）"
      },
      "preface": {
       "it": "Presentazione di P. Domingo Andrés Gutiérrez",
@@ -22419,7 +22422,8 @@
       "de": "Vorstellung von P. Domingo Andrés Gutiérrez (auf Spanisch)",
       "uk": "Представлення о. Домінго Андреса Гутьєрреса (іспанською)",
       "ar": "تقديم الأب Domingo Andrés Gutiérrez (بالإسبانيّة)",
-      "pt": "Apresentação do Pe. Domingo Andrés Gutiérrez (em espanhol)"
+      "pt": "Apresentação do Pe. Domingo Andrés Gutiérrez (em espanhol)",
+      "zh": "Domingo Andrés Gutiérrez神父的介绍（西班牙文）"
      },
      "pdf": {
       "it": "libri/pdf/La-natura-della-vita-consacrata-IT-provvisoria.pdf",
@@ -22429,7 +22433,8 @@
       "de": "libri/pdf/Die-Natur-des-geweihten-Lebens-DE-vorlaeufig.pdf",
       "uk": "libri/pdf/Pryroda-bohoposviachenoho-zhyttia-UK.pdf",
       "ar": "libri/pdf/Tabiat-al-hayat-al-mukarrasa-AR.pdf",
-      "pt": "libri/pdf/A-natureza-da-vida-consagrada-PT-provisoria.pdf"
+      "pt": "libri/pdf/A-natureza-da-vida-consagrada-PT-provisoria.pdf",
+      "zh": "libri/pdf/Xianshen-shenghuo-de-benxing-ZH.pdf"
      },
      "pages": {
       "it": 904,
@@ -22439,7 +22444,8 @@
       "de": 992,
       "uk": 893,
       "ar": 721,
-      "pt": 908
+      "pt": 908,
+      "zh": 829
      },
      "cover": {
       "it": "libri/img/i-it.jpg",
@@ -22449,7 +22455,8 @@
       "de": "libri/img/i-de.jpg",
       "uk": "libri/img/i-uk.jpg",
       "ar": "libri/img/i-ar.jpg",
-      "pt": "libri/img/i-pt.jpg"
+      "pt": "libri/img/i-pt.jpg",
+      "zh": "libri/img/i-zh.jpg"
      },
      "toc": {
       "it": [
@@ -22723,6 +22730,40 @@
         "",
         "Conclusões gerais"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "导言"
+       ],
+       [
+        "第一编",
+        "“修会身份”和其他法律上的成全身份在大公会议前时代的教会性"
+       ],
+       [
+        "第一章",
+        "1917年的<i>Codex Iuris Canonici</i>"
+       ],
+       [
+        "第二章",
+        "庇护十二世的训导"
+       ],
+       [
+        "第二编",
+        "“修会身份”或“献身生活身份”在梵蒂冈第二届大公会议和1983年《天主教法典》中的教会性"
+       ],
+       [
+        "第一章",
+        "“修会身份”在梵蒂冈第二届大公会议中的教会性"
+       ],
+       [
+        "第二章",
+        "“献身生活身份”在1983年<i>Codex Iuris Canonici</i>中的教会性"
+       ],
+       [
+        "",
+        "总结论"
+       ]
       ]
      },
      "excerpt": {
@@ -22733,7 +22774,8 @@
       "de": "<i>Operari sequitur esse</i>. Das Werk legt eine theologisch-rechtliche Studie über die Kirchlichkeit des geweihten Lebens vor. Die Kirchlichkeit ist eng mit dem Wesen, mit der Natur des geweihten Lebens verbunden und wird von ihr bestimmt. Die Untersuchung aller kanonischen und theologischen Quellen des can. 207 CIC 1983 und der Vergleich mit dem Kodex der Canones der Ostkirchen erlauben es, das, was wir „geweihtes Leben durch die evangelischen Räte“ nennen, tief zu verstehen und klar zu bestimmen – und es daher in vollem Bewusstsein zu leben.",
       "uk": "<i>Operari sequitur esse</i>. Праця подає богословсько-правове дослідження церковності богопосвяченого життя. Церковність тісно пов’язана із суттю, з природою богопосвяченого життя, і нею визначається. Вивчення всіх канонічних і богословських джерел кан. 207 CIC 1983 і порівняння з Кодексом канонів Східних Церков дають змогу глибоко зрозуміти і ясно визначити – а отже, і жити в повній свідомості – те, що ми називаємо «богопосвяченим життям через євангельські поради».",
       "ar": "<i>Operari sequitur esse</i>. يقدّم هذا العمل دراسة لاهوتيّة وقانونيّة لكنسيّة الحياة المكرّسة. والكنسيّة مرتبطة ارتباطًا وثيقًا بجوهر الحياة المكرّسة وطبيعتها، وهي تتحدّد بها. ودراسة جميع المصادر القانونيّة واللاهوتيّة للقانون 207 من مجموعة 1983، مع المقارنة بمجموعة قوانين الكنائس الشرقيّة، تتيح لنا أن نفهم بعمق وأن نحدّد بوضوح – ومن ثَمّ أن نعيش بوعي كامل – ما نسمّيه «الحياة المكرّسة بواسطة المشورات الإنجيليّة».",
-      "pt": "<i>Operari sequitur esse</i>. A obra apresenta um estudo teológico-jurídico sobre a eclesialidade da vida consagrada. A eclesialidade está estreitamente relacionada com a essência, com a natureza da vida consagrada, e é definida por ela. O estudo de todas as fontes canônicas e teológicas do cân. 207, CIC 1983, e a comparação com o Código dos Cânones das Igrejas Orientais permitem-nos compreender em profundidade e definir com nitidez – e, portanto, viver com plena consciência – aquilo a que chamamos a “vida consagrada mediante os conselhos evangélicos”."
+      "pt": "<i>Operari sequitur esse</i>. A obra apresenta um estudo teológico-jurídico sobre a eclesialidade da vida consagrada. A eclesialidade está estreitamente relacionada com a essência, com a natureza da vida consagrada, e é definida por ela. O estudo de todas as fontes canônicas e teológicas do cân. 207, CIC 1983, e a comparação com o Código dos Cânones das Igrejas Orientais permitem-nos compreender em profundidade e definir com nitidez – e, portanto, viver com plena consciência – aquilo a que chamamos a “vida consagrada mediante os conselhos evangélicos”.",
+      "zh": "<i>Operari sequitur esse</i>。本书呈现关于献身生活教会性的神学与法律研究。教会性与献身生活的本质、与它的本性紧密相连，并由它所界定。研究1983年《天主教法典》第207条的一切法典和神学渊源，并与《东方教会法典》相比较，使我们能深入理解并清楚界定我们所称的“藉福音劝谕的献身生活”，因而也能在完全的意识中度这生活。"
      },
      "about": {
       "it": [
@@ -22775,6 +22817,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "motto": {
@@ -22811,7 +22858,8 @@
       "de": "Die Erstausgabe ist bei der Editrice del Verbo Incarnato (ED.IVI), Rom 2021, erschienen.",
       "uk": "Перше видання вийшло в Editrice del Verbo Incarnato (ED.IVI), Рим 2021.",
       "ar": "صدرت الطبعة الأولى عن <bdi>Editrice del Verbo Incarnato (ED.IVI)</bdi>، روما 2021.",
-      "pt": "A primeira edição foi publicada pela Editrice del Verbo Incarnato (ED.IVI), Roma 2021."
+      "pt": "A primeira edição foi publicada pela Editrice del Verbo Incarnato (ED.IVI), Roma 2021.",
+      "zh": "初版由Editrice del Verbo Incarnato (ED.IVI)出版，罗马2021年。"
      },
      "pdfview": true
     },
