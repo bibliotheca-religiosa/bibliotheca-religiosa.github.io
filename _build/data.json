@@ -17,7 +17,8 @@
       "de": "autoritaet-und-gehorsam",
       "uk": "vlada-i-poslukh",
       "ar": "al-sulta-wa-al-taa",
-      "pt": "autoridade-e-obediencia"
+      "pt": "autoridade-e-obediencia",
+      "zh": "quanwei-he-fucong"
      },
      "title": {
       "es": "Autoridad y obediencia",
@@ -27,7 +28,8 @@
       "de": "Autorität und Gehorsam",
       "uk": "Влада і послух",
       "ar": "السلطة والطاعة",
-      "pt": "Autoridade e obediência"
+      "pt": "Autoridade e obediência",
+      "zh": "权威和服从"
      },
      "subtitle": {
       "es": "Fundamentos humanos y cristianos, ejercicio legítimo y abuso de poder",
@@ -37,7 +39,8 @@
       "de": "Menschliche und christliche Grundlagen, rechtmäßige Ausübung und Machtmissbrauch",
       "uk": "Людські і християнські підвалини, законне здійснення і зловживання владою",
       "ar": "الأسس الإنسانيّة والمسيحيّة، الممارسة الشرعيّة وإساءة استعمال السلطان",
-      "pt": "Fundamentos humanos e cristãos, exercício legítimo e abuso de poder"
+      "pt": "Fundamentos humanos e cristãos, exercício legítimo e abuso de poder",
+      "zh": "人性的和基督徒的基础、合法的行使和滥用权力"
      },
      "pdf": {
       "es": "opuscula/pdf/Autoridad-y-obediencia-ES.pdf",
@@ -47,7 +50,8 @@
       "de": "opuscula/pdf/Autoritaet-und-Gehorsam-DE.pdf",
       "uk": "opuscula/pdf/Vlada-i-poslukh-UK.pdf",
       "ar": "opuscula/pdf/Al-sulta-wa-al-taa-AR.pdf",
-      "pt": "opuscula/pdf/Autoridade-e-obediencia-PT.pdf"
+      "pt": "opuscula/pdf/Autoridade-e-obediencia-PT.pdf",
+      "zh": "opuscula/pdf/Quanwei-he-fucong-ZH.pdf"
      },
      "pages": {
       "es": 156,
@@ -57,7 +61,8 @@
       "de": 168,
       "uk": 148,
       "ar": "128",
-      "pt": "152"
+      "pt": "152",
+      "zh": 130
      },
      "cover": {
       "es": "opuscula/img/i-es.jpg",
@@ -67,7 +72,8 @@
       "de": "opuscula/img/i-de.jpg",
       "uk": "opuscula/img/i-uk.jpg",
       "ar": "opuscula/img/i-ar.jpg",
-      "pt": "opuscula/img/i-pt.jpg"
+      "pt": "opuscula/img/i-pt.jpg",
+      "zh": "opuscula/img/i-zh.jpg"
      },
      "toc": {
       "es": [
@@ -373,6 +379,44 @@
         "Excursus",
         "O futuro da vida religiosa: fidelidade a Cristo, à tradição e à própria identidade"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "导言"
+       ],
+       [
+        "I",
+        "人的本性和真正的自由"
+       ],
+       [
+        "II",
+        "权威和服从作为人性之善"
+       ],
+       [
+        "III",
+        "基督的服从和基督徒的服从"
+       ],
+       [
+        "IV",
+        "修会生活中的服从"
+       ],
+       [
+        "V",
+        "权威的合法性和滥用权力"
+       ],
+       [
+        "VI",
+        "在家庭、学校、社会和教会中恢复权威和服从"
+       ],
+       [
+        "",
+        "结论"
+       ],
+       [
+        "附论",
+        "修会生活的未来：忠于基督、忠于传统并忠于自己固有的身份"
+       ]
       ]
      },
      "excerpt": {
@@ -383,7 +427,8 @@
       "de": "Autorität und Gehorsam sind Wirklichkeiten, die dem menschlichen und gesellschaftlichen Leben innewohnen. Wo Menschen zusammen leben und handeln, ist es notwendig, eine Ordnung herzustellen, die Verantwortung zu verteilen und die Entscheidungen auf ein Gemeinwohl auszurichten. Die Autorität antwortet auf dieses Bedürfnis nach Leitung; der Gehorsam ermöglicht es den Menschen, die rechtmäßigen Anordnungen derer anzuerkennen und zu erfüllen, die die Verantwortung für die Leitung tragen. Beide sind so mit der sozialen Natur des Menschen und mit seiner Berufung verbunden, mit den anderen zu leben.",
       "uk": "Влада і послух — дійсності, притаманні людському і суспільному життю. Там, де люди живуть і діють разом, треба встановити порядок, розподілити відповідальність і спрямувати рішення до спільного блага. Влада відповідає на цю потребу в проводі; послух дає людям змогу визнавати й виконувати законні розпорядження тих, хто відповідає за управління. Отже, обидві пов’язані із суспільною природою людини та її покликанням жити з іншими.",
       "ar": "السلطة والطاعة واقعان ملازمان للحياة البشريّة والاجتماعيّة. فحيث يعيش الأشخاص ويعملون معًا، لا بدّ من إقامة نظام، وتوزيع المسؤوليّات، وتوجيه القرارات نحو خير عامّ. والسلطة تلبّي هذه الحاجة إلى التوجيه؛ والطاعة تتيح للأشخاص أن يعترفوا بالتدابير المشروعة التي يتّخذها مَن يتحمّلون مسؤوليّة التدبير وأن ينفّذوها. فكلتاهما مرتبطتان هكذا بطبيعة الإنسان الاجتماعيّة وبدعوته إلى العيش مع الآخرين.",
-      "pt": "A autoridade e a obediência são realidades inerentes à vida humana e social. Onde as pessoas vivem e agem juntas, é necessário estabelecer uma ordem, distribuir as responsabilidades e orientar as decisões para um bem comum. A autoridade responde a essa necessidade de direção; a obediência permite às pessoas reconhecer e cumprir as disposições legítimas daqueles que têm a responsabilidade de governar. Ambas estão, assim, ligadas à natureza social do homem e à sua vocação de viver com os outros."
+      "pt": "A autoridade e a obediência são realidades inerentes à vida humana e social. Onde as pessoas vivem e agem juntas, é necessário estabelecer uma ordem, distribuir as responsabilidades e orientar as decisões para um bem comum. A autoridade responde a essa necessidade de direção; a obediência permite às pessoas reconhecer e cumprir as disposições legítimas daqueles que têm a responsabilidade de governar. Ambas estão, assim, ligadas à natureza social do homem e à sua vocação de viver com os outros.",
+      "zh": "权威和服从，是人类和社会生活所固有的实在。在人们共同生活和行动的地方，必须建立秩序、分配责任，并使决定导向公益。权威回应这指导的需要；服从则使人能承认并履行那些负有治理责任之人的合法安排。因此，两者都与人的社会本性，和他与别人共同生活的使命相联系。"
      },
      "about": {
       "es": [
@@ -425,6 +470,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "motto": {
@@ -463,6 +513,10 @@
       "pt": {
        "dir": "opuscula/hojas/autorite-et-obeissance/pt",
        "n": 150
+      },
+      "zh": {
+       "dir": "opuscula/hojas/autorite-et-obeissance/zh",
+       "n": 128
       }
      },
      "year": {
