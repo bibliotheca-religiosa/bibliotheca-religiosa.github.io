@@ -15727,7 +15727,8 @@
       "de": "das-vornehmste-amt",
       "uk": "naiholovnishe-sluzhinnia",
       "ar": "al-muhimma-al-ula",
-      "pt": "o-oficio-principal"
+      "pt": "o-oficio-principal",
+      "zh": "shouyao-de-zhiwu"
      },
      "title": {
       "es": "El oficio principal",
@@ -15737,7 +15738,8 @@
       "de": "Das vornehmste Amt",
       "uk": "Найголовніше служіння",
       "ar": "المهمّة الأولى",
-      "pt": "O ofício principal"
+      "pt": "O ofício principal",
+      "zh": "首要的职务"
      },
      "subtitle": {
       "es": "Recreación piadosa. Diálogos sobre la vida religiosa entre santa Matilde de Hackeborn y santa Gertrudis",
@@ -15747,7 +15749,8 @@
       "de": "Eine fromme Rekreation. Zwiegespräche über das Ordensleben zwischen der heiligen Mechthild von Hackeborn und der heiligen Gertrud",
       "uk": "Побожна рекреація. Діалоги про чернече життя між святою Мехтильдою з Гакеборну і святою Гертрудою",
       "ar": "تمثيليّة تقويّة. حوارات حول الحياة الرهبانيّة بين القديسة متيلدا الهاكبورنيّة والقديسة جرترود",
-      "pt": "Recreação piedosa. Diálogos sobre a vida religiosa entre santa Matilde de Hackeborn e santa Gertrudes"
+      "pt": "Recreação piedosa. Diálogos sobre a vida religiosa entre santa Matilde de Hackeborn e santa Gertrudes",
+      "zh": "虔敬的余兴剧　圣女玛弟德·哈克伯恩和圣女日多达关于修会生活的对话"
      },
      "pdf": {
       "es": "sanctis/pdf/El-oficio-principal-ES.pdf",
@@ -15757,7 +15760,8 @@
       "de": "sanctis/pdf/Das-vornehmste-Amt-DE.pdf",
       "uk": "sanctis/pdf/Naiholovnishe-sluzhinnia-UK.pdf",
       "ar": "sanctis/pdf/Al-muhimma-al-ula-AR.pdf",
-      "pt": "sanctis/pdf/O-oficio-principal-PT.pdf"
+      "pt": "sanctis/pdf/O-oficio-principal-PT.pdf",
+      "zh": "sanctis/pdf/Shouyao-de-zhiwu-ZH.pdf"
      },
      "pages": {
       "es": 46,
@@ -15767,7 +15771,8 @@
       "de": 48,
       "uk": 46,
       "ar": "42",
-      "pt": 46
+      "pt": 46,
+      "zh": 44
      },
      "cover": {
       "es": "sanctis/img/vi-es.jpg",
@@ -15777,7 +15782,8 @@
       "de": "sanctis/img/vi-de.jpg",
       "uk": "sanctis/img/vi-uk.jpg",
       "ar": "sanctis/img/vi-ar.jpg",
-      "pt": "sanctis/img/vi-pt.jpg"
+      "pt": "sanctis/img/vi-pt.jpg",
+      "zh": "sanctis/img/vi-zh.jpg"
      },
      "toc": {
       "es": [
@@ -16019,6 +16025,36 @@
         "",
         "Apêndice. Manuscrito autógrafo (fac-símile)"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "地点和历史"
+       ],
+       [
+        "",
+        "第一场"
+       ],
+       [
+        "",
+        "第二场"
+       ],
+       [
+        "",
+        "第三场"
+       ],
+       [
+        "",
+        "第四场"
+       ],
+       [
+        "",
+        "第五场"
+       ],
+       [
+        "",
+        "附录　亲笔手稿（影印）"
+       ]
       ]
      },
      "excerpt": {
@@ -16029,7 +16065,8 @@
       "de": "Hier ist unsere wichtigste Beschäftigung, unser vornehmstes Amt als Ordensfrauen, als Bräute des menschgewordenen Wortes: das göttliche Herz Jesu zu trösten, das von den Menschen so oft beleidigt wird. Darum sehnt Er sich danach, Herzen zu finden, in denen Er sanft ruhen kann, um dort sein Werk zu wirken.",
       "uk": "Ось наше головне заняття, наше найголовніше служіння як монахинь, як наречених Воплоченого Слова: потішати божественне Серце Ісуса, яке люди так часто ображають. Тому Він прагне знайти серця, де міг би лагідно спочити, щоб чинити там Своє діло.",
       "ar": "هذا هو انشغالنا الأوّل، مهمّتنا الأولى بصفتنا راهبات، بصفتنا عرائس الكلمة المتجسّد: أن نعزّي قلب يسوع الإلهيّ، الذي كثيرًا ما يهينه البشر. ولهذا يرغب في أن يجد قلوبًا يستريح فيها بهدوء، ليصنع فيها عمله.",
-      "pt": "Eis a nossa principal ocupação, o nosso ofício principal como religiosas, como esposas do Verbo Encarnado: consolar o divino Coração de Jesus, que é frequentemente ofendido pelos homens. Por isso Ele deseja encontrar corações onde repousar suavemente, de modo que possa fazer ali a sua obra."
+      "pt": "Eis a nossa principal ocupação, o nosso ofício principal como religiosas, como esposas do Verbo Encarnado: consolar o divino Coração de Jesus, que é frequentemente ofendido pelos homens. Por isso Ele deseja encontrar corações onde repousar suavemente, de modo que possa fazer ali a sua obra.",
+      "zh": "这就是我们主要的工作，我们作为修女、作为降生圣言净配的首要的职务：安慰耶稣天主的圣心，祂时常受人们的冒犯。因此，祂渴望找到祂可以在其中甘饴地安息的心，为能在那里作祂的工作。"
      },
      "about": {
       "es": [
@@ -16071,6 +16108,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {},
@@ -16082,7 +16124,8 @@
       "de": "Eine fromme Rekreation für Novizinnen, mit Bearbeitungen von María de las Virtudes Maggi, SSVM (maschinenschriftliche Fassung, 2020). Im Anhang das Faksimile der eigenhändigen Handschrift (spanisch), der ersten Fassung des Textes. Aus dem Spanischen übersetzt.",
       "uk": "Побожна рекреація для новичок, з доповненнями María de las Virtudes Maggi, SSVM (машинописна версія, 2020). У додатку відтворено факсиміле автографа рукопису (іспанською), першої редакції тексту. Переклад з іспанської.",
       "ar": "تمثيليّة تقويّة للمبتدئات، مع تعديلات <bdi>María de las Virtudes Maggi, SSVM</bdi> (النسخة المطبوعة على الآلة الكاتبة، 2020). في الملحق صورة طبق الأصل للمخطوطة الأصليّة بخطّ المؤلّفة (بالإسبانيّة)، وهي التحرير الأوّل للنصّ. مترجم عن الإسبانيّة.",
-      "pt": "Recreação piedosa para noviças, com arranjos de María de las Virtudes Maggi, SSVM (versão datilografada, 2020). Em apêndice reproduz-se o fac-símile do manuscrito autógrafo (em espanhol), primeira redação do texto. Tradução do espanhol."
+      "pt": "Recreação piedosa para noviças, com arranjos de María de las Virtudes Maggi, SSVM (versão datilografada, 2020). Em apêndice reproduz-se o fac-símile do manuscrito autógrafo (em espanhol), primeira redação do texto. Tradução do espanhol.",
+      "zh": "为初学生所写的虔敬余兴剧，由María de las Virtudes Maggi, SSVM改编（打字版本，2020年）。附录中有西班牙文亲笔手稿的影印，即文本的初稿。译自西班牙文。"
      },
      "leaves": {
       "es": {
@@ -16108,6 +16151,10 @@
       "ar": {
        "dir": "sanctis/hojas/l-office-principal/ar",
        "n": 40
+      },
+      "zh": {
+       "dir": "sanctis/hojas/l-office-principal/zh",
+       "n": 42
       }
      }
     }
