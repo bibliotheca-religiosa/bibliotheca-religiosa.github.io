@@ -14939,7 +14939,8 @@
       "de": "sancta-catharina-senensis-doctor-ecclesiae",
       "uk": "sancta-catharina-senensis-doctor-ecclesiae",
       "ar": "sancta-catharina-senensis-doctor-ecclesiae",
-      "pt": "sancta-catharina-senensis-doctor-ecclesiae"
+      "pt": "sancta-catharina-senensis-doctor-ecclesiae",
+      "zh": "sancta-catharina-senensis-doctor-ecclesiae"
      },
      "title": {
       "es": "Sancta Catharina Senensis, Doctor Ecclesiae",
@@ -14949,7 +14950,8 @@
       "de": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "uk": "Sancta Catharina Senensis, Doctor Ecclesiae",
       "ar": "Sancta Catharina Senensis, Doctor Ecclesiae",
-      "pt": "Sancta Catharina Senensis, Doctor Ecclesiae"
+      "pt": "Sancta Catharina Senensis, Doctor Ecclesiae",
+      "zh": "Sancta Catharina Senensis, Doctor Ecclesiae"
      },
      "subtitle": {
       "es": "1970–2020",
@@ -14959,7 +14961,8 @@
       "de": "1970–2020",
       "uk": "1970–2020",
       "ar": "1970–2020",
-      "pt": "1970–2020"
+      "pt": "1970–2020",
+      "zh": "1970–2020"
      },
      "pdf": {
       "es": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ES.pdf",
@@ -14969,7 +14972,8 @@
       "de": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-DE.pdf",
       "uk": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-UK.pdf",
       "ar": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-AR.pdf",
-      "pt": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-PT.pdf"
+      "pt": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-PT.pdf",
+      "zh": "sanctis/pdf/Sancta-Catharina-Senensis-Doctor-Ecclesiae-ZH.pdf"
      },
      "pages": {
       "es": 29,
@@ -14979,7 +14983,8 @@
       "de": 31,
       "uk": 28,
       "ar": "25",
-      "pt": 29
+      "pt": 29,
+      "zh": 26
      },
      "cover": {
       "es": "sanctis/img/iv-es.jpg",
@@ -14989,7 +14994,8 @@
       "de": "sanctis/img/iv-es.jpg",
       "uk": "sanctis/img/iv-es.jpg",
       "ar": "sanctis/img/iv-es.jpg",
-      "pt": "sanctis/img/iv-es.jpg"
+      "pt": "sanctis/img/iv-es.jpg",
+      "zh": "sanctis/img/iv-zh.jpg"
      },
      "toc": {
       "es": [
@@ -15263,6 +15269,40 @@
         "",
         "Conclusão"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 导言"
+       ],
+       [
+        "",
+        "2. 为能授予教会圣师的职衔，教会要求哪些条件？"
+       ],
+       [
+        "",
+        "3. “教会圣师”这概念的起源是什么？"
+       ],
+       [
+        "",
+        "4. “<i>doctrina eminens</i>”这条件是什么意思？"
+       ],
+       [
+        "",
+        "5. 教会圣师职衔的最后宣布属于谁的权限？"
+       ],
+       [
+        "",
+        "6. 简要地说，教会法程序的步骤是什么？"
+       ],
+       [
+        "",
+        "7. 圣女加大利纳·锡耶纳的<i>Positio super Ecclesiae Doctoratu</i>"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -15273,7 +15313,8 @@
       "de": "Wir sind am Höhepunkt des Katharinenjahres angelangt, fünfzig Jahre nach der Erhebung der heiligen Katharina von Siena zur Kirchenlehrerin. Diese Seiten erläutern kurz die kanonistische Bedeutung dieses Titels: die Voraussetzungen, seinen Ursprung, das Verfahren und die Gründe der <i>Positio</i>.",
       "uk": "Ми дійшли до вершини катерининського року: минуло п’ятдесят років від проголошення святої Катерини Сієнської Учителем Церкви. Ці сторінки коротко пояснюють канонічне значення цього титулу: умови, походження, процедуру і причини, наведені в <i>Positio</i>.",
       "ar": "لقد بلغنا ذروة السنة الكاترينيّة، إذ تمرّ خمسون سنة على إعلان القديسة كاترينا السيانيّة ملفانةً للكنيسة. تشرح هذه الصفحات باختصار المعنى القانونيّ لهذا اللقب: شروطه، وأصله، وإجراءاته، والأسباب التي تعرضها الـ<i>Positio</i>.",
-      "pt": "Chegamos ao ápice do ano cateriniano: completam-se cinquenta anos da proclamação de santa Catarina de Sena como Doutora da Igreja. Estas páginas explicam brevemente o significado canônico desse título: os requisitos, a origem, o procedimento e as razões apresentadas na <i>Positio</i>."
+      "pt": "Chegamos ao ápice do ano cateriniano: completam-se cinquenta anos da proclamação de santa Catarina de Sena como Doutora da Igreja. Estas páginas explicam brevemente o significado canônico desse título: os requisitos, a origem, o procedimento e as razões apresentadas na <i>Positio</i>.",
+      "zh": "我们到达了加大利纳年的顶峰，正值圣女加大利纳·锡耶纳被宣布为教会圣师五十周年。\n\n在这些篇幅中，我们简要地论述一个很有意思的教会法方面：教宗保禄六世授予圣女加大利纳的“教会圣师”职衔的意义。"
      },
      "about": {
       "es": [
@@ -15315,6 +15356,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -15352,6 +15398,10 @@
       "pt": {
        "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/pt",
        "n": 27
+      },
+      "zh": {
+       "dir": "sanctis/hojas/sancta-catharina-senensis-doctor-ecclesiae/zh",
+       "n": 24
       }
      }
     },
