@@ -15417,7 +15417,8 @@
       "de": "similis-gloria-in-caelo",
       "uk": "similis-gloria-in-caelo",
       "ar": "similis-gloria-in-caelo",
-      "pt": "similis-gloria-in-caelo"
+      "pt": "similis-gloria-in-caelo",
+      "zh": "similis-gloria-in-caelo"
      },
      "title": {
       "es": "<i>Similis Gloria in Caelo</i>",
@@ -15427,7 +15428,8 @@
       "de": "<i>Similis Gloria in Caelo</i>",
       "uk": "<i>Similis Gloria in Caelo</i>",
       "ar": "<i>Similis Gloria in Caelo</i>",
-      "pt": "<i>Similis Gloria in Caelo</i>"
+      "pt": "<i>Similis Gloria in Caelo</i>",
+      "zh": "<i>Similis Gloria in Caelo</i>"
      },
      "subtitle": {
       "es": "Obra teatral sobre santa Inés de Montepulciano y santa Catalina de Siena",
@@ -15437,7 +15439,8 @@
       "de": "Theaterstück über die hl. Agnes von Montepulciano und die hl. Katharina von Siena",
       "uk": "П’єса про святу Агнесу з Монтепульчано і святу Катерину Сієнську",
       "ar": "مسرحية عن القدّيسة أنييس من مونتيبولتشانو والقدّيسة كاترينا السيانية",
-      "pt": "Peça teatral sobre santa Inês de Montepulciano e santa Catarina de Sena"
+      "pt": "Peça teatral sobre santa Inês de Montepulciano e santa Catarina de Sena",
+      "zh": "关于圣女依搦斯·蒙特普齐亚诺和圣女加大利纳·锡耶纳的戏剧"
      },
      "pdf": {
       "es": "sanctis/pdf/Similis-Gloria-in-Caelo-ES.pdf",
@@ -15447,7 +15450,8 @@
       "de": "sanctis/pdf/Similis-Gloria-in-Caelo-DE.pdf",
       "uk": "sanctis/pdf/Similis-Gloria-in-Caelo-UK.pdf",
       "ar": "sanctis/pdf/Similis-Gloria-in-Caelo-AR.pdf",
-      "pt": "sanctis/pdf/Similis-Gloria-in-Caelo-PT.pdf"
+      "pt": "sanctis/pdf/Similis-Gloria-in-Caelo-PT.pdf",
+      "zh": "sanctis/pdf/Similis-Gloria-in-Caelo-ZH.pdf"
      },
      "pages": {
       "es": 23,
@@ -15457,7 +15461,8 @@
       "de": 23,
       "uk": 23,
       "ar": "21",
-      "pt": 23
+      "pt": 23,
+      "zh": 23
      },
      "cover": {
       "es": "sanctis/img/v-es.jpg",
@@ -15467,7 +15472,8 @@
       "de": "sanctis/img/v-de.jpg",
       "uk": "sanctis/img/v-uk.jpg",
       "ar": "sanctis/img/v-ar.jpg",
-      "pt": "sanctis/img/v-pt.jpg"
+      "pt": "sanctis/img/v-pt.jpg",
+      "zh": "sanctis/img/v-zh.jpg"
      },
      "toc": {
       "es": [
@@ -15581,6 +15587,20 @@
         "",
         "Terceiro ato. Convento das dominicanas"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "第一幕　天上的探访：在天上同一光荣的许诺"
+       ],
+       [
+        "",
+        "第二幕　依搦斯和加大利纳的对话"
+       ],
+       [
+        "",
+        "第三幕　道明会修女的修院"
+       ]
       ]
      },
      "excerpt": {
@@ -15591,7 +15611,8 @@
       "de": "Kurzes Theaterstück über die gleiche Herrlichkeit, die die hl. Agnes von Montepulciano und die hl. Katharina von Siena im Himmel genießen.",
       "uk": "Коротка театральна вистава про ту саму славу в Небі, якою втішаються свята Агнеса з Монтепульчано і свята Катерина Сієнська.",
       "ar": "عرض مسرحي قصير عن المجد الواحد في السماء الذي تنعم به القدّيسة أنييس من مونتيبولتشانو والقدّيسة كاترينا السيانية.",
-      "pt": "Breve representação teatral sobre a mesma glória no Céu de que gozam santa Inês de Montepulciano e santa Catarina de Sena."
+      "pt": "Breve representação teatral sobre a mesma glória no Céu de que gozam santa Inês de Montepulciano e santa Catarina de Sena.",
+      "zh": "简短的戏剧演出，论述圣女依搦斯·蒙特普齐亚诺和圣女加大利纳·锡耶纳在天上所享的同一光荣。"
      },
      "about": {
       "es": [
@@ -15633,6 +15654,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -15646,7 +15672,8 @@
       "de": "Uraufgeführt am 29. April 2020, dem Fest der hl. Katharina von Siena, in der Casa Procura in Rom. Aus dem Spanischen übersetzt.",
       "uk": "Уперше поставлено в Casa Procura в Римі 29 квітня 2020 року, у свято святої Катерини Сієнської. Переклад з іспанської.",
       "ar": "مُثِّلت للمرّة الأولى في «كازا بروكورا» (Casa Procura) في روما، في 29 نيسان/أبريل 2020، عيد القدّيسة كاترينا السيانية. مترجم عن الإسبانية.",
-      "pt": "Representada pela primeira vez na Casa Procura, em Roma, em 29 de abril de 2020, festa de santa Catarina de Sena. Tradução do espanhol."
+      "pt": "Representada pela primeira vez na Casa Procura, em Roma, em 29 de abril de 2020, festa de santa Catarina de Sena. Tradução do espanhol.",
+      "zh": "2020年4月29日，圣女加大利纳·锡耶纳庆日，在罗马Casa Procura首次演出。译自西班牙文。"
      },
      "leaves": {
       "es": {
@@ -15679,6 +15706,10 @@
       },
       "pt": {
        "dir": "sanctis/hojas/similis-gloria-in-caelo/pt",
+       "n": 21
+      },
+      "zh": {
+       "dir": "sanctis/hojas/similis-gloria-in-caelo/zh",
        "n": 21
       }
      }
