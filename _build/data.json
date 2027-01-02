@@ -18755,7 +18755,8 @@
       "de": "das-eremitische-leben-in-der-kirche",
       "pt": "a-vida-eremitica-na-igreja",
       "uk": "pustelnytske-zhyttia-v-tserkvi",
-      "ar": "al-hayat-al-nuskiyya-fi-al-kanisa"
+      "ar": "al-hayat-al-nuskiyya-fi-al-kanisa",
+      "zh": "jiaohui-zhong-de-duxiu-shenghuo"
      },
      "title": {
       "es": "La vida eremítica en la Iglesia",
@@ -18765,7 +18766,8 @@
       "de": "Das eremitische Leben in der Kirche",
       "pt": "A vida eremítica na Igreja",
       "uk": "Пустельницьке життя в Церкві",
-      "ar": "الحياة النسكيّة في الكنيسة"
+      "ar": "الحياة النسكيّة في الكنيسة",
+      "zh": "教会中的独修生活"
      },
      "subtitle": {
       "es": "El ermitaño diocesano, los institutos eremíticos y la soledad en la vida monástica",
@@ -18775,7 +18777,8 @@
       "de": "Der Diözesaneremit, die eremitischen Institute und die Einsamkeit im monastischen Leben",
       "pt": "O eremita diocesano, os institutos eremíticos e a solidão na vida monástica",
       "uk": "Єпархіальний пустельник, пустельницькі інститути і самота в монашому житті",
-      "ar": "الناسك الأبرشيّ والمؤسّسات النسكيّة والعزلة في الحياة الديريّة"
+      "ar": "الناسك الأبرشيّ والمؤسّسات النسكيّة والعزلة في الحياة الديريّة",
+      "zh": "教区独修者、独修会和隐修生活中的独处"
      },
      "pdf": {
       "es": "iure/pdf/La-vida-eremitica-en-la-Iglesia-ES.pdf",
@@ -18785,7 +18788,8 @@
       "de": "iure/pdf/Das-eremitische-Leben-in-der-Kirche-DE.pdf",
       "pt": "iure/pdf/A-vida-eremitica-na-Igreja-PT.pdf",
       "uk": "iure/pdf/Pustelnytske-zhyttia-v-Tserkvi-UK.pdf",
-      "ar": "iure/pdf/Al-hayat-al-nuskiyya-fi-al-kanisa-AR.pdf"
+      "ar": "iure/pdf/Al-hayat-al-nuskiyya-fi-al-kanisa-AR.pdf",
+      "zh": "iure/pdf/Jiaohui-zhong-de-duxiu-shenghuo-ZH.pdf"
      },
      "pages": {
       "es": 51,
@@ -18795,7 +18799,8 @@
       "de": 55,
       "pt": 51,
       "uk": 51,
-      "ar": 42
+      "ar": 42,
+      "zh": 47
      },
      "cover": {
       "es": "iure/img/xi-es.jpg",
@@ -18805,7 +18810,8 @@
       "de": "iure/img/eremitica-de.jpg",
       "pt": "iure/img/eremitica-pt.jpg",
       "uk": "iure/img/eremitica-uk.jpg",
-      "ar": "iure/img/eremitica-ar.jpg"
+      "ar": "iure/img/eremitica-ar.jpg",
+      "zh": "iure/img/eremitica-zh.jpg"
      },
      "toc": {
       "es": [
@@ -19019,6 +19025,32 @@
         "",
         "خاتمة"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "引言"
+       ],
+       [
+        "",
+        "1. 名称和历史"
+       ],
+       [
+        "",
+        "2. 独修生活的要素"
+       ],
+       [
+        "",
+        "3. 独修生活的法典形式"
+       ],
+       [
+        "",
+        "4. 在我们修会中的独修生活"
+       ],
+       [
+        "",
+        "结论"
+       ]
       ]
      },
      "excerpt": {
@@ -19029,7 +19061,8 @@
       "de": "Das eremitische Leben ist ein in die „Wüste“ zurückgezogenes Leben. Man nennt es auch anachoretisch, weil der Eremit, der Einsiedler, sich von der Welt zurückzieht, um in der Einsamkeit zu leben. Vom Osten bis zum Westen „ist die christliche Überlieferung durch die leuchtende Gegenwart von Männern und Frauen bereichert worden, die mit besonderer Radikalität die <i>sequela pressius Christi</i> in der eremitischen Lebensform gelebt haben“. Die Kirche, die sich der Pflicht bewusst ist, die Identität dieser Lebensform zu bewahren, der ältesten und in der Trennung von der Welt strengsten, hat ihr zum ersten Mal eine universale Gesetzgebung gegeben: can. 603 des Codex von 1983 und, für die Ostkirchen, die cann. 481-485 und 570 des Codex von 1990. Die Kongregation für die Institute geweihten Lebens und die Gesellschaften apostolischen Lebens hat außerdem Orientierungen veröffentlicht, die sich an die Eremiten und Eremitinnen richten, die unmittelbar vom Diözesanbischof abhängen.\n\nJohannes Paul II. nennt die verschiedenen Eremiten gemeinsam: „Die Eremiten und Eremitinnen, die alten Orden oder neuen Instituten angehören oder auch unmittelbar vom Bischof abhängen, bezeugen durch ihre innere und äußere Trennung von der Welt den vorläufigen Charakter der gegenwärtigen Zeit; durch Fasten und Buße geben sie Zeugnis davon, dass der Mensch nicht vom Brot allein lebt, sondern vom Wort Gottes (vgl. <i>Mt</i> 4,4). Ein solches Leben ‚in der Wüste‘ ist eine Einladung an die Mitmenschen und an die kirchliche Gemeinschaft selbst, niemals die höchste Berufung aus den Augen zu verlieren, nämlich immer beim Herrn zu sein“. Der Text unterscheidet drei Situationen, die dasselbe Ideal, nicht aber denselben rechtlichen Status teilen. Diese Unterscheidung ist der Hauptgegenstand der vorliegenden Studie.",
       "pt": "A vida eremítica é uma vida retirada no “deserto”. É chamada também anacorética, porque o eremita, o solitário, se retira do mundo para viver em solidão. Do Oriente ao Ocidente, “a tradição cristã foi enriquecida pela presença luminosa de homens e mulheres que viveram, com peculiar radicalidade, a <i>sequela pressius Christi</i> na forma de vida eremítica”. A Igreja, consciente do dever de guardar a identidade desta forma de vida, a mais antiga e a mais rigorosa na separação do mundo, deu-lhe pela primeira vez uma legislação universal: o cân. 603 do Código de 1983 e, para as Igrejas orientais, os cânn. 481-485 e 570 do Código de 1990. A Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica publicou, além disso, orientações dirigidas aos eremitas, homens e mulheres, que dependem diretamente do Bispo diocesano.\n\nJoão Paulo II nomeia juntos os diversos eremitas: “Os eremitas e as eremitas pertencentes a Ordens antigas ou a Institutos novos, ou ainda dependentes diretamente do Bispo, com a separação interior e exterior do mundo testemunham o caráter provisório do tempo presente; com o jejum e a penitência atestam que o homem não vive só de pão, mas da Palavra de Deus (cf. <i>Mt</i> 4,4). Uma vida assim ‘no deserto’ é um convite aos seus semelhantes e à própria comunidade eclesial a nunca perder de vista a suprema vocação, que é estar sempre com o Senhor”. O texto distingue três situações que partilham o mesmo ideal, mas não o mesmo estatuto jurídico. Essa distinção é o objeto principal do presente estudo.",
       "uk": "Пустельницьке життя — це життя, усамітнене в «пустелі». Його називають також анахоретським, бо пустельник, самітник, відходить від світу, щоб жити в самоті. Від Сходу до Заходу «християнська традиція збагатилася світлою присутністю чоловіків і жінок, які з особливою радикальністю прожили <i>sequela pressius Christi</i> у пустельницькій формі життя». Церква, свідома обов’язку берегти ідентичність цієї форми життя, найдавнішої і найсуворішої у відокремленні від світу, вперше дала їй загальне законодавство: кан. 603 Кодексу 1983 року, а для Східних Церков — кан. 481-485 і 570 Кодексу 1990 року. Конгрегація у справах інститутів богопосвяченого життя і товариств апостольського життя видала також орієнтири, звернені до пустельників і пустельниць, які безпосередньо залежать від єпархіального Єпископа.\n\nІван Павло II називає різних пустельників разом: «Пустельники і пустельниці, які належать до давніх Орденів чи до нових Інститутів або ж залежать безпосередньо від Єпископа, своїм внутрішнім і зовнішнім відокремленням від світу свідчать про тимчасовий характер теперішнього часу; постом і покутою вони засвідчують, що не самим хлібом живе людина, а Словом Божим (пор. <i>Мт</i> 4, 4). Таке життя “в пустелі” є запрошенням для ближніх і для самої церковної спільноти ніколи не втрачати з очей найвище покликання — завжди бути з Господом». Текст розрізняє три ситуації, які мають той самий ідеал, але не той самий правовий статус. Це розрізнення є головним предметом цієї праці.",
-      "ar": "الحياة النسكيّة حياةُ اختلاء في «البرّيّة». وتُسمّى أيضًا حياة توحّد، لأنّ الناسك، المتوحّد، يعتزل العالم ليعيش في العزلة. ومن الشرق إلى الغرب «اغتنى التقليد المسيحيّ بالحضور المنير لرجال ونساء عاشوا، بجذريّة خاصّة، <bdi><i>sequela pressius Christi</i></bdi> في شكل الحياة النسكيّة». والكنيسة، الواعية واجبها أن تصون هويّة هذا الشكل من الحياة، وهو الأقدم والأشدّ في الانفصال عن العالم، أعطته لأوّل مرّة تشريعًا عامًّا: ق. 603 من مجموعة 1983، وللكنائس الشرقيّة ق. 481-485 و570 من مجموعة 1990. ونشر مجمع مؤسّسات الحياة المكرّسة وجمعيّات الحياة الرسوليّة أيضًا توجيهات موجّهة إلى النسّاك والناسكات الذين يتبعون الأسقف الأبرشيّ مباشرة.\n\nويذكر يوحنّا بولس الثاني مختلف النسّاك معًا: «إنّ النسّاك والناسكات، المنتمين إلى رهبنات قديمة أو إلى مؤسّسات جديدة، أو التابعين أيضًا للأسقف مباشرة، يشهدون بانفصالهم الداخليّ والخارجيّ عن العالم للطابع المؤقّت للزمن الحاضر؛ وبالصوم والتوبة يشهدون أنّه ليس بالخبز وحده يحيا الإنسان، بل بكلمة الله (راجع متّى 4: 4). وحياة كهذه “في البرّيّة” دعوة إلى إخوتهم البشر وإلى الجماعة الكنسيّة نفسها ألّا تغيب عن أنظارهم أبدًا الدعوة العليا، وهي أن يكونوا دائمًا مع الربّ». فالنصّ يميّز ثلاث حالات تشترك في المثال نفسه، لا في الوضع القانونيّ نفسه. وهذا التمييز هو الموضوع الرئيسيّ لهذه الدراسة."
+      "ar": "الحياة النسكيّة حياةُ اختلاء في «البرّيّة». وتُسمّى أيضًا حياة توحّد، لأنّ الناسك، المتوحّد، يعتزل العالم ليعيش في العزلة. ومن الشرق إلى الغرب «اغتنى التقليد المسيحيّ بالحضور المنير لرجال ونساء عاشوا، بجذريّة خاصّة، <bdi><i>sequela pressius Christi</i></bdi> في شكل الحياة النسكيّة». والكنيسة، الواعية واجبها أن تصون هويّة هذا الشكل من الحياة، وهو الأقدم والأشدّ في الانفصال عن العالم، أعطته لأوّل مرّة تشريعًا عامًّا: ق. 603 من مجموعة 1983، وللكنائس الشرقيّة ق. 481-485 و570 من مجموعة 1990. ونشر مجمع مؤسّسات الحياة المكرّسة وجمعيّات الحياة الرسوليّة أيضًا توجيهات موجّهة إلى النسّاك والناسكات الذين يتبعون الأسقف الأبرشيّ مباشرة.\n\nويذكر يوحنّا بولس الثاني مختلف النسّاك معًا: «إنّ النسّاك والناسكات، المنتمين إلى رهبنات قديمة أو إلى مؤسّسات جديدة، أو التابعين أيضًا للأسقف مباشرة، يشهدون بانفصالهم الداخليّ والخارجيّ عن العالم للطابع المؤقّت للزمن الحاضر؛ وبالصوم والتوبة يشهدون أنّه ليس بالخبز وحده يحيا الإنسان، بل بكلمة الله (راجع متّى 4: 4). وحياة كهذه “في البرّيّة” دعوة إلى إخوتهم البشر وإلى الجماعة الكنسيّة نفسها ألّا تغيب عن أنظارهم أبدًا الدعوة العليا، وهي أن يكونوا دائمًا مع الربّ». فالنصّ يميّز ثلاث حالات تشترك في المثال نفسه، لا في الوضع القانونيّ نفسه. وهذا التمييز هو الموضوع الرئيسيّ لهذه الدراسة.",
+      "zh": "独修生活是退隐于“旷野”的生活。它也被称为隐居的（anachoretica）生活，因为独修者，即独处的人，从世界退隐，为在独处中生活。从东方到西方，“基督徒的传统，因一些男人和女人光辉的临在而丰富，他们以特别的彻底性，在独修生活的形式中，生活了<i>sequela pressius Christi</i>（更切近地跟随基督）”。教会意识到保管这生活形式之身份的责任，它是最古老的，也是在与世界的分离上最严格的，就第一次给予它普遍的立法：1983年《天主教法典》的第603条，和为东方教会，1990年《东方教会法典》的第481-485条和第570条。此外，献身生活会和使徒生活团部公布了一些指导方针，是写给直接依附教区主教的男女独修者的。\n\n若望保禄二世把不同的独修者一起提到：“属于古老修会或新的会的独修者，或甚至直接依附主教的独修者，以与世界内在和外在的分离，见证现今时代的暂时性，以斋戒和补赎证实，人生活不只靠饼，而也靠天主的圣言（参阅玛4:4）。这‘在旷野中’的生活，对他人和对教会团体自身，是一项邀请，不要忽视那至高的圣召，就是时常与主同在”。这段文字区分了三种处境，它们分享同一理想，但没有同一的法律地位。这区分是本研究的主要对象。"
      },
      "about": {
       "es": [
@@ -19071,6 +19104,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -19081,6 +19119,10 @@
       "es": {
        "dir": "iure/hojas/la-vida-eremitica-en-la-iglesia/es",
        "n": 39
+      },
+      "zh": {
+       "dir": "iure/hojas/la-vie-eremitique-dans-l-eglise/zh",
+       "n": 45
       }
      }
     },
