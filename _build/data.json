@@ -22058,7 +22058,8 @@
       "fr": "droit-et-theologie-de-la-vie-consacree",
       "en": "law-and-theology-of-consecrated-life",
       "de": "recht-und-theologie-des-geweihten-lebens",
-      "pt": "direito-e-teologia-da-vida-consagrada"
+      "pt": "direito-e-teologia-da-vida-consagrada",
+      "uk": "pravo-i-bohoslovia-bohoposviachenoho-zhyttia"
      },
      "title": {
       "es": "Derecho y teología de la vida consagrada",
@@ -22066,7 +22067,8 @@
       "fr": "Droit et théologie de la vie consacrée",
       "en": "Law and Theology of Consecrated Life",
       "de": "Recht und Theologie des geweihten Lebens",
-      "pt": "Direito e teologia da vida consagrada"
+      "pt": "Direito e teologia da vida consagrada",
+      "uk": "Право і богослов’я богопосвяченого життя"
      },
      "subtitle": {
       "es": "Manual para las Servidoras · borrador provisional",
@@ -22074,7 +22076,8 @@
       "fr": "Manuel pour les Servantes du Seigneur · ébauche provisoire",
       "en": "A Manual for the Servants of the Lord · provisional draft",
       "de": "Handbuch für die Dienerinnen des Herrn · Vorläufiger Entwurf",
-      "pt": "Manual para as Servidoras do Senhor · rascunho provisório"
+      "pt": "Manual para as Servidoras do Senhor · rascunho provisório",
+      "uk": "Підручник для Служебниць Господа · попередній текст"
      },
      "pdf": {
       "es": "libri/pdf/Derecho-y-teologia-de-la-vida-consagrada-ES-provisional.pdf",
@@ -22082,7 +22085,8 @@
       "fr": "libri/pdf/Droit-et-theologie-de-la-vie-consacree-FR-provisoire.pdf",
       "en": "libri/pdf/Law-and-Theology-of-Consecrated-Life-EN-provisional.pdf",
       "de": "libri/pdf/Recht-und-Theologie-des-geweihten-Lebens-DE-vorlaeufig.pdf",
-      "pt": "libri/pdf/Direito-e-teologia-da-vida-consagrada-PT-provisorio.pdf"
+      "pt": "libri/pdf/Direito-e-teologia-da-vida-consagrada-PT-provisorio.pdf",
+      "uk": "libri/pdf/Pravo-i-bohoslovia-bohoposviachenoho-zhyttia-UK-provisional.pdf"
      },
      "pages": {
       "es": 653,
@@ -22090,7 +22094,8 @@
       "fr": 659,
       "en": 661,
       "de": 695,
-      "pt": 645
+      "pt": 645,
+      "uk": 647
      },
      "cover": {
       "es": "libri/img/iii-es.jpg",
@@ -22098,7 +22103,8 @@
       "fr": "libri/img/iii-fr.jpg",
       "en": "libri/img/iii-en.jpg",
       "de": "libri/img/iii-de.jpg",
-      "pt": "libri/img/iii-pt.jpg"
+      "pt": "libri/img/iii-pt.jpg",
+      "uk": "libri/img/iii-uk.jpg"
      },
      "toc": {
       "es": [
@@ -23648,6 +23654,264 @@
         "",
         "F. Documentos da Igreja sobre a vida consagrada"
        ]
+      ],
+      "uk": [
+       [
+        "",
+        "Частина I. Богословські основи богопосвяченого життя"
+       ],
+       [
+        "",
+        "1. Коротка історія богопосвяченого життя"
+       ],
+       [
+        "",
+        "2. Богопосвячене життя в таїнстві Церкви"
+       ],
+       [
+        "",
+        "3. «Чернець» у святого Томи"
+       ],
+       [
+        "",
+        "4. Посвячення"
+       ],
+       [
+        "",
+        "5. Покликання"
+       ],
+       [
+        "",
+        "6. Євангельські ради й обіти"
+       ],
+       [
+        "",
+        "7. Досконалість любові і стани життя"
+       ],
+       [
+        "",
+        "8. Правило і конституції"
+       ],
+       [
+        "",
+        "Частина II. Вступ до канонічного права"
+       ],
+       [
+        "",
+        "9. Канонічне право"
+       ],
+       [
+        "",
+        "10. Коротка історія канонічного права"
+       ],
+       [
+        "",
+        "11. Кодекс канонічного права 1983 року"
+       ],
+       [
+        "",
+        "12. Другий Ватиканський Собор і реформа Кодексу"
+       ],
+       [
+        "",
+        "13. Кодекс канонів Східних Церков"
+       ],
+       [
+        "",
+        "14. Як читати канон"
+       ],
+       [
+        "",
+        "Частина III. Богопосвячене життя в Кодексі: спільні норми"
+       ],
+       [
+        "",
+        "15. Місце богопосвяченого життя в Кодексі"
+       ],
+       [
+        "",
+        "16. Форми богопосвяченого життя"
+       ],
+       [
+        "",
+        "17. Богопосвячене життя в Церкві"
+       ],
+       [
+        "",
+        "18. Поняття богопосвяченого життя"
+       ],
+       [
+        "",
+        "19. Стан богопосвяченого життя"
+       ],
+       [
+        "",
+        "20. Євангельські ради"
+       ],
+       [
+        "",
+        "21. Різноманітність інститутів і спадщина"
+       ],
+       [
+        "",
+        "22. Еригування, зміна і скасування інститутів"
+       ],
+       [
+        "",
+        "23. Слушна автономія та основоположний кодекс"
+       ],
+       [
+        "",
+        "24. Інститути і найвища влада Церкви"
+       ],
+       [
+        "",
+        "25. Влада, прийняття, братерське життя і рівність інститутів"
+       ],
+       [
+        "",
+        "Частина IV. Чернечі інститути"
+       ],
+       [
+        "",
+        "26. Істотні елементи чернечого інституту"
+       ],
+       [
+        "",
+        "27. Чернечі доми"
+       ],
+       [
+        "",
+        "28. Влада настоятельок"
+       ],
+       [
+        "",
+        "29. Влада як служіння"
+       ],
+       [
+        "",
+        "30. Настоятельки"
+       ],
+       [
+        "",
+        "31. Ради"
+       ],
+       [
+        "",
+        "32. Капітули"
+       ],
+       [
+        "",
+        "33. Канонічна візитація і свобода сумління"
+       ],
+       [
+        "",
+        "34. Дочасне майно та управління ним"
+       ],
+       [
+        "",
+        "35. Прийняття до новіціату"
+       ],
+       [
+        "",
+        "36. Новіціат"
+       ],
+       [
+        "",
+        "37. Чернеча професія"
+       ],
+       [
+        "",
+        "38. Формація черниць"
+       ],
+       [
+        "",
+        "39. Наслідування Христа і життя молитви"
+       ],
+       [
+        "",
+        "40. Перебування в чернечому домі і відсутність"
+       ],
+       [
+        "",
+        "41. Засоби комунікації, клаузура і габіт"
+       ],
+       [
+        "",
+        "42. Убогість та інші обов’язки черниць"
+       ],
+       [
+        "",
+        "43. Апостольство інститутів"
+       ],
+       [
+        "",
+        "44. Перехід до іншого інституту"
+       ],
+       [
+        "",
+        "45. Екскляустрація"
+       ],
+       [
+        "",
+        "46. Вихід з інституту"
+       ],
+       [
+        "",
+        "47. Повторне прийняття"
+       ],
+       [
+        "",
+        "48. Звільнення"
+       ],
+       [
+        "",
+        "Частина V. Богопосвячене життя в Кодексі Східних Церков"
+       ],
+       [
+        "",
+        "49. Східний Кодекс і богопосвячене життя"
+       ],
+       [
+        "",
+        "50. Титул XII Східного Кодексу"
+       ],
+       [
+        "",
+        "51. Порівняння двох Кодексів"
+       ],
+       [
+        "",
+        "52. Служебниці у Східних Церквах"
+       ],
+       [
+        "",
+        "Додатки"
+       ],
+       [
+        "",
+        "A. Практична робота"
+       ],
+       [
+        "",
+        "B. Формуляри і зразки власного права"
+       ],
+       [
+        "",
+        "C. Таблиця відповідностей CIC – CCEO"
+       ],
+       [
+        "",
+        "D. Вибрані тексти"
+       ],
+       [
+        "",
+        "E. Бібліографія"
+       ],
+       [
+        "",
+        "F. Документи Церкви про богопосвячене життя"
+       ]
       ]
      },
      "excerpt": {
@@ -23656,7 +23920,8 @@
       "fr": "Ce chapitre parcourt l’histoire des formes de vie consacrée et le chemin doctrinal qui a conduit du concile Vatican II à l’exhortation *Vita consecrata*. Il ne prétend pas être une histoire complète. Il cherche à donner le cadre nécessaire pour comprendre les chapitres suivants : pourquoi le Code de 1983 parle de « vie consacrée » et non plus seulement de « religieux », pourquoi il existe des formes si diverses, et quelles questions sont restées ouvertes après le Concile.",
       "en": "This chapter goes through the history of the forms of consecrated life and the doctrinal path that led from the Second Vatican Council to the exhortation *Vita consecrata*. It does not claim to be a complete history. It seeks to give the framework needed to understand the chapters that follow: why the 1983 Code speaks of “consecrated life” and not only of “religious,” why there are such diverse forms, and what questions were left open after the Council.",
       "de": "Dieses Kapitel durchläuft die Geschichte der Formen des geweihten Lebens und den Weg der Lehre, der vom Zweiten Vatikanischen Konzil zum Apostolischen Schreiben *Vita consecrata* geführt hat. Eine vollständige Geschichte will es nicht sein. Es soll den Rahmen geben, der zum Verständnis der folgenden Kapitel nötig ist: warum der Codex von 1983 vom „geweihten Leben“ spricht und nicht nur von „Ordensleuten“, warum es so verschiedene Formen gibt und welche Fragen nach dem Konzil offen geblieben sind.",
-      "pt": "Este capítulo percorre a história das formas de vida consagrada e o caminho doutrinal que levou do Concílio Vaticano II à exortação *Vita consecrata*. Não pretende ser uma história completa. Procura dar o quadro necessário para entender os capítulos seguintes: por que o Código de 1983 fala de “vida consagrada” e não só de “religiosos”, por que há formas tão diversas e que questões ficaram abertas depois do Concílio."
+      "pt": "Este capítulo percorre a história das formas de vida consagrada e o caminho doutrinal que levou do Concílio Vaticano II à exortação *Vita consecrata*. Não pretende ser uma história completa. Procura dar o quadro necessário para entender os capítulos seguintes: por que o Código de 1983 fala de “vida consagrada” e não só de “religiosos”, por que há formas tão diversas e que questões ficaram abertas depois do Concílio.",
+      "uk": "Цей розділ простежує історію форм богопосвяченого життя і шлях учення, який привів від Другого Ватиканського Собору до повчання *Vita consecrata*. Він не претендує бути повною історією, а хоче дати ту рамку, без якої не зрозуміти наступних розділів: чому Кодекс 1983 року говорить про «богопосвячене життя», а не лише про «ченців», чому є такі різні форми і які питання залишилися відкритими після Собору."
      },
      "about": {
       "es": [
@@ -23688,6 +23953,11 @@
        "María Vergine dei Tramonti Simmermacher é religiosa das Servidoras do Senhor e da Virgem de Matará. É doutora em Direito Canônico pela Pontifícia Universidade Urbaniana de Roma (2019). Sua tese de doutorado, <i>L’ecclesialità della vita consacrata</i>, obteve a menção <i>Summa cum laude</i>.",
        "É também graduada em Economia pela Universidade Católica Argentina (2006) e bacharel em Filosofia (2015). Obteve um Mestrado em Teologia pela Universidade de Friburgo, na Suíça (2026). Cursou o Studium da Congregação para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica (CIVCSVA), onde obteve, em 2021, o título de especialista em magistério eclesial e em normas canônicas relativas à vida consagrada. Atualmente faz o doutorado em Teologia, com um projeto de pesquisa intitulado provisoriamente <i>A distinção entre os dois poderes e os <span class=\"r\">tria munera</span> na teologia pós-conciliar</i>.",
        "É diretora do Foyer Bon Accueil, residência universitária católica para jovens em Lausanne, na Suíça, e leciona Direito da vida consagrada no Centro Alti Studi «San Bruno»."
+      ],
+      "uk": [
+       "Марія Верджіне деі Трамонті Зіммермахер — монахиня Інституту Служебниць Господа і Діви Марії з Матару. Докторка канонічного права Папського Урбаніанського університету в Римі (2019). Її докторська дисертація <i>L’ecclesialità della vita consacrata</i> отримала оцінку <i>Summa cum laude</i>.",
+       "Вона також має ступінь ліценціата економіки Аргентинського католицького університету (2006) і бакалавра філософії (2015). Здобула ступінь магістра богослов’я у Фрібурзькому університеті (Швейцарія, 2026). Пройшла Studium Конгрегації в справах інститутів богопосвяченого життя і товариств апостольського життя (CIVCSVA), де 2021 року отримала диплом фахівчині з церковного Учительства та канонічних норм щодо богопосвяченого життя. Нині навчається в докторантурі з богослов’я; робоча назва її дослідницького проєкту — <i>Розрізнення двох влад і <span class=\"r\">tria munera</span> у післясоборному богослов’ї</i>.",
+       "Вона директорка Foyer Bon Accueil, католицького студентського гуртожитку для молоді в Лозанні (Швейцарія), і викладає право богопосвяченого життя в Centro Alti Studi «San Bruno»."
       ]
      },
      "year": {
