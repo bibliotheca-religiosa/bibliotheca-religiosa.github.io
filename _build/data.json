@@ -14089,7 +14089,8 @@
       "de": "die-heilige-katharina-von-siena-braut-des-blutes",
       "uk": "sviata-kateryna-siienska-narechena-krovi",
       "ar": "al-qiddisa-katarina-al-siyiniyya-arus-al-dam",
-      "pt": "santa-catarina-de-siena-esposa-de-sangue"
+      "pt": "santa-catarina-de-siena-esposa-de-sangue",
+      "zh": "sheng-nu-jiadalina-xue-de-jingpei"
      },
      "title": {
       "es": "Santa Catalina de Siena, Esposa de Sangre",
@@ -14099,7 +14100,8 @@
       "de": "Die heilige Katharina von Siena, Braut des Blutes",
       "uk": "Свята Катерина Сієнська, Наречена Крові",
       "ar": "القدّيسة كاترينا السيينيّة، عروس الدم",
-      "pt": "Santa Catarina de Siena, Esposa de Sangue"
+      "pt": "Santa Catarina de Siena, Esposa de Sangue",
+      "zh": "圣女加大利纳·锡耶纳，血的净配"
      },
      "subtitle": {
       "es": "",
@@ -14109,7 +14111,8 @@
       "de": "",
       "uk": "",
       "ar": "",
-      "pt": ""
+      "pt": "",
+      "zh": ""
      },
      "pdf": {
       "es": "sanctis/pdf/Santa-Catalina-de-Siena-Esposa-de-Sangre-ES.pdf",
@@ -14119,7 +14122,8 @@
       "de": "sanctis/pdf/Die-heilige-Katharina-von-Siena-Braut-des-Blutes-DE.pdf",
       "uk": "sanctis/pdf/Sviata-Kateryna-Siienska-Narechena-Krovi-UK.pdf",
       "ar": "sanctis/pdf/Al-qiddisa-Katarina-al-Siyiniyya-Arus-al-dam-AR.pdf",
-      "pt": "sanctis/pdf/Santa-Catarina-de-Siena-Esposa-de-Sangue-PT.pdf"
+      "pt": "sanctis/pdf/Santa-Catarina-de-Siena-Esposa-de-Sangue-PT.pdf",
+      "zh": "sanctis/pdf/Sheng-nu-Jiadalina-Xue-de-jingpei-ZH.pdf"
      },
      "pages": {
       "es": 74,
@@ -14129,7 +14133,8 @@
       "de": 84,
       "uk": 70,
       "ar": "56",
-      "pt": 73
+      "pt": 73,
+      "zh": 68
      },
      "cover": {
       "es": "sanctis/img/ii-es.jpg",
@@ -14139,7 +14144,8 @@
       "de": "sanctis/img/ii-de.jpg",
       "uk": "sanctis/img/ii-uk.jpg",
       "ar": "sanctis/img/ii-ar.jpg",
-      "pt": "sanctis/img/ii-pt.jpg"
+      "pt": "sanctis/img/ii-pt.jpg",
+      "zh": "sanctis/img/ii-zh.jpg"
      },
      "toc": {
       "es": [
@@ -14349,6 +14355,32 @@
         "",
         "Apêndice: o “sangue” no Antigo e no Novo Testamento"
        ]
+      ],
+      "zh": [
+       [
+        "",
+        "1. 基督：“血的新郎”"
+       ],
+       [
+        "",
+        "2. 教会：“血的净配”"
+       ],
+       [
+        "",
+        "3. 加大利纳：“血的净配”"
+       ],
+       [
+        "",
+        "4. 加大利纳与教会：“血的净配”"
+       ],
+       [
+        "",
+        "最后的呼喊"
+       ],
+       [
+        "",
+        "附录：旧约和新约中的“血”"
+       ]
       ]
      },
      "excerpt": {
@@ -14359,7 +14391,8 @@
       "de": "Gott wollte zu unserem Wohl, durch eine ganz besondere und geheimnisvolle Gnade, auch Katharina zu einer „Braut des Blutes“ des Lammes machen, das ihr, „wie trunken vor Liebe […] mit zerrissenem Leib, ein Bad bereitete mit dem Blut, das es nach allen Seiten vergießt“.",
       "uk": "Бог захотів для нашого добра, з цілком особливої і таємничої благодаті, зробити й Катерину «Нареченою Крові» Агнця, який, «ніби сп’янілий від любові […], з роздертим тілом, приготував їй купіль з крові, що ллється звідусіль».",
       "ar": "شاء الله لخيرنا، بنعمة خاصّة جدًّا وسرّيّة، أن يجعل كاترينا أيضًا ”عروس دم“ للحمل الذي «كأنّه سكران بالحبّ […] وقد تمزّق جسده، أعدّ لها حمّامًا بالدم الذي يسكبه من كلّ جهة»؛ ورفع هذه ”العذراء السيرافيّة الناصعة“ إلى مجد عظيم إذ أشركها في آلامه إلى درجة سامية. ويتساءل يورغنسن، مندهشًا أمام السرّ الذي تعيشه القدّيسة كاترينا: «أيمكن أن يكون في النفس البشريّة مكان لغير هذا الصليب الدامي الهائل؟ إن كان الأمر كذلك، وجب أن يتحوّل كلّ قلب إلى جلجلة، وألّا تسحر العينَ زهرةٌ غير الورود الحمراء الخمس المتفتّحة في بستان جسد المسيح. وعندئذ لا يحلّ حبّ غير حبّ عريس الدم هذا». إنّ الحياة الصوفيّة عند القدّيسين تجعلنا نتنهّد ونعلن «قساوة القلب البشريّ الطائش أمام حبّ بهذا القدر من العظمة والتطلّب والكمال. وكأنّ أعمق اعتراف للخبرة المسيحيّة ينبعث في هذا الأنين اليائس: ”لا نستطيع. إنّه يفوق قوانا“».",
-      "pt": "Deus quis para o nosso bem, por uma graça de todo especial e misteriosa, fazer também de Catarina uma “Esposa de Sangue” do Cordeiro que, “como ébrio de amor […] despedaçado o corpo, lhe preparou um banho com o sangue que derrama por todos os lados”."
+      "pt": "Deus quis para o nosso bem, por uma graça de todo especial e misteriosa, fazer também de Catarina uma “Esposa de Sangue” do Cordeiro que, “como ébrio de amor […] despedaçado o corpo, lhe preparou um banho com o sangue que derrama por todos os lados”.",
+      "zh": "天主为了我们的益处，以一项完全特殊而奥秘的恩宠，愿意使加大利纳也成为羔羊的“血的净配”；这羔羊“如同因爱而沉醉〔……〕身体被撕裂，用从各处流出的血为她预备了沐浴”。"
      },
      "about": {
       "es": [
@@ -14401,6 +14434,11 @@
        "ماريا فيرجيني دي ترامونتي سيمرماخر (<bdi>María Vergine dei Tramonti Simmermacher</bdi>) راهبة في رهبنة خادمات الرب وعذراء ماتارا. حائزة دكتوراه في الحقّ القانوني من الجامعة الحبرية الأوربانية في روما (2019). نالت أطروحتها للدكتوراه، <bdi><i>L’ecclesialità della vita consacrata</i></bdi>، تقدير <bdi><i>Summa cum laude</i></bdi>.",
        "وهي أيضًا حائزة إجازة في الاقتصاد من الجامعة الكاثوليكية الأرجنتينية (2006) وبكالوريا في الفلسفة (2015). ونالت شهادة ماجستير في اللاهوت من جامعة فريبورغ في سويسرا (2026). وتابعت دروس الـ<i>Studium</i> التابع لمجمع مؤسّسات الحياة المكرّسة وجمعيات الحياة الرسولية، حيث نالت سنة 2021 شهادة خبيرة في السلطة التعليمية الكنسية وفي القواعد القانونية المتعلّقة بالحياة المكرّسة. وتُعِدّ حاليًّا دكتوراه في اللاهوت، بمشروع بحث عنوانه المؤقّت <i>التمييز بين السلطتين و<span class=\"r\">tria munera</span> في اللاهوت ما بعد المجمع</i>.",
        "وهي مديرة «فوابيه بون أكوي» (<bdi>Foyer Bon Accueil</bdi>)، الدار الجامعية الكاثوليكية للشابّات في لوزان بسويسرا، وتدرّس حقّ الحياة المكرّسة في مركز الدراسات العليا «القديس برونو» (<bdi>Centro Alti Studi «San Bruno»</bdi>)."
+      ],
+      "zh": [
+       "María Vergine dei Tramonti Simmermacher是上主及玛塔拉圣母婢女会的修女，罗马宗座传信大学教会法博士（2019年）。其博士论文<i>L’ecclesialità della vita consacrata</i>获得<i>Summa cum laude</i>的评语。",
+       "她也是阿根廷天主教大学经济学学士（2006年）和哲学学士（2015年），并在瑞士弗里堡大学取得神学硕士学位（2026年）。她曾在献身生活会及使徒生活团部的Studium（CIVCSVA）就读，并于2021年在那里取得教会训导及有关献身生活之法典规范的专家资格。目前她正攻读神学博士，研究计划暂定题为<i>La distinzione tra i due poteri e i <span class=\"r\">tria munera</span> nella teologia postconciliare</i>（两种权力的区别与大公会议后神学中的tria munera）。",
+       "她是瑞士洛桑天主教女大学生宿舍Foyer Bon Accueil的负责人，并在Centro Alti Studi «San Bruno»教授献身生活法。"
       ]
      },
      "year": {
@@ -14439,6 +14477,10 @@
       "pt": {
        "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/pt",
        "n": 71
+      },
+      "zh": {
+       "dir": "sanctis/hojas/sainte-catherine-de-sienne-epouse-de-sang/zh",
+       "n": 66
       }
      }
     },
